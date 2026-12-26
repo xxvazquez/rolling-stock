@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rolling Stock</title>
+<meta name="description" content="An illustrated register of the trams, metro and trains of Warsaw and Poland.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Poltawski+Nowy:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<!-- Words come from lang/. data-t names the text for an element, data-t-* the text for an attribute. -->
+<header class="cover">
+  <img src="photos/pm36.jpg" width="1280" height="878" alt="" data-t-alt="coverAlt">
+  <div class="languages" role="group" data-t-aria-label="language"></div>
+  <div class="plate">
+    <h1 data-t="title">Rolling Stock</h1>
+    <p data-t="subtitle"></p>
+    <nav data-nav data-t-aria-label="contents"></nav>
+  </div>
+  <p class="cap" data-t="coverCaption"></p>
+</header>
+<noscript><p class="band">This page needs JavaScript. Ta strona wymaga JavaScriptu.</p></noscript>
+
+<main>
+<section id="works" class="band white">
+  <h2 data-t="works.title"></h2>
+  <p class="intro" data-t="works.intro"></p>
+  <div class="tabs" role="group" id="modes" data-t-aria-label="works.choose"></div>
+  <div class="lab">
+    <figure>
+      <svg id="cut" viewBox="0 0 900 430" role="img" aria-labelledby="figcap"></svg>
+      <div class="desk">
+        <div role="group" id="handle" data-t-aria-label="works.handle"></div>
+        <output id="speed" data-t-aria-label="works.speed"></output>
+      </div>
+      <figcaption id="figcap"></figcaption>
+    </figure>
+    <div><p id="now" aria-live="polite"></p><ol id="keys"></ol></div>
+  </div>
+</section>
+
+<div id="maps"></div>
+
+<section id="race" class="band green">
+  <h2 data-t="race.title"></h2>
+  <p class="intro" id="race-intro"></p>
+  <div class="starter"><button type="button" id="go" data-t="race.start"></button><select id="entrant" data-t-aria-label="race.addLabel"></select></div>
+  <ol id="lanes"></ol>
+</section>
+
+<section id="register" class="band">
+  <h2 data-t="register.title"></h2>
+  <p class="intro" data-t="register.intro"></p>
+  <div class="filters">
+    <div class="tabs" role="group" id="kinds" data-t-aria-label="register.filter"></div>
+    <label class="find"><span data-t="register.find"></span> <input type="search" id="find" data-t-placeholder="register.placeholder"></label>
+  </div>
+  <p id="count" class="small" aria-live="polite"></p>
+  <div id="cards"></div>
+</section>
+
+<section id="chronicle" class="band red">
+  <div class="row"><h2 data-t="chronicle.title"></h2><div class="arrows"><button type="button" id="prev" data-t-aria-label="chronicle.earlier">←</button><button type="button" id="next" data-t-aria-label="chronicle.later">→</button></div></div>
+  <ol id="events" tabindex="0" data-t-aria-label="chronicle.events"></ol>
+</section>
+
+<section id="about" class="band white about">
+  <div>
+    <h2 data-t="about.title"></h2>
+    <div id="about-text"></div>
+    <h3 data-t="about.sourcesTitle"></h3>
+    <p data-t="about.sources"></p>
+    <p data-t="about.pictures"></p>
+    <details><summary data-t="about.credits"></summary><ul id="credits"></ul></details>
+  </div>
+  <figure class="ticket"><img src="photos/x_ticket.jpg" alt="" data-t-alt="about.ticketAlt" loading="lazy"><figcaption data-t="about.ticket"></figcaption></figure>
+</section>
+</main>
+
+<footer class="band foot">
+  <div class="cols">
+    <div><div class="brand" data-t="title"></div><div class="languages" role="group" data-t-aria-label="language"></div></div>
+    <nav aria-labelledby="foot-explore"><h2 id="foot-explore" data-t="footer.explore"></h2><div data-nav></div></nav>
+    <div><h2 data-t="footer.project"></h2><ul><li data-link="code"></li><li data-link="mistake"></li><li data-link="licence"></li><li data-link="credits"></li></ul></div>
+    <div><h2 data-t="footer.data"></h2><ul><li data-link="osm"></li><li data-link="earth"></li><li data-link="commons"></li></ul></div>
+  </div>
+  <div class="end"><p id="rights"></p><a href="#top" data-t="footer.top"></a></div>
+</footer>
+
+<dialog id="dossier" aria-labelledby="dname"><div id="dbody"></div></dialog>
+
+<script src="lang/en.js"></script>
+<script src="data/site.js"></script>
+<script src="data/vehicles.js"></script>
+<script src="data/credits.js"></script>
+<script src="data/map-paths.js"></script>
+<script src="js/core.js"></script>
+<script src="js/diagram.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/race.js"></script>
+<script src="js/register.js"></script>
+<script src="js/chronicle.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+// Site settings. To add a city or country: add it to tools/maps.json, rebuild the paths,
+// then add an entry to regions here and its words to each file in lang/.
+const SITE = {
+  repo: 'https://github.com/xxvazquez/rolling-stock',
+  owner: 'Laura',
+  year: 2026,
+  language: 'en',
+  race: {km: 100, most: 7, starters: ['n', 'ok22', 'pm36', 'inspiro', 'ed250']},
+  platform: 120, // metres, shown beside each vehicle's length
+
+  // kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
+  // labels: side is the side of the dot the name sits on, dx and dy nudge it, minor names are hidden on phones.
+  regions: [
+    {
+      id: 'warsaw', kind: 'city', tone: '', from: 1994, to: 2026, start: 2026,
+      river: {width: 20, x: 625, y: 590},
+      legend: ['m1', 'm2', 'tram', 'wkd'],
+      labels: {
+        Kabaty: {side: 'right'}, Wilanowska: {side: 'right', minor: true}, Politechnika: {side: 'right', minor: true},
+        Młociny: {side: 'left'}, 'Plac Wilsona': {side: 'right', minor: true}, Świętokrzyska: {side: 'left', dy: 40},
+        Bemowo: {side: 'left'}, Bródno: {side: 'left'}, 'Dworzec Wileński': {side: 'right', minor: true}
+      }
+    },
+    {
+      id: 'poland', kind: 'country', tone: 'white', from: 1842, to: 1977, start: 1862,
+      river: {width: 5},
+      labels: {
+        Oława: {minor: true}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},
+        Granica: {minor: true}, Gdynia: {minor: true, side: 'left'}
+      }
+    }
+  ]
+};
