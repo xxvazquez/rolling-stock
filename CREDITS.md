@@ -1,0 +1,56 @@
+# Photo and map credits
+
+The MIT licence covers the code only. Every photo keeps its own licence, listed below. Photos were scaled down; the page also shows them tinted.
+
+| File | Original | Author | Licence |
+|---|---|---|---|
+| `photos/horse1.jpg` | [Tramwaj konny w Warszawie.jpg](https://commons.wikimedia.org/wiki/File:Tramwaj_konny_w_Warszawie.jpg) | Unknown author | Public domain |
+| `photos/ww.jpg` | [Borsig steam locomotive.jpg](https://commons.wikimedia.org/wiki/File:Borsig_steam_locomotive.jpg) | Unknown author | Public domain |
+| `photos/gkw.jpg` | [Bytom, GKW.jpg](https://commons.wikimedia.org/wiki/File:Bytom,_GKW.jpg) | Mariuszjbie | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/ok1.jpg` | [Ok1-359 comes off the Sulechow branch, Wolsztyn May 1991 (4144539536).jpg](https://commons.wikimedia.org/wiki/File:Ok1-359_comes_off_the_Sulechow_branch,_Wolsztyn_May_1991_(4144539536).jpg) | Felix O | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| `photos/a.jpg` | [Tramwaj Falkenried Tramwaje Warszawskie 2021.jpg](https://commons.wikimedia.org/wiki/File:Tramwaj_Falkenried_Tramwaje_Warszawskie_2021.jpg) | Adrian Grycuk | [CC BY-SA 3.0 pl](https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en) |
+| `photos/ok22.jpg` | [Ok22-31 locomotive.jpg](https://commons.wikimedia.org/wiki/File:Ok22-31_locomotive.jpg) | Qbas81 | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| `photos/ekd.jpg` | [2021-09-19 EN80 Grodzisk Mazowiecki Hala WKD.jpg](https://commons.wikimedia.org/wiki/File:2021-09-19_EN80_Grodzisk_Mazowiecki_Hala_WKD.jpg) | Borowiecki.km | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/pt31.jpg` | [Pt31-64 Chabówka (Nemo5576).jpg](https://commons.wikimedia.org/wiki/File:Pt31-64_Chab%C3%B3wka_(Nemo5576).jpg) | Tomasz Górny (Nemo5576) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/lux.jpg` | [Luxtorpeda Fablok Zakopane 1936.jpg](https://commons.wikimedia.org/wiki/File:Luxtorpeda_Fablok_Zakopane_1936.jpg) | Unknown author | Public domain |
+| `photos/pm36.jpg` | [Parowóz z otuliną aerodynamiczną serii Pm36.jpg](https://commons.wikimedia.org/wiki/File:Parow%C3%B3z_z_otulin%C4%85_aerodynamiczn%C4%85_serii_Pm36.jpg) | Narodowe Archiwum Cyfrowe | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/pm361.jpg` | [Parowoz Pm36-2.jpg](https://commons.wikimedia.org/wiki/File:Parowoz_Pm36-2.jpg) | Qbas81 | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| `photos/k.jpg` | [K-403.JPG](https://commons.wikimedia.org/wiki/File:K-403.JPG) | TWMichal | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/ty2.jpg` | [Ty2 muzeum kolejnictwa.jpg](https://commons.wikimedia.org/wiki/File:Ty2_muzeum_kolejnictwa.jpg) | Thecmelion | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| `photos/n.jpg` | [Konstal N, -674, Tramwaje Warszawskie (26738966220).jpg](https://commons.wikimedia.org/wiki/File:Konstal_N,_-674,_Tramwaje_Warszawskie_(26738966220).jpg) | Janusz Jakubowski from Warsaw, Poland | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `photos/ol49.jpg` | [Ol49-59 Wolsztyn 05.16 066.JPG](https://commons.wikimedia.org/wiki/File:Ol49-59_Wolsztyn_05.16_066.JPG) | Marek Mróz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/n13.jpg` | [Tramwaj Konstal 13 na linii 36 w Warszawie 2019b.jpg](https://commons.wikimedia.org/wiki/File:Tramwaj_Konstal_13_na_linii_36_w_Warszawie_2019b.jpg) | Adrian Grycuk | [CC BY-SA 3.0 pl](https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en) |
+| `photos/en57.jpg` | [EN57-1703 (1), Grodzisk Mazowiecki, 2017-01-19.jpg](https://commons.wikimedia.org/wiki/File:EN57-1703_(1),_Grodzisk_Mazowiecki,_2017-01-19.jpg) | Ficek | [CC BY 2.5 pl](https://creativecommons.org/licenses/by/2.5/pl/deed.en) |
+| `photos/en571.jpg` | [EN57-001.jpg](https://commons.wikimedia.org/wiki/File:EN57-001.jpg) | Domański E., Kowalczyk E., Skoniecki J. | Public domain |
+| `photos/eu07.jpg` | [PKP EU07 between Stare Bojanowo and Górka Duchowna.jpg](https://commons.wikimedia.org/wiki/File:PKP_EU07_between_Stare_Bojanowo_and_G%C3%B3rka_Duchowna.jpg) | Kabelleger / David Gubler | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/k102.jpg` | [Konstal 102Na 606, Museum of Technology and Transport, Szczecin, 2022.jpg](https://commons.wikimedia.org/wiki/File:Konstal_102Na_606,_Museum_of_Technology_and_Transport,_Szczecin,_2022.jpg) | Szczecinolog | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/ep08.jpg` | [EP08-006.JPG](https://commons.wikimedia.org/wiki/File:EP08-006.JPG) | wolinlbn | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/na105.jpg` | [105Na 1252+1251.jpg](https://commons.wikimedia.org/wiki/File:105Na_1252%2B1251.jpg) | Krzysztof J1 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/ep09.jpg` | [EP09-022, Ciechanów, 2015-07-17.jpg](https://commons.wikimedia.org/wiki/File:EP09-022,_Ciechan%C3%B3w,_2015-07-17.jpg) | Muri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/m81.jpg` | [81-572 № 005 at station Ratusz Arsenał.jpg](https://commons.wikimedia.org/wiki/File:81-572_%E2%84%96_005_at_station_Ratusz_Arsena%C5%82.jpg) | Mateusz Włodarczyk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/m98.jpg` | [Alstom Metropolis 98B, Wilanowska, 2014-10-25.jpg](https://commons.wikimedia.org/wiki/File:Alstom_Metropolis_98B,_Wilanowska,_2014-10-25.jpg) | Jakub Murat | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/swing.jpg` | [PESA 120Na-Warsaw001.jpg](https://commons.wikimedia.org/wiki/File:PESA_120Na-Warsaw001.jpg) | Mateusz Włodarczyk | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/en97.jpg` | [EN97-002, Warszawa Salomea, 2014-07-27.jpg](https://commons.wikimedia.org/wiki/File:EN97-002,_Warszawa_Salomea,_2014-07-27.jpg) | Muri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/impuls.jpg` | [45WE-004+002.jpg](https://commons.wikimedia.org/wiki/File:45WE-004%2B002.jpg) | kolejarzwarszawski | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/griffin.jpg` | [EU160-016 Warszawa Zachodnia 2025-09-12.jpg](https://commons.wikimedia.org/wiki/File:EU160-016_Warszawa_Zachodnia_2025-09-12.jpg) | RAIL P (RAIL.PHOTOGRAPHY) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `photos/inspiro.jpg` | [Siemens Inspiro, Metro Warszawskie (16753246185).jpg](https://commons.wikimedia.org/wiki/File:Siemens_Inspiro,_Metro_Warszawskie_(16753246185).jpg) | Janusz Jakubowski from Warsaw, Poland | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| `photos/jazz.jpg` | [134N-3801 - przód, Warszawa, 2015-08-01.jpg](https://commons.wikimedia.org/wiki/File:134N-3801_-_prz%C3%B3d,_Warszawa,_2015-08-01.jpg) | Muri | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/ed250.jpg` | [ED250-014 PL-PKPIC Cieplewo.jpg](https://commons.wikimedia.org/wiki/File:ED250-014_PL-PKPIC_Cieplewo.jpg) | Petr Štefek | [CC BY-SA 3.0 cz](https://creativecommons.org/licenses/by-sa/3.0/cz/deed.en) |
+| `photos/ed2501.jpg` | [ED250-011, Warsaw East.jpg](https://commons.wikimedia.org/wiki/File:ED250-011,_Warsaw_East.jpg) | RAIL P (RAIL.PHOTOGRAPHY) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `photos/twist.jpg` | [Twist Rondo Mickiewicza.jpg](https://commons.wikimedia.org/wiki/File:Twist_Rondo_Mickiewicza.jpg) | Igor Kmiecik | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/dart.jpg` | [ED161-010 w Błoniu.JPG](https://commons.wikimedia.org/wiki/File:ED161-010_w_B%C5%82oniu.JPG) | Brill7 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/dart1.jpg` | [ED161-008 Lublin Główny.jpg](https://commons.wikimedia.org/wiki/File:ED161-008_Lublin_G%C5%82%C3%B3wny.jpg) | Wrmnouz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/gamma.jpg` | [Moderus Gamma LF 02 AC 612, tram line 5, Poznań, 2021.jpg](https://commons.wikimedia.org/wiki/File:Moderus_Gamma_LF_02_AC_612,_tram_line_5,_Pozna%C5%84,_2021.jpg) | Szczecinolog | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/hyundai.jpg` | [2022 Warszawa Jana Pawła II, tramwaj Hyundai Rotem 140N na linii 17, 1.jpg](https://commons.wikimedia.org/wiki/File:2022_Warszawa_Jana_Paw%C5%82a_II,_tramwaj_Hyundai_Rotem_140N_na_linii_17,_1.jpg) | Cybularny | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `photos/varsovia.jpg` | [Skoda Varsovia 59WE, Warszawa, Stacja metra Bródno.jpg](https://commons.wikimedia.org/wiki/File:Skoda_Varsovia_59WE,_Warszawa,_Stacja_metra_Br%C3%B3dno.jpg) | Lisowokeris2000 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/x_ticket.jpg` | [Bilet1917tramwajeWarszawa.jpg](https://commons.wikimedia.org/wiki/File:Bilet1917tramwajeWarszawa.jpg) | User:Julo | Public domain |
+| `photos/x_barricade.jpg` | [Barykada z wozów tramwajowych w Warszawie we wrześniu 1939 roku.jpg](https://commons.wikimedia.org/wiki/File:Barykada_z_woz%C3%B3w_tramwajowych_w_Warszawie_we_wrze%C5%9Bniu_1939_roku.jpg) | Unknown author | Public domain |
+| `photos/x_wilson.jpg` | [Warsaw Metro Plac Wilsona 2.jpg](https://commons.wikimedia.org/wiki/File:Warsaw_Metro_Plac_Wilsona_2.jpg) | tomo (foTOmo) from warsaw / wroclaw, poland | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `photos/x_1907.jpg` | [Electric tramway establishment, Warsaw Marszałkowska Street and Jerusalem Avenue crossing, 1907.jpg](https://commons.wikimedia.org/wiki/File:Electric_tramway_establishment,_Warsaw_Marsza%C5%82kowska_Street_and_Jerusalem_Avenue_crossing,_1907.jpg) | Jedrzej1224 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/ww2.jpg` | [Skierniewice rail station 1872.jpg](https://commons.wikimedia.org/wiki/File:Skierniewice_rail_station_1872.jpg) | Unknown author | Public domain |
+| `photos/horse.jpg` | [Warszawa - Marszałkowska1867.jpg](https://commons.wikimedia.org/wiki/File:Warszawa_-_Marsza%C5%82kowska1867.jpg) | Wojciech Gerson | Public domain |
+
+## Maps
+
+- Warsaw tram, metro, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.
+- Poland outline, rivers and railways: [Natural Earth](https://www.naturalearthdata.com/), public domain.
