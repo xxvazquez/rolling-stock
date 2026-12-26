@@ -4,6 +4,7 @@ The notice in [LICENSE](LICENSE) does not cover the photographs or the map data.
 
 | File | Original | Author | Licence |
 |---|---|---|---|
+| `img/engine.png` (logo; the engine only, cut out and recoloured) | [Early steam locomotive pulling open passenger carriages (Kolej zelazna), ca. 1840-1850 engraving (Polona G.5578-I).jpg](<https://commons.wikimedia.org/wiki/File:Early_steam_locomotive_pulling_open_passenger_carriages_(Kolej_zelazna),_ca._1840-1850_engraving_(Polona_G.5578-I).jpg>) | Unknown author, National Library of Poland | Public domain |
 | `photos/horse1.jpg` | [Tramwaj konny w Warszawie.jpg](https://commons.wikimedia.org/wiki/File:Tramwaj_konny_w_Warszawie.jpg) | Unknown author | Public domain |
 | `photos/ww.jpg` | [Borsig steam locomotive.jpg](https://commons.wikimedia.org/wiki/File:Borsig_steam_locomotive.jpg) | Unknown author | Public domain |
 | `photos/gkw.jpg` | [Bytom, GKW.jpg](https://commons.wikimedia.org/wiki/File:Bytom,_GKW.jpg) | Mariuszjbie | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |

@@ -6,6 +6,7 @@
   subtitle: 'An illustrated register of the trams, metro and trains of Warsaw and Poland',
   coverAlt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937',
   coverCaption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h',
+  logo: {admit: 'ADMIT ONE', tagline: 'Trams, metros and trains'},
   language: 'Language',
   contents: 'Contents',
   kinds: {all: 'All', tram: 'Trams', metro: 'Metros', train: 'Trains'},

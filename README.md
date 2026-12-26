@@ -47,6 +47,8 @@ data/map-paths.js   map drawings, generated
 js/core.js          shared helpers: language, text, photos
 js/*.js             one file per section; main.js runs last
 photos/             one JPG per photo
+img/engine.png      the engraving in the big ticket logo
+logo.svg, icon.svg  small logo and browser tab icon
 tools/              map builder and data check
 docs/               pictures for this file
 ```

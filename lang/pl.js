@@ -6,6 +6,7 @@
   subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Warszawy i Polski',
   coverAlt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku',
   coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
+  logo: {admit: 'BILET WSTĘPU', tagline: 'Tramwaje, metro i pociągi'},
   language: 'Język',
   contents: 'Spis treści',
   kinds: {all: 'Wszystkie', tram: 'Tramwaje', metro: 'Metro', train: 'Pociągi'},

@@ -1,5 +1,14 @@
-// Photo credits, one per file in photos/. All images come from Wikimedia Commons.
+// Picture credits, one per file in photos/, plus the engraving in the logo (img/engine.png). All images come from Wikimedia Commons.
 const CREDITS = {
+ "engine": {
+  "title": "Early steam locomotive pulling open passenger carriages (Kolej zelazna), ca. 1840-1850 engraving (Polona G.5578-I).jpg",
+  "by": "Unknown author, National Library of Poland",
+  "lic": "Public domain",
+  "licurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Early_steam_locomotive_pulling_open_passenger_carriages_(Kolej_zelazna),_ca._1840-1850_engraving_(Polona_G.5578-I).jpg",
+  "w": 499,
+  "h": 600
+ },
  "horse1": {
   "title": "Tramwaj konny w Warszawie.jpg",
   "by": "Unknown author",
