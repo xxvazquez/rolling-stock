@@ -1,6 +1,6 @@
 // Shared helpers: language, text, vehicles and photos. Views register with App.view and redraw on a language change.
 const App = (() => {
-  const KEY = 'rolling-stock-language';
+  const KEY = 'wagonarium-language';
   const views = [];
   const merged = {};
   let lang;

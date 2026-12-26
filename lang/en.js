@@ -2,7 +2,7 @@
 (window.I18N ??= {}).en = {
   label: 'English',
   locale: 'en-GB',
-  title: 'Rolling Stock',
+  title: 'Wagonarium',
   subtitle: 'An illustrated register of the trams, metro and trains of Warsaw and Poland',
   coverAlt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937',
   coverCaption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h',
@@ -71,7 +71,7 @@
   about: {
     nav: 'About', title: 'About',
     text: [
-      'Rolling Stock is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It starts with Warsaw and Poland, and other places may follow.',
+      'Wagonarium is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It starts with Warsaw and Poland, and other places may follow.',
       'The register is a selection, not a full list. It has no year limit, so horse trams stand beside the newest metro trains. Where a figure could not be found, it is left out.',
       'The project has no link to any railway, tram operator or manufacturer.'
     ],

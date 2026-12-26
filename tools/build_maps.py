@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "tools" / "cache"
 OVERPASS = "https://overpass-api.de/api/interpreter"
 NATURAL_EARTH = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/{}.geojson"
-AGENT = {"User-Agent": "rolling-stock-map-builder/1.0"}
+AGENT = {"User-Agent": "wagonarium-map-builder/1.0"}
 WIDTH = 1000  # every map is drawn this wide
 
 

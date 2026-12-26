@@ -2,7 +2,7 @@
 (window.I18N ??= {}).pl = {
   label: 'Polski',
   locale: 'pl-PL',
-  title: 'Tabor',
+  title: 'Wagonarium',
   subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Warszawy i Polski',
   coverAlt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku',
   coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
@@ -71,7 +71,7 @@
   about: {
     nav: 'O projekcie', title: 'O projekcie',
     text: [
-      'Tabor to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Zaczyna się od Warszawy i Polski, a z czasem mogą dojść inne miejsca.',
+      'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Zaczyna się od Warszawy i Polski, a z czasem mogą dojść inne miejsca.',
       'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
       'Projekt nie jest związany z żadną koleją, przewoźnikiem tramwajowym ani producentem.'
     ],

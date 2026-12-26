@@ -1,4 +1,4 @@
-# Rolling Stock
+# Wagonarium
 
 An illustrated register of the trams, metro and trains of Warsaw and Poland, from the first horse and steam railways to today. In English and Polish.
 
@@ -31,7 +31,7 @@ Open `index.html` in a browser. There is nothing to install or build. An interne
 2. On GitHub, open **Settings → Pages**.
 3. Under **Source**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
 
-The site appears at `https://<user>.github.io/rolling-stock/`. It sits beside any other Pages site on the same account. Every later push to `main` updates it.
+The site appears at `https://<user>.github.io/<repository name>/`. It sits beside any other Pages site on the same account. Every later push to `main` updates it.
 
 ## How it is organised
 
