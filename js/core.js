@@ -13,6 +13,14 @@ const App = (() => {
     return typeof value === 'string' ? fill(value, vars) : value;
   }
   const number = n => n.toLocaleString(I18N[lang].locale);
+  // A figure with its unit, which stay on one line.
+  const measure = (n, unit) => `${number(n)}\u00a0${unit}`;
+  const duration = minutes => {
+    const h = Math.floor(minutes / 60), m = Math.round(minutes % 60);
+    return h ? t('duration.hours', {h, m: String(m).padStart(2, '0')}) : t('duration.minutes', {m});
+  };
+  // Lower case without accents, so that a search for Lodz finds Łódź.
+  const plain = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ł', 'l');
   const date = iso => new Date(`${iso}T12:00`).toLocaleDateString(I18N[lang].locale, {day: 'numeric', month: 'long', year: 'numeric'});
 
   // Figures from data/vehicles.js joined with the words of the current language.
@@ -54,6 +62,6 @@ const App = (() => {
     view: draw => views.push(draw),
     start: () => setLanguage(firstLanguage(), false),
     get language() { return lang; },
-    setLanguage, t, number, date, vehicles, vehicle, photo, credit, exhibit, choices, onChoice
+    setLanguage, t, number, measure, duration, plain, date, vehicles, vehicle, photo, credit, exhibit, choices, onChoice
   };
 })();

@@ -90,11 +90,11 @@
     },
     note: 'Sieć jest uproszczona, a odległości zaokrąglone. Czasy oszacowano na podstawie typowych prędkości, poza częścią czasów z 2026 roku, które pochodzą z opublikowanych rozkładów. Oczekiwanie na połączenie nie jest liczone. Zgodnie z zasadami gry przesiadka między dyliżansem a pociągiem trwa {change}, a przekroczenie granicy {border}.'
   },
+  duration: {hours: '{h} godz. {m} min', minutes: '{m} min'},
   race: {
     nav: 'Wyścig', title: 'Wyścig',
     intro: 'Dystans: {km} km. Wszyscy jadą z prędkością maksymalną od pierwszego metra.',
-    start: 'Start', add: 'Dodaj pojazd', addLabel: 'Dodaj pojazd do wyścigu', remove: 'Usuń: {name}',
-    hours: '{h} godz. {m} min', minutes: '{m} min'
+    start: 'Start', add: 'Dodaj pojazd', addLabel: 'Dodaj pojazd do wyścigu', remove: 'Usuń: {name}'
   },
   register: {
     nav: 'Rejestr', title: 'Rejestr',

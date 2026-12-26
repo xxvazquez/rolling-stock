@@ -90,11 +90,11 @@
     },
     note: 'A simplified network with rounded distances. Times are estimates from typical speeds, except some of those for 2026, which come from published timetables. Waiting for a connection is not counted. Changing between coach and train costs {change} and a border {border}, by the rules of the game.'
   },
+  duration: {hours: '{h} h {m} min', minutes: '{m} min'},
   race: {
     nav: 'The race', title: 'The race',
     intro: '{km} kilometres, everyone at top speed from the first metre.',
-    start: 'Start', add: 'Add a vehicle', addLabel: 'Add a vehicle to the race', remove: 'Remove {name}',
-    hours: '{h} h {m} min', minutes: '{m} min'
+    start: 'Start', add: 'Add a vehicle', addLabel: 'Add a vehicle to the race', remove: 'Remove {name}'
   },
   register: {
     nav: 'The register', title: 'The register',

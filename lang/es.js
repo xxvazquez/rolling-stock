@@ -90,11 +90,11 @@
     },
     note: 'Una red simplificada, con distancias redondeadas. Los tiempos son estimaciones a partir de velocidades habituales, salvo algunos de 2026, tomados de horarios publicados. No se cuenta la espera de los enlaces. Según las reglas del juego, cambiar entre diligencia y tren cuesta {change}, y cruzar una frontera, {border}.'
   },
+  duration: {hours: '{h} h {m} min', minutes: '{m} min'},
   race: {
     nav: 'La carrera', title: 'La carrera',
     intro: '{km} kilómetros, todos a velocidad máxima desde el primer metro.',
-    start: 'Salida', add: 'Añadir un vehículo', addLabel: 'Añadir un vehículo a la carrera', remove: 'Quitar {name}',
-    hours: '{h} h {m} min', minutes: '{m} min'
+    start: 'Salida', add: 'Añadir un vehículo', addLabel: 'Añadir un vehículo a la carrera', remove: 'Quitar {name}'
   },
   register: {
     nav: 'El registro', title: 'El registro',

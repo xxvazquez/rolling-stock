@@ -1,6 +1,6 @@
 // The quiz: ten questions made from the register. Each right answer punches a hole in the ticket.
 {
-const {$, t, number} = App;
+const {$, t, measure} = App;
 const {rounds, zoom, skip} = SITE.quiz;
 const BEST = 'wagonarium-best';
 const shuffle = list => list.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]);
@@ -9,8 +9,8 @@ const pool = VEHICLES.filter(v => !skip.includes(v.id));
 // Two-vehicle questions: the figure compared, how far apart the two must be, and which end wins.
 const PAIRS = {
   older: {key: 'y', gap: 5, wins: (a, b) => a < b, show: v => v.y},
-  faster: {key: 'speed', gap: 10, wins: (a, b) => a > b, show: v => `${number(v.speed)} km/h`},
-  longer: {key: 'len', gap: 5, wins: (a, b) => a > b, show: v => `${number(v.len)} m`}
+  faster: {key: 'speed', gap: 10, wins: (a, b) => a > b, show: v => measure(v.speed, 'km/h')},
+  longer: {key: 'len', gap: 5, wins: (a, b) => a > b, show: v => measure(v.len, 'm')}
 };
 let game = null; // {questions, at, picked: [ids]}
 

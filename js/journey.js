@@ -1,6 +1,6 @@
 // The route game: cross Poland leg by leg in a chosen year and try to match the fastest way.
 {
-const {$, t, number, still} = App;
+const {$, t, measure, duration: time, still} = App;
 const {change, border, years, cities, ways} = JOURNEY;
 const {w, h, land, rivers, cities: places} = MAPS.poland;
 const at = Object.fromEntries(places.map(([name, x, y]) => [name, {x, y}]));
@@ -10,10 +10,6 @@ let {year, from, to} = JOURNEY.start;
 let trip = []; // legs taken so far
 
 const name = city => t('regions.poland.cities')[city] ?? city;
-const time = minutes => {
-  const hours = Math.floor(minutes / 60), m = Math.round(minutes % 60);
-  return hours ? t('race.hours', {h: hours, m: String(m).padStart(2, '0')}) : t('race.minutes', {m});
-};
 const zone = (city, y) => Object.keys(years[y].zones).find(key => years[y].zones[key].includes(city));
 
 const rough = hours => Math.round(hours * 12) * 5; // an estimate, so to the nearest five minutes
@@ -51,6 +47,7 @@ function fastest(start, goal, y) {
 }
 
 const here = () => trip.at(-1)?.to ?? from;
+const choices = () => legs(here(), year, trip.at(-1)?.mode).sort((a, b) => a.minutes - b.minutes);
 const spent = () => trip.reduce((sum, leg) => sum + leg.minutes, 0);
 const route = path => [path[0].from, ...path.map(leg => leg.to)].map(name).join(' → ');
 
@@ -81,7 +78,7 @@ function map(options, best) {
 
 function option(leg, i) {
   const extras = [leg.changing && t('journey.changing'), leg.crossing && t('journey.crossing', {zone: t(`journey.zones.${zone(leg.to, year)}`)})].filter(Boolean);
-  return `<button type="button" class="${leg.to === to ? 'goal' : ''}" data-leg="${i}"><b>${name(leg.to)}</b><span>${time(leg.minutes)}</span><small>${[t(`journey.modes.${leg.mode}`), `${number(leg.km)} km`, ...extras].join(' · ')}</small></button>`;
+  return `<button type="button" class="${leg.to === to ? 'goal' : ''}" data-leg="${i}"><b>${name(leg.to)}</b><span>${time(leg.minutes)}</span><small>${[t(`journey.modes.${leg.mode}`), measure(leg.km, 'km'), ...extras].join(' · ')}</small></button>`;
 }
 function result(best) {
   const total = spent(), rank = total <= best.total ? 'first' : total <= best.total * 1.2 ? 'close' : 'long';
@@ -93,7 +90,7 @@ function result(best) {
 }
 function draw(focus) {
   const done = here() === to, best = done ? fastest(from, to, year) : null;
-  const options = done ? [] : legs(here(), year, trip.at(-1)?.mode).sort((a, b) => a.minutes - b.minutes);
+  const options = done ? [] : choices();
   const engine = years[year].engine && App.vehicle(years[year].engine);
   const list = (chosen, other) => ends.filter(city => city !== other).sort((a, b) => name(a).localeCompare(name(b), App.language)).map(city => `<option value="${city}"${city === chosen ? ' selected' : ''}>${name(city)}</option>`).join('');
   $('journey-from').innerHTML = list(from, to);
@@ -115,7 +112,7 @@ function begin(settings = {}) {
   draw();
 }
 function travel(i) {
-  const leg = legs(here(), year, trip.at(-1)?.mode).sort((a, b) => a.minutes - b.minutes)[i];
+  const leg = choices()[i];
   trip.push(leg);
   draw(true);
   if (still.matches) return;

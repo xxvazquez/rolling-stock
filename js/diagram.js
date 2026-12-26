@@ -85,7 +85,7 @@ function state() {
 }
 function pose() {
   const cut = $('cut'), m = MACHINES[mode], braking = act === 'brake' && v > .01;
-  for (const w of cut.querySelectorAll('.wh')) w.lastElementChild.setAttribute('transform', `rotate(${x / w.dataset.r * 57.3 % 360})`);
+  for (const w of cut.querySelectorAll('.wh')) w.lastElementChild.setAttribute('transform', `rotate(${x / w.dataset.r * DEG % 360})`);
   cut.querySelector('.ties').style.strokeDashoffset = -(m.way ?? -1) * x % (m.credit ? 48 : 60);
   for (const f of cut.querySelectorAll('.flow')) {
     const gas = f.classList.contains('gas');
@@ -101,7 +101,7 @@ function pose() {
     gear(cut, x);
     for (const g of cut.querySelectorAll('[data-part=shoes]')) { g.classList.toggle('hot', act === 'brake'); g.setAttribute('transform', `translate(${act === 'brake' ? 3 : 0})`); }
   }
-  $('speed').textContent = Math.round(v * m.max) + ' km/h';
+  $('speed').textContent = App.measure(Math.round(v * m.max), 'km/h');
 }
 function tick(now) {
   const dt = Math.min(.05, (now - last) / 1000); last = now;
