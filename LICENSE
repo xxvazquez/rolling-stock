@@ -1,21 +1,16 @@
-MIT License
+Copyright (c) 2026 Laura. All rights reserved.
 
-Copyright (c) 2026 Laura
+This covers the code, text, translations, drawings and design of Rolling Stock.
+You may view the page and read the source. You may not copy, change, publish,
+host or reuse any part of it without written permission from the owner.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Not covered by this notice
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+- Photographs in photos/ belong to their authors and keep their own licences.
+  Each one is listed in CREDITS.md.
+- Map paths in data/map-paths.js are drawn from OpenStreetMap data,
+  (c) OpenStreetMap contributors, under the Open Database Licence (ODbL) 1.0,
+  and from Natural Earth, which is in the public domain. The paths stay
+  available under the ODbL.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The software is provided "as is", without warranty of any kind.
