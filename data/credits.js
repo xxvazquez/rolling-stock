@@ -413,5 +413,185 @@ const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Marsza%C5%82kowska1867.jpg",
   "w": 450,
   "h": 305
+ },
+ "mataro": {
+  "title": "Spain Rail 004 Centenary Loco.jpg",
+  "by": "Brooksbank",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spain_Rail_004_Centenary_Loco.jpg",
+  "w": 1000,
+  "h": 628
+ },
+ "talgo2": {
+  "title": "Rivabellosa, factoría de Talgo, coches de Talgo-II (1).jpg",
+  "by": "Zarateman",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Rivabellosa,_factor%C3%ADa_de_Talgo,_coches_de_Talgo-II_(1).jpg",
+  "w": 1000,
+  "h": 534
+ },
+ "conf": {
+  "title": "Madrid - Locomotora de vapor 242-F-2009 - 130120 102128.jpg",
+  "by": "Barcex",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Locomotora_de_vapor_242-F-2009_-_130120_102128.jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "l269": {
+  "title": "Renfe clase 269.jpg",
+  "by": "Jorge González",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Renfe_clase_269.jpg",
+  "w": 1000,
+  "h": 748
+ },
+ "r440": {
+  "title": "440113 Renfe - Estacion de Cadiz - Phil Richards.jpg",
+  "by": "Phil Richards from London, UK",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:440113_Renfe_-_Estacion_de_Cadiz_-_Phil_Richards.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "s100": {
+  "title": "Renfe 100 Class at Lyon Part-Dieu.jpg",
+  "by": "Usinex",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Renfe_100_Class_at_Lyon_Part-Dieu.jpg",
+  "w": 1000,
+  "h": 800
+ },
+ "civia": {
+  "title": "Serie 465.jpg",
+  "by": "SerrgioFdezz",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Serie_465.jpg",
+  "w": 1000,
+  "h": 595
+ },
+ "s103": {
+  "title": "S3274 Bf Madrid Atocha, 103 xxx.jpg",
+  "by": "Falk2",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:S3274_Bf_Madrid_Atocha,_103_xxx.jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "s106": {
+  "title": "Serie 106 de Renfe.jpg",
+  "by": "FDV",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Serie_106_de_Renfe.jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "bil1": {
+  "title": "Metro Bilbao Bolueta Station Trains.jpg",
+  "by": "Daniel Erler (Reveal)",
+  "lic": "CC BY-SA 2.0 de",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Metro_Bilbao_Bolueta_Station_Trains.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "m7000": {
+  "title": "Serie 7000 Batán.jpg",
+  "by": "SerrgioFdezz",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Serie_7000_Bat%C3%A1n.jpg",
+  "w": 1000,
+  "h": 600
+ },
+ "b9000": {
+  "title": "Barcelona, Alstom Metropolis S9000 č. 9003.jpg",
+  "by": "Oleksandr Dede",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barcelona,_Alstom_Metropolis_S9000_%C4%8D._9003.jpg",
+  "w": 1000,
+  "h": 576
+ },
+ "blau": {
+  "title": "Barcelona - Tramvia Blau (7503330402).jpg",
+  "by": "IngolfBLN",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Tramvia_Blau_(7503330402).jpg",
+  "w": 933,
+  "h": 700
+ },
+ "soller": {
+  "title": "FS-tranvia-1-soller-09-10-2013-fws-01.jpg",
+  "by": "Francisco Welter-Schultes",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:FS-tranvia-1-soller-09-10-2013-fws-01.jpg",
+  "w": 1000,
+  "h": 719
+ },
+ "pcc": {
+  "title": "MadridCAF1969.jpg",
+  "by": "User Voogd075 on nl.wikipedia",
+  "lic": "Public domain",
+  "licurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:MadridCAF1969.jpg",
+  "w": 1000,
+  "h": 679
+ },
+ "zar2": {
+  "title": "ZaragozaTram.jpg",
+  "by": "NoGhost",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZaragozaTram.jpg",
+  "w": 990,
+  "h": 740
+ },
+ "i_s103": {
+  "title": "202112 Interior of the Cafeteria Car of Renfe S-103.jpg",
+  "by": "MNXANL",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:202112_Interior_of_the_Cafeteria_Car_of_Renfe_S-103.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "i_7000": {
+  "title": "Metro de Madrid interior de un 7000.jpg",
+  "by": "Carlitos Manuel Ronquillo Ordóñez",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Metro_de_Madrid_interior_de_un_7000.jpg",
+  "w": 1000,
+  "h": 516
+ },
+ "i_sollercab": {
+  "title": "Cabina Mandos Tranvia Soller.jpg",
+  "by": "Vgmarimon",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cabina_Mandos_Tranvia_Soller.jpg",
+  "w": 1000,
+  "h": 579
+ },
+ "i_varsovia": {
+  "title": "2022 Warszawa pociąg Škoda Varsovia, wnętrze, 1.jpg",
+  "by": "Cybularny",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Warszawa_poci%C4%85g_%C5%A0koda_Varsovia,_wn%C4%99trze,_1.jpg",
+  "w": 1000,
+  "h": 750
  }
 };

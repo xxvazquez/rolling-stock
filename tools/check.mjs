@@ -35,6 +35,7 @@ const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.id ?? 
 need(new Set(ids).size === ids.length, 'two vehicles share an id');
 for (const id of ids) need(words.vehicles[id], `vehicle ${id}: no text`);
 for (const id of Object.keys(words.vehicles)) need(ids.includes(id), `vehicle ${id}: text but no figures`);
+for (const {id, country} of VEHICLES) need(!country || words.register.countries[country], `vehicle ${id}: country ${country} has no name`);
 for (const id of events) need(words.events[id], `event ${id}: no text`);
 for (const id of SITE.quiz.skip) need(ids.includes(id), `quiz: ${id} is not a vehicle`);
 for (const id of SITE.race.starters) need(VEHICLES.find(v => v.id === id)?.speed, `race: ${id} has no speed`);

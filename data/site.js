@@ -6,8 +6,8 @@ const SITE = {
   year: 2026,
   language: 'en',
   race: {km: 100, most: 7, starters: ['n', 'ok22', 'pm36', 'inspiro', 'ed250']},
-  // zoom is how closely the mystery photo is cropped. Skipped: a later diesel stands in for gkw, and m81 is dated by its arrival in Warsaw.
-  quiz: {rounds: 10, zoom: 2.6, skip: ['gkw', 'm81']},
+  // zoom is how closely the mystery photo is cropped. Skipped: a later diesel stands in for gkw, m81 is dated by its arrival in Warsaw, and the photo of conf is itself a close-up.
+  quiz: {rounds: 10, zoom: 2.6, skip: ['gkw', 'm81', 'conf']},
   platform: 120, // metres, shown beside each vehicle's length
 
   // kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.

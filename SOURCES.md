@@ -25,10 +25,32 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 | Griffin | Loads, speed, 240 km/h | [Newag](https://www.newag.pl/oferta/griffin/), [Newag, record](https://www.newag.pl/griffin-e4msua-001-z-nowym-rekordem-predkosci-240-km-h/) |
 | Krakowiak | Number, length, seats, power | [MPK Kraków](https://mpk.krakow.pl/artykul/43/wagon-pesa-2014n-krakowiak) |
 | Gamma | Length, capacity | [City of Poznań](https://www.poznan.pl/mim/info/news/32-metry-i-1-cm-innowacji-w-transporcie-nowy-moderus-gamma-bedzie-wozil-poznaniakow,100057.html) |
+| Mataró engine, chronicle 1848 | Opening, type, 1877 display, 1948 replica | [Spanish Railways Foundation, milestones](https://www.ffe.es/175Ferrocarril/12hitos.asp), [Railway Museum of Catalonia](https://audioguia.museudelferrocarril.org/cas/11/Tren-del-centenario.asp) |
+| Talgo II, chronicle 1950; Confederación | Dates, speed, comfort, power, loads, test record | [Madrid Railway Museum](https://www.museodelferrocarril.org/): diesel hall, steam hall, leaflet of October 2013 |
+| Renfe 269 | Years, number, length, power, speeds | Vía Libre, [243](https://www.vialibre-ffe.com/ficha_mate.asp?cod=243), [244](https://www.vialibre-ffe.com/ficha_mate.asp?cod=244), [245](https://www.vialibre-ffe.com/ficha_mate.asp?cod=245) |
+| Renfe 440 | Years, number, power, seats, distance covered | [Vía Libre, April 2005](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
+| S-100, S-103, S-106, Civia | Speed, length, power, seats, first services | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/), Vía Libre news 232 and 234 for the S-103 |
+| Chronicle 1992 | Line opened 14 April, service from 21 April | Adif |
+| Madrid PCC, chronicle 1871 and 1919 | First and last days, car 1010, first metro line | [Madrid transport authority, CRTM](https://www.crtm.es/) |
+| Madrid 7000 | Speed of 110 km/h, years | [CRTM](https://www.crtm.es/) |
+| Madrid 7000 | Pininfarina, ceiling finish, open gangways | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
+| Barcelona 9000 | Length, seats, capacity, driverless lines | TMB, dossier on line 9 |
+| Tramvia Blau | Length, climb, last day of service in 2018 | [TMB, January 2018](https://noticies.tmb.cat/sala-de-premsa/tramvia-blau-suspendra-servei-mes-vinent-modernitzacio-de-infraestructura) |
+| Tramvia Blau | Still out of service | [TMB, line page](https://tmb.cat/en/barcelona/other-transport-tmb/tramvia-blau-tibidabo) |
+| Tramvia Blau | First cars, colours | [TMB Foundation](https://fundacio.tmb.cat/en/heritage/vehicle-collection/tramvia-blau) |
+| Sóller tram | Opening, cars, gauge, freight | [Tren de Sóller](https://trendesoller.com/) |
+| Zaragoza tram | Opening, length, capacity, stretch without a wire | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/), the city council |
 
 ## Resting on Wikipedia and the works it cites
 
 Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here.
+
+## Resting on a weaker source
+
+- **Bilbao 500:** all figures are quoted by [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) but were read only in a search extract of that page.
+- **Madrid 7000:** the length of 108.3 m comes from [UrbanRail.Net](https://urbanrail.net/eu/es/mad/mad-trains.htm). A search extract gives 108.06 m.
+- **Madrid PCC:** length and capacity come from the magazine Motorpasión.
+- **Civia:** Renfe’s and Vía Libre’s dates for the first trip were re-read only in search extracts.
 
 ## The journey game
 
@@ -47,3 +69,10 @@ The network is simplified and distances are rounded.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW, so the page gives none.
 - **Impuls:** the record is quoted as 225 or 226 km/h.
 - **Varsovia:** 1,440 people according to the metro, 1,500 or 1,680 elsewhere.
+- **Civia:** Renfe dates the first trip with passengers to 1 July 2003, Vía Libre the start of service to 20 January 2004. The page follows Renfe.
+- **S-100:** 329, 332 or 347 seats are quoted, so the page gives none.
+- **Barcelona 9000:** 959 people in one TMB source, over 1,300 in another. The page uses 959.
+- **Bilbao 500:** 600 people at four to a square metre, 712 at six. The page uses 600.
+- **Madrid 7000:** 110 km/h according to CRTM. Vía Libre gave 120 km/h in 2000, before the first train was delivered.
+- **Talgo II:** the museum gives 14 July 1950 for the first service, Wikipedia 2 March.
+- **Confederación:** 1,986 kW according to the museum. A figure of 2,700 kW is a confusion with its 2,700 horsepower.

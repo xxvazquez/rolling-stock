@@ -4,12 +4,13 @@ const {$, t, number} = App;
 const box = $('dossier');
 const longest = Math.max(...VEHICLES.map(v => v.len ?? 0));
 const bar = len => `<i class="bar" style="width:${len / longest * 100}%"></i>`;
-let kind = 'all', shown = [], open = '';
+let kind = 'all', country = 'all', shown = [], open = '';
 
 function cards() {
   const query = $('find').value.trim().toLowerCase(), all = App.vehicles();
-  shown = all.filter(v => (kind === 'all' || v.kind === kind) && [v.name, v.maker, v.where, v.years].join(' ').toLowerCase().includes(query));
+  shown = all.filter(v => (kind === 'all' || v.kind === kind) && (country === 'all' || (v.country ?? 'pl') === country) && [v.name, v.maker, v.where, v.years].join(' ').toLowerCase().includes(query));
   $('kinds').innerHTML = App.choices(t('kinds'), kind);
+  $('countries').innerHTML = App.choices(t('register.countries'), country);
   $('count').textContent = shown.length ? t('register.count', {n: shown.length, all: all.length}) : t('register.none');
   $('cards').innerHTML = shown.map(v => `<button type="button" class="card ${v.kind}" data-dossier="${v.id}"><div class="top"><span>${t(`kind.${v.kind}`)}</span><span>${v.y}</span></div>
     <div class="pic">${App.photo(v.photos[0])}</div><div class="stub"><h3>${v.name}</h3><span>${v.where}</span>${v.len ? bar(v.len) : ''}</div></button>`).join('');
@@ -43,6 +44,7 @@ function move(step) {
 }
 
 App.onChoice($('kinds'), key => { kind = key; cards(); });
+App.onChoice($('countries'), key => { country = key; cards(); });
 $('find').addEventListener('input', cards);
 // Any button with data-dossier opens a dossier, here or in the quiz.
 document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) dossier(b.dataset.dossier); });

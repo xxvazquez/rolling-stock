@@ -50,6 +50,26 @@ The notice in [LICENSE](LICENSE) does not cover the photographs or the map data.
 | `photos/x_1907.jpg` | [Electric tramway establishment, Warsaw Marszałkowska Street and Jerusalem Avenue crossing, 1907.jpg](https://commons.wikimedia.org/wiki/File:Electric_tramway_establishment,_Warsaw_Marsza%C5%82kowska_Street_and_Jerusalem_Avenue_crossing,_1907.jpg) | Jedrzej1224 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/ww2.jpg` | [Skierniewice rail station 1872.jpg](https://commons.wikimedia.org/wiki/File:Skierniewice_rail_station_1872.jpg) | Unknown author | Public domain |
 | `photos/horse.jpg` | [Warszawa - Marszałkowska1867.jpg](https://commons.wikimedia.org/wiki/File:Warszawa_-_Marsza%C5%82kowska1867.jpg) | Wojciech Gerson | Public domain |
+| `photos/mataro.jpg` | [Spain Rail 004 Centenary Loco.jpg](<https://commons.wikimedia.org/wiki/File:Spain_Rail_004_Centenary_Loco.jpg>) | Brooksbank | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/talgo2.jpg` | [Rivabellosa, factoría de Talgo, coches de Talgo-II (1).jpg](<https://commons.wikimedia.org/wiki/File:Rivabellosa,_factor%C3%ADa_de_Talgo,_coches_de_Talgo-II_(1).jpg>) | Zarateman | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `photos/conf.jpg` | [Madrid - Locomotora de vapor 242-F-2009 - 130120 102128.jpg](<https://commons.wikimedia.org/wiki/File:Madrid_-_Locomotora_de_vapor_242-F-2009_-_130120_102128.jpg>) | Barcex | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/l269.jpg` | [Renfe clase 269.jpg](<https://commons.wikimedia.org/wiki/File:Renfe_clase_269.jpg>) | Jorge González | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| `photos/r440.jpg` | [440113 Renfe - Estacion de Cadiz - Phil Richards.jpg](<https://commons.wikimedia.org/wiki/File:440113_Renfe_-_Estacion_de_Cadiz_-_Phil_Richards.jpg>) | Phil Richards from London, UK | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| `photos/s100.jpg` | [Renfe 100 Class at Lyon Part-Dieu.jpg](<https://commons.wikimedia.org/wiki/File:Renfe_100_Class_at_Lyon_Part-Dieu.jpg>) | Usinex | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/civia.jpg` | [Serie 465.jpg](<https://commons.wikimedia.org/wiki/File:Serie_465.jpg>) | SerrgioFdezz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/s103.jpg` | [S3274 Bf Madrid Atocha, 103 xxx.jpg](<https://commons.wikimedia.org/wiki/File:S3274_Bf_Madrid_Atocha,_103_xxx.jpg>) | Falk2 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/s106.jpg` | [Serie 106 de Renfe.jpg](<https://commons.wikimedia.org/wiki/File:Serie_106_de_Renfe.jpg>) | FDV | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/bil1.jpg` | [Metro Bilbao Bolueta Station Trains.jpg](<https://commons.wikimedia.org/wiki/File:Metro_Bilbao_Bolueta_Station_Trains.jpg>) | Daniel Erler (Reveal) | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) |
+| `photos/m7000.jpg` | [Serie 7000 Batán.jpg](<https://commons.wikimedia.org/wiki/File:Serie_7000_Bat%C3%A1n.jpg>) | SerrgioFdezz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/b9000.jpg` | [Barcelona, Alstom Metropolis S9000 č. 9003.jpg](<https://commons.wikimedia.org/wiki/File:Barcelona,_Alstom_Metropolis_S9000_%C4%8D._9003.jpg>) | Oleksandr Dede | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/blau.jpg` (cropped to the tram) | [Barcelona - Tramvia Blau (7503330402).jpg](<https://commons.wikimedia.org/wiki/File:Barcelona_-_Tramvia_Blau_(7503330402).jpg>) | IngolfBLN | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| `photos/soller.jpg` | [FS-tranvia-1-soller-09-10-2013-fws-01.jpg](<https://commons.wikimedia.org/wiki/File:FS-tranvia-1-soller-09-10-2013-fws-01.jpg>) | Francisco Welter-Schultes | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `photos/pcc.jpg` | [MadridCAF1969.jpg](<https://commons.wikimedia.org/wiki/File:MadridCAF1969.jpg>) | User Voogd075 on nl.wikipedia | Public domain |
+| `photos/zar2.jpg` (cropped) | [ZaragozaTram.jpg](<https://commons.wikimedia.org/wiki/File:ZaragozaTram.jpg>) | NoGhost | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/i_s103.jpg` | [202112 Interior of the Cafeteria Car of Renfe S-103.jpg](<https://commons.wikimedia.org/wiki/File:202112_Interior_of_the_Cafeteria_Car_of_Renfe_S-103.jpg>) | MNXANL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `photos/i_7000.jpg` | [Metro de Madrid interior de un 7000.jpg](<https://commons.wikimedia.org/wiki/File:Metro_de_Madrid_interior_de_un_7000.jpg>) | Carlitos Manuel Ronquillo Ordóñez | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| `photos/i_sollercab.jpg` (cropped) | [Cabina Mandos Tranvia Soller.jpg](<https://commons.wikimedia.org/wiki/File:Cabina_Mandos_Tranvia_Soller.jpg>) | Vgmarimon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| `photos/i_varsovia.jpg` | [2022 Warszawa pociąg Škoda Varsovia, wnętrze, 1.jpg](<https://commons.wikimedia.org/wiki/File:2022_Warszawa_poci%C4%85g_%C5%A0koda_Varsovia,_wn%C4%99trze,_1.jpg>) | Cybularny | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 
 ## Maps
 

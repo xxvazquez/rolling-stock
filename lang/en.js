@@ -3,7 +3,7 @@
   label: 'English',
   locale: 'en-GB',
   title: 'Wagonarium',
-  subtitle: 'An illustrated register of the trams, metro and trains of Warsaw and Poland',
+  subtitle: 'An illustrated register of the trams, metros and trains of Poland and Spain',
   coverAlt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937',
   coverCaption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h',
   logo: {admit: 'ADMIT ONE', tagline: 'Trams, metros and trains'},
@@ -81,7 +81,7 @@
   register: {
     nav: 'The register', title: 'The register',
     intro: 'Pick a ticket to open its dossier. The bar shows length, all to one scale.',
-    filter: 'Filter by kind', find: 'Find', placeholder: 'Name, maker or city',
+    filter: 'Filter by kind', country: 'Filter by country', countries: {all: 'All countries', pl: 'Poland', es: 'Spain'}, find: 'Find', placeholder: 'Name, maker or city',
     count: '{n} of {all} vehicles', none: 'Nothing matches. Try a city or a maker, such as Kraków or Pesa.'
   },
   dossier: {
@@ -101,12 +101,12 @@
   about: {
     nav: 'About', title: 'About',
     text: [
-      'Wagonarium is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It starts with Warsaw and Poland, and other places may follow.',
+      'Wagonarium is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It covers Poland and Spain, with a closer look at Warsaw, and other places may follow.',
       'The register is a selection, not a full list. It has no year limit, so horse trams stand beside the newest metro trains. Where a figure could not be found, it is left out.',
       'The project has no link to any railway, tram operator or manufacturer.'
     ],
     sourcesTitle: 'Sources',
-    sources: 'Facts and figures were checked in December 2026 against operators, makers, the City of Warsaw and railway museums wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first.',
+    sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first.',
     pictures: 'Photographs come from Wikimedia Commons and have been scaled and tinted.',
     credits: 'Photograph credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
@@ -481,20 +481,160 @@
         'At 119 metres it fills a 120-metre Warsaw platform almost exactly.',
         'The contract was for 37 trains of six cars.'
       ]
+    },
+    mataro: {
+      name: 'Mataró engine', where: 'Barcelona – Mataró', maker: 'Built in Britain',
+      lead: 'The engine of the first railway in mainland Spain, opened between Barcelona and Mataró on 28 October 1848. The photograph shows the working replica made for the centenary in 1948, not the original.',
+      facts: [
+        'It was of the British Crewe type, with one driving axle between two carrying axles.',
+        'In 1877 the old engine was put on show in Barcelona’s Plaza de la Universidad.',
+        'The replica was photographed in 1956 and now belongs to the Railway Museum of Catalonia.'
+      ]
+    },
+    blau: {
+      where: 'Barcelona',
+      lead: 'The “blue tram” began climbing towards Tibidabo on 29 October 1901. When Barcelona closed its old network in 1971, this was the only line left.',
+      facts: [
+        'The line is 1,276 m long and rises 93 m.',
+        'It began with four cars for 45 people each. They were green; the blue came later.',
+        'It has not run since 28 January 2018, when it stopped for the track and wires to be renewed.',
+        'The cars were listed as heritage on 23 May 2023.'
+      ]
+    },
+    soller: {
+      name: 'Sóller tram', years: 'since 1913', where: 'Sóller, Mallorca',
+      lead: 'A tram that links the town of Sóller with its harbour. It has run since 4 October 1913.',
+      facts: [
+        'Cars 1 to 3 are the originals. Cars 20 to 24 came from Lisbon.',
+        'The gauge is 914 mm, or three English feet.',
+        'It once carried more than people: fish, coal, and mines and torpedoes too.'
+      ]
+    },
+    pcc: {
+      where: 'Madrid',
+      lead: 'The streamlined American tram, built under licence. Madrid’s transport authority calls the city the first in Europe to run it. The first eight cars came from Fiat, starting in September 1944.',
+      facts: [
+        'Car 1010 never arrived on time. The German army seized it on the way and the French resistance bombed its train.',
+        'CAF and MMC built the later cars in Spain.',
+        'The last trams of Madrid’s old network ran on 1 June 1972.'
+      ]
+    },
+    talgo2: {
+      where: 'Madrid – Irún',
+      lead: 'A low, light aluminium train on guided wheels, designed in Spain and built in the United States in 1949. It first carried passengers from Madrid to Irún on 14 July 1950.',
+      facts: [
+        'It had air conditioning and reclining seats, and meals were served at your place.',
+        'It made its last run on 15 January 1972, from Madrid to Palencia.',
+        'The photograph shows its cars at the Talgo works in Rivabellosa.'
+      ]
+    },
+    conf: {
+      where: 'Ávila – Alsasua',
+      lead: 'The peak of Spanish steam. In tests it passed 140 km/h, the Spanish record for a steam engine.',
+      facts: [
+        'It burned oil instead of coal.',
+        'Green paint earned it the nickname “lagarto”, the lizard.',
+        'It hauled up to 18 cars, or 810 tonnes, between Ávila and Alsasua.',
+        'One survives: 2009, withdrawn in 1975, now in Madrid’s Railway Museum.'
+      ]
+    },
+    r269: {
+      where: 'All Spain',
+      lead: 'An electric locomotive with a Japanese design by Mitsubishi, which is why it is nicknamed “Japonesa”.',
+      facts: [
+        'The top speed is 140 or 160 km/h, depending on the version.',
+        'It stayed in production for twelve years, and 265 were built.'
+      ]
+    },
+    r440: {
+      where: 'Suburban and regional lines across Spain',
+      lead: 'The electric train that a generation of Spanish commuters grew up with.',
+      facts: [
+        'By 2005 the class had covered more kilometres than any other Spanish multiple unit.',
+        'The photograph was taken at Cádiz.'
+      ]
+    },
+    s100: {
+      years: 'since 1992', where: 'Madrid – Seville',
+      lead: 'Spain’s first high-speed train, developed from the French TGV Atlantique. It has carried passengers since 21 April 1992.',
+      facts: [
+        'The Madrid–Seville line had been opened a week earlier, on 14 April.',
+        'The photograph shows one far from home, at Lyon Part-Dieu in France.'
+      ]
+    },
+    bilbao: {
+      years: 'since 1995', where: 'Bilbao',
+      lead: 'The train that opened the Bilbao metro in 1995. It runs on metre-gauge track, narrower than most metros use.',
+      facts: [
+        'The figures are for a train of four cars, with four standing passengers to a square metre.',
+        'In 2011 thirteen of the trains were given a fifth car.'
+      ]
+    },
+    m7000: {
+      where: 'Madrid, mainly line 10',
+      lead: 'The first Madrid metro train from Italy. All six cars are open to each other, so you can walk from end to end.',
+      facts: [
+        'Pininfarina, known for its sports cars, shaped the outside and helped with the inside.',
+        'Part of the ceiling was given a wood finish to make the train feel warmer.'
+      ]
+    },
+    civia: {
+      years: 'since 2003', where: 'Suburban lines across Spain',
+      lead: 'The modern Spanish commuter train. The 465 is the version with five cars.',
+      facts: [
+        'Renfe dates the first trip with passengers to 1 July 2003, in Madrid.',
+        'The family also has shorter trains: the 462, 463 and 464.'
+      ]
+    },
+    b9000: {
+      years: 'since 2006', where: 'Barcelona',
+      lead: 'A five-car metro train that can do without a driver. On lines 9 and 10 it runs by itself.',
+      facts: [
+        'It has 112 seats; everyone else stands.'
+      ]
+    },
+    s103: {
+      years: 'since 2007', where: 'High-speed lines from Madrid',
+      lead: 'The fastest train in this register. It was designed for 350 km/h and has carried passengers since 22 June 2007.',
+      facts: [
+        'In tests one reached 404 km/h.',
+        'The second photograph shows the cafeteria car.'
+      ]
+    },
+    zaragoza: {
+      years: 'since 2011', where: 'Zaragoza',
+      lead: 'A tram that does without the overhead wire for part of its route. It covers about 2 km that way, on energy stored in supercapacitors.',
+      facts: [
+        'The line opened on 19 April 2011.',
+        'The seats are made of wood.'
+      ]
+    },
+    s106: {
+      years: 'since 2024', where: 'High-speed lines across Spain',
+      lead: 'Talgo’s high-speed train for Renfe, in service since 21 May 2024. It can do 330 km/h, but the limit on Spanish lines is 300.',
+      facts: [
+        'The seats given here are for the AVE version. The low-cost Avlo fits in 581.',
+        'Half of the 30 trains can change gauge, so they can leave the high-speed network for older lines.'
+      ]
     }
   },
   events: {
     1798: {text: 'Work starts on the royal ironworks near Chorzów. By 1802 a horse-drawn railway links it to the coal pits, one of the first on what is now Polish land.'},
     1842: {text: 'The first steam railway within today’s borders opens on 22 May, from Wrocław to Oława.'},
     1845: {text: 'The Warsaw–Vienna Railway carries its first passengers.', caption: 'Skierniewice station, 1872'},
+    1848: {text: 'The first railway in mainland Spain opens on 28 October, from Barcelona to Mataró.', caption: 'Working replica of the first engine, seen in 1956'},
     1866: {text: 'Horse trams reach the streets of Warsaw.', caption: 'Marszałkowska, drawn by Wojciech Gerson in 1867'},
+    1871: {text: 'Trams pulled by mules start in Madrid on 31 May, between the districts of Salamanca and Pozas. The double-deck cars are British and open on top.'},
     1893: {text: 'Wrocław runs an electric tram, fifteen years ahead of Warsaw.'},
     1908: {text: 'Warsaw switches to electric trams on 26 March.', caption: 'Laying the tracks at Marszałkowska, 1907'},
+    1919: {text: 'Madrid opens its metro on 17 October, with eight stations between Sol and Cuatro Caminos.'},
     1925: {text: 'Warsaw resolves to build a metro. It will wait seventy years.'},
     1936: {text: 'Electric trains start between Otwock, Warsaw and Pruszków, through a city tunnel that steam engines had used since 1933.'},
     1939: {text: 'Trams become barricades in the defence of Warsaw.', caption: 'Warsaw, September 1939'},
+    1950: {text: 'The Talgo II, a light train on guided wheels, starts running from Madrid to Irún on 14 July.', caption: 'Talgo II cars at the works in Rivabellosa'},
     1951: {text: 'Miners start a deep metro under Praga. It is abandoned in 1957 and later flooded.'},
-    1995: {text: 'The metro opens at last on 7 April, with eleven stations.', caption: 'Plac Wilsona, added in 2005'},
+    1992: {text: 'Spain’s first high-speed line opens on 14 April, from Madrid to Seville.', caption: 'The train built for it, here at Lyon Part-Dieu'},
+    1995: {text: 'The Warsaw metro opens at last on 7 April, with eleven stations.', caption: 'Plac Wilsona, added in 2005'},
     2013: {text: 'A Pendolino reaches 293 km/h, still the Polish record.', caption: 'The same class at Warsaw East, 2026'},
     2015: {text: 'Line M2 passes under the Vistula.', caption: 'Dworzec Wileński on opening day, 8 March 2015'},
     2026: {text: 'Three new M2 stations are finished: Lazurowa, Chrzanów and Karolin. They are due to open in early 2027.'}

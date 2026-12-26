@@ -3,7 +3,7 @@
   label: 'Polski',
   locale: 'pl-PL',
   title: 'Wagonarium',
-  subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Warszawy i Polski',
+  subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Polski i Hiszpanii',
   coverAlt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku',
   coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
   logo: {admit: 'BILET WSTĘPU', tagline: 'Tramwaje, metro i pociągi'},
@@ -81,7 +81,7 @@
   register: {
     nav: 'Rejestr', title: 'Rejestr',
     intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Pasek pokazuje długość, wszystkie są w jednej skali.',
-    filter: 'Filtruj według rodzaju', find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
+    filter: 'Filtruj według rodzaju', country: 'Filtruj według kraju', countries: {all: 'Wszystkie kraje', pl: 'Polska', es: 'Hiszpania'}, find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
     count: 'Pokazano {n} z {all} pojazdów', none: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.'
   },
   dossier: {
@@ -101,12 +101,12 @@
   about: {
     nav: 'O projekcie', title: 'O projekcie',
     text: [
-      'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Zaczyna się od Warszawy i Polski, a z czasem mogą dojść inne miejsca.',
+      'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Obejmuje Polskę i Hiszpanię, ze szczególnym miejscem dla Warszawy, a z czasem mogą dojść inne kraje.',
       'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
       'Projekt nie jest związany z żadną koleją, przewoźnikiem tramwajowym ani producentem.'
     ],
     sourcesTitle: 'Źródła',
-    sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w m.st. Warszawie i w muzeach kolejnictwa, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',
+    sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',
     pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane i zabarwione.',
     credits: 'Autorzy zdjęć',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
@@ -481,20 +481,160 @@
         'Ma 119 metrów i niemal dokładnie wypełnia 120-metrowy warszawski peron.',
         'Kontrakt obejmował 37 pociągów po sześć wagonów.'
       ]
+    },
+    mataro: {
+      name: 'Parowóz z Mataró', where: 'Barcelona – Mataró', maker: 'Zbudowany w Wielkiej Brytanii',
+      lead: 'Parowóz pierwszej kolei w kontynentalnej Hiszpanii, otwartej między Barceloną a Mataró 28 października 1848 roku. Na zdjęciu jest czynna replika zbudowana na stulecie w 1948 roku, a nie oryginał.',
+      facts: [
+        'Należał do brytyjskiego typu Crewe: jedna oś napędna między dwiema tocznymi.',
+        'W 1877 roku stary parowóz wystawiono w Barcelonie na Plaza de la Universidad.',
+        'Replikę sfotografowano w 1956 roku. Dziś należy do Muzeum Kolejnictwa Katalonii.'
+      ]
+    },
+    blau: {
+      where: 'Barcelona',
+      lead: '„Niebieski tramwaj” zaczął kursować w stronę wzgórza Tibidabo 29 października 1901 roku. Gdy w 1971 roku Barcelona zamknęła dawną sieć, została tylko ta linia.',
+      facts: [
+        'Linia ma 1276 m długości i pokonuje 93 m różnicy wysokości.',
+        'Zaczynała z czterema wagonami na 45 osób. Były zielone, niebieskie stały się później.',
+        'Nie kursuje od 28 stycznia 2018 roku, kiedy stanęła na czas wymiany torów i sieci trakcyjnej.',
+        '23 maja 2023 roku wagony wpisano na listę zabytków.'
+      ]
+    },
+    soller: {
+      name: 'Tramwaj w Sóller', years: 'od 1913', where: 'Sóller, Majorka',
+      lead: 'Tramwaj, który łączy miasteczko Sóller z portem. Jeździ od 4 października 1913 roku.',
+      facts: [
+        'Wagony od 1 do 3 są oryginalne. Wagony od 20 do 24 przyjechały z Lizbony.',
+        'Rozstaw szyn wynosi 914 mm, czyli trzy stopy angielskie.',
+        'Woził nie tylko ludzi, ale też ryby, węgiel, a nawet miny i torpedy.'
+      ]
+    },
+    pcc: {
+      where: 'Madryt',
+      lead: 'Opływowy tramwaj amerykański budowany na licencji. Według madryckiego zarządu transportu żadne miasto w Europie nie miało go wcześniej. Pierwsze osiem wagonów dostarczał od września 1944 roku Fiat.',
+      facts: [
+        'Wagon 1010 nie dojechał na czas. Po drodze zarekwirowało go wojsko niemieckie, a pociąg, który go wiózł, wysadził francuski ruch oporu.',
+        'Późniejsze wagony zbudowały w Hiszpanii CAF i MMC.',
+        'Ostatnie tramwaje dawnej sieci wyjechały na ulice Madrytu 1 czerwca 1972 roku.'
+      ]
+    },
+    talgo2: {
+      where: 'Madryt – Irun',
+      lead: 'Niski, lekki pociąg z aluminium na prowadzonych kołach, zaprojektowany w Hiszpanii i zbudowany w 1949 roku w Stanach Zjednoczonych. Pierwszych pasażerów powiózł z Madrytu do Irun 14 lipca 1950 roku.',
+      facts: [
+        'Miał klimatyzację i rozkładane fotele, a posiłki podawano na miejsce.',
+        'Ostatni kurs odbył 15 stycznia 1972 roku, z Madrytu do Palencii.',
+        'Na zdjęciu jego wagony w zakładach Talgo w Rivabellosa.'
+      ]
+    },
+    conf: {
+      where: 'Ávila – Alsasua',
+      lead: 'Szczyt hiszpańskiej pary. Na próbach przekroczył 140 km/h, co jest hiszpańskim rekordem parowozu.',
+      facts: [
+        'Zamiast węgla spalał olej.',
+        'Zielony kolor dał mu przydomek „lagarto”, czyli jaszczurka.',
+        'Między Ávilą a Alsasuą ciągnął do 18 wagonów, czyli 810 ton.',
+        'Zachował się jeden: 2009, wycofany w 1975 roku, dziś w madryckim Muzeum Kolejnictwa.'
+      ]
+    },
+    r269: {
+      where: 'Cała Hiszpania',
+      lead: 'Lokomotywa elektryczna japońskiej konstrukcji Mitsubishi, stąd jej przydomek „Japonesa”, czyli Japonka.',
+      facts: [
+        'Prędkość maksymalna to 140 albo 160 km/h, zależnie od wersji.',
+        'Budowano ją przez dwanaście lat i powstało 265 sztuk.'
+      ]
+    },
+    r440: {
+      where: 'Linie podmiejskie i regionalne w całej Hiszpanii',
+      lead: 'Pociąg elektryczny, z którym dorastało pokolenie hiszpańskich pasażerów.',
+      facts: [
+        'Do 2005 roku seria przejechała więcej kilometrów niż jakikolwiek inny hiszpański zespół trakcyjny.',
+        'Zdjęcie zrobiono w Kadyksie.'
+      ]
+    },
+    s100: {
+      years: 'od 1992', where: 'Madryt – Sewilla',
+      lead: 'Pierwszy hiszpański pociąg dużych prędkości, rozwinięcie francuskiego TGV Atlantique. Wozi pasażerów od 21 kwietnia 1992 roku.',
+      facts: [
+        'Linię z Madrytu do Sewilli otwarto tydzień wcześniej, 14 kwietnia.',
+        'Na zdjęciu pociąg daleko od domu, na stacji Lyon Part-Dieu we Francji.'
+      ]
+    },
+    bilbao: {
+      years: 'od 1995', where: 'Bilbao',
+      lead: 'Pociąg, który w 1995 roku otworzył metro w Bilbao. Jeździ po torach o rozstawie metra, węższych niż w większości metr na świecie.',
+      facts: [
+        'Dane dotyczą składu z czterech wagonów, przy czterech osobach stojących na metr kwadratowy.',
+        'W 2011 roku trzynaście pociągów dostało piąty wagon.'
+      ]
+    },
+    m7000: {
+      where: 'Madryt, głównie linia 10',
+      lead: 'Pierwszy pociąg madryckiego metra z Włoch. Wszystkie sześć wagonów jest połączonych, więc można przejść z końca na koniec.',
+      facts: [
+        'Kształt nadało mu studio Pininfarina, znane ze sportowych samochodów. Pracowało też nad wnętrzem.',
+        'Część sufitu wykończono na wzór drewna, żeby w pociągu było przytulniej.'
+      ]
+    },
+    civia: {
+      years: 'od 2003', where: 'Linie podmiejskie w całej Hiszpanii',
+      lead: 'Nowoczesny hiszpański pociąg podmiejski. Seria 465 to wersja z pięcioma wagonami.',
+      facts: [
+        'Według Renfe pierwszy kurs z pasażerami odbył się 1 lipca 2003 roku w Madrycie.',
+        'W rodzinie są też krótsze pociągi: 462, 463 i 464.'
+      ]
+    },
+    b9000: {
+      years: 'od 2006', where: 'Barcelona',
+      lead: 'Pięciowagonowy pociąg metra, który radzi sobie bez maszynisty. Na liniach 9 i 10 jeździ sam.',
+      facts: [
+        'Ma 112 miejsc siedzących, reszta pasażerów stoi.'
+      ]
+    },
+    s103: {
+      years: 'od 2007', where: 'Linie dużych prędkości z Madrytu',
+      lead: 'Najszybszy pociąg w tym rejestrze. Zaprojektowano go na 350 km/h, a pasażerów wozi od 22 czerwca 2007 roku.',
+      facts: [
+        'Na próbach jeden z nich osiągnął 404 km/h.',
+        'Na drugim zdjęciu wagon z kafeterią.'
+      ]
+    },
+    zaragoza: {
+      years: 'od 2011', where: 'Saragossa',
+      lead: 'Tramwaj, który na części trasy obywa się bez przewodu nad torami. Przejeżdża tak około 2 km, na energii z superkondensatorów.',
+      facts: [
+        'Linię otwarto 19 kwietnia 2011 roku.',
+        'Siedzenia są z drewna.'
+      ]
+    },
+    s106: {
+      years: 'od 2024', where: 'Linie dużych prędkości w całej Hiszpanii',
+      lead: 'Pociąg dużych prędkości firmy Talgo dla Renfe, w ruchu od 21 maja 2024 roku. Może jechać 330 km/h, ale na hiszpańskich liniach obowiązuje limit 300.',
+      facts: [
+        'Podana liczba miejsc dotyczy wersji AVE. Tańszy Avlo mieści 581.',
+        'Połowa z 30 pociągów może zmieniać rozstaw kół, więc zjeżdża z sieci dużych prędkości na starsze linie.'
+      ]
     }
   },
   events: {
     1798: {text: 'Rusza budowa królewskiej huty koło Chorzowa. Do 1802 roku z kopalniami węgla połączy ją kolej konna, jedna z pierwszych na dzisiejszych ziemiach polskich.'},
     1842: {text: '22 maja rusza pierwsza kolej parowa w dzisiejszych granicach Polski, z Wrocławia do Oławy.'},
     1845: {text: 'Droga Żelazna Warszawsko-Wiedeńska wiezie pierwszych pasażerów.', caption: 'Dworzec w Skierniewicach, 1872'},
+    1848: {text: '28 października rusza pierwsza kolej w kontynentalnej Hiszpanii, z Barcelony do Mataró.', caption: 'Czynna replika pierwszego parowozu, 1956'},
     1866: {text: 'Tramwaje konne wyjeżdżają na ulice Warszawy.', caption: 'Marszałkowska na rysunku Wojciecha Gersona z 1867 roku'},
+    1871: {text: '31 maja w Madrycie ruszają tramwaje ciągnięte przez muły, między dzielnicami Salamanca i Pozas. Wagony są brytyjskie, z odkrytym piętrem.'},
     1893: {text: 'We Wrocławiu jeździ tramwaj elektryczny, piętnaście lat wcześniej niż w Warszawie.'},
     1908: {text: '26 marca Warszawa przechodzi na tramwaje elektryczne.', caption: 'Układanie torów na Marszałkowskiej, 1907'},
+    1919: {text: '17 października Madryt otwiera metro. Między Sol a Cuatro Caminos jest osiem stacji.'},
     1925: {text: 'Warszawa postanawia zbudować metro. Poczeka na nie siedemdziesiąt lat.'},
     1936: {text: 'Ruszają pociągi elektryczne z Otwocka przez Warszawę do Pruszkowa. Jadą tunelem, z którego od 1933 roku korzystały parowozy.'},
     1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.', caption: 'Warszawa, wrzesień 1939'},
+    1950: {text: '14 lipca z Madrytu do Irun wyrusza Talgo II, lekki pociąg na prowadzonych kołach.', caption: 'Wagony Talgo II w zakładach w Rivabellosa'},
     1951: {text: 'Górnicy zaczynają drążyć głębokie metro pod Pragą. W 1957 roku budowę porzucono, a tunele później zalano.'},
-    1995: {text: '7 kwietnia metro wreszcie rusza, z jedenastoma stacjami.', caption: 'Plac Wilsona, stacja otwarta w 2005 roku'},
+    1992: {text: '14 kwietnia rusza pierwsza hiszpańska linia dużych prędkości, z Madrytu do Sewilli.', caption: 'Zbudowany dla niej pociąg, tu na stacji Lyon Part-Dieu'},
+    1995: {text: '7 kwietnia wreszcie rusza warszawskie metro, z jedenastoma stacjami.', caption: 'Plac Wilsona, stacja otwarta w 2005 roku'},
     2013: {text: 'Pendolino osiąga 293 km/h. To wciąż rekord Polski.', caption: 'Pociąg tej samej serii na stacji Warszawa Wschodnia, 2026'},
     2015: {text: 'Linia M2 przechodzi pod Wisłą.', caption: 'Dworzec Wileński w dniu otwarcia, 8 marca 2015'},
     2026: {text: 'Gotowe są trzy nowe stacje M2: Lazurowa, Chrzanów i Karolin. Mają zostać otwarte na początku 2027 roku.'}

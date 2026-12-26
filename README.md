@@ -1,6 +1,6 @@
 # Wagonarium
 
-An illustrated register of the trams, metro and trains of Warsaw and Poland, from the first horse and steam railways to today. In English and Polish.
+An illustrated register of the trams, metros and trains of Poland and Spain, from the first horse and steam railways to today. In English and Polish.
 
 ![The cover of the page](docs/cover.jpg)
 
@@ -17,7 +17,7 @@ An illustrated register of the trams, metro and trains of Warsaw and Poland, fro
 | Map of Poland | See the main railway lines appear between 1842 and 1977 |
 | The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | The race | Send vehicles down 100 km at top speed |
-| The register | Open 35 vehicles with photos, figures and facts |
+| The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country |
 | The quiz | Answer ten questions and get your ticket punched |
 | Chronicle | Browse dated events from 1798 to 2026 |
 
@@ -62,7 +62,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A vehicle**
 
 1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
-2. Add a line with the figures to `data/vehicles.js`.
+2. Add a line with the figures to `data/vehicles.js`. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish.
 3. Add the words under the same id in each file in `lang/`.
 
 **A language**
