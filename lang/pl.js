@@ -17,7 +17,7 @@
     intro: 'Stalowe koła toczą się po stalowych szynach prawie bez oporu, ale mają też słabą przyczepność i długą drogę hamowania. Maszyny różni przede wszystkim to, skąd biorą energię. Chwyć nastawnik i sprawdź.',
     choose: 'Wybierz maszynę', handle: 'Nastawnik jazdy', speed: 'Prędkość',
     drawing: 'Rysunek', changed: 'Przycięty, z dodanymi oznaczeniami i ruchem.',
-    acts: {on: 'Rozruch', off: 'Wybieg', brake: 'Hamowanie'}
+    acts: {on: 'Przyspiesz', off: 'Z rozpędu', brake: 'Hamuj'}
   },
   map: {
     year: 'Rok', play: 'Odtwórz lata', stop: 'Zatrzymaj',
@@ -67,7 +67,7 @@
       skierniewice: {name: 'Skierniewice', text: 'Ceglany dworzec Kolei Warszawsko-Wiedeńskiej, długi na około 160 m. Zaprojektował go Jan Heurich ojciec, a budowę ukończono w 1875 roku.', facts: ['Spłonął w 1914 roku, odbudowano go w latach 1919–1921.', 'W hali kasowej zachowały się sgraffita z 1954 roku.', 'Gruntowny remont zakończył się w grudniu 2025 roku.']},
       przemysl: {name: 'Przemyśl Główny', text: 'Dworzec blisko granicy z Ukrainą zawdzięcza neobarokowy wygląd przebudowie z 1895 roku.', facts: ['Remont rozpoczęty w 2010 roku kosztował 25 milionów złotych. Dworzec oficjalnie otwarto 26 stycznia 2012 roku.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Po czterech latach budowy dworzec otwarto 30 października 1900 roku. Zaprojektowali go Alexander Rüdell, Paul Thoemer i Georg Cuny w stylu gdańskiego neorenesansu.', facts: ['PKP zalicza do jego bliźniaczych dworców ten w Colmar we Francji.']},
-      lodz: {name: 'Łódź Fabryczna', text: 'Podziemna stacja, która zastąpiła dworzec na poziomie ulicy. Pierwszy pociąg wjechał 11 grudnia 2016 roku o 5:40, po ponad pięciu latach budowy.', facts: ['Perony leżą 16 m pod ziemią. Trzy mają po 400 m długości, a jeden 300 m.', 'Światło dzienne wpada przez dach ze szkła i stali.']}
+      lodz: {name: 'Łódź Fabryczna', text: 'Podziemna stacja kolejowa z czterema peronami. Pierwszy pociąg wjechał 11 grudnia 2016 roku o 5:40, po ponad pięciu latach budowy.', facts: ['Perony leżą 16 m pod ziemią. Trzy mają po 400 m długości, a jeden 300 m.', 'Światło dzienne wpada przez dach ze szkła i stali.']}
     }
   },
   journey: {
@@ -159,7 +159,7 @@
     text: [
       'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Obejmuje Polskę i Hiszpanię, ze szczególnym miejscem dla Warszawy, a z czasem mogą dojść inne kraje.',
       'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
-      'Projekt nie jest związany z żadną koleją, przewoźnikiem tramwajowym ani producentem.'
+      'Projekt nie jest związany z żadną koleją, przewoźnikiem tramwajowym ani producentem pojazdów.'
     ],
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',

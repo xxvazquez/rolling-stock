@@ -17,7 +17,7 @@
     intro: 'Steel wheels on steel rails roll almost without effort, but they also grip poorly and take a long time to stop. What sets the machines apart is how the power gets in. Take the handle and see.',
     choose: 'Choose a machine', handle: 'Driver’s handle', speed: 'Speed',
     drawing: 'Drawing', changed: 'Cropped, with markings and movement added.',
-    acts: {on: 'Power', off: 'Coast', brake: 'Brake'}
+    acts: {on: 'Speed up', off: 'Roll', brake: 'Brake'}
   },
   map: {
     year: 'Year', play: 'Play the years', stop: 'Stop',
@@ -67,7 +67,7 @@
       skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
       przemysl: {name: 'Przemyśl Główny', text: 'The station near the Ukrainian border owes its neo-baroque look to a rebuilding in 1895.', facts: ['A renovation begun in 2010 cost 25 million zloty. The station reopened officially on 26 January 2012.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Four years of work ended with the opening on 30 October 1900. Alexander Rüdell, Paul Thoemer and Georg Cuny designed it in the style of the Gdańsk Renaissance.', facts: ['Polish State Railways counts Colmar in France among its twin stations.']},
-      lodz: {name: 'Łódź Fabryczna', text: 'An underground station that replaced one at street level. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']}
+      lodz: {name: 'Łódź Fabryczna', text: 'An underground station with four platforms. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']}
     }
   },
   journey: {

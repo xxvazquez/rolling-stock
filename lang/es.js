@@ -17,7 +17,7 @@
     intro: 'Las ruedas de acero ruedan sobre raíles de acero casi sin esfuerzo, pero también se agarran mal y tardan mucho en detenerse. Lo que distingue a unas máquinas de otras es cómo les llega la energía. Toma el mando y compruébalo.',
     choose: 'Elige una máquina', handle: 'Mando de conducción', speed: 'Velocidad',
     drawing: 'Dibujo', changed: 'Recortado, con marcas y movimiento añadidos.',
-    acts: {on: 'Tracción', off: 'Deriva', brake: 'Freno'}
+    acts: {on: 'Acelerar', off: 'Dejar rodar', brake: 'Frenar'}
   },
   map: {
     year: 'Año', play: 'Ver pasar los años', stop: 'Parar',
@@ -67,7 +67,7 @@
       skierniewice: {name: 'Skierniewice', text: 'Una estación de ladrillo de unos 160 m de largo en el Ferrocarril Varsovia–Viena, proyectada por Jan Heurich padre y terminada en 1875.', facts: ['Ardió en 1914 y se reconstruyó entre 1919 y 1921.', 'El vestíbulo conserva unos esgrafiados de 1954.', 'Una reforma integral terminó en diciembre de 2025.']},
       przemysl: {name: 'Przemyśl Główny', text: 'Esta estación, próxima a la frontera con Ucrania, debe su aire neobarroco a una reforma de 1895.', facts: ['La restauración que empezó en 2010 costó 25 millones de eslotis. La estación se reabrió oficialmente el 26 de enero de 2012.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Tras cuatro años de obras, abrió el 30 de octubre de 1900. La proyectaron Alexander Rüdell, Paul Thoemer y Georg Cuny en el estilo neorrenacentista de Gdańsk.', facts: ['Los ferrocarriles polacos cuentan entre sus estaciones gemelas la de Colmar, en Francia.']},
-      lodz: {name: 'Łódź Fabryczna', text: 'Una estación subterránea que sustituyó a otra a pie de calle. El primer tren llegó a las 5:40 del 11 de diciembre de 2016, tras más de cinco años de obras.', facts: ['Los andenes están a 16 m bajo tierra. Tres miden 400 m y uno, 300 m.', 'La luz del día les llega a través de una cubierta de vidrio y acero.']}
+      lodz: {name: 'Łódź Fabryczna', text: 'Una estación subterránea con cuatro andenes. El primer tren llegó a las 5:40 del 11 de diciembre de 2016, tras más de cinco años de obras.', facts: ['Los andenes están a 16 m bajo tierra. Tres miden 400 m y uno, 300 m.', 'La luz del día les llega a través de una cubierta de vidrio y acero.']}
     }
   },
   journey: {
