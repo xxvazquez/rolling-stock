@@ -1,0 +1,472 @@
+// Polish text. Same keys as en.js.
+(window.I18N ??= {}).pl = {
+  label: 'Polski',
+  locale: 'pl-PL',
+  title: 'Tabor',
+  subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Warszawy i Polski',
+  coverAlt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku',
+  coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
+  language: 'Język',
+  contents: 'Spis treści',
+  kinds: {all: 'Wszystkie', tram: 'Tramwaje', metro: 'Metro', train: 'Pociągi'},
+  kind: {tram: 'Tramwaj', metro: 'Metro', train: 'Pociąg'},
+  works: {
+    nav: 'Jak to działa',
+    title: 'Jak to działa',
+    intro: 'Stalowe koła toczą się po stalowych szynach prawie bez oporu, ale mają też słabą przyczepność i długą drogę hamowania. Maszyny różni przede wszystkim to, skąd biorą energię. Chwyć nastawnik i sprawdź.',
+    choose: 'Wybierz maszynę', handle: 'Nastawnik jazdy', speed: 'Prędkość',
+    acts: {on: 'Rozruch', off: 'Wybieg', brake: 'Hamowanie'}
+  },
+  map: {
+    year: 'Rok', play: 'Odtwórz lata', stop: 'Zatrzymaj',
+    opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
+    quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
+    station: 'Linia {line}: otwarcie {date}.'
+  },
+  regions: {
+    warsaw: {
+      nav: 'Mapa Warszawy', title: 'Warszawa na szynach',
+      intro: 'Przesuwaj rok i patrz, jak rośnie metro, albo dotknij stacji.',
+      alt: 'Mapa sieci tramwajowej i metra w Warszawie',
+      before: 'Metra jeszcze nie ma. Tunele drąży się od jedenastu lat.',
+      latest: 'Dwie linie i 38 stacji. Trzy kolejne, na zachód od Bemowa, są już zbudowane i mają zostać otwarte na początku 2027 roku.',
+      river: 'Wisła',
+      legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Tramwaje dziś', wkd: 'Podmiejska linia WKD dziś'}
+    },
+    poland: {
+      nav: 'Mapa Polski', title: 'Linie, z których powstała sieć',
+      intro: 'Prusy, Rosja i Austria budowały tu koleje każde po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza.',
+      alt: 'Mapa otwarć historycznych linii kolejowych w Polsce',
+      note: 'Wybór najważniejszych linii, narysowanych po dzisiejszych torach. Cienkie szare linie to obecna sieć.',
+      cities: {},
+      lines: {
+        'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
+        'warszawa-grodzisk': 'Warszawa – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
+        'skierniewice-czestochowa': 'Skierniewice – Częstochowa', 'krakow-myslowice': 'Kraków – Mysłowice',
+        'czestochowa-granica': 'Częstochowa – Granica', 'szczecin-poznan': 'Szczecin – Poznań',
+        'krzyz-bydgoszcz': 'Krzyż – Bydgoszcz', 'bydgoszcz-gdansk': 'Bydgoszcz – Tczew – Gdańsk',
+        'poznan-wroclaw': 'Poznań – Wrocław', 'warszawa-bialystok': 'Warszawa – Białystok', 'koluszki-lodz': 'Koluszki – Łódź',
+        'warszawa-lublin': 'Warszawa – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Magistrala Węglowa',
+        'radom-tunel': 'Warszawa – Radom, Tunel – Kraków', 'cmk': 'Centralna Magistrala Kolejowa (CMK)'
+      }
+    }
+  },
+  race: {
+    nav: 'Wyścig', title: 'Wyścig',
+    intro: 'Dystans: {km} km. Wszyscy jadą z prędkością maksymalną od pierwszego metra.',
+    start: 'Start', add: 'Dodaj pojazd', addLabel: 'Dodaj pojazd do wyścigu', remove: 'Usuń: {name}',
+    hours: '{h} godz. {m} min', minutes: '{m} min'
+  },
+  register: {
+    nav: 'Rejestr', title: 'Rejestr',
+    intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Pasek pokazuje długość, wszystkie są w jednej skali.',
+    filter: 'Filtruj według rodzaju', find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
+    count: 'Pokazano {n} z {all} pojazdów', none: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.'
+  },
+  dossier: {
+    speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano',
+    photo: 'Zdjęcie', platform: 'Peron warszawskiego metra', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
+  },
+  chronicle: {nav: 'Kronika', title: 'Kronika', events: 'Wydarzenia po kolei', earlier: 'Wcześniejsze wydarzenia', later: 'Późniejsze wydarzenia'},
+  about: {
+    nav: 'O projekcie', title: 'O projekcie',
+    text: [
+      'Tabor to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Zaczyna się od Warszawy i Polski, a z czasem mogą dojść inne miejsca.',
+      'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
+      'Projekt nie jest związany z żadną koleją, przewoźnikiem tramwajowym ani producentem.'
+    ],
+    sourcesTitle: 'Źródła',
+    sources: 'Fakty i liczby pochodzą głównie z polskich i angielskich artykułów Wikipedii o poszczególnych pojazdach i sieciach. Wiadomości z 2026 roku pochodzą od m.st. Warszawy i z prasy branżowej. Dane odczytano w grudniu 2026 roku.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane i zabarwione.',
+    credits: 'Autorzy zdjęć',
+    ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
+    ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku'
+  },
+  footer: {
+    explore: 'Na stronie', project: 'Projekt', data: 'Mapy i zdjęcia',
+    code: 'Kod źródłowy', mistake: 'Zgłoś błąd', licence: 'Zasady korzystania', credits: 'Licencje zdjęć i map',
+    osm: '© autorzy OpenStreetMap', earth: 'Natural Earth', commons: 'Wikimedia Commons',
+    rights: '© {year} {owner}. Wszelkie prawa zastrzeżone. Zdjęcia i mapy zachowują własne licencje.', top: 'Do góry'
+  },
+  machines: {
+    tram: {
+      label: 'Tramwaj',
+      caption: 'Rys. 1. Tramwaj elektryczny. W Warszawie sieć trakcyjna jest zasilana prądem stałym o napięciu 600 V.',
+      on: 'Prąd płynie z przewodu w dół, przez silniki, i wraca szynami.',
+      off: 'Silniki odpoczywają. Po stalowych szynach tramwaj toczy się jeszcze bardzo długo.',
+      brake: 'Silniki stają się prądnicami. Spowalniają tramwaj i oddają prąd do sieci, gdzie mogą go zużyć inni.',
+      parts: [
+        'Przewód jezdny nad torem doprowadza prąd.',
+        'Pantograf dociska się od dołu do przewodu i ślizga się po nim.',
+        'Przekształtnik zamienia prąd stały na impulsy, których potrzebują silniki.',
+        'Silniki w wózkach napędzają koła przez przekładnie.',
+        'Szyny odprowadzają prąd, więc koła zamykają obwód.'
+      ]
+    },
+    metro: {
+      label: 'Metro',
+      caption: 'Rys. 2. Pociąg warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru.',
+      on: 'Odbierak zbiera prąd z trzeciej szyny i wszystkie wagony silnikowe ruszają naraz.',
+      off: 'Między stacjami pociąg jedzie głównie z wybiegu, a to oszczędza energię.',
+      brake: 'Przy hamowaniu prąd wraca do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
+      parts: [
+        'Trzecia szyna biegnie obok toru i doprowadza prąd.',
+        'Prąd zbiera ślizgowy odbierak na wózku.',
+        'Przekształtnik mieści się pod podłogą.',
+        'Silniki w większości wagonów zapewniają szybki rozruch między bliskimi stacjami.',
+        'Szyny jezdne odprowadzają prąd.'
+      ]
+    },
+    train: {
+      label: 'Pociąg elektryczny',
+      caption: 'Rys. 3. Elektrowóz z pierwszym wagonem. Główne linie w Polsce są zasilane prądem stałym o napięciu 3000 V.',
+      on: 'Kilka tysięcy kilowatów przechodzi przez jedną cienką nakładkę węglową na pantografie.',
+      off: 'Po wyłączeniu napędu ciężki pociąg może toczyć się kilometrami.',
+      brake: 'Najpierw hamują silniki, a resztę robią hamulce pneumatyczne. Ze 160 km/h może to zająć około kilometra.',
+      parts: [
+        'Przewód wisi na słupach. Wyższe napięcie oznacza mniejsze straty na długich odcinkach.',
+        'Pantograf podąża za przewodem przy prędkości do 250 km/h.',
+        'Przekształtnik wypełnia środek lokomotywy.',
+        'Każda oś ma własny silnik trakcyjny.',
+        'Szyny odprowadzają prąd do podstacji.'
+      ]
+    },
+    steam: {
+      label: 'Parowóz',
+      caption: 'Rys. 4. Parowóz. Wozi ze sobą własną elektrownię.',
+      on: 'Para przesuwa tłok tam i z powrotem. Po wykonaniu pracy każda jej porcja z sapnięciem ulatuje kominem.',
+      off: 'Przy zamkniętej przepustnicy parowóz toczy się cicho.',
+      brake: 'Żeliwne klocki dociskają się do kół. Cała energia ucieka jako ciepło.',
+      parts: [
+        'W palenisku spala się węgiel.',
+        'Gorące spaliny płyną rurami i doprowadzają do wrzenia wodę wokół nich.',
+        'Sucha para zbiera się u góry, a wypuszcza ją przepustnica.',
+        'Para pcha tłok w jedną stronę, potem w drugą.',
+        'Korbowody i wiązary zamieniają ten ruch na obrót i łączą koła ze sobą.'
+      ]
+    }
+  },
+  vehicles: {
+    borsig: {
+      name: 'Parowóz Borsiga', years: 'ok. 1850', where: 'Droga Żelazna Warszawsko-Wiedeńska',
+      lead: 'Parowóz Borsiga z Drogi Żelaznej Warszawsko-Wiedeńskiej, pierwszej kolei w Królestwie Polskim. Jej pierwszy odcinek, z Warszawy do Grodziska, ruszył w czerwcu 1845 roku.',
+      facts: [
+        'W 1848 roku linia dotarła do granicy austriackiej na stacji Granica, dziś w Sosnowcu.',
+        'Zbudowano ją na rozstaw 1435 mm, a późniejsze linie na wschód od Warszawy miały szerszy rozstaw rosyjski.',
+        'Projektanci najpierw rozważali, czy wybrać parę, czy wagony ciągnięte przez konie.',
+        'Pierwsze pięć parowozów dostarczyły zakłady Johna Cockerilla w Seraing w Belgii.'
+      ]
+    },
+    gkw: {
+      name: 'Górnośląska wąskotorówka', years: 'od 1854', where: 'Bytom i Górny Śląsk',
+      lead: 'Sieć o rozstawie 785 mm, która połączyła kopalnie i huty Górnego Śląska. Zaczynała od koni. Pierwsze parowozy pojawiły się w 1855 roku.',
+      facts: [
+        'Rozstaw szyn to 30 cali pruskich w zaokrągleniu do milimetra.',
+        'W 1870 roku sieć przewoziła już ponad milion ton rocznie.',
+        'To najstarsza kolej wąskotorowa w Polsce działająca bez przerwy.',
+        'Odcinek o długości 21 km z Bytomia do Miasteczka Śląskiego przetrwał jako linia turystyczna. Na zdjęciu jedna z późniejszych lokomotyw spalinowych.'
+      ]
+    },
+    horse: {
+      name: 'Tramwaj konny', where: 'Warszawa',
+      lead: 'Pierwszy warszawski tramwaj był kolejowym skrótem. Linię otwarto 11 grudnia 1866 roku, aby połączyć Dworzec Wiedeński na lewym brzegu Wisły z dworcami Petersburskim i Terespolskim na prawym.',
+      facts: [
+        'Pierwsza trasa miała 6 km, a wagon zabierał około 30 osób.',
+        'Pierwszą linię zbudowaną z myślą o pasażerach miejskich otworzyła w 1881 roku spółka belgijska.',
+        'W 1899 roku sieć miała 30 km torów, 234 tramwaje i 17 linii.',
+        'Linie oznaczano kolorami, prawdopodobnie dlatego, że około połowa mieszkańców nie umiała czytać.'
+      ]
+    },
+    ok1: {
+      where: 'Cała Polska', maker: 'Henschel i inni',
+      lead: 'Pruska P8, jeden z najbardziej udanych parowozów osobowych w Europie. Zbudowano ich prawie 4000, a w Polsce jeździły setki.',
+      facts: [
+        'Po pierwszej wojnie światowej 192 trafiły do Polski w ramach reparacji, a 65 zamówiono jako nowe.',
+        'Po drugiej wojnie światowej PKP miały ich 429.',
+        'W oznaczeniu serii O to parowóz osobowy, a k to układ osi 2-3-0.'
+      ]
+    },
+    a: {
+      name: 'Typ A', where: 'Warszawa',
+      lead: 'Wagon, który zastąpił konie. Pierwszy tramwaj elektryczny odjechał z placu Krasińskich 26 marca 1908 roku o 9:35 i po 25 minutach dotarł na plac Unii Lubelskiej.',
+      facts: [
+        'Liczba pasażerów wzrosła z 42 milionów w 1908 roku do 76 milionów w 1911.',
+        'Jeździł po torach o rosyjskim rozstawie 1525 mm, który utrzymał się w Warszawie do czasów po drugiej wojnie światowej.',
+        'Wagon 43 odrestaurowano i nadal wyjeżdża na specjalne przejazdy.'
+      ]
+    },
+    ok22: {
+      where: 'Cała Polska',
+      lead: 'Pierwszy parowóz osobowy zaprojektowany w niepodległej Polsce. Konstruktorzy wzięli podwozie pruskiej P8 i dali mu większy kocioł, osadzony wysoko na ostoi.',
+      facts: [
+        'Pierwsze pięć zbudował Hanomag w 1923 roku, a kolejne 185 Fablok w Chrzanowie.',
+        'W szerokim palenisku można było spalać gorsze gatunki węgla.'
+      ]
+    },
+    ekd: {
+      where: 'Warszawa – Podkowa Leśna – Grodzisk',
+      lead: 'Brytyjskie wagony dla pierwszej w Polsce normalnotorowej kolei elektrycznej, otwartej 11 grudnia 1927 roku. W Warszawie jeździły ulicami jak tramwaj.',
+      facts: [
+        'Zamówienie objęło 20 wagonów silnikowych i 20 doczepnych z drewnianymi pudłami.',
+        'Wzdłuż linii wyrosły miasta ogrody, wśród nich Podkowa Leśna.',
+        'Służyły 45 lat. Wagon 16 zachował się w Grodzisku.',
+        'Kolej działa do dziś jako WKD.'
+      ]
+    },
+    pt31: {
+      where: 'Cała Polska',
+      lead: 'Ciężki parowóz pospieszny Kazimierza Zembrzuskiego, stworzony do prowadzenia pociągów o masie do 650 ton.',
+      facts: [
+        'Fablok zbudował 98 sztuk przed wojną i 12 kolejnych pod okupacją niemiecką.',
+        'Tender mieścił 32 m³ wody i 10 ton węgla.',
+        'Ostatni, Pt31-49, zakończył służbę w lutym 1980 roku.'
+      ]
+    },
+    lux: {
+      where: 'Kraków – Zakopane',
+      lead: 'Opływowy wagon spalinowy pierwszej klasy, który jeździł z Krakowa do modnego Zakopanego. PKP kupiły jeden w Austrii, a Fablok zbudował pięć szybszych.',
+      facts: [
+        'W 1936 roku jeden z nich pokonał trasę z Krakowa do Zakopanego w 2 godziny i 18 minut, w specjalnym przejeździe bez pasażerów.',
+        'Koła miały opony z powietrzem między piastą a stalową obręczą.',
+        'Miał kabinę na każdym końcu, więc nie potrzebował obrotnicy.'
+      ]
+    },
+    pm36: {
+      where: 'Cała Polska',
+      lead: 'Dwie siostry zbudowane na próbę. Pm36-1 dostała opływową otulinę, której kształt opracowano w warszawskim tunelu aerodynamicznym. Pm36-2 jeździła bez niej, aby inżynierowie mogli je porównać.',
+      facts: [
+        'Otulina ważyła 2,7 tony, a mimo to parowóz był z nią szybszy o 20 km/h.',
+        'Pm36-1 zdobyła złoty medal w Paryżu w 1937 roku. Przepadła w czasie wojny.',
+        'Pm36-2 przetrwała. Znana jako „Piękna Helena”, stacjonuje w Wolsztynie.',
+        'W 2003 roku Helena osiągnęła 128 km/h między Lesznem a Poznaniem.'
+      ]
+    },
+    k: {
+      name: 'Typ K', where: 'Warszawa', maker: 'Gdańska fabryka wagonów i inne',
+      lead: 'Wagon o stalowym pudle z 1940 roku, dostarczony do okupowanego miasta. W tramwajach panował wtedy większy tłok niż przed wojną, bo musiały zastąpić taksówki, autobusy i samochody prywatne.',
+      facts: [
+        'Podczas powstania w 1944 roku i po nim zniszczono lub wywieziono 590 warszawskich tramwajów.',
+        'Wojnę przetrwało około 200 wagonów.',
+        'Wagon 403 ze zdjęcia należy do taboru historycznego.'
+      ]
+    },
+    ty2: {
+      where: 'Cała Polska', maker: 'Wiele fabryk w Europie',
+      lead: 'Niemiecki parowóz wojenny, uproszczony na potrzeby masowej produkcji i dość lekki, by jeździć po kiepskich torach. Po 1945 roku ciągnął w Polsce pociągi towarowe.',
+      facts: [
+        'Po wojnie PKP przejęły 1206 sztuk.',
+        'W 1962 roku Polska dokupiła 220 od Związku Radzieckiego.',
+        'Stał się najliczniejszą serią parowozów w kraju i pozostał nią do końca trakcji parowej.'
+      ]
+    },
+    n: {
+      where: 'Warszawa i większość polskich miast', maker: 'Konstal, Stocznia Gdańska',
+      lead: 'Pierwszy tramwaj wyprodukowany w Polsce po wojnie. Był kopią prostej niemieckiej konstrukcji wojennej, którą dało się budować szybko i z małej ilości materiału.',
+      facts: [
+        'Motorniczy kręcił korbą nastawnika, która miała 23 pozycje jazdy i 16 hamowania.',
+        'W latach 1945–1950 Warszawa zwęziła tory z 1525 do 1435 mm i dzięki temu mogła przyjąć takie wagony.'
+      ]
+    },
+    ol49: {
+      where: 'Cała Polska',
+      lead: 'Ostatni parowóz osobowy zaprojektowany i zbudowany w Polsce. Miał zastąpić Ok1 i Ok22.',
+      facts: [
+        '112 sztuk trafiło do PKP, a 4 do Korei Północnej.',
+        'Parowozownia Wolsztyn nadal utrzymuje parowozy tej serii pod parą.'
+      ]
+    },
+    '13n': {
+      where: 'Warszawa',
+      lead: 'Pierwszy polski szybki tramwaj i przez pół wieku twarz Warszawy. Wywodzi się od amerykańskiego wagonu PCC przez czechosłowacką Tatrę T1.',
+      facts: [
+        'Motorniczy prowadzi go trzema pedałami: jazdy, hamulca i czuwaka.',
+        'Zimą pasażerów ogrzewało ciepło z silników i oporników.',
+        'Ostatni dzień w ruchu liniowym to 31 grudnia 2012 roku.',
+        'Na zdjęciu wagon na linii turystycznej 36 w 2019 roku.'
+      ]
+    },
+    en57: {
+      where: 'Cała Polska',
+      lead: 'Codzienny pociąg Polaków. Produkowano go przez 31 lat, dłużej niż jakikolwiek inny elektryczny zespół trakcyjny na świecie.',
+      facts: [
+        'Zaprojektowano go do obsługi zarówno niskich, jak i wysokich peronów.',
+        'Miłośnicy kolei mówią na niego „kibel”, i to z czułością.',
+        'Wiele sztuk zmodernizowano. Nowe silniki podniosły prędkość maksymalną do 120 km/h.',
+        'Czarno-białe zdjęcie przedstawia numer 001.'
+      ]
+    },
+    eu07: {
+      where: 'Cała Polska',
+      lead: 'Angielska konstrukcja z polskim życiorysem. Budowano ją na licencji English Electric. Prowadzi pociągi pasażerskie i towarowe.',
+      facts: [
+        'Pafawag zbudował 240 sztuk do 1974 roku. HCP w Poznaniu dołożyło 243 od 1983 roku.',
+        'Jest prawie taka sama jak brytyjska EU06, tylko cale zaokrąglono do miar metrycznych.',
+        'Kolejarze mówią na nią „siódemka”.'
+      ]
+    },
+    '102na': {
+      where: 'Kraków, Poznań, Wrocław, Łódź i inne',
+      lead: 'Dwuczłonowy tramwaj przegubowy dla większych polskich miast, z zaokrągloną twarzą 13N.',
+      facts: [
+        'Zbudowano około 600 sztuk, licząc z wersjami wąskotorowymi.',
+        'Przegub opiera się na środkowym wózku tocznym, bez napędu.'
+      ]
+    },
+    ep08: {
+      where: 'Linie ekspresowe',
+      lead: 'EU07 o dłuższych nogach. Zmiana przełożenia podniosła prędkość maksymalną do 140 km/h, z myślą o ekspresach.',
+      facts: [
+        'Planowano 100 sztuk. Skończyło się na 15, bo zabrakło dewiz na importowane łożyska.',
+        'Fabrykę opuszczała w jaskrawym pomarańczowym malowaniu.'
+      ]
+    },
+    '105na': {
+      where: 'Prawie wszystkie polskie miasta z tramwajami',
+      lead: 'Kanciasty tramwaj, którym jechał prawie każdy Polak. Jeździł we wszystkich miastach z tramwajami w kraju oprócz Olsztyna.',
+      facts: [
+        'Zbudowano 1443 wagony normalnotorowe i 691 wąskotorowych.',
+        'Zwykle jeżdżą parami. Poznań testował składy z czterech wagonów.',
+        'Jako pierwszy wycofał je Gorzów, w 2014 roku.'
+      ]
+    },
+    ep09: {
+      where: 'Centralna Magistrala Kolejowa',
+      lead: 'Elektrowóz ekspresowy na 160 km/h, zaprojektowany dla Centralnej Magistrali Kolejowej. Wszedł do służby w maju 1988 roku.',
+      facts: [
+        'Drugi prototyp pomalowano na złoto na targi w Poznaniu.',
+        'PKP Intercity wycofuje tę serię od 2024 roku i chce zakończyć do 2031.'
+      ]
+    },
+    m81: {
+      name: 'Seria 81', years: 'w Warszawie od 1990', where: 'Warszawa, linia M1',
+      lead: 'Radziecki pociąg, który otworzył warszawskie metro. Pierwsze dziesięć wagonów przyjechało w darze w 1990 roku, pięć lat przed otwarciem linii, po której mogły jeździć.',
+      facts: [
+        'Obiecano dziewięćdziesiąt darowanych wagonów. Zanim zmieniła się polityka, dotarło tylko dziesięć.',
+        'Dziesięć starszych pociągów przekazano Kijowowi w 2023 roku.',
+        'Pozostałe zakończyły regularną służbę 28 listopada 2023 roku. Pociąg 02 zachowano jako skład historyczny.'
+      ]
+    },
+    m98: {
+      where: 'Warszawa, linia M1', maker: 'Alstom, Barcelona i Chorzów',
+      lead: 'Pierwszy zachodni pociąg warszawskiego metra. Cztery przypłynęły morzem z Barcelony, a pozostałe czternaście zbudowano w Chorzowie, w dawnej fabryce tramwajów Konstal.',
+      facts: [
+        'Nowe pociągi holowano z Chorzowa do Warszawy, około 260 km, z prędkością 20 km/h.',
+        'Każdy przechodził miesiąc prób, zanim zabrał pasażerów.'
+      ]
+    },
+    swing: {
+      years: 'od 2010', where: 'Warszawa, Gdańsk, Szczecin i inne',
+      lead: 'Tramwaj, który zakończył epokę 13N. W 2009 roku Warszawa zamówiła od razu 186 sztuk. Zamówienie nazwano kontraktem stulecia.',
+      facts: [
+        'Pierwszy wyjechał z pasażerami 13 czerwca 2010 roku, a ostatni dostarczono w listopadzie 2013.',
+        'Zamówienie kosztowało około 1,5 miliarda złotych.',
+        'Podłoga znajduje się od 35 do 48 cm nad główką szyny.'
+      ]
+    },
+    en97: {
+      where: 'Warszawa – Grodzisk (WKD)',
+      lead: 'Nowoczesny następca niebieskich wagonów EKD, na tej samej linii z centrum Warszawy do Podkowy Leśnej i Grodziska.',
+      facts: [
+        'Zbudowano go do jazdy pod dwoma napięciami. Linię przełączono z 600 V na 3000 V 28 maja 2016 roku.'
+      ]
+    },
+    impuls: {
+      years: 'od 2012', where: 'Linie regionalne w całej Polsce',
+      lead: 'Rodzina pociągów regionalnych, od dwóch do sześciu członów. Trzechsetny pokazano we wrześniu 2025 roku.',
+      facts: [
+        'W dniach 28–29 sierpnia 2015 roku pięcioczłonowy Impuls osiągnął 225,2 km/h. To rekord pociągu zaprojektowanego w Polsce.',
+        'Istnieją wersje elektryczne, spalinowe i hybrydowe.'
+      ]
+    },
+    griffin: {
+      years: 'od 2012', where: 'Linie dalekobieżne',
+      lead: 'Lokomotywa, która przejmuje dziś pracę po EU07 i EP09. EU160 jeździ do 160 km/h, a EU200 do 200 km/h.',
+      facts: [
+        'W październiku 2023 roku Griffin osiągnął w próbach na Centralnej Magistrali Kolejowej 240 km/h.',
+        'Może ciągnąć pociągi towarowe o masie do 3200 ton.'
+      ]
+    },
+    inspiro: {
+      where: 'Warszawa, linie M1 i M2',
+      lead: 'Warszawa jako pierwsza na świecie wypuściła ten pociąg na trasę, 6 października 2013 roku. W 2015 roku otworzył linię M2.',
+      facts: [
+        'Był pierwszym pociągiem metra w Warszawie, przez który dało się przejść od końca do końca.',
+        'Kontrakt był wart 1,069 miliarda złotych.',
+        'Wiele sztuk zmontował Newag w Nowym Sączu.'
+      ]
+    },
+    jazz: {
+      where: 'Warszawa',
+      lead: 'Krótki tramwaj z całkowicie płaską podłogą. Jego wózki nie mają osi, więc każde koło obraca się osobno.',
+      facts: [
+        'Superkondensatory gromadzą energię z hamowania i pozwalają przejechać krótki odcinek bez sieci trakcyjnej.',
+        'Czujnik pilnuje odległości od przeszkód z przodu.'
+      ]
+    },
+    ed250: {
+      where: 'Z Warszawy do Gdyni, Krakowa i Katowic',
+      lead: 'Najszybszy pociąg, jaki kiedykolwiek jeździł w Polsce. Wozi pasażerów od 14 grudnia 2014 roku.',
+      facts: [
+        '24 listopada 2013 roku osiągnął 293 km/h na Centralnej Magistrali Kolejowej. To rekord Polski.',
+        'Może jechać 250 km/h, ale pasażerów wozi z prędkością do 200 km/h. Szybsza jazda jest planowana od końca 2027 roku.',
+        'W odróżnieniu od większości Pendolino polskie nie mają wychylnego pudła.'
+      ]
+    },
+    krakowiak: {
+      where: 'Kraków',
+      lead: 'Olbrzym z rodziny Pesa Twist. Ma prawie 43 metry, trzy razy więcej niż 105Na.',
+      facts: [
+        'W 2015 roku zdobył nagrodę Dobry Wzór.',
+        'Tramwaje jeżdżą w Krakowie od 1882 roku, początkowo po torach o rozstawie 900 mm.'
+      ]
+    },
+    dart: {
+      where: 'Linie dalekobieżne z Warszawy',
+      lead: 'Polski pociąg dalekobieżny rodzimej konstrukcji, seria ED161, w ruchu od 29 grudnia 2015 roku.',
+      facts: [
+        'Narysował go Bartosz Piotrowski, który nadał kształt także tramwajom Swing i Jazz.',
+        'Pudło zaprojektowano na 200 km/h, choć pociąg jeździ 160 km/h.'
+      ]
+    },
+    gamma: {
+      years: 'od 2016', where: 'Poznań, Łódź, Wrocław',
+      lead: 'Własny tramwaj Poznania. Jego producent zaczynał od przebudowy starych wagonów 105Na.',
+      facts: [
+        'Pierwszy pomysł pochodzi z 2007 roku i na sześć lat trafił do szuflady.',
+        'Setny tramwaj dostarczono we wrześniu 2023 roku.'
+      ]
+    },
+    hyundai: {
+      years: 'od 2020', where: 'Warszawa', builtNote: 'razem z 141N i 142N',
+      lead: 'Najnowszy warszawski tramwaj przyjechał z Korei Południowej. Mieszkańcy głosowali nad wyglądem jego przodu i wybrali ten, który się uśmiecha.',
+      facts: [
+        '14 grudnia 2021 roku wszedł do ruchu na linii 17.',
+        'Ma kabinę na każdym końcu. Wymaga tego otwarta w 2024 roku trasa do Wilanowa, która kończy się bez pętli.'
+      ]
+    },
+    varsovia: {
+      years: 'od 2022', where: 'Warszawa, linie M1 i M2',
+      lead: 'Najnowszy pociąg metra, dzięki któremu Warszawa mogła wycofać radzieckie wagony. Pierwszy zabrał pasażerów 28 października 2022 roku.',
+      facts: [
+        'Ma 119 metrów i niemal dokładnie wypełnia 120-metrowy warszawski peron.',
+        'Kontrakt obejmował 37 pociągów po sześć wagonów.'
+      ]
+    }
+  },
+  events: {
+    1798: {text: 'Rusza budowa królewskiej huty koło Chorzowa. Z kopalniami węgla łączy ją kolej konna, jedna z pierwszych na dzisiejszych ziemiach polskich.'},
+    1842: {text: '22 maja rusza pierwsza kolej parowa w dzisiejszych granicach Polski, z Wrocławia do Oławy.'},
+    1845: {text: 'Droga Żelazna Warszawsko-Wiedeńska wiezie pierwszych pasażerów.', caption: 'Dworzec w Skierniewicach, 1872'},
+    1866: {text: 'Tramwaje konne wyjeżdżają na ulice Warszawy.', caption: 'Marszałkowska na rysunku Wojciecha Gersona z 1867 roku'},
+    1893: {text: 'We Wrocławiu jeździ tramwaj elektryczny, piętnaście lat wcześniej niż w Warszawie.'},
+    1908: {text: '26 marca Warszawa przechodzi na tramwaje elektryczne.', caption: 'Układanie torów na Marszałkowskiej, 1907'},
+    1925: {text: 'Warszawa postanawia zbudować metro. Poczeka na nie siedemdziesiąt lat.'},
+    1936: {text: 'Pociągi elektryczne przejeżdżają przez Warszawę tunelem, który dawniej dusił się od dymu parowozów.'},
+    1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.', caption: 'Warszawa, wrzesień 1939'},
+    1951: {text: 'Górnicy zaczynają drążyć głębokie metro pod Pragą. W 1957 roku budowę porzucono, a tunele później zalano.'},
+    1995: {text: '7 kwietnia metro wreszcie rusza, z jedenastoma stacjami.', caption: 'Plac Wilsona, stacja otwarta w 2005 roku'},
+    2013: {text: 'Pendolino osiąga 293 km/h. To wciąż rekord Polski.', caption: 'Pociąg tej samej serii na stacji Warszawa Wschodnia, 2026'},
+    2015: {text: 'Linia M2 przechodzi pod Wisłą.', caption: 'Dworzec Wileński w dniu otwarcia, 8 marca 2015'},
+    2026: {text: 'Gotowe są trzy nowe stacje M2: Lazurowa, Chrzanów i Karolin. Mają zostać otwarte na początku 2027 roku.'}
+  }
+};

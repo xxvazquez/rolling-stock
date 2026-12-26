@@ -161,7 +161,7 @@
       name: 'Upper Silesian narrow gauge', years: 'since 1854', where: 'Bytom and Upper Silesia',
       lead: 'A 785 mm network that tied together the mines, smelters and ironworks of Upper Silesia. It began with horses. The first steam engines arrived in 1855.',
       facts: [
-        'The gauge is exactly 30 Prussian inches.',
+        'The gauge is 30 Prussian inches, rounded to the millimetre.',
         'By 1870 it moved more than a million tonnes a year.',
         'It is the oldest narrow-gauge railway in Poland to have run without a break.',
         'A 21 km stretch from Bytom to Miasteczko Śląskie survives as a tourist line. The photograph shows one of its later diesels.'
