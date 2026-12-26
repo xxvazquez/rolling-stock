@@ -52,6 +52,26 @@
       }
     }
   },
+  journey: {
+    nav: 'Podróż', title: 'Dojedź, jeśli potrafisz',
+    intro: 'Wybierz dwa miasta i rok, a potem jedź przez kraj etap po etapie. Najbliższy przystanek nie zawsze leży na najszybszej drodze. Czy znajdziesz najszybszą trasę?',
+    from: 'Skąd', to: 'Dokąd', surprise: 'Wylosuj trasę',
+    alt: 'Mapa połączeń między polskimi miastami w wybranym roku. Te same możliwości są na liście obok.',
+    modes: {train: 'Pociąg', coach: 'Dyliżans'}, legendBest: 'Najszybsza trasa, widoczna po dotarciu do celu',
+    begin: 'Start: {city}. Cel: {goal}. Dokąd najpierw?', at: 'Jesteś tutaj: {city}. Dokąd dalej?', arrived: 'Cel osiągnięty: {city}',
+    changing: 'w tym przesiadka', crossing: 'granica, wjazd: {zone}',
+    zones: {kingdom: 'Królestwo Polskie', russia: 'Cesarstwo Rosyjskie', freeKrakow: 'Wolne Miasto Kraków', prussia: 'Prusy', austria: 'Austro-Węgry', poland: 'Polska', germany: 'Niemcy'},
+    ranks: {first: 'Szybciej się nie dało. Zawiadowca uchyla czapki.', close: 'Bardzo blisko. Najszybsza trasa jest krótsza o {time}.', long: 'Trasa widokowa. Najszybsza jest krótsza o {time}.'},
+    best: 'Najszybciej: {route}, {time}.', compare: 'Ta sama podróż najszybszą trasą',
+    back: 'Cofnij etap', again: 'Od początku', engine: 'Na torach w tych latach:',
+    eras: {
+      1840: 'Kolei parowej jeszcze nie ma: pierwsza w dzisiejszych granicach ruszy w 1842 roku. Wszyscy jadą drogami, a Prusy, Rosja i Wolne Miasto Kraków pilnują swoich granic.',
+      1870: 'Pociągi docierają do wielu miast, ale jeszcze nie do Lublina ani Radomia. Spotykają się tu Prusy, Rosja i Austro-Węgry, więc przygotuj paszport.',
+      1935: 'Polska wróciła na mapę, a nowe linie łączą jej części. Wrocław, Opole, Szczecin i Krzyż leżą w Niemczech.',
+      2026: 'Żadnych granic po drodze i szybkie pociągi na głównych liniach.'
+    },
+    note: 'Sieć jest uproszczona, a odległości zaokrąglone. Czasy oszacowano na podstawie typowych prędkości, poza częścią czasów z 2026 roku, które pochodzą z opublikowanych rozkładów. Oczekiwanie na połączenie nie jest liczone. Zgodnie z zasadami gry przesiadka między dyliżansem a pociągiem trwa {change}, a przekroczenie granicy {border}.'
+  },
   race: {
     nav: 'Wyścig', title: 'Wyścig',
     intro: 'Dystans: {km} km. Wszyscy jadą z prędkością maksymalną od pierwszego metra.',

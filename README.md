@@ -15,6 +15,7 @@ An illustrated register of the trams, metro and trains of Warsaw and Poland, fro
 | How they work | Drive a cutaway tram, metro, electric train or steam engine |
 | Map of Warsaw | Slide through the years and watch the metro grow, or tap a station |
 | Map of Poland | See the main railway lines appear between 1842 and 1977 |
+| The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | The race | Send vehicles down 100 km at top speed |
 | The register | Open 35 vehicles with photos, figures and facts |
 | The quiz | Answer ten questions and get your ticket punched |
@@ -43,6 +44,7 @@ lang/               every word on the page, one file per language
 data/site.js        settings: maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
 data/credits.js     photo authors and licences
+data/journey.js     the route game: cities, borders, roads and railways by year
 data/map-paths.js   map drawings, generated
 js/core.js          shared helpers: language, text, photos
 js/*.js             one file per section; main.js runs last

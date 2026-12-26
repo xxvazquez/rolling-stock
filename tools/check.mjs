@@ -11,7 +11,7 @@ const files = [...page.matchAll(/<script src="((?:lang|data)\/[^"]+)"/g)].map(m 
 const box = vm.createContext({});
 vm.runInContext('globalThis.window = globalThis', box);
 files.forEach(file => vm.runInContext(read(file), box, {filename: file}));
-const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, MAPS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, MAPS})', box);
+const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, MAPS, JOURNEY} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, MAPS, JOURNEY})', box);
 
 const problems = [];
 const need = (ok, text) => { if (!ok) problems.push(text); };
@@ -53,6 +53,19 @@ for (const {id, kind, labels} of SITE.regions) {
   const names = (kind === 'city' ? MAPS[id].stations : MAPS[id].cities).map(s => s[0]);
   for (const name of Object.keys(labels)) need(names.includes(name), `map ${id}: label ${name} is not on the map`);
   if (kind === 'country') for (const [, line] of MAPS[id].lines) need(words.regions[id].lines[line], `map ${id}: line ${line} has no name`);
+}
+
+const towns = Object.keys(JOURNEY.cities);
+for (const town of towns) need(MAPS.poland.cities.some(c => c[0] === town), `journey: ${town} is not on the map of Poland`);
+for (const {ends, rail, from, now, coach, until} of JOURNEY.ways) {
+  for (const end of ends) need(towns.includes(end), `journey: ${end} is not in cities`);
+  need(rail ? from && now : coach && until, `journey: ${ends.join(' - ')} lacks a year or a time`);
+}
+for (const [year, {zones, engine}] of Object.entries(JOURNEY.years)) {
+  need(words.journey.eras[year], `journey ${year}: no text`);
+  need(!engine || ids.includes(engine), `journey ${year}: ${engine} is not a vehicle`);
+  for (const zone of Object.keys(zones)) need(words.journey.zones[zone], `journey ${year}: zone ${zone} has no name`);
+  if (Object.keys(zones).length) for (const town of towns) need(Object.values(zones).filter(z => z.includes(town)).length === 1, `journey ${year}: ${town} must be in one zone`);
 }
 
 console.log(problems.length ? problems.join('\n') : `All good: ${ids.length} vehicles, ${events.length} events, ${used.size} photos, languages: ${Object.keys(I18N).join(', ')}.`);

@@ -52,6 +52,26 @@
       }
     }
   },
+  journey: {
+    nav: 'The journey', title: 'Get there if you can',
+    intro: 'Pick two cities and a year, then cross the country leg by leg. The nearest stop is not always the quickest way. Can you match the fastest route?',
+    from: 'From', to: 'To', surprise: 'Surprise me',
+    alt: 'Map of the ways between Polish cities in the chosen year. The same choices are listed beside it.',
+    modes: {train: 'Train', coach: 'Stagecoach'}, legendBest: 'Fastest route, shown when you arrive',
+    begin: 'Leaving {city} for {goal}. Where first?', at: 'You are in {city}. Where next?', arrived: 'You made it to {city}',
+    changing: 'change included', crossing: 'border, into {zone}',
+    zones: {kingdom: 'the Kingdom of Poland', russia: 'the Russian Empire', freeKrakow: 'the Free City of Kraków', prussia: 'Prussia', austria: 'Austria-Hungary', poland: 'Poland', germany: 'Germany'},
+    ranks: {first: 'The fastest route there was. The stationmaster takes off his hat.', close: 'Very close. The fastest route saves {time}.', long: 'The scenic route. The fastest one saves {time}.'},
+    best: 'Fastest: {route}, {time}.', compare: 'The same trip at its fastest',
+    back: 'Step back', again: 'Start again', engine: 'On the rails in these years:',
+    eras: {
+      1840: 'No steam railway yet: the first within today’s borders opens in 1842. Everyone goes by road, and Prussia, Russia and the Free City of Kraków each guard their borders.',
+      1870: 'Trains reach many cities, but not Lublin or Radom. Prussia, Russia and Austria-Hungary meet here, so expect to show your passport.',
+      1935: 'Poland is back on the map and new lines join its parts. Wrocław, Opole, Szczecin and Krzyż are in Germany.',
+      2026: 'No borders to cross and fast trains on the main lines.'
+    },
+    note: 'A simplified network with rounded distances. Times are estimates from typical speeds, except some of those for 2026, which come from published timetables. Waiting for a connection is not counted. Changing between coach and train costs {change} and a border {border}, by the rules of the game.'
+  },
   race: {
     nav: 'The race', title: 'The race',
     intro: '{km} kilometres, everyone at top speed from the first metre.',

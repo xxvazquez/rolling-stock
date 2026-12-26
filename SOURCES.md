@@ -30,6 +30,16 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 
 Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here.
 
+## The journey game
+
+The network is simplified and distances are rounded.
+
+- **2026, published:** Warsaw to Gdańsk 2:18 ([PKP Intercity, 2026/2027](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/regularnie-czesciej-i-w-nowe-miejsca-pkp-intercity-prezentuje-rozklad-jazdy-2026-2027.html)). Warsaw to Łódź 1:07, Warsaw to Białystok 1:30 and Poznań to Szczecin 1:50 ([Money.pl, 2024/2025](https://www.money.pl/gospodarka/w-weekend-zmiana-rozkladu-jazdy-pkp-intercity-zapowiada-rekordowe-czasy-7102166875716224a.html)). Warsaw to Poznań 2:18 and Poznań to Wrocław 1:18 come from press reports seen only as search summaries.
+- **2026, estimated:** every other leg.
+- **1840, 1870 and 1935:** all times are estimates, from average speeds of 8 km/h by coach and 32 and 65 km/h by train. No timetable of the period was checked.
+- **Opening years:** those on the map of Poland, plus the Nadwiślańska Railway to Lublin and towards Gdańsk in 1877, Kutno to Strzałkowo in 1921, and Słupsk to Gdańsk in 1870. The years 1862 for Bydgoszcz, 1872 for Poznań to Bydgoszcz and 1906 for Łódź to Poznań and Wrocław still need a firm source; the last two do not affect the four years in the game.
+- **Rules of the game:** an hour to change between coach and train and an hour at each border.
+
 ## Where sources disagree
 
 - **EN57:** totals of 1,412, 1,429 and 1,452 are quoted. The page uses 1,452, which is 1,412 for Poland and 40 for Yugoslavia.
