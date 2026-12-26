@@ -86,7 +86,7 @@ for (const region of SITE.regions) {
     clearInterval(timer); timer = 0;
     const words = key => t(`regions.${region.id}.${key}`);
     root.innerHTML = `<h2>${words('title')}</h2><p class="intro">${words('intro')}</p>
-      <div class="mapwrap"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="group" aria-label="${words('alt')}">${kind.svg()}</svg>
+      <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="group" aria-label="${words('alt')}">${kind.svg()}</svg>
       <div class="side"><p class="year"></p><label for="${region.id}-year">${t('map.year')}</label>
       <input type="range" id="${region.id}-year" min="${region.from}" max="${region.to}" value="${year}">
       <button type="button">${t('map.play')}</button>${kind.panel()}</div></div>`;

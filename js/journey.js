@@ -86,7 +86,7 @@ function result(best) {
   return `<p>${t(`journey.ranks.${rank}`, {time: time(total - best.total)})}</p>
     ${rank === 'first' ? '' : `<p>${t('journey.best', {route: route(best.path), time: time(best.total)})}</p>`}
     <h4>${t('journey.compare')}</h4>
-    <ol class="ages">${all.map(([y, minutes]) => `<li class="${y === year ? 'new' : ''}"><b>${y}</b><span>${time(minutes)}</span><i class="bar" style="width:${minutes / most * 100}%"></i></li>`).join('')}</ol>`;
+    <ol class="ages">${all.map(([y, minutes]) => `<li class="${y === year ? 'new' : ''}"><b>${y}</b><span>${time(minutes)}</span><i class="bar" style="--part:${minutes / most * 100}%"></i></li>`).join('')}</ol>`;
 }
 function draw(focus) {
   const done = here() === to, best = done ? fastest(from, to, year) : null;
@@ -138,6 +138,7 @@ $('journey-to').addEventListener('change', e => begin({to: e.target.value}));
 App.onChoice($('journey-years'), key => begin({year: +key}));
 App.view(() => {
   $('journey-map').setAttribute('viewBox', `0 0 ${w} ${h}`);
+  $('journey-map').closest('.mapwrap').style.setProperty('--ratio', w / h);
   $('journey-note').textContent = t('journey.note', {change: time(change), border: time(border)});
   draw();
 });

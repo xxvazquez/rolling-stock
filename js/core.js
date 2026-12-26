@@ -40,7 +40,7 @@ const App = (() => {
       const key = e.target.closest('[data-key]')?.dataset.key;
       if (!key) return;
       fn(key);
-      group.querySelector(`[data-key="${key}"]`)?.focus();
+      group.querySelector(`[data-key="${key}"]`)?.focus({preventScroll: true});
     });
   }
 

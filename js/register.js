@@ -3,7 +3,7 @@
 const {$, t, number, measure, plain} = App;
 const box = $('dossier');
 const longest = Math.max(...VEHICLES.map(v => v.len ?? 0));
-const bar = len => `<i class="bar" style="width:${len / longest * 100}%"></i>`;
+const bar = len => `<i class="bar" style="--part:${len / longest * 100}%"></i>`;
 let kind = 'all', country = 'all', shown = [], open = '';
 
 function cards() {
@@ -13,7 +13,7 @@ function cards() {
   $('countries').innerHTML = App.choices(t('register.countries'), country);
   $('count').textContent = shown.length ? t('register.count', {n: shown.length, all: all.length}) : t('register.none');
   $('cards').innerHTML = shown.map(v => `<button type="button" class="card ${v.kind}" data-dossier="${v.id}"><div class="top"><span>${t(`kind.${v.kind}`)}</span><span>${v.y}</span></div>
-    <div class="pic">${App.photo(v.photos[0])}</div><div class="stub"><h3>${v.name}</h3><span>${v.where}</span>${v.len ? bar(v.len) : ''}</div></button>`).join('');
+    <div class="pic">${App.photo(v.photos[0])}</div><div class="stub"><h3>${v.name}</h3><span>${v.where}</span>${v.len ? `<span class="length">${t('dossier.len')}: ${measure(v.len, 'm')}${bar(v.len)}</span>` : ''}</div></button>`).join('');
 }
 
 const UNITS = {speed: 'km/h', len: 'm', power: 'kW', seats: '', total: '', built: ''};

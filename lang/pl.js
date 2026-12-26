@@ -106,7 +106,7 @@
   },
   register: {
     nav: 'Rejestr', title: 'Rejestr',
-    intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Pasek pokazuje długość, wszystkie są w jednej skali.',
+    intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Linia u dołu biletu pokazuje długość pojazdu, wszystkie w jednej skali.',
     filter: 'Filtruj według rodzaju', country: 'Filtruj według kraju', countries: {all: 'Wszystkie kraje', pl: 'Polska', es: 'Hiszpania'}, find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
     count: 'Pokazano {n} z {all} pojazdów', none: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.'
   },

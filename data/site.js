@@ -19,7 +19,7 @@ const SITE = {
       legend: ['m1', 'm2', 'tram', 'wkd'],
       labels: {
         Kabaty: {side: 'right'}, Wilanowska: {side: 'right', minor: true}, Politechnika: {side: 'right', minor: true},
-        Młociny: {side: 'left'}, 'Plac Wilsona': {side: 'right', minor: true}, Świętokrzyska: {side: 'left', dy: 40},
+        Młociny: {side: 'left'}, 'Plac Wilsona': {side: 'left', dy: 22, minor: true}, Świętokrzyska: {side: 'left', dy: 40},
         Bemowo: {side: 'above'}, Bródno: {side: 'left'}, 'Dworzec Wileński': {side: 'right', minor: true}
       }
     },

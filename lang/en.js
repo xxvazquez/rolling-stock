@@ -106,7 +106,7 @@
   },
   register: {
     nav: 'The register', title: 'The register',
-    intro: 'Pick a ticket to open its dossier. The bar shows length, all to one scale.',
+    intro: 'Pick a ticket to open its dossier. The line at the foot of a ticket shows the vehicle’s length, all to one scale.',
     filter: 'Filter by kind', country: 'Filter by country', countries: {all: 'All countries', pl: 'Poland', es: 'Spain'}, find: 'Find', placeholder: 'Name, maker or city',
     count: '{n} of {all} vehicles', none: 'Nothing matches. Try a city or a maker, such as Kraków or Pesa.'
   },

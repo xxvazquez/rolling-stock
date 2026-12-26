@@ -106,7 +106,7 @@
   },
   register: {
     nav: 'El registro', title: 'El registro',
-    intro: 'Elige un billete para abrir su ficha. La barra indica la longitud, siempre a la misma escala.',
+    intro: 'Elige un billete para abrir su ficha. La línea al pie del billete indica la longitud del vehículo, siempre a la misma escala.',
     filter: 'Filtrar por tipo', country: 'Filtrar por país', countries: {all: 'Todos los países', pl: 'Polonia', es: 'España'}, find: 'Buscar', placeholder: 'Nombre, fabricante o ciudad',
     count: '{n} de {all} vehículos', none: 'No hay resultados. Prueba con una ciudad o un fabricante, como Cracovia o Pesa.'
   },
