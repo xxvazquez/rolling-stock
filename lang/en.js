@@ -102,7 +102,7 @@
     label: 'Tram number', random: 'Surprise me', hint: 'Type a number of up to four digits.',
     now: 'In service since {from}.', past: 'In service from {from} to {to}.', keptFrom: 'Preserved car, built in {y}.', kept: 'Preserved car.',
     none: 'No motor tram numbered {n} is on this list.', check: 'Look up {n} in ZTM’s database', more: 'About this type', moreAbout: 'About the {name}',
-    source: 'Sources: vehicle database of Zarząd Transportu Miejskiego w Warszawie and Polish Wikipedia, read on {date} and grouped into series here. Trailers are left out.'
+    source: 'Sources: vehicle database of Zarząd Transportu Miejskiego w Warszawie and Polish Wikipedia, read on {date} and grouped here. No trailers.'
   },
   register: {
     nav: 'The register', title: 'The register',
@@ -121,9 +121,11 @@
       i_ciwl: {title: 'Dining car', text: 'Wagons-Lits dining car number 4216.'},
       i_kitchen: {title: 'Kitchen', text: 'The kitchen of Wagons-Lits dining car 3348 D, from 1928.'},
       i_wars: {title: 'A bed for the night', text: 'A bed in a Polish sleeping car of the WARS company.'},
+      i_blau: {title: 'Benches of the Blue Tram', text: 'Car 7 of the Tramvia Blau in Barcelona, with slatted wooden benches and a wooden ceiling.'},
       i_sollercab: {title: 'The driver’s place', text: 'The controls of a Sóller tram, on Mallorca.'},
+      i_k: {title: 'Leather loops', text: 'A Type K tram in Warsaw, with wooden panelling and straps hanging from the rail.'},
+      i_13n: {title: 'Rows of single seats', text: 'Konstal 13N car 357 in Warsaw in April 2012, the last year of the type in regular service.'},
       i_7000: {title: 'Walk-through metro', text: 'A Series 7000 train of the Madrid metro. You can walk from one car to the next.'},
-      i_s103: {title: 'Cafeteria', text: 'The cafeteria car of a Renfe S-103 high-speed train.'},
       i_varsovia: {title: 'Warsaw metro', text: 'Inside a Škoda Varsovia, on the Warsaw metro since 2022.'}
     }
   },
@@ -628,6 +630,15 @@
       facts: [
         'The Madrid–Seville line had been opened a week earlier, on 14 April.',
         'The photograph shows one far from home, at Lyon Part-Dieu in France.'
+      ]
+    },
+    cuatro: {
+      name: 'Cuatro Caminos', years: 'since 1919', where: 'Madrid',
+      lead: 'The first train of the Madrid metro. It opened the line between Sol and Cuatro Caminos in 1919 and went on carrying passengers for about 70 years.',
+      facts: [
+        'The body is all metal. Inside there is no lining, so the frame stays in plain sight.',
+        'Four cars are kept. The photograph shows M-6 in the exhibition of historic trains at Chamartín station.',
+        'In 2026 the region announced that it would protect the whole collection of 14 historic cars as heritage.'
       ]
     },
     bilbao: {

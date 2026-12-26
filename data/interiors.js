@@ -7,8 +7,10 @@ const INTERIORS = [
   {photo: 'i_ciwl'},
   {photo: 'i_kitchen'},
   {photo: 'i_wars'},
+  {photo: 'i_blau', vehicle: 'blau'},
   {photo: 'i_sollercab', vehicle: 'soller'},
+  {photo: 'i_k', vehicle: 'k'},
+  {photo: 'i_13n', vehicle: '13n'},
   {photo: 'i_7000', vehicle: 'm7000'},
-  {photo: 'i_s103', vehicle: 's103'},
   {photo: 'i_varsovia', vehicle: 'varsovia'}
 ];

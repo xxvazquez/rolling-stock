@@ -121,9 +121,11 @@
       i_ciwl: {title: 'Coche restaurante', text: 'El coche restaurante número 4216 de Wagons-Lits.'},
       i_kitchen: {title: 'Cocina', text: 'La cocina del coche restaurante 3348 D de Wagons-Lits, de 1928.'},
       i_wars: {title: 'Una cama para la noche', text: 'Una cama en un coche cama polaco de la compañía WARS.'},
+      i_blau: {title: 'Bancos del Tramvia Blau', text: 'El coche 7 del Tramvia Blau de Barcelona, con bancos de listones y techo de madera.'},
       i_sollercab: {title: 'El puesto del conductor', text: 'Los mandos de un tranvía de Sóller, en Mallorca.'},
+      i_k: {title: 'Correas de cuero', text: 'Un tranvía de tipo K de Varsovia, con paneles de madera y correas para agarrarse.'},
+      i_13n: {title: 'Filas de asientos individuales', text: 'El Konstal 13N número 357 en Varsovia en abril de 2012, el último año del modelo en servicio regular.'},
       i_7000: {title: 'De punta a punta', text: 'Un tren de la serie 7000 del metro de Madrid. Se puede pasar andando de un coche a otro.'},
-      i_s103: {title: 'Cafetería', text: 'El coche cafetería de un tren de alta velocidad S-103 de Renfe.'},
       i_varsovia: {title: 'Metro de Varsovia', text: 'Interior de un Škoda Varsovia, en el metro de Varsovia desde 2022.'}
     }
   },
@@ -628,6 +630,15 @@
       facts: [
         'La línea Madrid–Sevilla se había inaugurado una semana antes, el 14 de abril.',
         'La fotografía muestra uno lejos de casa, en Lyon Part-Dieu, Francia.'
+      ]
+    },
+    cuatro: {
+      name: 'Cuatro Caminos', years: 'desde 1919', where: 'Madrid',
+      lead: 'El primer tren del metro de Madrid. En 1919 inauguró la línea entre Sol y Cuatro Caminos, y siguió llevando viajeros durante unos 70 años.',
+      facts: [
+        'La caja es toda de metal. Por dentro no lleva revestimiento, así que el armazón queda a la vista.',
+        'Se conservan cuatro coches. La foto muestra el M-6 en la exposición de trenes históricos de la estación de Chamartín.',
+        'En 2026 la Comunidad de Madrid anunció que protegerá como patrimonio la colección entera, de 14 coches históricos.'
       ]
     },
     bilbao: {

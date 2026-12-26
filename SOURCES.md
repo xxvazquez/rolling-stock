@@ -32,6 +32,8 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 | S-100, S-103, S-106, Civia | Speed, length, power, seats, first services | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/), Vía Libre news 232 and 234 for the S-103 |
 | Chronicle 1992 | Line opened 14 April, service from 21 April | Adif |
 | Madrid PCC, chronicle 1871 and 1919 | First and last days, car 1010, first metro line | [Madrid transport authority, CRTM](https://www.crtm.es/) |
+| Cuatro Caminos | First trains, years in service, metal body, cars kept | Comunidad de Madrid, [2018](https://www.comunidad.madrid/node/50450), [2019](https://www.comunidad.madrid/node/53467) and [2026](https://www.comunidad.madrid/node/118966) |
+| Bilbao 500 | All figures | [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) |
 | Madrid 7000 | Speed of 110 km/h, years | [CRTM](https://www.crtm.es/) |
 | Madrid 7000 | Pininfarina, ceiling finish, open gangways | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
 | Barcelona 9000 | Length, seats, capacity, driverless lines | TMB, dossier on line 9 |
@@ -88,10 +90,7 @@ Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP0
 
 ## Resting on a weaker source
 
-- **Bilbao 500:** all figures are quoted by [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) but were read only in a search extract of that page.
-- **Madrid 7000:** the length of 108.3 m comes from [UrbanRail.Net](https://urbanrail.net/eu/es/mad/mad-trains.htm). A search extract gives 108.06 m.
 - **Madrid PCC:** length and capacity come from the magazine Motorpasión.
-- **Civia:** Renfe’s and Vía Libre’s dates for the first trip were re-read only in search extracts.
 - **TW 6000 tram:** only [villamosok.hu](https://villamosok.hu/tipus/tw6000_a.html) says that the electronics sit under the floor of the middle section.
 
 ## The journey game
@@ -116,6 +115,7 @@ The network is simplified and distances are rounded.
 - **S-100:** 329, 332 or 347 seats are quoted, so the page gives none.
 - **Barcelona 9000:** 959 people in one TMB source, over 1,300 in another. The page uses 959.
 - **Bilbao 500:** 600 people at four to a square metre, 712 at six. The page uses 600.
+- **Madrid 7000:** no official train length was found and others give 107, 108.06 or 108.3 m, so the page gives none.
 - **Madrid 7000:** 110 km/h according to CRTM. Vía Libre gave 120 km/h in 2000, before the first train was delivered.
 - **Talgo II:** the museum gives 14 July 1950 for the first service, Wikipedia 2 March.
 - **Confederación:** 1,986 kW according to the museum. A figure of 2,700 kW is a confusion with its 2,700 horsepower.

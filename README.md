@@ -18,7 +18,7 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 | The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | Stations | Read about ten stations in Warsaw and the rest of Poland |
 | The race | Send vehicles down 100 km at top speed |
-| The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country. Type a Warsaw tram number to see every tram that has worn it |
+| The register | Open 52 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country. Type a Warsaw tram number to see every tram that has worn it |
 | Inside | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
 | Films | Watch six old films from Spain and Warsaw, and find newsreels at the Polish film archive |
 | The quiz | Answer ten questions and get your ticket punched |

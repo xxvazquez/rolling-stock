@@ -603,6 +603,42 @@ const CREDITS = {
   "w": 1000,
   "h": 750
  },
+ "cuatro": {
+  "title": "Chamartín, exposición de metro, 2024 (34).jpg",
+  "by": "Draceane",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chamart%C3%ADn,_exposici%C3%B3n_de_metro,_2024_(34).jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "i_k": {
+  "title": "Berlinka interior.jpg",
+  "by": "Kamionki Jezioro 2",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlinka_interior.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "i_13n": {
+  "title": "13N 357 wnętrze.jpg",
+  "by": "AndyWorck",
+  "lic": "CC BY-SA 2.5",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:13N_357_wn%C4%99trze.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "i_blau": {
+  "title": "Old tram at Barcelona pic11.JPG",
+  "by": "AlfvanBeem",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_tram_at_Barcelona_pic11.JPG",
+  "w": 1280,
+  "h": 960
+ },
  "i_wars": {
   "title": "Wagon sypialny WARS.jpg",
   "by": "Travelarz",

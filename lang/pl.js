@@ -121,9 +121,11 @@
       i_ciwl: {title: 'Wagon restauracyjny', text: 'Wagon restauracyjny Wagons-Lits numer 4216.'},
       i_kitchen: {title: 'Kuchnia', text: 'Kuchnia w wagonie restauracyjnym Wagons-Lits numer 3348 D z 1928 roku.'},
       i_wars: {title: 'Łóżko na noc', text: 'Łóżko w polskim wagonie sypialnym firmy WARS.'},
+      i_blau: {title: 'Ławki Niebieskiego Tramwaju', text: 'Wagon nr 7 linii Tramvia Blau w Barcelonie, z ławkami z listew i drewnianym sufitem.'},
       i_sollercab: {title: 'Miejsce motorniczego', text: 'Pulpit tramwaju w Sóller na Majorce.'},
+      i_k: {title: 'Skórzane uchwyty', text: 'Warszawski tramwaj typu K z drewnianą boazerią i paskami do trzymania.'},
+      i_13n: {title: 'Rzędy pojedynczych siedzeń', text: 'Konstal 13N nr 357 w Warszawie w kwietniu 2012 roku, ostatnim roku regularnej służby tego typu.'},
       i_7000: {title: 'Metro bez drzwi między wagonami', text: 'Pociąg serii 7000 madryckiego metra. Można przejść z jednego wagonu do drugiego.'},
-      i_s103: {title: 'Bar', text: 'Wagon barowy pociągu dużych prędkości Renfe S-103.'},
       i_varsovia: {title: 'Warszawskie metro', text: 'Wnętrze pociągu Škoda Varsovia, który jeździ w warszawskim metrze od 2022 roku.'}
     }
   },
@@ -628,6 +630,15 @@
       facts: [
         'Linię z Madrytu do Sewilli otwarto tydzień wcześniej, 14 kwietnia.',
         'Na zdjęciu pociąg daleko od domu, na stacji Lyon Part-Dieu we Francji.'
+      ]
+    },
+    cuatro: {
+      name: 'Cuatro Caminos', years: 'od 1919', where: 'Madryt',
+      lead: 'Pierwszy pociąg madryckiego metra. W 1919 roku otworzył linię między Sol i Cuatro Caminos, a potem woził pasażerów przez około 70 lat.',
+      facts: [
+        'Pudło jest całe z metalu. Wnętrza niczym nie obudowano, więc szkielet pozostaje na widoku.',
+        'Zachowały się cztery wagony. Zdjęcie przedstawia M-6 na wystawie historycznych pociągów na stacji Chamartín.',
+        'W 2026 roku władze regionu zapowiedziały, że obejmą ochroną całą kolekcję 14 zabytkowych wagonów.'
       ]
     },
     bilbao: {
