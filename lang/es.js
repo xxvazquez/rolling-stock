@@ -96,6 +96,14 @@
     intro: '{km} kilómetros, todos a velocidad máxima desde el primer metro.',
     start: 'Salida', add: 'Añadir un vehículo', addLabel: 'Añadir un vehículo a la carrera', remove: 'Quitar {name}'
   },
+  numbers: {
+    title: '¿Qué tranvía era ese?',
+    text: 'Todos los tranvías de Varsovia llevan un número pintado. Escríbelo y verás el modelo y todos los tranvías anteriores que llevaron ese mismo número.',
+    label: 'Número del tranvía', random: 'Sorpréndeme', hint: 'Escribe un número de hasta cuatro cifras.',
+    now: 'En servicio desde {from}.', past: 'En servicio de {from} a {to}.', keptFrom: 'Coche conservado, construido en {y}.', kept: 'Coche conservado.',
+    none: 'En esta lista no hay ningún tranvía motor con el número {n}.', check: 'Buscar el {n} en la base de datos de ZTM', more: 'Sobre este modelo', moreAbout: 'Sobre el modelo {name}',
+    source: 'Fuentes: base de datos de vehículos de Zarząd Transportu Miejskiego w Warszawie y Wikipedia en polaco, consultadas el {date} y agrupadas aquí en series. No incluye los remolques.'
+  },
   register: {
     nav: 'El registro', title: 'El registro',
     intro: 'Elige un billete para abrir su ficha. La barra indica la longitud, siempre a la misma escala.',

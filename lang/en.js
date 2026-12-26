@@ -96,6 +96,14 @@
     intro: '{km} kilometres, everyone at top speed from the first metre.',
     start: 'Start', add: 'Add a vehicle', addLabel: 'Add a vehicle to the race', remove: 'Remove {name}'
   },
+  numbers: {
+    title: 'Which tram was that?',
+    text: 'Every Warsaw tram has a number painted on it. Type it in to see the model, and every older tram that wore the same number.',
+    label: 'Tram number', random: 'Surprise me', hint: 'Type a number of up to four digits.',
+    now: 'In service since {from}.', past: 'In service from {from} to {to}.', keptFrom: 'Preserved car, built in {y}.', kept: 'Preserved car.',
+    none: 'No motor tram numbered {n} is on this list.', check: 'Look up {n} in ZTM’s database', more: 'About this type', moreAbout: 'About the {name}',
+    source: 'Sources: vehicle database of Zarząd Transportu Miejskiego w Warszawie and Polish Wikipedia, read on {date} and grouped into series here. Trailers are left out.'
+  },
   register: {
     nav: 'The register', title: 'The register',
     intro: 'Pick a ticket to open its dossier. The bar shows length, all to one scale.',

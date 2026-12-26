@@ -18,7 +18,7 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 | The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | Stations | Read about ten stations in Warsaw and the rest of Poland |
 | The race | Send vehicles down 100 km at top speed |
-| The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country |
+| The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country. Type a Warsaw tram number to see every tram that has worn it |
 | Inside | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
 | Films | Watch six old films from Spain and Warsaw, and find newsreels at the Polish film archive |
 | The quiz | Answer ten questions and get your ticket punched |
@@ -47,6 +47,7 @@ lang/               every word on the page, one file per language
 data/site.js        settings: maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
 data/stations.js    the stations section: order, years and photos
+data/trams.js       Warsaw tram numbers by series, from the first electric cars to today
 data/interiors.js   the interiors gallery: photos and the vehicles they belong to
 data/films.js       the films and the links to newsreels
 data/credits.js     photo and drawing authors and licences
@@ -71,6 +72,11 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
 2. Add a line with the figures to `data/vehicles.js`. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish.
 3. Add the words under the same id in each file in `lang/`.
+
+**A series of Warsaw trams**
+
+1. Add a line to `data/trams.js` with its name, years and numbers. Leave out `to` while it still runs.
+2. Change `read` there to the day the numbers were checked.
 
 **An interior**
 

@@ -40,9 +40,9 @@ h1,h2,h3,h4,b,button,label,dt{text-align:start;hyphens:manual;-webkit-hyphens:ma
 /* buttons and tabs */
 button{font:inherit;color:inherit}
 .tabs{display:flex;flex-wrap:wrap;gap:6px}
-.tabs button,.side button,.desk button,.nav button,.gallery button{min-height:44px;padding:4px 18px 2px;font:24px/1 var(--plate);letter-spacing:.02em;background:transparent;border:2px solid var(--ink);border-radius:var(--r);cursor:pointer}
+.tabs button,.side button,.desk button,.nav button,.gallery button,#numbers button{min-height:44px;padding:4px 18px 2px;font:24px/1 var(--plate);letter-spacing:.02em;background:transparent;border:2px solid var(--ink);border-radius:var(--r);cursor:pointer}
 .tabs button[aria-pressed=true],.desk button[aria-pressed=true]{background:var(--ink);color:var(--white)}
-.tabs button:hover,.side button:hover,.desk button:hover,.nav button:hover,.gallery button:hover{background:var(--block);border-color:var(--block);color:var(--onblock)}
+.tabs button:hover,.side button:hover,.desk button:hover,.nav button:hover,.gallery button:hover,#numbers button:hover{background:var(--block);border-color:var(--block);color:var(--onblock)}
 
 /* diagram */
 .lab{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:18px}
@@ -95,6 +95,12 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0 0 8px;
 .lines b{font:22px/1.1 var(--plate)}.lines .new{color:var(--red)}
 
 /* register */
+#numbers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:14px clamp(24px,4vw,56px);padding:clamp(18px,3vw,34px);margin-bottom:26px}
+#numbers h3{font-size:34px}#numbers p{margin:10px 0 0}#numbers .small{grid-column:1/-1;margin:0;padding-top:12px;border-top:1px solid var(--rail)}
+.ask{display:flex;align-items:stretch;gap:10px;margin-top:16px}
+.ask input{width:150px;height:72px;padding:6px 0 0;font:60px/1 var(--plate);text-align:center;letter-spacing:.04em;border:2px solid var(--ink);border-radius:var(--r);background:var(--paper);color:var(--ink)}
+#tram-found ul{list-style:none;margin:0;padding:0}#tram-found li{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--rail)}#tram-found li:first-child{padding-top:0}#tram-found li:last-child{border:0;padding-bottom:0}
+#tram-found img{flex:none;width:120px;height:80px;object-fit:cover}#tram-found div{flex:1}#tram-found h4{font:28px/1.1 var(--plate);margin:0}#tram-found .here h4{color:var(--red)}#tram-found li p{margin:2px 0 0;text-align:start}#numbers .ask button{flex:0 1 auto}
 .filters{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
 .find{display:flex;align-items:center;gap:14px}
 .find input{font:inherit;font-size:16px;height:44px;padding:0 12px;border:2px solid var(--ink);background:var(--white);color:var(--ink);border-radius:var(--r);width:min(260px,62vw)}
@@ -236,6 +242,7 @@ background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 24px ce
 dd.note{font:14px/1.3 var(--text)}
 
 @media(max-width:820px){
+#numbers{grid-template-columns:minmax(0,1fr)}#tram-found li{flex-wrap:wrap}#tram-found div{flex:1 1 150px}#tram-found button{flex:1 1 100%}#numbers .ask button{flex:1}
 .cinema{grid-template-columns:minmax(0,1fr)}.opening p{font-size:15px;line-height:1.4}#film-source{order:1}#reels{order:2}
 .spot{grid-template-columns:minmax(0,1fr)}#punches .hit::after{width:20px;height:20px}
 .cover .cap{position:static}

@@ -75,6 +75,13 @@ Years and descriptions follow each publisher. What is seen on screen was checked
 | Łódź Fabryczna | First train, building time | [City of Łódź](https://lodz.pl/artykul/wielki-remont-dworca-lodz-fabryczna-pierwszy-pociag-wjechal-na-peron-8-lat-temu-65303/) |
 | Łódź Fabryczna | Depth, platforms, roof | [PKP](https://www.pkp.pl/pl/pkp-aktualnosci/1329-pierwsze-pocigi-na-stacji-d-fabryczna-) |
 
+## Warsaw tram numbers
+
+- **Preserved cars and their types:** [ZTM vehicle database](https://www.ztm.waw.pl/baza-danych-pojazdow/?ztm_traction=4), read on 26 December 2026.
+- **Number ranges, years in service and years built:** [Polish Wikipedia](https://pl.wikipedia.org/wiki/Tramwaje_w_Warszawie). Its list of numbers in use can lag behind deliveries and withdrawals, so each result links to the same number at ZTM.
+- **Grouping:** ZTM files all versions of the 105N, 116N and 120N under one name each. The page keeps the usual finer names.
+- **Terms:** ZTM allows [reuse](https://ztm.bip.warszawa.pl/ponowne-wykorzystanie-informacji) if the source, the date and any processing are stated. The page states all three.
+
 ## Resting on Wikipedia and the works it cites
 
 Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here. So do the TW 6000 tram in the machines section ([English](https://en.wikipedia.org/wiki/TW_6000) and [German](https://de.wikipedia.org/wiki/%C3%9Cstra-Reihe_TW_6000) articles) and the names of the steam engine’s parts, which come from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png).

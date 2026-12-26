@@ -96,6 +96,14 @@
     intro: 'Dystans: {km} km. Wszyscy jadą z prędkością maksymalną od pierwszego metra.',
     start: 'Start', add: 'Dodaj pojazd', addLabel: 'Dodaj pojazd do wyścigu', remove: 'Usuń: {name}'
   },
+  numbers: {
+    title: 'Co to za tramwaj?',
+    text: 'Każdy warszawski tramwaj ma wymalowany numer. Wpisz go, a zobaczysz model i wszystkie starsze tramwaje, które nosiły ten sam numer.',
+    label: 'Numer tramwaju', random: 'Zaskocz mnie', hint: 'Wpisz numer, najwyżej cztery cyfry.',
+    now: 'W ruchu od {from} roku.', past: 'W ruchu w latach {from}–{to}.', keptFrom: 'Zachowany wagon z {y} roku.', kept: 'Zachowany wagon.',
+    none: 'Na tej liście nie ma wagonu silnikowego o numerze {n}.', check: 'Sprawdź {n} w bazie ZTM', more: 'O tym typie', moreAbout: 'O typie: {name}',
+    source: 'Źródła: baza pojazdów Zarządu Transportu Miejskiego w Warszawie i polska Wikipedia, stan na {date}, tutaj pogrupowane w serie. Bez wagonów doczepnych.'
+  },
   register: {
     nav: 'Rejestr', title: 'Rejestr',
     intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Pasek pokazuje długość, wszystkie są w jednej skali.',
