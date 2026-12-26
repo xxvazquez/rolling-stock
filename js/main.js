@@ -28,12 +28,18 @@ App.view(() => {
 document.querySelectorAll('.languages').forEach(group => App.onChoice(group, App.setLanguage));
 $('credits').innerHTML = Object.values(CREDITS).map(c => `<li>${link(c.page, c.title.replace(/\.\w+$/, ''))}, ${c.by}, ${c.licurl ? link(c.licurl, c.lic) : c.lic}</li>`).join('');
 
-// The button back to the top shows between the cover and the footer.
+// The button back to the top shows between the cover and the footer, and only while scrolling up, so that it does not cover what is being read.
 const ends = new Set();
 const watch = new IntersectionObserver(seen => {
   for (const {target, isIntersecting} of seen) ends[isIntersecting ? 'add' : 'delete'](target);
-  $('up').hidden = ends.size > 0;
+  if (ends.size) $('up').hidden = true;
 });
+let before = scrollY;
+addEventListener('scroll', () => {
+  if (Math.abs(scrollY - before) < 8) return;
+  $('up').hidden = ends.size > 0 || scrollY > before;
+  before = scrollY;
+}, {passive: true});
 document.querySelectorAll('.cover, .foot').forEach(el => watch.observe(el));
 
 App.start();
