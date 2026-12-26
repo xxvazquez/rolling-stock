@@ -9,7 +9,7 @@ const SITE = {
   platform: 120, // metres, shown beside each vehicle's length
 
   // kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
-  // labels: side is the side of the dot the name sits on, dx and dy nudge it, minor names are hidden on phones.
+  // labels: side is where the name sits (left, right or above the dot), dx and dy nudge it, minor names are hidden on phones.
   regions: [
     {
       id: 'warsaw', kind: 'city', tone: '', from: 1994, to: 2026, start: 2026,
@@ -18,7 +18,7 @@ const SITE = {
       labels: {
         Kabaty: {side: 'right'}, Wilanowska: {side: 'right', minor: true}, Politechnika: {side: 'right', minor: true},
         Młociny: {side: 'left'}, 'Plac Wilsona': {side: 'right', minor: true}, Świętokrzyska: {side: 'left', dy: 40},
-        Bemowo: {side: 'left'}, Bródno: {side: 'left'}, 'Dworzec Wileński': {side: 'right', minor: true}
+        Bemowo: {side: 'above'}, Bródno: {side: 'left'}, 'Dworzec Wileński': {side: 'right', minor: true}
       }
     },
     {
@@ -26,7 +26,7 @@ const SITE = {
       river: {width: 5},
       labels: {
         Oława: {minor: true}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},
-        Granica: {minor: true}, Gdynia: {minor: true, side: 'left'}
+        Granica: {minor: true}, Gdynia: {minor: true, side: 'left'}, Białystok: {side: 'above'}
       }
     }
   ]

@@ -1,6 +1,6 @@
 # Photo and map credits
 
-The MIT licence covers the code only. Every photo keeps its own licence, listed below. Photos were scaled down; the page also shows them tinted.
+The notice in [LICENSE](LICENSE) does not cover the photographs or the map data. Every photo keeps its own licence, listed below. Photos were scaled down; the page also shows them tinted.
 
 | File | Original | Author | Licence |
 |---|---|---|---|

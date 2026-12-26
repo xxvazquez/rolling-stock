@@ -5,8 +5,8 @@ const scaler = new ResizeObserver(entries => entries.forEach(e => e.target.style
 const yearOf = iso => +iso.slice(0, 4);
 
 function label(name, x, y, {side = 'right', dx = 0, dy = 0, minor} = {}, gap) {
-  const right = side === 'right';
-  return `<text class="${minor ? 'minor' : ''}" x="${x + (right ? gap : -gap) + dx}" y="${y + dy}" text-anchor="${right ? 'start' : 'end'}">${name}</text>`;
+  const [shift, lift, anchor] = {right: [gap, 0, 'start'], left: [-gap, 0, 'end'], above: [0, -gap, 'middle']}[side];
+  return `<text class="${minor ? 'minor' : ''}" x="${x + shift + dx}" y="${y + lift + dy}" text-anchor="${anchor}">${name}</text>`;
 }
 
 // Each kind gives: svg (the drawing), panel (what sits under the slider), years (stops for the play button) and bind.

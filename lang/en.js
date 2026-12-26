@@ -84,9 +84,9 @@
   },
   footer: {
     explore: 'Explore', project: 'Project', data: 'Maps and pictures',
-    code: 'Source code', mistake: 'Report a mistake', licence: 'Code licence (MIT)', credits: 'Photo and map licences',
+    code: 'Source code', mistake: 'Report a mistake', licence: 'Terms of use', credits: 'Photo and map licences',
     osm: '© OpenStreetMap contributors', earth: 'Natural Earth', commons: 'Wikimedia Commons',
-    rights: '© {year} {owner}. Photographs and maps keep their own licences.', top: 'Back to top'
+    rights: '© {year} {owner}. All rights reserved. Photographs and maps keep their own licences.', top: 'Back to top'
   },
   machines: {
     tram: {
