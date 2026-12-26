@@ -1,2 +1,89 @@
-# rolling-stock
+# Rolling Stock
 
+An illustrated register of the trams, metro and trains of Warsaw and Poland, from the first horse and steam railways to today. In English and Polish.
+
+![The cover of the page](docs/cover.jpg)
+
+| Map of Warsaw | The register |
+| --- | --- |
+| ![Warsaw metro and tram map with a year slider](docs/map.jpg) | ![Vehicle cards that look like tickets](docs/register.jpg) |
+
+## What is on the page
+
+| Section | What you can do |
+| --- | --- |
+| How they work | Drive a cutaway tram, metro, electric train or steam engine |
+| Map of Warsaw | Slide through the years and watch the metro grow, or tap a station |
+| Map of Poland | See the main railway lines appear between 1842 and 1977 |
+| The race | Send vehicles down 100 km at top speed |
+| The register | Open 35 vehicles with photos, figures and facts |
+| Chronicle | Browse dated events from 1798 to 2026 |
+
+## Open it
+
+Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the fonts.
+
+`?lang=pl` or `?lang=en` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language.
+
+## Put it online with GitHub Pages
+
+1. Push the `main` branch.
+2. On GitHub, open **Settings → Pages**.
+3. Under **Source**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
+
+The site appears at `https://<user>.github.io/rolling-stock/`. It sits beside any other Pages site on the same account. Every later push to `main` updates it.
+
+## How it is organised
+
+```text
+index.html          page skeleton, no text
+css/style.css       all styling, light and dark
+lang/               every word on the page, one file per language
+data/site.js        settings: maps, race, links, default language
+data/vehicles.js    figures for each vehicle, and the dates of the chronicle
+data/credits.js     photo authors and licences
+data/map-paths.js   map drawings, generated
+js/core.js          shared helpers: language, text, photos
+js/*.js             one file per section; main.js runs last
+photos/             one JPG per photo
+tools/              map builder and data check
+docs/               pictures for this file
+```
+
+The scripts are plain files, not modules, so the page also works when opened straight from disk.
+
+## Add something
+
+**A vehicle**
+
+1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
+2. Add a line with the figures to `data/vehicles.js`.
+3. Add the words under the same id in each file in `lang/`.
+
+**A language**
+
+1. Copy `lang/en.js`, for example to `lang/de.js`, and translate the text. Keep the keys and the `{marks}`.
+2. Load the new file in `index.html` next to the others. The language button appears by itself.
+
+**A city or country map**
+
+1. Describe it in `tools/maps.json`, then run `python3 tools/build_maps.py`. The first run downloads about 50 MB of open map data.
+2. Add an entry to `regions` in `data/site.js` and its words to each file in `lang/`.
+
+City maps expect the same layers as Warsaw: river, city border, trams, metro and one suburban line.
+
+**Before you commit**, run the data check. It finds missing translations, photos, credits and map labels.
+
+```bash
+node tools/check.mjs
+```
+
+## Sources
+
+Facts and figures come mainly from the Polish and English Wikipedia articles on each vehicle and network, read in December 2026. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
+
+## Licence
+
+© 2026 Laura. All rights reserved: please do not copy or reuse the code, text or design without permission. See [LICENSE](LICENSE).
+
+Photographs and map data keep their own open licences, listed in [CREDITS.md](CREDITS.md).
