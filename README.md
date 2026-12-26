@@ -1,6 +1,6 @@
 # Wagonarium
 
-An illustrated register of the trams, metros and trains of Poland and Spain, from the first horse and steam railways to today. In English and Polish.
+An illustrated register of the trams, metros and trains of Poland and Spain, from the first horse and steam railways to today. In English, Polish and Spanish.
 
 ![The cover of the page](docs/cover.jpg)
 
@@ -26,7 +26,7 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 
 Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the fonts.
 
-`?lang=pl` or `?lang=en` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language.
+`?lang=en`, `?lang=pl` or `?lang=es` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language.
 
 ## Put it online with GitHub Pages
 

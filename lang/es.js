@@ -1,0 +1,659 @@
+// Spanish text. Same keys as en.js.
+(window.I18N ??= {}).es = {
+  label: 'Español',
+  locale: 'es-ES',
+  title: 'Wagonarium',
+  subtitle: 'Registro ilustrado de los tranvías, metros y trenes de Polonia y España',
+  coverAlt: 'Locomotora de vapor carenada Pm36-1 ante su depósito en 1937',
+  coverCaption: 'Pm36-1, construida en Chrzanów en 1937 para alcanzar 140 km/h',
+  logo: {admit: 'UN VIAJERO', tagline: 'Tranvías, metros y trenes'},
+  language: 'Idioma',
+  contents: 'Contenido',
+  kinds: {all: 'Todos', tram: 'Tranvías', metro: 'Metros', train: 'Trenes'},
+  kind: {tram: 'Tranvía', metro: 'Metro', train: 'Tren'},
+  works: {
+    nav: 'Cómo funcionan',
+    title: 'Cómo funcionan',
+    intro: 'Las ruedas de acero ruedan sobre raíles de acero casi sin esfuerzo, pero también se agarran mal y tardan mucho en detenerse. Lo que distingue a unas máquinas de otras es cómo les llega la energía. Toma el mando y compruébalo.',
+    choose: 'Elige una máquina', handle: 'Mando de conducción', speed: 'Velocidad',
+    acts: {on: 'Tracción', off: 'Deriva', brake: 'Freno'}
+  },
+  map: {
+    year: 'Año', play: 'Ver pasar los años', stop: 'Parar',
+    opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
+    quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
+    station: 'La línea {line} llegó aquí el {date}.'
+  },
+  regions: {
+    warsaw: {
+      nav: 'Mapa de Varsovia', title: 'Varsovia sobre raíles',
+      intro: 'Mueve el año para ver crecer el metro o toca una estación.',
+      alt: 'Mapa de la red de tranvía y metro de Varsovia',
+      before: 'Todavía no hay metro. Hace once años que se excavan los túneles.',
+      latest: 'Dos líneas y 38 estaciones, contando una sola vez la de transbordo. Otras tres, al oeste de Bemowo, ya están construidas y se abrirán previsiblemente a principios de 2027.',
+      river: 'Vístula',
+      legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Tranvías hoy', wkd: 'Línea de cercanías WKD hoy'}
+    },
+    poland: {
+      nav: 'Mapa de Polonia', title: 'Las líneas que formaron la red',
+      intro: 'Prusia, Rusia y Austria construyeron aquí ferrocarriles, cada una por su lado, cuando Polonia no estaba en el mapa. Las costuras aún se notan: en el oeste la red es más tupida.',
+      alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en Polonia',
+      note: 'Una selección de líneas clave, dibujadas sobre las vías actuales. Las líneas grises finas son la red de hoy.',
+      cities: {Warszawa: 'Varsovia', Kraków: 'Cracovia', Wrocław: 'Breslavia'},
+      lines: {
+        'wroclaw-olawa': 'Breslavia – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
+        'warszawa-grodzisk': 'Varsovia – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
+        'skierniewice-czestochowa': 'Skierniewice – Częstochowa', 'krakow-myslowice': 'Cracovia – Mysłowice',
+        'czestochowa-granica': 'Częstochowa – Granica', 'szczecin-poznan': 'Szczecin – Poznań',
+        'krzyz-bydgoszcz': 'Krzyż – Bydgoszcz', 'bydgoszcz-gdansk': 'Bydgoszcz – Tczew – Gdańsk',
+        'poznan-wroclaw': 'Poznań – Breslavia', 'warszawa-bialystok': 'Varsovia – Białystok', 'koluszki-lodz': 'Koluszki – Łódź',
+        'warszawa-lublin': 'Varsovia – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Línea troncal del carbón',
+        'radom-tunel': 'Varsovia – Radom, Tunel – Cracovia', 'cmk': 'Línea troncal central (CMK)'
+      }
+    }
+  },
+  journey: {
+    nav: 'El viaje', title: 'Llega si puedes',
+    intro: 'Elige dos ciudades y un año, y cruza el país etapa a etapa. La parada más cercana no siempre es el camino más rápido. ¿Sabrás igualar la mejor ruta?',
+    from: 'Desde', to: 'Hasta', surprise: 'Sorpréndeme',
+    alt: 'Mapa de las conexiones entre ciudades polacas en el año elegido. Las mismas opciones aparecen en la lista de al lado.',
+    modes: {train: 'Tren', coach: 'Diligencia'}, legendBest: 'La ruta más rápida, visible al llegar',
+    begin: 'Sales de {city} con destino a {goal}. ¿Adónde vas primero?', at: 'Estás en {city}. ¿Y ahora, adónde?', arrived: 'Has llegado a {city}',
+    changing: 'transbordo incluido', crossing: 'frontera, entrada en {zone}',
+    zones: {kingdom: 'el Reino de Polonia', russia: 'el Imperio ruso', freeKrakow: 'la Ciudad Libre de Cracovia', prussia: 'Prusia', austria: 'Austria-Hungría', poland: 'Polonia', germany: 'Alemania'},
+    ranks: {first: 'No había ruta más rápida. El jefe de estación se quita la gorra.', close: 'Muy cerca. La ruta más rápida ahorra {time}.', long: 'La ruta panorámica. La más rápida ahorra {time}.'},
+    best: 'La más rápida: {route}, {time}.', compare: 'El mismo viaje por la ruta más rápida',
+    back: 'Un paso atrás', again: 'Empezar de nuevo', engine: 'Sobre los raíles en estos años:',
+    eras: {
+      1840: 'Aún no hay ferrocarril de vapor: el primero dentro de las fronteras actuales abre en 1842. Todo el mundo va por carretera, y Prusia, Rusia y la Ciudad Libre de Cracovia vigilan cada una su frontera.',
+      1870: 'El tren llega a muchas ciudades, pero no a Lublin ni a Radom. Aquí se juntan Prusia, Rusia y Austria-Hungría, así que ten a mano el pasaporte.',
+      1935: 'Polonia ha vuelto al mapa y nuevas líneas unen sus partes. Breslavia, Opole, Szczecin y Krzyż están en Alemania.',
+      2026: 'Ninguna frontera que cruzar y trenes rápidos en las líneas principales.'
+    },
+    note: 'Una red simplificada, con distancias redondeadas. Los tiempos son estimaciones a partir de velocidades habituales, salvo algunos de 2026, tomados de horarios publicados. No se cuenta la espera de los enlaces. Según las reglas del juego, cambiar entre diligencia y tren cuesta {change}, y cruzar una frontera, {border}.'
+  },
+  race: {
+    nav: 'La carrera', title: 'La carrera',
+    intro: '{km} kilómetros, todos a velocidad máxima desde el primer metro.',
+    start: 'Salida', add: 'Añadir un vehículo', addLabel: 'Añadir un vehículo a la carrera', remove: 'Quitar {name}',
+    hours: '{h} h {m} min', minutes: '{m} min'
+  },
+  register: {
+    nav: 'El registro', title: 'El registro',
+    intro: 'Elige un billete para abrir su ficha. La barra indica la longitud, siempre a la misma escala.',
+    filter: 'Filtrar por tipo', country: 'Filtrar por país', countries: {all: 'Todos los países', pl: 'Polonia', es: 'España'}, find: 'Buscar', placeholder: 'Nombre, fabricante o ciudad',
+    count: '{n} de {all} vehículos', none: 'No hay resultados. Prueba con una ciudad o un fabricante, como Cracovia o Pesa.'
+  },
+  inside: {
+    nav: 'Por dentro', title: 'Pasa al interior',
+    intro: 'Bancos de madera, una cama hecha, una cocina sobre ruedas. Interiores polacos y españoles, con algunos de la compañía Wagons-Lits.',
+    open: 'Abrir la ficha',
+    captions: {
+      i_fresa: {title: 'Coche de madera', text: 'Interior de un coche de madera del Tren de la Fresa, un tren histórico que va de Madrid a Aranjuez.'},
+      c31: {title: 'Metal desnudo y madera', text: 'Un coche histórico del metro de Madrid con asientos de madera y metal remachado a la vista, en una exposición en la estación de Chamartín en 2024.'},
+      i_lits: {title: 'Paneles de marquetería', text: 'Un coche de Wagons-Lits con las paredes revestidas de marquetería.'},
+      i_ciwl: {title: 'Coche restaurante', text: 'El coche restaurante número 4216 de Wagons-Lits.'},
+      i_kitchen: {title: 'Cocina', text: 'La cocina del coche restaurante 3348 D de Wagons-Lits, de 1928.'},
+      i_wars: {title: 'Una cama para la noche', text: 'Una cama en un coche cama polaco de la compañía WARS.'},
+      i_sollercab: {title: 'El puesto del conductor', text: 'Los mandos de un tranvía de Sóller, en Mallorca.'},
+      i_7000: {title: 'Metro diáfano', text: 'Un tren de la serie 7000 del metro de Madrid. Se puede pasar andando de un coche a otro.'},
+      i_s103: {title: 'Cafetería', text: 'El coche cafetería de un tren de alta velocidad S-103 de Renfe.'},
+      i_varsovia: {title: 'Metro de Varsovia', text: 'Interior de un Škoda Varsovia, en el metro de Varsovia desde 2022.'}
+    }
+  },
+  dossier: {
+    speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos',
+    photo: 'Foto', platform: 'Un andén del metro de Varsovia', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
+  },
+  quiz: {
+    nav: 'El examen', title: 'Billetes, por favor',
+    intro: 'Diez preguntas sobre el registro. El revisor te pica el billete por cada acierto.',
+    ticket: 'Tu billete', start: 'Empezar', next: 'Siguiente pregunta', finish: 'Ver el resultado', again: 'Jugar otra vez', more: 'Abrir la ficha',
+    ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál fue el primero?', faster: '¿Cuál es más rápido?', longer: '¿Cuál es más largo?'},
+    hidden: 'Primer plano de un vehículo', hit: 'Correcto.', miss: 'Esta vez no.',
+    score: '{n} de {all}', best: 'Tu mejor resultado hasta ahora: {n} de {all}.',
+    ranks: {first: 'Primera clase. El revisor te saluda con la mano en la gorra.', second: 'Segunda clase. Tienes asiento de ventanilla.', third: 'Tercera clase. Banco de madera y buena compañía.', none: 'Sin billete válido. Haz el favor de bajar en la próxima parada.'}
+  },
+  chronicle: {nav: 'Crónica', title: 'Crónica', events: 'Acontecimientos por orden', earlier: 'Acontecimientos anteriores', later: 'Acontecimientos posteriores'},
+  about: {
+    nav: 'Acerca de', title: 'Acerca del proyecto',
+    text: [
+      'Wagonarium es un proyecto independiente sobre las máquinas que llevan a la gente sobre raíles: cómo funcionan, qué aspecto tienen y cuándo aparecieron. Abarca Polonia y España, con especial atención a Varsovia, y puede que lleguen otros lugares.',
+      'El registro es una selección, no una lista completa. No tiene límite de años, así que los tranvías de caballos conviven con los trenes de metro más nuevos. Cuando no se ha podido encontrar un dato, se ha omitido.',
+      'El proyecto no tiene relación con ninguna compañía ferroviaria, operador de tranvías ni fabricante.'
+    ],
+    sourcesTitle: 'Fuentes',
+    sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante.',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Los interiores se muestran en color.',
+    credits: 'Créditos de las fotografías',
+    ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
+    ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917'
+  },
+  footer: {
+    project: 'Proyecto', data: 'Mapas e imágenes',
+    code: 'Código fuente', mistake: 'Avisar de un error', licence: 'Condiciones de uso', credits: 'Licencias de fotos y mapas',
+    osm: '© colaboradores de OpenStreetMap', earth: 'Natural Earth', commons: 'Wikimedia Commons',
+    rights: '© {year} {owner}. Todos los derechos reservados. Las fotografías y los mapas conservan sus propias licencias.', top: 'Volver arriba'
+  },
+  machines: {
+    tram: {
+      label: 'Tranvía',
+      caption: 'Fig. 1. Un tranvía eléctrico. En Varsovia la catenaria se alimenta con corriente continua a 600 V.',
+      on: 'La corriente baja del hilo, pasa por los motores y vuelve por los raíles.',
+      off: 'Los motores descansan. Sobre raíles de acero, el tranvía sigue rodando un buen trecho.',
+      brake: 'Los motores se convierten en generadores. Frenan el tranvía y devuelven corriente al hilo para que la usen otros.',
+      parts: [
+        'El hilo de contacto lleva la corriente.',
+        'El pantógrafo aprieta el hilo desde abajo y se desliza por él.',
+        'El convertidor transforma la corriente continua en los impulsos que necesitan los motores.',
+        'Los motores de los bogies mueven las ruedas mediante engranajes.',
+        'Los raíles devuelven la corriente, así que las ruedas cierran el circuito.'
+      ]
+    },
+    metro: {
+      label: 'Metro',
+      caption: 'Fig. 2. Un tren del metro de Varsovia. No hay hilo aéreo: un tercer carril junto a la vía suministra corriente continua a 750 V.',
+      on: 'El patín toma corriente del tercer carril y todos los coches motores empujan a la vez.',
+      off: 'Entre estaciones el tren circula sobre todo en deriva, y así ahorra energía.',
+      brake: 'Al frenar, la corriente vuelve al tercer carril, donde puede aprovecharla un tren que arranque cerca.',
+      parts: [
+        'El tercer carril corre junto a la vía y lleva la corriente.',
+        'Un patín deslizante en el bogie toma la corriente.',
+        'El convertidor va bajo el piso.',
+        'Los motores, repartidos por la mayoría de los coches, permiten arrancar rápido entre estaciones cercanas.',
+        'Los carriles de rodadura devuelven la corriente.'
+      ]
+    },
+    train: {
+      label: 'Tren eléctrico',
+      caption: 'Fig. 3. Una locomotora eléctrica con su primer coche. Las líneas principales polacas usan corriente continua a 3000 V.',
+      on: 'Unos miles de kilovatios pasan por las finas bandas de carbón que coronan el pantógrafo.',
+      off: 'Sin tracción, un tren pesado puede rodar kilómetros.',
+      brake: 'Primero frenan los motores y el freno de aire remata el trabajo. Desde 160 km/h puede hacer falta alrededor de un kilómetro.',
+      parts: [
+        'El hilo cuelga de postes. Con más tensión se pierde menos energía en las largas distancias.',
+        'El pantógrafo sigue el hilo hasta a 250 km/h.',
+        'El convertidor ocupa el centro de la locomotora.',
+        'Cada eje tiene su propio motor.',
+        'Los raíles devuelven la corriente a la subestación.'
+      ]
+    },
+    steam: {
+      label: 'Vapor',
+      caption: 'Fig. 4. Una locomotora de vapor. Lleva a cuestas su propia central de energía.',
+      on: 'El vapor empuja el pistón adelante y atrás. Hecho el trabajo, cada bocanada sale resoplando por la chimenea.',
+      off: 'Con el regulador cerrado, la locomotora rueda en silencio.',
+      brake: 'Unas zapatas de hierro aprietan las ruedas. Toda esa energía se pierde en forma de calor.',
+      parts: [
+        'El carbón arde en el hogar.',
+        'Los gases calientes recorren los tubos y hacen hervir el agua que los rodea.',
+        'El vapor seco se acumula arriba y el regulador le da salida.',
+        'El vapor empuja el pistón hacia un lado y luego hacia el otro.',
+        'Las bielas convierten ese empuje en giro y unen las ruedas entre sí.'
+      ]
+    }
+  },
+  vehicles: {
+    borsig: {
+      name: 'Locomotora Borsig', years: 'hacia 1850', where: 'Ferrocarril Varsovia–Viena',
+      lead: 'Una locomotora Borsig del Ferrocarril Varsovia–Viena, el primero del Reino de Polonia. Su tramo inaugural unió Varsovia con Grodzisk en junio de 1845.',
+      facts: [
+        'La línea llegó en 1848 a la frontera austriaca en Granica, hoy parte de Sosnowiec.',
+        'Se construyó con ancho de 1435 mm, mientras que las líneas posteriores al este de Varsovia usaron el ancho ruso, mayor.',
+        'Al principio, los promotores dudaron entre el vapor y los coches tirados por caballos.',
+        'Las cinco primeras locomotoras salieron de los talleres de John Cockerill en Seraing, Bélgica.'
+      ]
+    },
+    gkw: {
+      name: 'Vía estrecha de Alta Silesia', years: 'desde 1853', where: 'Bytom y Alta Silesia',
+      lead: 'Una red de 785 mm que enlazaba las minas, las fundiciones y las siderurgias de Alta Silesia. Empezó con caballos. Las primeras locomotoras de vapor llegaron en 1855.',
+      facts: [
+        'El ancho equivale a 30 pulgadas prusianas, redondeadas al milímetro.',
+        'En 1870 ya movía más de un millón de toneladas al año.',
+        'Según su operador, es el ferrocarril de vía estrecha más antiguo del mundo que ha funcionado sin interrupción.',
+        'Un tramo de 21 km entre Bytom y Miasteczko Śląskie sobrevive como línea turística. La fotografía muestra una de sus diésel posteriores.'
+      ]
+    },
+    horse: {
+      name: 'Tranvía de caballos', where: 'Varsovia',
+      lead: 'El primer tranvía de Varsovia fue un atajo ferroviario. La línea abrió el 11 de diciembre de 1866 para unir la estación de Viena, en la orilla izquierda, con las de San Petersburgo y Terespol, al otro lado del Vístula.',
+      facts: [
+        'La primera línea medía 7,6 km y en cada coche cabían unas 30 personas.',
+        'Una compañía belga abrió en 1881 la primera línea pensada para los viajeros de la ciudad.',
+        'En 1899 la red tenía 30 km de vía, 234 tranvías y 17 líneas.',
+        'Las líneas se distinguían por colores, probablemente porque cerca de la mitad de la ciudad no sabía leer.'
+      ]
+    },
+    ok1: {
+      where: 'Toda Polonia', maker: 'Henschel y otros',
+      lead: 'La P8 prusiana, una de las locomotoras de viajeros con más éxito de Europa. Se construyeron casi 4000, y en Polonia circularon cientos de ellas.',
+      facts: [
+        'Tras la Primera Guerra Mundial, 192 llegaron a Polonia como reparación de guerra y otras 65 se encargaron nuevas.',
+        'Después de la Segunda Guerra Mundial, PKP tenía 429.',
+        'En el código de la serie, la O indica tren de viajeros y la k, el rodaje 2-3-0.'
+      ]
+    },
+    a: {
+      name: 'Tipo A', where: 'Varsovia',
+      lead: 'El coche que jubiló a los caballos. El primer tranvía eléctrico salió de la plaza Krasiński a las 9:35 del 26 de marzo de 1908 y llegó a la plaza de la Unión de Lublin 25 minutos después.',
+      facts: [
+        'Los viajeros pasaron de 42 millones en 1908 a 76 millones en 1911.',
+        'Circulaba por vía de ancho ruso, 1525 mm, que Varsovia mantuvo hasta después de la Segunda Guerra Mundial.',
+        'El coche 43 está restaurado y todavía sale en viajes especiales.'
+      ]
+    },
+    ok22: {
+      where: 'Toda Polonia',
+      lead: 'La primera locomotora de viajeros polaca, proyectada en 1922 por ingenieros polacos junto con la fábrica Hanomag de Hannover. Tomaron el rodaje de la P8 prusiana y le pusieron una caldera mayor, montada en alto sobre el bastidor.',
+      facts: [
+        'Hanomag construyó las cinco primeras en 1923 y después Fablok, en Chrzanów, hizo 185.',
+        'Su hogar ancho podía quemar carbón de peor calidad.'
+      ]
+    },
+    ekd: {
+      where: 'Varsovia – Podkowa Leśna – Grodzisk',
+      lead: 'Coches de fabricación británica para el primer ferrocarril eléctrico de ancho normal de Polonia, abierto el 11 de diciembre de 1927. En Varsovia iban por las calles como un tranvía.',
+      facts: [
+        'El pedido fue de 20 coches motores y 20 remolques con caja de madera.',
+        'A lo largo de la línea crecieron ciudades jardín, entre ellas Podkowa Leśna.',
+        'Trabajaron 45 años. El coche 16 se conserva en Grodzisk.',
+        'El ferrocarril sigue funcionando hoy con el nombre de WKD.'
+      ]
+    },
+    pt31: {
+      where: 'Toda Polonia',
+      lead: 'La gran locomotora de expresos de Kazimierz Zembrzuski, hecha para remolcar trenes de hasta 650 toneladas.',
+      facts: [
+        'Fablok construyó 98 antes de la guerra y 12 más bajo la ocupación alemana.',
+        'El ténder llevaba 32 m³ de agua y 10 toneladas de carbón.',
+        'La última, Pt31-49, se retiró en febrero de 1980.'
+      ]
+    },
+    lux: {
+      where: 'Cracovia – Zakopane',
+      lead: 'Un automotor aerodinámico que iba de Cracovia a Zakopane, la localidad de montaña de moda. PKP compró uno en Austria y Fablok construyó cinco más rápidos.',
+      facts: [
+        'En 1936 uno cubrió el trayecto de Cracovia a Zakopane en 2 horas y 18 minutos, en un viaje especial sin venta de billetes.',
+        'Las ruedas llevaban neumáticos con aire entre el cubo y la llanta de acero.',
+        'Tenía una cabina en cada extremo, así que nunca necesitó una placa giratoria.'
+      ]
+    },
+    pm36: {
+      where: 'Toda Polonia',
+      lead: 'Dos hermanas construidas como experimento. La Pm36-1 llevaba un carenado perfilado en un túnel de viento de Varsovia y la Pm36-2 iba sin él, para que los ingenieros pudieran compararlas.',
+      facts: [
+        'La locomotora carenada pesaba 2,7 toneladas más y, aun así, era la más rápida de las dos.',
+        'La Pm36-1 ganó una medalla de oro en París en 1937. Se perdió en la guerra.',
+        'La Pm36-2 sobrevive con el nombre de «Bella Helena» (Piękna Helena) y tiene su base en Wolsztyn.',
+        'En 2003 Helena alcanzó 128 km/h entre Leszno y Poznań.'
+      ]
+    },
+    k: {
+      name: 'Tipo K', where: 'Varsovia', maker: 'Talleres de Dánzig y Katowice',
+      lead: 'Varsovia encargó estos coches antes de la guerra, pero no llegó a recibirlos. Circularon en Berlín hasta 1945, de ahí su apodo, berlinka, y llegaron a Varsovia cuando la guerra acabó.',
+      facts: [
+        'El primer tren con coches recuperados salió de Berlín el 22 de septiembre de 1945.',
+        'A Varsovia le hacían mucha falta: en 1944 había perdido 590 tranvías, destruidos o requisados.',
+        'El coche 403, el de la fotografía, llevó a sus primeros viajeros en Varsovia en octubre de 1946 y pertenece a la flota histórica.'
+      ]
+    },
+    ty2: {
+      where: 'Toda Polonia', maker: 'Muchas fábricas europeas',
+      lead: 'La locomotora de guerra alemana, simplificada para fabricarla en masa y lo bastante ligera para vías mal asentadas. Después de 1945 arrastró las mercancías de Polonia.',
+      facts: [
+        'PKP se quedó con 1206 después de la guerra.',
+        'Polonia compró otras 220 a la Unión Soviética en 1962.',
+        'Llegó a ser la serie de vapor más numerosa del país y lo fue hasta el final del vapor.'
+      ]
+    },
+    n: {
+      where: 'Varsovia y la mayoría de las ciudades polacas', maker: 'Konstal, astillero n.º 3 de Gdańsk',
+      lead: 'El primer tranvía fabricado en Polonia después de la guerra. Copiaba un sencillo modelo alemán de guerra que podía construirse deprisa y con poco material.',
+      facts: [
+        'El conductor manejaba una manivela con 23 posiciones de marcha y 16 de freno.',
+        'Entre 1945 y 1950 Varsovia estrechó sus vías de 1525 a 1435 mm, y así pudo recibir coches como este.'
+      ]
+    },
+    ol49: {
+      where: 'Toda Polonia',
+      lead: 'La última locomotora de vapor de viajeros proyectada y construida en Polonia, pensada para sustituir a las Ok1 y Ok22.',
+      facts: [
+        '112 fueron para PKP y 4 para Corea del Norte.',
+        'El depósito de Wolsztyn aún mantiene en servicio locomotoras de esta serie.'
+      ]
+    },
+    '13n': {
+      where: 'Varsovia',
+      lead: 'El primer tranvía rápido de Polonia y la cara de Varsovia durante medio siglo. Desciende del PCC estadounidense a través del Tatra T1 checoslovaco.',
+      facts: [
+        'El conductor lo maneja con tres pedales: marcha, freno y hombre muerto.',
+        'En invierno, el calor de los motores y las resistencias calentaba a los viajeros.',
+        'Su último día de servicio regular fue el 31 de diciembre de 2012.',
+        'La fotografía muestra uno en la línea turística 36 en 2019.'
+      ]
+    },
+    en57: {
+      where: 'Toda Polonia',
+      lead: 'El tren cotidiano de Polonia. Se fabricó de 1961 a 1993 y, según PKP, es la serie de vehículos ferroviarios que más tiempo se ha producido en el mundo.',
+      facts: [
+        'Se diseñó para dar servicio tanto a andenes bajos como altos.',
+        'Los aficionados lo llaman kibel, «retrete» en jerga, y lo dicen con cariño.',
+        'Muchos se han reformado con motores nuevos que suben la velocidad máxima a 120 km/h.',
+        'La imagen en blanco y negro muestra el número 001.'
+      ]
+    },
+    eu07: {
+      where: 'Toda Polonia',
+      lead: 'Un diseño inglés con vida polaca. Se construyó con licencia de English Electric y remolca tanto trenes de viajeros como de mercancías.',
+      facts: [
+        'Pafawag construyó 240 hasta 1974. HCP, en Poznań, hizo otras 243 desde 1983.',
+        'Es casi igual que la EU06, fabricada en Gran Bretaña, con las pulgadas redondeadas al sistema métrico.',
+        'Los ferroviarios la llaman siódemka, «la siete».'
+      ]
+    },
+    '102na': {
+      where: 'Cracovia, Poznań, Breslavia, Łódź y otras',
+      lead: 'Un tranvía articulado de dos cajas para las ciudades polacas más grandes, con la cara redondeada del 13N.',
+      facts: [
+        'Se construyeron unos 600, contando las versiones de vía estrecha.',
+        'La articulación se apoya en un bogie central sin motor.'
+      ]
+    },
+    ep08: {
+      where: 'Líneas de expresos',
+      lead: 'Una EU07 de zancada más larga. Un cambio de engranajes elevó su velocidad máxima a 140 km/h para los trenes expresos.',
+      facts: [
+        'El plan era hacer 100. La producción se detuvo en 15 porque no había divisas para rodamientos importados.',
+        'Salió de fábrica pintada de naranja vivo.'
+      ]
+    },
+    '105na': {
+      where: 'Casi todas las ciudades polacas con tranvía',
+      lead: 'El tranvía cuadrado en el que ha montado casi todo polaco. Lo tuvieron todas las ciudades del país con tranvía, menos Olsztyn.',
+      facts: [
+        'Se construyeron 1443 de ancho normal y 691 de vía estrecha.',
+        'Suelen circular en parejas. Poznań probó composiciones de cuatro.',
+        'Gorzów fue la primera ciudad en retirarlo, en 2014.'
+      ]
+    },
+    ep09: {
+      where: 'Línea troncal central',
+      lead: 'Una locomotora de expresos de 160 km/h, diseñada para la línea troncal central (CMK). Entró en servicio en mayo de 1988.',
+      facts: [
+        'El segundo prototipo se pintó de dorado para la feria de Poznań.',
+        'PKP Intercity retira la serie desde 2024 y prevé terminar en 2031.'
+      ]
+    },
+    m81: {
+      name: 'Serie 81', years: 'en Varsovia desde 1990', where: 'Varsovia, línea M1',
+      lead: 'El tren soviético que inauguró el metro de Varsovia. Los diez primeros coches llegaron como regalo en 1990, cinco años antes de que hubiera una línea por la que circular.',
+      facts: [
+        'Se prometieron noventa coches de regalo. Solo llegaron diez antes de que cambiara la política.',
+        'Diez de los trenes más antiguos se entregaron a Kiev en 2023.',
+        'Los demás dejaron el servicio regular el 28 de noviembre de 2023. El tren 02 se conserva como unidad histórica.'
+      ]
+    },
+    m98: {
+      where: 'Varsovia, línea M1', maker: 'Alstom, Barcelona y Chorzów',
+      lead: 'El primer tren occidental del metro de Varsovia. Cuatro llegaron por mar desde Barcelona y los otros catorce se construyeron en Chorzów, en la antigua fábrica de tranvías Konstal.',
+      facts: [
+        'Los trenes nuevos se remolcaban de Chorzów a Varsovia, unos 260 km, a 20 km/h.',
+        'Cada uno pasaba un mes en pruebas antes de llevar viajeros.'
+      ]
+    },
+    swing: {
+      years: 'desde 2010', where: 'Varsovia, Gdańsk, Szczecin y otras',
+      lead: 'El tranvía que acabó con el 13N. Varsovia encargó 186 de una vez en 2009, en un pedido apodado «el contrato del siglo».',
+      facts: [
+        'El primero circuló con viajeros el 13 de junio de 2010 y el último se entregó en noviembre de 2013.',
+        'El pedido costó unos 1500 millones de eslotis.',
+        'El escalón de la puerta queda a unos 35 cm sobre el raíl.'
+      ]
+    },
+    en97: {
+      where: 'Varsovia – Grodzisk (WKD)',
+      lead: 'El sucesor moderno de los coches azules del EKD, en la misma línea del centro de Varsovia a Podkowa Leśna y Grodzisk.',
+      facts: [
+        'Se construyó para funcionar con dos tensiones. La línea pasó de 600 V a 3000 V el 28 de mayo de 2016.'
+      ]
+    },
+    impuls: {
+      years: 'desde 2012', where: 'Líneas regionales de toda Polonia',
+      lead: 'Una familia de trenes regionales de dos a seis coches, construida en Nowy Sącz.',
+      facts: [
+        'El 28 y 29 de agosto de 2015 un Impuls de cinco coches alcanzó 225 km/h, récord para un tren diseñado y construido en Polonia.',
+        'Hay versiones eléctricas, diésel e híbridas.'
+      ]
+    },
+    griffin: {
+      years: 'desde 2012', where: 'Líneas de larga distancia',
+      lead: 'La locomotora que está tomando el relevo de las EU07 y EP09. La EU160 circula a 160 km/h y la EU200, a 200 km/h.',
+      facts: [
+        'Una Griffin alcanzó 240 km/h en pruebas en la línea troncal central en octubre de 2023.',
+        'Puede arrastrar trenes de mercancías de hasta 3200 toneladas.'
+      ]
+    },
+    inspiro: {
+      where: 'Varsovia, líneas M1 y M2',
+      lead: 'Varsovia fue la primera ciudad del mundo en usar este tren, desde el 6 de octubre de 2013. En 2015 inauguró la línea M2.',
+      facts: [
+        'Fue el primer tren del metro de Varsovia que se podía recorrer por dentro de punta a punta.',
+        'El contrato ascendió a 1069 millones de eslotis.',
+        'Muchos los montó Newag en Nowy Sącz.'
+      ]
+    },
+    jazz: {
+      where: 'Varsovia',
+      lead: 'Un tranvía corto con el piso totalmente plano. Sus bogies no tienen ejes, así que cada rueda gira por su cuenta.',
+      facts: [
+        'Unos supercondensadores guardan la energía del frenado y pueden mover el tranvía un trecho corto sin catenaria.',
+        'Un sensor vigila la distancia con lo que haya delante.'
+      ]
+    },
+    ed250: {
+      where: 'De Varsovia a Gdynia, Cracovia, Katowice y Breslavia',
+      lead: 'El tren más rápido que ha circulado por Polonia. Lleva viajeros desde el 14 de diciembre de 2014.',
+      facts: [
+        'El 24 de noviembre de 2013 alcanzó 293 km/h en la línea troncal central, el récord polaco.',
+        'Puede ir a 250 km/h, pero con viajeros no pasa de 200. Se prevé que corra más a partir de diciembre de 2027.',
+        'A diferencia de la mayoría de los Pendolino, los polacos no se inclinan.'
+      ]
+    },
+    krakowiak: {
+      where: 'Cracovia',
+      lead: 'Un gigante de la familia Pesa Twist. Con casi 43 metros, es tres veces más largo que un 105Na.',
+      facts: [
+        'Ganó un premio polaco al buen diseño (Dobry Wzór) en 2015.',
+        'Cracovia tiene tranvías desde 1882, al principio con ancho de 900 mm.'
+      ]
+    },
+    dart: {
+      where: 'Líneas de larga distancia desde Varsovia',
+      lead: 'El tren de larga distancia de cosecha polaca, serie ED161, en servicio desde el 29 de diciembre de 2015.',
+      facts: [
+        'Lo dibujó Bartosz Piotrowski, que también dio forma al Swing y al Jazz.',
+        'Cada tren tiene ocho coches, y su diseño ganó un iF Design Award.'
+      ]
+    },
+    gamma: {
+      years: 'desde 2016', where: 'Poznań, Łódź, Breslavia',
+      lead: 'El tranvía propio de Poznań. Su fabricante empezó reconstruyendo viejos 105Na.',
+      facts: [
+        'La primera idea es de 2007 y pasó seis años en un cajón.',
+        'El número cien se entregó en septiembre de 2023.'
+      ]
+    },
+    hyundai: {
+      years: 'desde 2020', where: 'Varsovia', builtNote: 'con los 141N y 142N',
+      lead: 'El tranvía más nuevo de Varsovia vino de Corea del Sur. Los vecinos votaron su cara y eligieron la que sonríe.',
+      facts: [
+        'Entró en servicio en la línea 17 el 14 de diciembre de 2021.',
+        'Tiene una cabina en cada extremo. La línea a Wilanów, abierta en 2024, lo exige porque termina sin bucle de giro.'
+      ]
+    },
+    varsovia: {
+      years: 'desde 2022', where: 'Varsovia, líneas M1 y M2',
+      lead: 'El tren de metro más reciente, que permitió a Varsovia retirar los coches soviéticos. El primero llevó viajeros el 28 de octubre de 2022.',
+      facts: [
+        'Con 119 metros, ocupa casi exactamente un andén de Varsovia, que mide 120.',
+        'El contrato fue de 37 trenes de seis coches.'
+      ]
+    },
+    mataro: {
+      name: 'Locomotora Mataró', where: 'Barcelona – Mataró', maker: 'Construida en Gran Bretaña',
+      lead: 'La locomotora del primer ferrocarril de la España peninsular, abierto entre Barcelona y Mataró el 28 de octubre de 1848. La fotografía muestra la réplica en funcionamiento hecha para el centenario, en 1948, no la original.',
+      facts: [
+        'Era del tipo británico Crewe, con un eje motor entre dos ejes portantes.',
+        'En 1877 la vieja locomotora se expuso en la plaza de la Universidad de Barcelona.',
+        'La réplica se fotografió en 1956 y hoy pertenece al Museo del Ferrocarril de Cataluña.'
+      ]
+    },
+    blau: {
+      where: 'Barcelona',
+      lead: 'El «tranvía azul» empezó a subir hacia el Tibidabo el 29 de octubre de 1901. Cuando Barcelona cerró su antigua red en 1971, fue la única línea que quedó.',
+      facts: [
+        'La línea mide 1276 m y salva un desnivel de 93 m.',
+        'Empezó con cuatro coches para 45 personas cada uno. Eran verdes; el azul llegó después.',
+        'No circula desde el 28 de enero de 2018, cuando se detuvo para renovar la vía y la catenaria.',
+        'Los coches se declararon bien patrimonial el 23 de mayo de 2023.'
+      ]
+    },
+    soller: {
+      name: 'Tranvía de Sóller', years: 'desde 1913', where: 'Sóller, Mallorca',
+      lead: 'Un tranvía que une la localidad de Sóller con su puerto. Circula desde el 4 de octubre de 1913.',
+      facts: [
+        'Los coches 1 a 3 son los originales. Los coches 20 a 24 vinieron de Lisboa; en la foto aparece el número 21.',
+        'El ancho de vía es de 914 mm, es decir, tres pies ingleses.',
+        'En su día no solo llevó personas: también pescado, carbón, e incluso minas y torpedos.'
+      ]
+    },
+    pcc: {
+      where: 'Madrid',
+      lead: 'El aerodinámico tranvía estadounidense, construido con licencia. Según el consorcio de transportes de Madrid, la ciudad fue la primera de Europa en tenerlo. Los ocho primeros coches vinieron de Fiat, a partir de septiembre de 1944.',
+      facts: [
+        'El coche 1010 no llegó a tiempo. El ejército alemán lo requisó por el camino y la resistencia francesa bombardeó su tren.',
+        'CAF y MMC construyeron en España los coches posteriores.',
+        'Los últimos tranvías de la antigua red de Madrid circularon el 1 de junio de 1972.'
+      ]
+    },
+    talgo2: {
+      where: 'Madrid – Irún',
+      lead: 'Un tren bajo y ligero de aluminio, con ruedas guiadas, diseñado en España y construido en Estados Unidos en 1949. Llevó viajeros por primera vez de Madrid a Irún el 14 de julio de 1950.',
+      facts: [
+        'Tenía aire acondicionado y asientos reclinables, y las comidas se servían en la propia plaza.',
+        'Hizo su último viaje el 15 de enero de 1972, de Madrid a Palencia.',
+        'La fotografía muestra sus coches en la factoría de Talgo en Rivabellosa.'
+      ]
+    },
+    conf: {
+      where: 'Ávila – Alsasua',
+      lead: 'La cumbre del vapor español. En pruebas superó los 140 km/h, el récord de España para una locomotora de vapor.',
+      facts: [
+        'Quemaba fueloil en lugar de carbón.',
+        'Por su pintura verde la apodaron «lagarto».',
+        'Remolcaba hasta 18 coches, u 810 toneladas, entre Ávila y Alsasua.',
+        'Sobrevive una: la 2009, retirada en 1975 y hoy en el Museo del Ferrocarril de Madrid.'
+      ]
+    },
+    r269: {
+      where: 'Toda España',
+      lead: 'Una locomotora eléctrica de diseño japonés, obra de Mitsubishi, y de ahí su apodo: «Japonesa».',
+      facts: [
+        'La velocidad máxima es de 140 o 160 km/h, según la versión.',
+        'Se fabricó durante doce años y se construyeron 265.'
+      ]
+    },
+    r440: {
+      where: 'Cercanías y regionales de toda España',
+      lead: 'El tren eléctrico con el que creció toda una generación de viajeros de cercanías.',
+      facts: [
+        'En 2005 la serie había recorrido más kilómetros que ningún otro automotor español.',
+        'La fotografía se tomó en Cádiz.'
+      ]
+    },
+    s100: {
+      years: 'desde 1992', where: 'Madrid – Sevilla',
+      lead: 'El primer tren de alta velocidad de España, derivado del TGV Atlantique francés. Lleva viajeros desde el 21 de abril de 1992.',
+      facts: [
+        'La línea Madrid–Sevilla se había inaugurado una semana antes, el 14 de abril.',
+        'La fotografía muestra uno lejos de casa, en Lyon Part-Dieu, Francia.'
+      ]
+    },
+    bilbao: {
+      years: 'desde 1995', where: 'Bilbao',
+      lead: 'El tren que inauguró el metro de Bilbao en 1995. Circula por vía de ancho métrico, más estrecha que la de la mayoría de los metros.',
+      facts: [
+        'Las cifras corresponden a un tren de cuatro coches, con cuatro viajeros de pie por metro cuadrado.',
+        'En 2011 se añadió un quinto coche a trece de los trenes.'
+      ]
+    },
+    m7000: {
+      where: 'Madrid, sobre todo la línea 10',
+      lead: 'El primer tren italiano del metro de Madrid. Sus seis coches están comunicados, así que se puede recorrer de punta a punta.',
+      facts: [
+        'Pininfarina, conocida por sus deportivos, dio forma al exterior y colaboró en el interior.',
+        'Parte del techo recibió un acabado de madera para que el tren resultara más cálido.'
+      ]
+    },
+    civia: {
+      years: 'desde 2003', where: 'Cercanías de toda España',
+      lead: 'El tren de cercanías español moderno. El 465 es la versión de cinco coches.',
+      facts: [
+        'Renfe fecha el primer viaje con viajeros el 1 de julio de 2003, en Madrid.',
+        'La familia tiene también trenes más cortos: los 462, 463 y 464.'
+      ]
+    },
+    b9000: {
+      years: 'desde 2006', where: 'Barcelona',
+      lead: 'Un tren de metro de cinco coches que puede prescindir del conductor. En las líneas 9 y 10 circula solo.',
+      facts: [
+        'Tiene 112 asientos; los demás viajan de pie.'
+      ]
+    },
+    s103: {
+      years: 'desde 2007', where: 'Líneas de alta velocidad desde Madrid',
+      lead: 'El tren más rápido de este registro. Se diseñó para 350 km/h y lleva viajeros desde el 22 de junio de 2007.',
+      facts: [
+        'En pruebas, uno alcanzó 404 km/h.',
+        'La segunda fotografía muestra el coche cafetería.'
+      ]
+    },
+    zaragoza: {
+      years: 'desde 2011', where: 'Zaragoza',
+      lead: 'Un tranvía que prescinde de la catenaria en parte de su recorrido. Cubre así unos 2 km, con energía almacenada en supercondensadores.',
+      facts: [
+        'La línea abrió el 19 de abril de 2011.',
+        'Los asientos son de madera.'
+      ]
+    },
+    s106: {
+      years: 'desde 2024', where: 'Líneas de alta velocidad de toda España',
+      lead: 'El tren de alta velocidad de Talgo para Renfe, en servicio desde el 21 de mayo de 2024. Puede ir a 330 km/h, pero el límite en las líneas españolas es de 300.',
+      facts: [
+        'Los asientos indicados son los de la versión AVE. En la de bajo coste, Avlo, caben 581.',
+        'La mitad de los 30 trenes puede cambiar de ancho y pasar así de la red de alta velocidad a líneas más antiguas.'
+      ]
+    }
+  },
+  events: {
+    1798: {text: 'Empiezan las obras de la real fundición de hierro cerca de Chorzów. En 1802 ya la une a los pozos de carbón un ferrocarril de caballos, uno de los primeros en lo que hoy es suelo polaco.'},
+    1842: {text: 'El 22 de mayo abre el primer ferrocarril de vapor dentro de las fronteras actuales, de Breslavia a Oława.'},
+    1845: {text: 'El Ferrocarril Varsovia–Viena lleva a sus primeros viajeros.', caption: 'Estación de Skierniewice, 1872'},
+    1848: {text: 'El 28 de octubre abre el primer ferrocarril de la España peninsular, de Barcelona a Mataró.', caption: 'Réplica en funcionamiento de la primera locomotora, en 1956'},
+    1866: {text: 'Los tranvías de caballos llegan a las calles de Varsovia.', caption: 'Marszałkowska, dibujada por Wojciech Gerson en 1867'},
+    1871: {text: 'El 31 de mayo empiezan a circular en Madrid tranvías tirados por mulas, entre los barrios de Salamanca y Pozas. Los coches, de dos pisos, son británicos y van descubiertos por arriba.'},
+    1893: {text: 'Breslavia estrena un tranvía eléctrico, quince años antes que Varsovia.'},
+    1908: {text: 'Varsovia pasa a los tranvías eléctricos el 26 de marzo.', caption: 'Tendido de las vías en Marszałkowska, 1907'},
+    1919: {text: 'Madrid inaugura su metro el 17 de octubre, con ocho estaciones entre Sol y Cuatro Caminos.'},
+    1925: {text: 'Varsovia decide construir un metro. Tendrá que esperar setenta años.'},
+    1936: {text: 'Empiezan a circular trenes eléctricos entre Otwock, Varsovia y Pruszków, por un túnel urbano que las locomotoras de vapor usaban desde 1933.'},
+    1939: {text: 'Los tranvías se convierten en barricadas en la defensa de Varsovia.', caption: 'Varsovia, septiembre de 1939'},
+    1950: {text: 'El Talgo II, un tren ligero de ruedas guiadas, empieza a circular de Madrid a Irún el 14 de julio.', caption: 'Coches del Talgo II en la factoría de Rivabellosa'},
+    1951: {text: 'Unos mineros empiezan un metro profundo bajo Praga, el barrio de la orilla derecha. Se abandona en 1957 y más tarde se inunda.'},
+    1992: {text: 'El 14 de abril se inaugura la primera línea de alta velocidad de España, de Madrid a Sevilla.', caption: 'El tren construido para ella, aquí en Lyon Part-Dieu'},
+    1995: {text: 'El metro de Varsovia abre por fin el 7 de abril, con once estaciones.', caption: 'Plac Wilsona, añadida en 2005'},
+    2013: {text: 'Un Pendolino alcanza 293 km/h, todavía el récord polaco.', caption: 'La misma serie en Varsovia Este, 2026'},
+    2015: {text: 'La línea M2 pasa bajo el Vístula.', caption: 'Dworzec Wileński el día de la apertura, 8 de marzo de 2015'},
+    2026: {text: 'Quedan terminadas tres nuevas estaciones de la M2: Lazurowa, Chrzanów y Karolin. Se abrirán previsiblemente a principios de 2027.'}
+  }
+};
