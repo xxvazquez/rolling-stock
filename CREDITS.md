@@ -54,3 +54,7 @@ The notice in [LICENSE](LICENSE) does not cover the photographs or the map data.
 
 - Warsaw tram, metro, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.
 - Poland outline, rivers and railways: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+
+## Typefaces
+
+- [League Gothic](https://github.com/theleagueof/league-gothic) and [Poltawski Nowy](https://github.com/kosmynkab/Poltawski-Nowy), both under the [SIL Open Font License 1.1](https://openfontlicense.org/), served by Google Fonts.

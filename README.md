@@ -81,7 +81,7 @@ node tools/check.mjs
 
 ## Sources
 
-Facts and figures come mainly from the Polish and English Wikipedia articles on each vehicle and network, read in December 2026. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
+Facts and figures were checked in December 2026 against operators, makers, the city and museums where possible. [SOURCES.md](SOURCES.md) lists what was checked where, what still rests on Wikipedia, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
 
 ## Licence
 
