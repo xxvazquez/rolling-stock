@@ -41,6 +41,26 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 | Sóller tram | Opening, cars, gauge, freight | [Tren de Sóller](https://trendesoller.com/) |
 | Zaragoza tram | Opening, length, capacity, stretch without a wire | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/), the city council |
 
+## Stations
+
+| Station | What was checked | Source |
+|---|---|---|
+| Warszawa Centralna | Opening, architects, building time, style, heritage register, name | [PKP, 2019](https://pkp.pl/pl/pkp-aktualnosci/2393-warszawa-centralna-zabytkiem) |
+| Warszawa Centralna | Passengers in 2024 | [PKP, 2025](https://pkp.pl/pl/pkp-aktualnosci/3669-moc-atrakcji-na-50-urodziny-dworca-warszawa-centralna) |
+| Warszawa Ochota | Architects, roof, neon signs. The page gives 1962 beside the project without saying whether it is the year of design or opening | [Ochota district](https://ochota.um.warszawa.pl/-/dworzec-warszawa-ochota) |
+| Plac Wilsona | Opening, architect, dome | [City of Warsaw, 2005](https://um.warszawa.pl/-/metro-pod-kopula) |
+| Nowy Świat-Uniwersytet | Size, depth, Fangor’s walls | [City of Warsaw, 2014](https://um.warszawa.pl/-/zobacz-metro-zanim-pojedziesz) |
+| Kraków Główny | Building years, first train, 1910 rebuilding | [City of Kraków](https://www.krakow.pl/instcbi/35902/inst/11841/1081/Stacja-kolejowa.html) |
+| Kraków Główny | Architect, heritage register | [Zabytek.pl](https://zabytek.pl/pl/obiekty/krakow-dworzec-pkp) |
+| Wrocław Główny | Building years, architect, style, size | [City of Wrocław](https://www.wroclaw.pl/dla-mieszkanca/wroclaw-glowny-to-jeden-z-najciekawszych-dworcow-kolejowych-w-polsce-zdjecia) |
+| Wrocław Główny | Shelters, car park, Cybulski | [City of Wrocław, exhibition](https://www.wroclaw.pl/dla-mieszkanca/dworzec-glowny-wroclaw-wystawa-wroclawskie-metamorfozy) |
+| Skierniewice | Completion, rebuilding, 1954 pictures, renovation | [PKP, 2025](https://www.pkp.pl/pl/pkp-aktualnosci/3674-dworzec-kolejowy-w-skierniewicach-juz-po-modernizacji) |
+| Skierniewice | Architect, length, fire of 1914 | [Zabytek.pl](https://zabytek.pl/en/obiekty/g-233358) |
+| Przemyśl Główny | 1895 rebuilding, renovation, cost | [City of Przemyśl](https://przemysl.pl/19663/przemyski-dworzec-kolejowy-robi-ogromne-wrazenie-na-podroznych.html) |
+| Gdańsk Główny | Opening, building time, architects, style, twin stations | [PKP](https://pkp.pl/pl/historia-gdansk-glowny) |
+| Łódź Fabryczna | First train, building time | [City of Łódź](https://lodz.pl/artykul/wielki-remont-dworca-lodz-fabryczna-pierwszy-pociag-wjechal-na-peron-8-lat-temu-65303/) |
+| Łódź Fabryczna | Depth, platforms, roof | [PKP](https://www.pkp.pl/pl/pkp-aktualnosci/1329-pierwsze-pocigi-na-stacji-d-fabryczna-) |
+
 ## Resting on Wikipedia and the works it cites
 
 Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here.
@@ -76,3 +96,5 @@ The network is simplified and distances are rounded.
 - **Madrid 7000:** 110 km/h according to CRTM. Vía Libre gave 120 km/h in 2000, before the first train was delivered.
 - **Talgo II:** the museum gives 14 July 1950 for the first service, Wikipedia 2 March.
 - **Confederación:** 1,986 kW according to the museum. A figure of 2,700 kW is a confusion with its 2,700 horsepower.
+- **Skierniewice station:** PKP gives 1875 for the present building, Zabytek.pl 1874. The page follows PKP.
+- **Łódź Fabryczna:** PKP gives 16 m below ground, the city 16.5 m.

@@ -52,6 +52,23 @@
       }
     }
   },
+  stations: {
+    nav: 'Dworce i stacje', title: 'Stacje warte postoju',
+    intro: 'Dziesięć stacji z Warszawy i reszty Polski: od ceglanego dworca Kolei Wiedeńskiej po perony głęboko pod ziemią.',
+    filter: 'Filtruj według miejsca', regions: {all: 'Wszystkie', warsaw: 'Warszawa', poland: 'Reszta Polski'},
+    items: {
+      wilson: {name: 'Plac Wilsona', text: 'Stacja metra z płaską, eliptyczną kopułą nad schodami na peron. Jej architekt, Andrzej Chołdzyński, nazwał ją nieboskłonem.', facts: ['Otwarto ją 8 kwietnia 2005 roku bez uroczystości i wcześniej, niż planowano, aby ludzie mogli dojechać na uroczystości żałobne po śmierci Jana Pawła II.']},
+      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'Najmniejsza i najgłębsza stacja centralnego odcinka linii M2. Peron leży 23 m pod ulicą.', facts: ['Ściany za torami zaprojektował malarz Wojciech Fangor.', 'Stację otwarto razem z linią 8 marca 2015 roku.']},
+      centralna: {name: 'Warszawa Centralna', text: 'Główny dworzec dalekobieżny Warszawy otwarto 5 grudnia 1975 roku po trzech latach budowy. Zaprojektowali go Arseniusz Romanowicz i Piotr Szymaniak.', facts: ['Od 2019 roku jest w rejestrze zabytków jako przykład późnego modernizmu.', 'Korzysta z niego ponad 20 milionów pasażerów rocznie.']},
+      ochota: {name: 'Warszawa Ochota', text: 'Mały przystanek podmiejski architektów Dworca Centralnego. Przeszklony pawilon kasowy nakrywa cienka betonowa łupina wygięta jak siodło.', facts: ['Matematycy nazywają ten kształt paraboloidą hiperboliczną.', 'Oryginalne neony się nie zachowały.']},
+      krakow: {name: 'Kraków Główny', text: 'Budynek starego dworca powstał w latach 1844–1847 według projektu Piotra Rosenbauma. Pierwszy pociąg odjechał do Mysłowic 13 października 1847 roku.', facts: ['Przebudowa z 1910 roku gruntownie zmieniła jego pierwotny wygląd.', 'Budynek jest wpisany do rejestru zabytków.']},
+      wroclaw: {name: 'Wrocław Główny', text: 'Dworzec jak zamek, zbudowany w latach 1855–1857 według projektu Wilhelma Grapowa, w duchu angielskiego gotyku Tudorów. W XIX wieku należał do największych w Europie.', facts: ['Wojenne schrony pod placem ustąpiły miejsca parkingowi przed Euro 2012.', 'Tu 8 stycznia 1967 roku zginął aktor Zbigniew Cybulski, próbując wskoczyć do jadącego pociągu.']},
+      skierniewice: {name: 'Skierniewice', text: 'Ceglany dworzec Kolei Warszawsko-Wiedeńskiej, długi na około 160 m. Zaprojektował go Jan Heurich ojciec, a budowę ukończono w 1875 roku.', facts: ['Spłonął w 1914 roku, odbudowano go w latach 1919–1921.', 'W hali kasowej zachowały się sgraffita z 1954 roku.', 'Gruntowny remont zakończył się w grudniu 2025 roku.']},
+      przemysl: {name: 'Przemyśl Główny', text: 'Dworzec blisko granicy z Ukrainą zawdzięcza neobarokowy wygląd przebudowie z 1895 roku.', facts: ['Remont rozpoczęty w 2010 roku kosztował 25 milionów złotych. Dworzec oficjalnie otwarto 26 stycznia 2012 roku.']},
+      gdansk: {name: 'Gdańsk Główny', text: 'Po czterech latach budowy dworzec otwarto 30 października 1900 roku. Zaprojektowali go Alexander Rüdell, Paul Thoemer i Georg Cuny w stylu gdańskiego neorenesansu.', facts: ['PKP zalicza do jego bliźniaczych dworców ten w Colmar we Francji.']},
+      lodz: {name: 'Łódź Fabryczna', text: 'Podziemna stacja, która zastąpiła dworzec na poziomie ulicy. Pierwszy pociąg wjechał 11 grudnia 2016 roku o 5:40, po ponad pięciu latach budowy.', facts: ['Perony leżą 16 m pod ziemią. Trzy mają po 400 m długości, a jeden 300 m.', 'Światło dzienne wpada przez dach ze szkła i stali.']}
+    }
+  },
   journey: {
     nav: 'Podróż', title: 'Dojedź, jeśli potrafisz',
     intro: 'Wybierz dwa miasta i rok, a potem jedź przez kraj etap po etapie. Najbliższy przystanek nie zawsze leży na najszybszej drodze. Czy znajdziesz najszybszą trasę?',
@@ -124,7 +141,7 @@
     ],
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Wnętrza są pokazane w kolorze.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze.',
     credits: 'Autorzy zdjęć',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku'

@@ -20,6 +20,10 @@ const App = (() => {
   const vehicle = id => vehicles().find(v => v.id === id);
 
   const photo = (key, alt = '', lazy = true) => `<img src="photos/${key}.jpg" width="${CREDITS[key].w}" height="${CREDITS[key].h}" alt="${alt}"${lazy ? ' loading="lazy"' : ''}>`;
+  // The author of a photo and the licence, linked to its page.
+  const credit = key => `${t('dossier.photo')}: ${CREDITS[key].by}, <a href="${CREDITS[key].page}">${CREDITS[key].lic}</a>`;
+  // A photo in a .gallery with words and a credit below. at is the part of the photo kept in the crop, in per cent from the top.
+  const exhibit = (key, at, alt, words) => `<figure style="--at:${at}%">${photo(key, alt)}<figcaption>${words}<small>${credit(key)}</small></figcaption></figure>`;
   // A row of buttons where one is chosen.
   const choices = (options, chosen) => Object.entries(options).map(([key, text]) => `<button type="button" data-key="${key}" aria-pressed="${key === chosen}">${text}</button>`).join('');
   // Calls fn with the key of the clicked choice and keeps keyboard focus on it after a redraw.
@@ -50,6 +54,6 @@ const App = (() => {
     view: draw => views.push(draw),
     start: () => setLanguage(firstLanguage(), false),
     get language() { return lang; },
-    setLanguage, t, number, date, vehicles, vehicle, photo, choices, onChoice
+    setLanguage, t, number, date, vehicles, vehicle, photo, credit, exhibit, choices, onChoice
   };
 })();

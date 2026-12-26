@@ -26,7 +26,7 @@
   },
   regions: {
     warsaw: {
-      nav: 'Mapa de Varsovia', title: 'Varsovia sobre raíles',
+      nav: 'Varsovia', title: 'Varsovia sobre raíles',
       intro: 'Mueve el año para ver crecer el metro o toca una estación.',
       alt: 'Mapa de la red de tranvía y metro de Varsovia',
       before: 'Todavía no hay metro. Hace once años que se excavan los túneles.',
@@ -35,7 +35,7 @@
       legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Tranvías hoy', wkd: 'Línea de cercanías WKD hoy'}
     },
     poland: {
-      nav: 'Mapa de Polonia', title: 'Las líneas que formaron la red',
+      nav: 'Polonia', title: 'Las líneas que formaron la red',
       intro: 'Prusia, Rusia y Austria construyeron aquí ferrocarriles, cada una por su lado, cuando Polonia no estaba en el mapa. Las costuras aún se notan: en el oeste la red es más tupida.',
       alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en Polonia',
       note: 'Una selección de líneas clave, dibujadas sobre las vías actuales. Las líneas grises finas son la red de hoy.',
@@ -50,6 +50,23 @@
         'warszawa-lublin': 'Varsovia – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Línea troncal del carbón',
         'radom-tunel': 'Varsovia – Radom, Tunel – Cracovia', 'cmk': 'Línea troncal central (CMK)'
       }
+    }
+  },
+  stations: {
+    nav: 'Estaciones', title: 'Estaciones con parada obligada',
+    intro: 'Diez estaciones de Varsovia y del resto de Polonia, desde un edificio de ladrillo de la línea de Viena hasta andenes a gran profundidad.',
+    filter: 'Filtrar por lugar', regions: {all: 'Todas', warsaw: 'Varsovia', poland: 'Resto de Polonia'},
+    items: {
+      wilson: {name: 'Plac Wilsona', text: 'Una estación de metro con una cúpula plana y elíptica sobre las escaleras del andén. Su arquitecto, Andrzej Chołdzyński, la llamó «el firmamento».', facts: ['Abrió el 8 de abril de 2005 sin ceremonia y antes de lo previsto, para que la gente pudiera acudir a los actos de duelo por Juan Pablo II.']},
+      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'La estación más pequeña y más profunda del tramo central de la línea M2. El andén está 23 m por debajo de la calle.', facts: ['El pintor Wojciech Fangor diseñó las paredes situadas detrás de las vías.', 'Abrió con la línea el 8 de marzo de 2015.']},
+      centralna: {name: 'Warszawa Centralna', text: 'La principal estación de larga distancia de Varsovia abrió el 5 de diciembre de 1975, tras tres años de obras. La proyectaron Arseniusz Romanowicz y Piotr Szymaniak.', facts: ['Desde 2019 está en el registro de monumentos como ejemplo de modernismo tardío.', 'La usan más de 20 millones de viajeros al año.']},
+      ochota: {name: 'Warszawa Ochota', text: 'Un pequeño apeadero de cercanías de los arquitectos de Warszawa Centralna. Una fina lámina de hormigón, curvada como una silla de montar, cubre el vestíbulo acristalado.', facts: ['Los matemáticos llaman a esta forma paraboloide hiperbólico.', 'Los rótulos de neón originales se han perdido.']},
+      krakow: {name: 'Kraków Główny', text: 'El edificio de la antigua estación de Cracovia se levantó entre 1844 y 1847 según el proyecto de Piotr Rosenbaum. El primer tren salió hacia Mysłowice el 13 de octubre de 1847.', facts: ['Una reforma de 1910 cambió por completo su aspecto original.', 'El edificio está en el registro de monumentos.']},
+      wroclaw: {name: 'Wrocław Główny', text: 'La estación de Breslavia parece un castillo. La construyó Wilhelm Grapow entre 1855 y 1857 al modo del gótico Tudor inglés, y fue una de las mayores de Europa en su siglo.', facts: ['Los refugios de guerra que había bajo la plaza dejaron sitio a un aparcamiento antes de la Eurocopa de 2012.', 'Aquí murió el actor Zbigniew Cybulski el 8 de enero de 1967, al intentar subir de un salto a un tren en marcha.']},
+      skierniewice: {name: 'Skierniewice', text: 'Una estación de ladrillo de unos 160 m de largo en el Ferrocarril Varsovia–Viena, proyectada por Jan Heurich padre y terminada en 1875.', facts: ['Ardió en 1914 y se reconstruyó entre 1919 y 1921.', 'El vestíbulo conserva unos esgrafiados de 1954.', 'Una reforma integral terminó en diciembre de 2025.']},
+      przemysl: {name: 'Przemyśl Główny', text: 'Esta estación, próxima a la frontera con Ucrania, debe su aire neobarroco a una reforma de 1895.', facts: ['La restauración que empezó en 2010 costó 25 millones de eslotis. La estación se reabrió oficialmente el 26 de enero de 2012.']},
+      gdansk: {name: 'Gdańsk Główny', text: 'Tras cuatro años de obras, abrió el 30 de octubre de 1900. La proyectaron Alexander Rüdell, Paul Thoemer y Georg Cuny en el estilo neorrenacentista de Gdańsk.', facts: ['Los ferrocarriles polacos cuentan entre sus estaciones gemelas la de Colmar, en Francia.']},
+      lodz: {name: 'Łódź Fabryczna', text: 'Una estación subterránea que sustituyó a otra a pie de calle. El primer tren llegó a las 5:40 del 11 de diciembre de 2016, tras más de cinco años de obras.', facts: ['Los andenes están a 16 m bajo tierra. Tres miden 400 m y uno, 300 m.', 'La luz del día les llega a través de una cubierta de vidrio y acero.']}
     }
   },
   journey: {
@@ -124,7 +141,7 @@
     ],
     sourcesTitle: 'Fuentes',
     sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante.',
-    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Los interiores se muestran en color.',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color.',
     credits: 'Créditos de las fotografías',
     ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
     ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917'

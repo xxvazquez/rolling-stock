@@ -22,10 +22,7 @@ function figure(key, v) {
   const note = key === 'built' && v.builtNote ? `<dd class="note">${v.builtNote}</dd>` : '';
   return `<div><dt>${t(`dossier.${key}`)}</dt><dd>${number(v[key])} <small>${UNITS[key]}</small></dd>${note}</div>`;
 }
-function picture(key, name) {
-  const c = CREDITS[key];
-  return `<figure>${App.photo(key, name, false)}<figcaption>${t('dossier.photo')}: ${c.by}, <a href="${c.page}">${c.lic}</a></figcaption></figure>`;
-}
+const picture = (key, name) => `<figure>${App.photo(key, name, false)}<figcaption>${App.credit(key)}</figcaption></figure>`;
 function dossier(id) {
   const v = App.vehicle(id), figures = Object.keys(UNITS).map(key => figure(key, v)).join('');
   open = id;

@@ -16,6 +16,7 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 | Map of Warsaw | Slide through the years and watch the metro grow, or tap a station |
 | Map of Poland | See the main railway lines appear between 1842 and 1977 |
 | The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
+| Stations | Read about ten stations in Warsaw and the rest of Poland |
 | The race | Send vehicles down 100 km at top speed |
 | The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country |
 | Inside | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
@@ -44,6 +45,7 @@ css/style.css       all styling, light and dark
 lang/               every word on the page, one file per language
 data/site.js        settings: maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
+data/stations.js    the stations section: order, years and photos
 data/interiors.js   the interiors gallery: photos and the vehicles they belong to
 data/credits.js     photo authors and licences
 data/journey.js     the route game: cities, borders, roads and railways by year
@@ -72,6 +74,12 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Add the photo and its credit as for a vehicle.
 2. Add a line to `data/interiors.js`, with the vehicle's id if it is in the register.
 3. Add a title and text under `inside.captions` in each file in `lang/`.
+
+**A station**
+
+1. Add the photo and its credit as for a vehicle.
+2. Add a line to `data/stations.js`.
+3. Add the name, text and facts under `stations.items` in each file in `lang/`.
 
 **A language**
 

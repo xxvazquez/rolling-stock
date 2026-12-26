@@ -11,7 +11,7 @@ const files = [...page.matchAll(/<script src="((?:lang|data)\/[^"]+)"/g)].map(m 
 const box = vm.createContext({});
 vm.runInContext('globalThis.window = globalThis', box);
 files.forEach(file => vm.runInContext(read(file), box, {filename: file}));
-const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, MAPS, JOURNEY} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, MAPS, JOURNEY})', box);
+const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY})', box);
 
 const problems = [];
 const need = (ok, text) => { if (!ok) problems.push(text); };
@@ -40,6 +40,13 @@ for (const id of events) need(words.events[id], `event ${id}: no text`);
 for (const id of SITE.quiz.skip) need(ids.includes(id), `quiz: ${id} is not a vehicle`);
 for (const id of SITE.race.starters) need(VEHICLES.find(v => v.id === id)?.speed, `race: ${id} has no speed`);
 
+const stops = words.stations.items;
+for (const {id, region} of STATIONS) {
+  need(stops[id], `station ${id}: no text`);
+  need(words.stations.regions[region], `station ${id}: region ${region} has no name`);
+}
+for (const id of Object.keys(stops)) need(STATIONS.some(s => s.id === id), `station ${id}: text but no entry`);
+
 const rooms = INTERIORS.map(i => i.photo);
 for (const {photo, vehicle} of INTERIORS) {
   need(words.inside.captions[photo], `interior ${photo}: no caption`);
@@ -47,7 +54,7 @@ for (const {photo, vehicle} of INTERIORS) {
 }
 for (const key of Object.keys(words.inside.captions)) need(rooms.includes(key), `interior ${key}: caption but no entry`);
 
-const used = new Set([...rooms, ...VEHICLES.flatMap(v => v.photos), ...CHRONICLE.map(e => e.photo).filter(Boolean), ...[...page.matchAll(/photos\/(\w+)\.jpg/g)].map(m => m[1])]);
+const used = new Set([...rooms, ...STATIONS.map(s => s.photo), ...VEHICLES.flatMap(v => v.photos), ...CHRONICLE.map(e => e.photo).filter(Boolean), ...[...page.matchAll(/photos\/(\w+)\.jpg/g)].map(m => m[1])]);
 for (const key of used) {
   need(CREDITS[key], `photo ${key}: no credit`);
   need(existsSync(`${root}photos/${key}.jpg`), `photo ${key}: no file`);

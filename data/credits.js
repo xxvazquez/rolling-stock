@@ -647,5 +647,86 @@ const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:2022_Warszawa_poci%C4%85g_%C5%A0koda_Varsovia,_wn%C4%99trze,_1.jpg",
   "w": 1000,
   "h": 750
+ },
+ "s_nowyswiat": {
+  "title": "2020 Warszawa Metro Nowy Świat-Uniwersytet.jpg",
+  "by": "Cybularny",
+  "lic": "CC0",
+  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:2020_Warszawa_Metro_Nowy_%C5%9Awiat-Uniwersytet.jpg",
+  "w": 1000,
+  "h": 667
+ },
+ "s_centralna": {
+  "title": "Dworzec Centralny w Warszawie 2025.jpg",
+  "by": "Adrian Grycuk",
+  "lic": "CC BY 3.0 pl",
+  "licurl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Dworzec_Centralny_w_Warszawie_2025.jpg",
+  "w": 1000,
+  "h": 652
+ },
+ "s_ochota": {
+  "title": "Warszawa, Przystanek kolejowy Warszawa Ochota - fotopolska.eu (197449).jpg",
+  "by": "KazimierzP",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Warszawa,_Przystanek_kolejowy_Warszawa_Ochota_-_fotopolska.eu_(197449).jpg",
+  "w": 988,
+  "h": 576
+ },
+ "s_krakow": {
+  "title": "Former Kraków Główny railway station, 1844 design. Peter Rosenbaum, 1-3 Jan Nowak-Jeziorański square, Kraków, Poland.jpg",
+  "by": "Zygmunt Put",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_Krak%C3%B3w_G%C5%82%C3%B3wny_railway_station,_1844_design._Peter_Rosenbaum,_1-3_Jan_Nowak-Jeziora%C5%84ski_square,_Krak%C3%B3w,_Poland.jpg",
+  "w": 1000,
+  "h": 448
+ },
+ "s_wroclaw": {
+  "title": "Wroclaw Glowny - budynek dworca.jpg",
+  "by": "Jar.ciurus",
+  "lic": "CC BY-SA 3.0 pl",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Wroclaw_Glowny_-_budynek_dworca.jpg",
+  "w": 1000,
+  "h": 617
+ },
+ "s_skierniewice": {
+  "title": "WK14 Skierniewice (01) Travelarz.jpg",
+  "by": "Travelarz",
+  "lic": "CC BY-SA 3.0 pl",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:WK14_Skierniewice_(01)_Travelarz.jpg",
+  "w": 1000,
+  "h": 667
+ },
+ "s_przemysl": {
+  "title": "Railway Station Building in Przemyśl (01).jpg",
+  "by": "Michał Bulsa",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Railway_Station_Building_in_Przemy%C5%9Bl_(01).jpg",
+  "w": 1000,
+  "h": 867
+ },
+ "s_gdansk": {
+  "title": "2024-08-23 Gdańsk Główny - 1 - orig.jpg",
+  "by": "Paju~commonswiki",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-08-23_Gda%C5%84sk_G%C5%82%C3%B3wny_-_1_-_orig.jpg",
+  "w": 1000,
+  "h": 700
+ },
+ "s_lodz": {
+  "title": "New Łódź Fabryczna station, main entrance, oct 2016.jpg",
+  "by": "Adam Rędzikowski",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_%C5%81%C3%B3d%C5%BA_Fabryczna_station,_main_entrance,_oct_2016.jpg",
+  "w": 1000,
+  "h": 572
  }
 };

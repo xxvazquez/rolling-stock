@@ -52,6 +52,23 @@
       }
     }
   },
+  stations: {
+    nav: 'Stations', title: 'Stations worth the stop',
+    intro: 'Ten stations from Warsaw and the rest of Poland, from a brick hall on the Vienna line to platforms deep underground.',
+    filter: 'Filter by place', regions: {all: 'All', warsaw: 'Warsaw', poland: 'Rest of Poland'},
+    items: {
+      wilson: {name: 'Plac Wilsona', text: 'A metro station with a flat elliptical dome over the stairs to the platform. Its architect, Andrzej Chołdzyński, called it the firmament.', facts: ['It opened on 8 April 2005 without a ceremony, sooner than planned, so that people could reach the mourning for Pope John Paul II.']},
+      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'The smallest and deepest station on the central part of line M2. The platform lies 23 m below the street.', facts: ['The painter Wojciech Fangor designed the walls behind the tracks.', 'It opened with the line on 8 March 2015.']},
+      centralna: {name: 'Warszawa Centralna', text: 'Warsaw’s main long-distance station opened on 5 December 1975 after three years of work. Arseniusz Romanowicz and Piotr Szymaniak designed it.', facts: ['It has been on the heritage register since 2019, as an example of late modernism.', 'More than 20 million passengers a year use it.']},
+      ochota: {name: 'Warszawa Ochota', text: 'A small suburban stop by the architects of Warszawa Centralna. A thin concrete shell, curved like a saddle, covers the glass ticket hall.', facts: ['Mathematicians call the shape a hyperbolic paraboloid.', 'Its original neon signs are lost.']},
+      krakow: {name: 'Kraków Główny', text: 'The old station building went up in 1844–1847, to a design by Piotr Rosenbaum. The first train left for Mysłowice on 13 October 1847.', facts: ['A rebuilding in 1910 changed its original look thoroughly.', 'The building is on the heritage register.']},
+      wroclaw: {name: 'Wrocław Główny', text: 'A station that looks like a castle, built in 1855–1857 by Wilhelm Grapow in the manner of English Tudor Gothic. It was one of the largest in Europe in its century.', facts: ['Wartime shelters under the square made way for a car park before Euro 2012.', 'The actor Zbigniew Cybulski died here on 8 January 1967, trying to jump onto a moving train.']},
+      skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
+      przemysl: {name: 'Przemyśl Główny', text: 'The station near the Ukrainian border owes its neo-baroque look to a rebuilding in 1895.', facts: ['A renovation begun in 2010 cost 25 million zloty. The station reopened officially on 26 January 2012.']},
+      gdansk: {name: 'Gdańsk Główny', text: 'Four years of work ended with the opening on 30 October 1900. Alexander Rüdell, Paul Thoemer and Georg Cuny designed it in the style of the Gdańsk Renaissance.', facts: ['Polish State Railways counts Colmar in France among its twin stations.']},
+      lodz: {name: 'Łódź Fabryczna', text: 'An underground station that replaced one at street level. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']}
+    }
+  },
   journey: {
     nav: 'The journey', title: 'Get there if you can',
     intro: 'Pick two cities and a year, then cross the country leg by leg. The nearest stop is not always the quickest way. Can you match the fastest route?',
@@ -124,7 +141,7 @@
     ],
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first.',
-    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The interiors are shown in colour.',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour.',
     credits: 'Photograph credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917'
