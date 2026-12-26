@@ -27,7 +27,7 @@
   },
   regions: {
     warsaw: {
-      nav: 'Map of Warsaw', title: 'Warsaw by rail',
+      nav: 'Warsaw', title: 'Warsaw by rail',
       intro: 'Move the year to watch the metro grow, or tap a station.',
       alt: 'Map of the Warsaw tram and metro network',
       before: 'No metro yet. Tunnelling has been under way for eleven years.',
@@ -36,7 +36,7 @@
       legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Trams today', wkd: 'WKD suburban line today'}
     },
     poland: {
-      nav: 'Map of Poland', title: 'The lines that made the network',
+      nav: 'Poland', title: 'The lines that made the network',
       intro: 'Prussia, Russia and Austria each built railways here while Poland was off the map. The seams still show in the denser web of the west.',
       alt: 'Map of historic railway openings in Poland',
       note: 'A selection of key lines, drawn along today’s tracks. Thin grey lines are the present network.',
@@ -122,6 +122,27 @@
   dossier: {
     speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built',
     photo: 'Photo', platform: 'A Warsaw metro platform', earlier: 'Earlier', close: 'Close', later: 'Later'
+  },
+  films: {
+    nav: 'Films', title: 'How it was, on film',
+    intro: 'Trams, stations and trains filmed in their own time, from 1909 to the 1970s.',
+    play: 'Play', source: 'Film', notice: 'Your browser contacts YouTube only when you press Play. YouTube may show adverts.', terms: 'Terms', privacy: 'privacy',
+    items: {
+      barcelona: {when: '1909', name: 'Barcelona by tram', about: 'Barcelona, 1½ minutes', text: 'The camera rides at the front of a tram, among carts, bicycles and people waving at it. Ricardo de Baños made the film.'},
+      tren: {when: '1940', name: 'The train', about: 'Spain, 13½ minutes', text: 'Stations, yards and carriages at the start of the 1940s.'},
+      renfe: {when: '1940s', name: 'Renfe in the 1940s', about: 'Spain, 3½ minutes, silent', text: 'From old carriages and steam engines to a silver streamlined train.'},
+      ruins: {when: '1947', name: 'Clearing a ruined station', about: 'Warsaw, 1 minute', text: 'Workers with picks, welders and cranes clear the wreck of a Warsaw railway station, two years after the war.'},
+      traffic: {when: '1970s', name: 'Warsaw in traffic', about: 'Warsaw, 4 minutes, in colour', text: 'Red and cream trams, crowds, and a policewoman in white directing the traffic.'},
+      talgo: {when: 'Undated', name: 'Talgo, the Spanish train', about: 'Spain, 13 minutes, in colour', text: 'The maker’s own film, from the building of the Talgo I to the Talgo III.'}
+    },
+    more: 'Newsreels at the Polish film archive', moreText: 'Filmoteka Narodowa shows these short films on its own site, in Polish.',
+    newsreels: {
+      1927: 'At work in a Warsaw locomotive factory',
+      1946: 'The first electric trains from Warsaw to Otwock after the war',
+      1951: 'Putting up the wires over Warsaw’s suburban lines',
+      1960: 'Warszawa Gdańska station, a year after it opened',
+      1974: 'Building Warszawa Centralna'
+    }
   },
   quiz: {
     nav: 'The quiz', title: 'Tickets, please',

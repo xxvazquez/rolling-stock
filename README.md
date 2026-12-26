@@ -20,12 +20,13 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 | The race | Send vehicles down 100 km at top speed |
 | The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country |
 | Inside | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
+| Films | Watch six old films from Spain and Warsaw, and find newsreels at the Polish film archive |
 | The quiz | Answer ten questions and get your ticket punched |
 | Chronicle | Browse dated events from 1798 to 2026 |
 
 ## Open it
 
-Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the fonts.
+Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the fonts and the films. YouTube does not play inside a page opened from disk, so there the films open on YouTube instead.
 
 `?lang=en`, `?lang=pl` or `?lang=es` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language.
 
@@ -47,6 +48,7 @@ data/site.js        settings: maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
 data/stations.js    the stations section: order, years and photos
 data/interiors.js   the interiors gallery: photos and the vehicles they belong to
+data/films.js       the films and the links to newsreels
 data/credits.js     photo and drawing authors and licences
 data/journey.js     the route game: cities, borders, roads and railways by year
 data/map-paths.js   map drawings, generated
@@ -81,6 +83,12 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Add the photo and its credit as for a vehicle.
 2. Add a line to `data/stations.js`.
 3. Add the name, text and facts under `stations.items` in each file in `lang/`.
+
+**A film**
+
+1. Use only a video published by its owner, an archive or a museum, and that allows embedding.
+2. Add a line to `data/films.js`.
+3. Add the words under `films.items` in each file in `lang/`.
 
 **A language**
 

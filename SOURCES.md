@@ -41,6 +41,20 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 | Sóller tram | Opening, cars, gauge, freight | [Tren de Sóller](https://trendesoller.com/) |
 | Zaragoza tram | Opening, length, capacity, stretch without a wire | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/), the city council |
 
+## Films
+
+Years and descriptions follow each publisher. What is seen on screen was checked by watching parts of each film.
+
+| Film | Published by |
+|---|---|
+| Barcelona by tram, dated 25 April 1909. Some film lists say 1908 | [Museu d’Història de Catalunya](https://www.youtube.com/watch?v=FTKuV8-BbDs) |
+| The train, 1940 | [Vía Libre, with Adif and Filmoteca Española](https://www.youtube.com/watch?v=g1BrIXnurMI) |
+| Renfe in the 1940s | [Vía Libre, with Adif and Filmoteca Española](https://www.youtube.com/watch?v=23lApmy1aE0) |
+| Clearing a ruined station, 1947 | [British Pathé](https://www.youtube.com/watch?v=B-e4b84jxN0) |
+| Warsaw in traffic, 1970–1979 | [British Pathé](https://www.youtube.com/watch?v=psUqHwc5RA8) |
+| Talgo, no date given | [Talgo](https://www.youtube.com/watch?v=rNd4ScMcgds) |
+| Newsreels, 1927 to 1974. The 1927 year is that of the filming | [Filmoteka Narodowa](https://repozytorium.fn.org.pl/) |
+
 ## Stations
 
 | Station | What was checked | Source |

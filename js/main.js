@@ -2,7 +2,7 @@
 {
 const {$, t} = App;
 const regions = SITE.regions.map(r => r.id);
-const sections = ['works', ...regions, 'journey', 'stations', 'race', 'register', 'inside', 'quiz', 'chronicle', 'about'];
+const sections = ['works', ...regions, 'journey', 'stations', 'race', 'register', 'inside', 'films', 'quiz', 'chronicle', 'about'];
 const LINKS = {
   code: SITE.repo, mistake: `${SITE.repo}/issues`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
   osm: 'https://www.openstreetmap.org/copyright', earth: 'https://www.naturalearthdata.com/', commons: 'https://commons.wikimedia.org/'

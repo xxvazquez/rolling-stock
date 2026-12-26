@@ -11,7 +11,7 @@ const files = [...page.matchAll(/<script src="((?:lang|data)\/[^"]+)"/g)].map(m 
 const box = vm.createContext({});
 vm.runInContext('globalThis.window = globalThis', box);
 files.forEach(file => vm.runInContext(read(file), box, {filename: file}));
-const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY, DRAWINGS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY, DRAWINGS})', box);
+const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS})', box);
 
 const problems = [];
 const need = (ok, text) => { if (!ok) problems.push(text); };
@@ -53,6 +53,11 @@ for (const {photo, vehicle} of INTERIORS) {
   need(!vehicle || ids.includes(vehicle), `interior ${photo}: ${vehicle} is not a vehicle`);
 }
 for (const key of Object.keys(words.inside.captions)) need(rooms.includes(key), `interior ${key}: caption but no entry`);
+
+for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREELS.map(n => String(n.y)), words.films.newsreels]]) {
+  for (const id of list) need(texts[id], `film ${id}: no text`);
+  for (const id of Object.keys(texts)) need(list.includes(id), `film ${id}: text but no entry`);
+}
 
 const used = new Set([...rooms, ...STATIONS.map(s => s.photo), ...VEHICLES.flatMap(v => v.photos), ...CHRONICLE.map(e => e.photo).filter(Boolean), ...[...page.matchAll(/photos\/(\w+)\.jpg/g)].map(m => m[1])]);
 for (const key of used) {

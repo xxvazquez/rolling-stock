@@ -123,6 +123,27 @@
     speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos',
     photo: 'Foto', platform: 'Un andén del metro de Varsovia', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
   },
+  films: {
+    nav: 'Películas', title: 'Así era, en película',
+    intro: 'Tranvías, estaciones y trenes filmados en su época, desde 1909 hasta los años setenta.',
+    play: 'Reproducir', source: 'Película', notice: 'Tu navegador se conecta a YouTube solo cuando pulsas el botón. YouTube puede mostrar anuncios.', terms: 'Condiciones', privacy: 'privacidad',
+    items: {
+      barcelona: {when: '1909', name: 'Barcelona en tranvía', about: 'Barcelona, 1,5 minutos', text: 'La cámara viaja en la parte delantera de un tranvía, entre carros, bicicletas y gente que la saluda. La película es de Ricardo de Baños.'},
+      tren: {when: '1940', name: 'El tren', about: 'España, 13,5 minutos', text: 'Estaciones, vías y coches a principios de los años cuarenta.'},
+      renfe: {when: 'Años 40', name: 'Renfe en los años cuarenta', about: 'España, 3,5 minutos, muda', text: 'De los coches antiguos y las locomotoras de vapor a un tren plateado y aerodinámico.'},
+      ruins: {when: '1947', name: 'El desescombro de una estación', about: 'Varsovia, 1 minuto', text: 'Obreros con picos, soldadores y grúas retiran los restos de una estación de Varsovia, dos años después de la guerra.'},
+      traffic: {when: 'Años 70', name: 'El tráfico de Varsovia', about: 'Varsovia, 4 minutos, en color', text: 'Tranvías rojos y crema, mucha gente y una agente de blanco que dirige el tráfico.'},
+      talgo: {when: 'Sin fecha', name: 'Talgo, el tren español', about: 'España, 13 minutos, en color', text: 'La película del propio fabricante, desde la construcción del Talgo I hasta el Talgo III.'}
+    },
+    more: 'Noticiarios en la filmoteca polaca', moreText: 'Filmoteka Narodowa ofrece estos cortos en su propia web, en polaco.',
+    newsreels: {
+      1927: 'El trabajo en una fábrica de locomotoras de Varsovia',
+      1946: 'Los primeros trenes eléctricos de Varsovia a Otwock tras la guerra',
+      1951: 'El tendido de la catenaria en las líneas de cercanías de Varsovia',
+      1960: 'La estación Warszawa Gdańska, un año después de su apertura',
+      1974: 'La construcción de Warszawa Centralna'
+    }
+  },
   quiz: {
     nav: 'El examen', title: 'Billetes, por favor',
     intro: 'Diez preguntas sobre el registro. El revisor te pica el billete por cada acierto.',

@@ -27,7 +27,7 @@
   },
   regions: {
     warsaw: {
-      nav: 'Mapa Warszawy', title: 'Warszawa na szynach',
+      nav: 'Warszawa', title: 'Warszawa na szynach',
       intro: 'Przesuwaj rok i patrz, jak rośnie metro, albo dotknij stacji.',
       alt: 'Mapa sieci tramwajowej i metra w Warszawie',
       before: 'Metra jeszcze nie ma. Tunele drąży się od jedenastu lat.',
@@ -36,7 +36,7 @@
       legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Tramwaje dziś', wkd: 'Podmiejska linia WKD dziś'}
     },
     poland: {
-      nav: 'Mapa Polski', title: 'Linie, z których powstała sieć',
+      nav: 'Polska', title: 'Linie, z których powstała sieć',
       intro: 'Prusy, Rosja i Austria budowały tu koleje każde po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza.',
       alt: 'Mapa otwarć historycznych linii kolejowych w Polsce',
       note: 'Wybór najważniejszych linii, narysowanych po dzisiejszych torach. Cienkie szare linie to obecna sieć.',
@@ -122,6 +122,27 @@
   dossier: {
     speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano',
     photo: 'Zdjęcie', platform: 'Peron warszawskiego metra', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
+  },
+  films: {
+    nav: 'Filmy', title: 'Tak było, na filmie',
+    intro: 'Tramwaje, dworce i pociągi sfilmowane w swoich czasach, od 1909 roku do lat 70.',
+    play: 'Odtwórz', source: 'Film', notice: 'Przeglądarka łączy się z YouTube dopiero po naciśnięciu przycisku. YouTube może wyświetlić reklamy.', terms: 'Warunki', privacy: 'prywatność',
+    items: {
+      barcelona: {when: '1909', name: 'Barcelona z tramwaju', about: 'Barcelona, 1,5 minuty', text: 'Kamera jedzie z przodu tramwaju, wśród wozów, rowerów i machających do niej ludzi. Film nakręcił Ricardo de Baños.'},
+      tren: {when: '1940', name: 'Pociąg', about: 'Hiszpania, 13,5 minuty', text: 'Dworce, tory i wagony z początku lat 40.'},
+      renfe: {when: 'Lata 40.', name: 'Renfe w latach 40.', about: 'Hiszpania, 3,5 minuty, niemy', text: 'Od starych wagonów i parowozów po srebrny opływowy pociąg.'},
+      ruins: {when: '1947', name: 'Rozbiórka zniszczonego dworca', about: 'Warszawa, 1 minuta', text: 'Robotnicy z kilofami, spawacze i dźwigi usuwają szczątki warszawskiego dworca, dwa lata po wojnie.'},
+      traffic: {when: 'Lata 70.', name: 'Ruch uliczny w Warszawie', about: 'Warszawa, 4 minuty, w kolorze', text: 'Czerwono-kremowe tramwaje, tłumy i milicjantka w bieli kierująca ruchem.'},
+      talgo: {when: 'Bez daty', name: 'Talgo, hiszpański pociąg', about: 'Hiszpania, 13 minut, w kolorze', text: 'Film samego producenta, od budowy Talgo I po Talgo III.'}
+    },
+    more: 'Kroniki w Filmotece Narodowej', moreText: 'Filmoteka Narodowa udostępnia te krótkie filmy na swojej stronie.',
+    newsreels: {
+      1927: 'Praca w warszawskiej fabryce parowozów',
+      1946: 'Pierwsze po wojnie pociągi elektryczne z Warszawy do Otwocka',
+      1951: 'Zakładanie sieci trakcyjnej na podwarszawskich liniach',
+      1960: 'Dworzec Gdański w rok po otwarciu',
+      1974: 'Budowa Dworca Centralnego'
+    }
   },
   quiz: {
     nav: 'Quiz', title: 'Bilety do kontroli',
