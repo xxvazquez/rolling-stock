@@ -1,0 +1,9 @@
+# System and editor files
+.DS_Store
+.claude/
+.vscode/
+.idea/
+
+# Map downloads and script leftovers
+tools/cache/
+__pycache__/
