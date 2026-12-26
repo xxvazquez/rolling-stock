@@ -30,6 +30,14 @@ const SITE = {
         Oława: {minor: true}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},
         Granica: {minor: true}, Gdynia: {minor: true, side: 'left'}, Białystok: {side: 'above'}
       }
+    },
+    {
+      id: 'spain', kind: 'country', tone: '', from: 1848, to: 2023, start: 2023,
+      river: {width: 5},
+      labels: {
+        Portbou: {side: 'left', minor: true}, Vigo: {side: 'above'}, Santiago: {minor: true}, Irún: {minor: true}, Gijón: {minor: true}, Zaragoza: {side: 'left'}, Cádiz: {side: 'left'}, Tarragona: {minor: true}, Albacete: {side: 'above', minor: true}, Ourense: {minor: true},
+        Zamora: {side: 'left', minor: true}, Barcelona: {side: 'left'}
+      }
     }
   ]
 };

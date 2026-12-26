@@ -51,6 +51,28 @@
         'warszawa-lublin': 'Warszawa – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Magistrala Węglowa',
         'radom-tunel': 'Warszawa – Radom, Tunel – Kraków', 'cmk': 'Centralna Magistrala Kolejowa (CMK)'
       }
+    },
+    spain: {
+      nav: 'Hiszpania', title: 'Od Mataró do dużych prędkości',
+      intro: 'Pierwsza kolej w kontynentalnej Hiszpanii biegła z Barcelony wzdłuż wybrzeża. W 1992 roku otwarto pierwszą linię drugiej sieci, dla pociągów dużych prędkości.',
+      alt: 'Mapa otwarć historycznych linii kolejowych w kontynentalnej Hiszpanii',
+      note: 'Główne linie kontynentalnej Hiszpanii na dzisiejszych torach. Każda pojawia się z otwarciem ostatniego odcinka; części bywają starsze. Linie dużych prędkości są niebieskie, inne koleje cienkie i szare.',
+      cities: {Sevilla: 'Sewilla', Córdoba: 'Kordoba', Valencia: 'Walencja', Madrid: 'Madryt', Zaragoza: 'Saragossa', Cádiz: 'Kadyks', Málaga: 'Malaga', Cartagena: 'Kartagena', Granada: 'Grenada'},
+      lines: {
+        'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madryt – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
+        'valencia-jativa': 'Walencja – Xàtiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Kordoba – Sewilla',
+        'jativa-almansa': 'Xàtiva – Almansa', 'sevilla-cadiz': 'Sewilla – Kadyks', 'zaragoza-barcelona': 'Saragossa – Lleida – Barcelona',
+        'madrid-zaragoza': 'Madryt – Saragossa', 'madrid-irun': 'Madryt – Burgos – Irún', 'albacete-cartagena': 'Albacete – Murcia – Kartagena',
+        'cordoba-malaga': 'Kordoba – Malaga', 'palencia-santander': 'Palencia – Santander', 'alcazar-cordoba': 'Alcázar – Kordoba',
+        'manzanares-badajoz': 'Manzanares – Badajoz', 'valencia-tarragona': 'Walencja – Tarragona', 'barcelona-portbou': 'Barcelona – Girona – Portbou',
+        'palencia-coruna': 'Palencia – León – A Coruña', 'leon-gijon': 'León – Gijón', 'zamora-santiago': 'Zamora – Ourense – Santiago',
+        'madrid-burgos': 'Madryt – Aranda – Burgos', 'ave-sevilla': 'Madryt – Sewilla, duże prędkości', 'ave-valladolid': 'Madryt – Segovia – Valladolid, duże prędkości', 'ave-malaga': 'Kordoba – Malaga, duże prędkości',
+        'ave-barcelona': 'Madryt – Barcelona, duże prędkości', 'ave-valencia': 'Madryt – Cuenca – Walencja, duże prędkości', 'ave-albacete': 'Cuenca – Albacete, duże prędkości',
+        'ave-coruna': 'Ourense – Santiago – A Coruña, duże prędkości', 'ave-figueres': 'Barcelona – Figueres, duże prędkości', 'ave-alicante': 'Albacete – Alicante, duże prędkości',
+        'ave-vigo': 'Santiago – Vigo, duże prędkości', 'ave-leon': 'Valladolid – León, duże prędkości', 'ave-zamora': 'Olmedo – Zamora, duże prędkości',
+        'ave-granada': 'Antequera – Grenada, duże prędkości', 'ave-ourense': 'Zamora – Ourense, duże prędkości', 'ave-badajoz': 'Plasencia – Badajoz, duże prędkości',
+        'ave-burgos': 'Valladolid – Burgos, duże prędkości', 'ave-murcia': 'Alicante – Murcia, duże prędkości', 'ave-asturias': 'La Robla – Pola de Lena, duże prędkości'
+      }
     }
   },
   stations: {

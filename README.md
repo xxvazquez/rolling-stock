@@ -15,6 +15,7 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 | How they work | Drive a cutaway tram, metro, electric train or steam engine |
 | Map of Warsaw | Slide through the years and watch the metro grow, or tap a station |
 | Map of Poland | See the main railway lines appear between 1842 and 1977 |
+| Map of Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
 | The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | Stations | Read about ten stations in Warsaw and the rest of Poland |
 | The race | Send vehicles down 100 km at top speed |
@@ -105,6 +106,8 @@ The scripts are plain files, not modules, so the page also works when opened str
 
 1. Describe it in `tools/maps.json`, then run `python3 tools/build_maps.py`. The first run downloads about 50 MB of open map data.
 2. Add an entry to `regions` in `data/site.js` and its words to each file in `lang/`.
+
+A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 
 City maps expect the same layers as Warsaw: river, city border, trams, metro and one suburban line.
 

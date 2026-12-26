@@ -5,6 +5,7 @@
 
 Downloads are kept in tools/cache (about 50 MB, ignored by git) and reused.
 City maps come from OpenStreetMap through the Overpass API, country maps from Natural Earth.
+Natural Earth has no high-speed lines, so a country can ask OpenStreetMap for them with "fast".
 Needs Python 3.9 or later and nothing else.
 """
 import heapq
@@ -194,11 +195,14 @@ def country(name, cfg):
     rivers = [f for f in layer("ne_10m_rivers_lake_centerlines") if (f["properties"].get("name_en") or f["properties"].get("name")) in cfg["rivers"]]
     rails = [flat(line) for f in layer("ne_10m_railroads") for line in parts(f) if any(map(inside, line))]
     place = {town: project(*at) for town, at in cfg["places"].items()}
-    graph = network(rails, 1)
+    slow, fast = network(rails, 1), {}
+    if "fast" in cfg:
+        fast = network([[project(p["lon"], p["lat"]) for p in e["geometry"]] for e in fetch(f"{name}-fast", OVERPASS, cfg["fast"])["elements"]], 1)
     lines = []
     for line in cfg["lines"]:
         legs = [(place[a], place[b]) for chain in line["via"] for a, b in zip(chain, chain[1:])]
-        lines.append([line["year"], line["id"], "".join(svg([a, *route(graph, a, b, 1.35, 9), b], .7) for a, b in legs)])
+        graph = fast if line.get("fast") else slow
+        lines.append([line["year"], line["id"], "".join(svg([a, *route(graph, a, b, cfg.get("detour", 1.35), 9), b], .7) for a, b in legs), *(["fast"] if line.get("fast") else [])])
     return {
         "w": WIDTH, "h": height,
         "land": "".join(svg(flat(polygon[0]), .8, True) for polygon in parts(land)),

@@ -51,6 +51,28 @@
         'warszawa-lublin': 'Varsovia – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Línea troncal del carbón',
         'radom-tunel': 'Varsovia – Radom, Tunel – Cracovia', 'cmk': 'Línea troncal central (CMK)'
       }
+    },
+    spain: {
+      nav: 'España', title: 'De Mataró a la alta velocidad',
+      intro: 'El primer ferrocarril de la España peninsular salía de Barcelona y seguía la costa. En 1992 se abrió la primera línea de una segunda red, la de alta velocidad.',
+      alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en la España peninsular',
+      note: 'Líneas clave de la España peninsular sobre las vías actuales. Cada una aparece al abrirse su último tramo; hay partes más antiguas. En azul, la alta velocidad; en gris fino, otros ferrocarriles.',
+      cities: {},
+      lines: {
+        'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madrid – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
+        'valencia-jativa': 'Valencia – Játiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Córdoba – Sevilla',
+        'jativa-almansa': 'Játiva – Almansa', 'sevilla-cadiz': 'Sevilla – Cádiz', 'zaragoza-barcelona': 'Zaragoza – Lérida – Barcelona',
+        'madrid-zaragoza': 'Madrid – Zaragoza', 'madrid-irun': 'Madrid – Burgos – Irún', 'albacete-cartagena': 'Albacete – Murcia – Cartagena',
+        'cordoba-malaga': 'Córdoba – Málaga', 'palencia-santander': 'Palencia – Santander', 'alcazar-cordoba': 'Alcázar – Córdoba',
+        'manzanares-badajoz': 'Manzanares – Badajoz', 'valencia-tarragona': 'Valencia – Tarragona', 'barcelona-portbou': 'Barcelona – Girona – Portbou',
+        'palencia-coruna': 'Palencia – León – A Coruña', 'leon-gijon': 'León – Gijón', 'zamora-santiago': 'Zamora – Ourense – Santiago',
+        'madrid-burgos': 'Madrid – Aranda – Burgos', 'ave-sevilla': 'Madrid – Sevilla, alta velocidad', 'ave-valladolid': 'Madrid – Segovia – Valladolid, alta velocidad', 'ave-malaga': 'Córdoba – Málaga, alta velocidad',
+        'ave-barcelona': 'Madrid – Barcelona, alta velocidad', 'ave-valencia': 'Madrid – Cuenca – Valencia, alta velocidad', 'ave-albacete': 'Cuenca – Albacete, alta velocidad',
+        'ave-coruna': 'Ourense – Santiago – A Coruña, alta velocidad', 'ave-figueres': 'Barcelona – Figueras, alta velocidad', 'ave-alicante': 'Albacete – Alicante, alta velocidad',
+        'ave-vigo': 'Santiago – Vigo, alta velocidad', 'ave-leon': 'Valladolid – León, alta velocidad', 'ave-zamora': 'Olmedo – Zamora, alta velocidad',
+        'ave-granada': 'Antequera – Granada, alta velocidad', 'ave-ourense': 'Zamora – Ourense, alta velocidad', 'ave-badajoz': 'Plasencia – Badajoz, alta velocidad',
+        'ave-burgos': 'Valladolid – Burgos, alta velocidad', 'ave-murcia': 'Alicante – Murcia, alta velocidad', 'ave-asturias': 'La Robla – Pola de Lena, alta velocidad'
+      }
     }
   },
   stations: {

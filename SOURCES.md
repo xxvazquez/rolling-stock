@@ -84,6 +84,16 @@ Years and descriptions follow each publisher. What is seen on screen was checked
 - **Grouping:** ZTM files all versions of the 105N, 116N and 120N under one name each. The page keeps the usual finer names.
 - **Terms:** ZTM allows [reuse](https://ztm.bip.warszawa.pl/ponowne-wykorzystanie-informacji) if the source, the date and any processing are stated. The page states all three.
 
+## Map of Spain
+
+A line carries the year in which its last stretch opened.
+
+- **Most opening years:** [Cronología del ferrocarril de España](https://fcmaf.es/Publicaciones/Cronologia_Ferrocarril_Espa%C3%B1a.pdf), edition of January 2026, by C. E. Torres Mendoza and J. C. López Peco for the railway friends' federation of Castilla-La Mancha.
+- **Córdoba to Málaga, 1865:** [Málaga city archive](https://archivomunicipal.malaga.eu/opencms/export/sites/archivo-municipal/.content/documentos/documentos-siglo-xix/llegada-ferrocarril.pdf), seen as a search summary.
+- **Palencia to Santander, 1866:** [Grace's Guide](https://www.gracesguide.co.uk/Santander_and_Alar-del-Rey_Railway), seen as a search summary.
+- **Barcelona to Portbou, 1878:** Wikipedia, on the [line](https://en.wikipedia.org/wiki/Barcelona%E2%80%93Cerb%C3%A8re_railway) and on [Portbou station](https://en.wikipedia.org/wiki/Portbou_railway_station).
+- **Sevilla to Cádiz, 1861:** still needs a firm source. [Spanish Wikipedia](https://es.wikipedia.org/wiki/Historia_del_ferrocarril_en_Espa%C3%B1a) says it was finished two years after the 1859 line to Córdoba; other works give 1854 or 1856.
+
 ## Resting on Wikipedia and the works it cites
 
 Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here. So do the TW 6000 tram in the machines section ([English](https://en.wikipedia.org/wiki/TW_6000) and [German](https://de.wikipedia.org/wiki/%C3%9Cstra-Reihe_TW_6000) articles) and the names of the steam engine’s parts, which come from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png).
@@ -107,6 +117,7 @@ The network is simplified and distances are rounded.
 
 - **TW 6000 tram:** each motor has 217 kW in two sources and 218 kW in one. The page uses 217. Its supply is given as 600 or 750 V, so the page gives none.
 - **EN57:** totals of 1,412, 1,429 and 1,452 are quoted. The page uses 1,452, which is 1,412 for Poland and 40 for Yugoslavia.
+- **Valencia to Tarragona:** the Cronología has it in service in 1867, Wikipedia opens it in 1868. The map uses 1867.
 - **EP08:** 15 is the usual count; one author gives 14.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW, so the page gives none.
 - **Impuls:** the record is quoted as 225 or 226 km/h.

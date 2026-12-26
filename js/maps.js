@@ -58,7 +58,7 @@ const KINDS = {
       years: [...new Set(paths.lines.map(line => line[0]))],
       svg: () => `<clipPath id="clip-${region.id}"><path d="${paths.land}"/></clipPath><path class="land" d="${paths.land}"/>
         <g clip-path="url(#clip-${region.id})"><path class="river" stroke-width="${region.river.width}" d="${paths.rivers}"/><path class="rail" d="${paths.rail}"/></g>
-        ${paths.lines.map(([year, , d]) => `<path class="line" data-year="${year}" d="${d}"/>`).join('')}
+        ${paths.lines.map(([year, , d, speed = '']) => `<path class="line ${speed}" data-year="${year}" d="${d}"/>`).join('')}
         ${paths.cities.map(([name, x, y]) => `<circle class="town ${region.labels[name]?.minor ? 'minor' : ''}" cx="${x}" cy="${y}" r="7"/>${label(words('cities')[name] ?? name, x, y - 8, region.labels[name], 12)}`).join('')}`,
       panel: () => `<ol class="lines"></ol><p class="small">${words('note')}</p>`,
       show(root, year) {
@@ -67,7 +67,7 @@ const KINDS = {
           el.classList.toggle('hide', +el.dataset.year > year);
           el.classList.toggle('new', +el.dataset.year === newest);
         }
-        root.querySelector('.lines').innerHTML = seen.toReversed().map(([y, id]) => `<li class="${y === newest ? 'new' : ''}"><b>${y}</b><span>${words('lines')[id]}</span></li>`).join('');
+        root.querySelector('.lines').innerHTML = seen.toReversed().map(([y, id, , speed = '']) => `<li class="${speed} ${y === newest ? 'new' : ''}"><b>${y}</b><span>${words('lines')[id]}</span></li>`).join('');
       },
       bind() {}
     };

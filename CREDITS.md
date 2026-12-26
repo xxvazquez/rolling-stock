@@ -102,7 +102,8 @@ Both drawings in `data/drawings.js` were cropped, freed of their own labels and 
 ## Maps
 
 - Warsaw tram, metro, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.
-- Poland outline, rivers and railways: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- Spanish high-speed tracks: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0, as above.
+- Outlines, rivers and other railways of Poland and Spain: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 
 ## Typefaces
 
