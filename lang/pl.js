@@ -113,7 +113,7 @@
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku'
   },
   footer: {
-    explore: 'Na stronie', project: 'Projekt', data: 'Mapy i zdjęcia',
+    project: 'Projekt', data: 'Mapy i zdjęcia',
     code: 'Kod źródłowy', mistake: 'Zgłoś błąd', licence: 'Zasady korzystania', credits: 'Licencje zdjęć i map',
     osm: '© autorzy OpenStreetMap', earth: 'Natural Earth', commons: 'Wikimedia Commons',
     rights: '© {year} {owner}. Wszelkie prawa zastrzeżone. Zdjęcia i mapy zachowują własne licencje.', top: 'Do góry'
