@@ -505,7 +505,7 @@
       name: 'Sóller tram', years: 'since 1913', where: 'Sóller, Mallorca',
       lead: 'A tram that links the town of Sóller with its harbour. It has run since 4 October 1913.',
       facts: [
-        'Cars 1 to 3 are the originals. Cars 20 to 24 came from Lisbon.',
+        'Cars 1 to 3 are the originals. Cars 20 to 24 came from Lisbon; the photograph shows number 21.',
         'The gauge is 914 mm, or three English feet.',
         'It once carried more than people: fish, coal, and mines and torpedoes too.'
       ]

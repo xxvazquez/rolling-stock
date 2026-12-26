@@ -505,7 +505,7 @@
       name: 'Tramwaj w Sóller', years: 'od 1913', where: 'Sóller, Majorka',
       lead: 'Tramwaj, który łączy miasteczko Sóller z portem. Jeździ od 4 października 1913 roku.',
       facts: [
-        'Wagony od 1 do 3 są oryginalne. Wagony od 20 do 24 przyjechały z Lizbony.',
+        'Wagony od 1 do 3 są oryginalne. Wagony od 20 do 24 przyjechały z Lizbony; na zdjęciu jest wóz numer 21.',
         'Rozstaw szyn wynosi 914 mm, czyli trzy stopy angielskie.',
         'Woził nie tylko ludzi, ale też ryby, węgiel, a nawet miny i torpedy.'
       ]

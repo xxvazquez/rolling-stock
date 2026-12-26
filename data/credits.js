@@ -532,13 +532,13 @@ const CREDITS = {
   "h": 700
  },
  "soller": {
-  "title": "FS-tranvia-1-soller-09-10-2013-fws-01.jpg",
-  "by": "Francisco Welter-Schultes",
-  "lic": "CC0",
-  "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "page": "https://commons.wikimedia.org/wiki/File:FS-tranvia-1-soller-09-10-2013-fws-01.jpg",
+  "title": "Tranvia de Soller R21.jpg",
+  "by": "Marc Ryckaert (MJJR)",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tranvia_de_Soller_R21.jpg",
   "w": 1000,
-  "h": 719
+  "h": 688
  },
  "pcc": {
   "title": "MadridCAF1969.jpg",
