@@ -6,7 +6,7 @@
   subtitle: 'Registro ilustrado de los tranvías, metros y trenes de Polonia y España',
   coverAlt: 'Locomotora de vapor carenada Pm36-1 ante su depósito en 1937',
   coverCaption: 'Pm36-1, construida en Chrzanów en 1937 para alcanzar 140 km/h',
-  logo: {admit: 'UN VIAJERO', tagline: 'Tranvías, metros y trenes'},
+  logo: {admit: 'BILLETE SENCILLO', tagline: 'Tranvías, metros y trenes'},
   language: 'Idioma',
   contents: 'Contenido',
   kinds: {all: 'Todos', tram: 'Tranvías', metro: 'Metros', train: 'Trenes'},
@@ -96,7 +96,7 @@
       i_kitchen: {title: 'Cocina', text: 'La cocina del coche restaurante 3348 D de Wagons-Lits, de 1928.'},
       i_wars: {title: 'Una cama para la noche', text: 'Una cama en un coche cama polaco de la compañía WARS.'},
       i_sollercab: {title: 'El puesto del conductor', text: 'Los mandos de un tranvía de Sóller, en Mallorca.'},
-      i_7000: {title: 'Metro diáfano', text: 'Un tren de la serie 7000 del metro de Madrid. Se puede pasar andando de un coche a otro.'},
+      i_7000: {title: 'De punta a punta', text: 'Un tren de la serie 7000 del metro de Madrid. Se puede pasar andando de un coche a otro.'},
       i_s103: {title: 'Cafetería', text: 'El coche cafetería de un tren de alta velocidad S-103 de Renfe.'},
       i_varsovia: {title: 'Metro de Varsovia', text: 'Interior de un Škoda Varsovia, en el metro de Varsovia desde 2022.'}
     }
