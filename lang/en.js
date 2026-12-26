@@ -67,6 +67,15 @@
     speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built',
     photo: 'Photo', platform: 'A Warsaw metro platform', earlier: 'Earlier', close: 'Close', later: 'Later'
   },
+  quiz: {
+    nav: 'The quiz', title: 'Tickets, please',
+    intro: 'Ten questions from the register. The conductor punches your ticket for each right answer.',
+    ticket: 'Your ticket', start: 'Start the quiz', next: 'Next question', finish: 'See the result', again: 'Play again', more: 'Open the dossier',
+    ask: {photo: 'Which vehicle is this?', older: 'Which came first?', faster: 'Which is faster?', longer: 'Which is longer?'},
+    hidden: 'Close-up of a vehicle', hit: 'Right.', miss: 'Not this time.',
+    score: '{n} out of {all}', best: 'Your best so far: {n} out of {all}.',
+    ranks: {first: 'First class. The conductor salutes you.', second: 'Second class. A window seat is yours.', third: 'Third class. Wooden bench, good company.', none: 'No valid ticket. Please leave at the next stop.'}
+  },
   chronicle: {nav: 'Chronicle', title: 'Chronicle', events: 'Events in order', earlier: 'Earlier events', later: 'Later events'},
   about: {
     nav: 'About', title: 'About',

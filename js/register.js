@@ -11,7 +11,7 @@ function cards() {
   shown = all.filter(v => (kind === 'all' || v.kind === kind) && [v.name, v.maker, v.where, v.years].join(' ').toLowerCase().includes(query));
   $('kinds').innerHTML = App.choices(t('kinds'), kind);
   $('count').textContent = shown.length ? t('register.count', {n: shown.length, all: all.length}) : t('register.none');
-  $('cards').innerHTML = shown.map(v => `<button type="button" class="card ${v.kind}" data-id="${v.id}"><div class="top"><span>${t(`kind.${v.kind}`)}</span><span>${v.y}</span></div>
+  $('cards').innerHTML = shown.map(v => `<button type="button" class="card ${v.kind}" data-dossier="${v.id}"><div class="top"><span>${t(`kind.${v.kind}`)}</span><span>${v.y}</span></div>
     <div class="pic">${App.photo(v.photos[0])}</div><div class="stub"><h3>${v.name}</h3><span>${v.where}</span>${v.len ? bar(v.len) : ''}</div></button>`).join('');
 }
 
@@ -37,13 +37,15 @@ function dossier(id) {
   box.scrollTop = 0;
 }
 function move(step) {
-  dossier(shown[(shown.findIndex(v => v.id === open) + step + shown.length) % shown.length].id);
+  const list = shown.some(v => v.id === open) ? shown : App.vehicles();
+  dossier(list[(list.findIndex(v => v.id === open) + step + list.length) % list.length].id);
   box.querySelector(`[data-go="${step}"]`).focus({preventScroll: true});
 }
 
 App.onChoice($('kinds'), key => { kind = key; cards(); });
 $('find').addEventListener('input', cards);
-$('cards').addEventListener('click', e => { const card = e.target.closest('.card'); if (card) dossier(card.dataset.id); });
+// Any button with data-dossier opens a dossier, here or in the quiz.
+document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) dossier(b.dataset.dossier); });
 box.addEventListener('click', e => {
   const step = e.target.closest('[data-go]')?.dataset.go;
   if (e.target === box || step === '0') box.close();

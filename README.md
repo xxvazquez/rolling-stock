@@ -17,6 +17,7 @@ An illustrated register of the trams, metro and trains of Warsaw and Poland, fro
 | Map of Poland | See the main railway lines appear between 1842 and 1977 |
 | The race | Send vehicles down 100 km at top speed |
 | The register | Open 35 vehicles with photos, figures and facts |
+| The quiz | Answer ten questions and get your ticket punched |
 | Chronicle | Browse dated events from 1798 to 2026 |
 
 ## Open it
