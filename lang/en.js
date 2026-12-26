@@ -84,6 +84,23 @@
     filter: 'Filter by kind', country: 'Filter by country', countries: {all: 'All countries', pl: 'Poland', es: 'Spain'}, find: 'Find', placeholder: 'Name, maker or city',
     count: '{n} of {all} vehicles', none: 'Nothing matches. Try a city or a maker, such as Kraków or Pesa.'
   },
+  inside: {
+    nav: 'Inside', title: 'Step inside',
+    intro: 'Wooden benches, a made-up bed, a kitchen on wheels. Polish and Spanish interiors, with a few from the Wagons-Lits company.',
+    open: 'Open the dossier',
+    captions: {
+      i_fresa: {title: 'Wooden carriage', text: 'Inside a wooden carriage of the Strawberry Train, a heritage train that runs from Madrid to Aranjuez.'},
+      c31: {title: 'Bare metal and wood', text: 'A historic Madrid metro car with wooden seats and riveted metal left in view, at an exhibition in Chamartín station in 2024.'},
+      i_lits: {title: 'Inlaid panels', text: 'A Wagons-Lits carriage, its walls panelled in inlaid wood.'},
+      i_ciwl: {title: 'Dining car', text: 'Wagons-Lits dining car number 4216.'},
+      i_kitchen: {title: 'Kitchen', text: 'The kitchen of Wagons-Lits dining car 3348 D, from 1928.'},
+      i_wars: {title: 'A bed for the night', text: 'A bed in a Polish sleeping car of the WARS company.'},
+      i_sollercab: {title: 'The driver’s place', text: 'The controls of a Sóller tram, on Mallorca.'},
+      i_7000: {title: 'Walk-through metro', text: 'A Series 7000 train of the Madrid metro. You can walk from one car to the next.'},
+      i_s103: {title: 'Cafeteria', text: 'The cafeteria car of a Renfe S-103 high-speed train.'},
+      i_varsovia: {title: 'Warsaw metro', text: 'Inside a Škoda Varsovia, on the Warsaw metro since 2022.'}
+    }
+  },
   dossier: {
     speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built',
     photo: 'Photo', platform: 'A Warsaw metro platform', earlier: 'Earlier', close: 'Close', later: 'Later'
@@ -107,7 +124,7 @@
     ],
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first.',
-    pictures: 'Photographs come from Wikimedia Commons and have been scaled and tinted.',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The interiors are shown in colour.',
     credits: 'Photograph credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917'

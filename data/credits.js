@@ -558,6 +558,60 @@ const CREDITS = {
   "w": 990,
   "h": 740
  },
+ "c31": {
+  "title": "Chamartín, exposición de metro, 2024 (31).jpg",
+  "by": "Draceane",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chamart%C3%ADn,_exposici%C3%B3n_de_metro,_2024_(31).jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "i_fresa": {
+  "title": "Interior de un coche de madera - Tren de la fresa - Madrid 01.jpg",
+  "by": "Javier Perez Montes",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_de_un_coche_de_madera_-_Tren_de_la_fresa_-_Madrid_01.jpg",
+  "w": 1000,
+  "h": 1500
+ },
+ "i_lits": {
+  "title": "Interior de un Wagon-Lit.jpg",
+  "by": "Tamorlan",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_de_un_Wagon-Lit.jpg",
+  "w": 1000,
+  "h": 1500
+ },
+ "i_ciwl": {
+  "title": "CIWL 4216 intérieur.jpg",
+  "by": "A1AA1A",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CIWL_4216_int%C3%A9rieur.jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "i_kitchen": {
+  "title": "CIWL Dining Car Kitchen.jpg",
+  "by": "Pechristener",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CIWL_Dining_Car_Kitchen.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "i_wars": {
+  "title": "Wagon sypialny WARS.jpg",
+  "by": "Travelarz",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wagon_sypialny_WARS.jpg",
+  "w": 1000,
+  "h": 750
+ },
  "i_s103": {
   "title": "202112 Interior of the Cafeteria Car of Renfe S-103.jpg",
   "by": "MNXANL",

@@ -18,6 +18,7 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 | The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | The race | Send vehicles down 100 km at top speed |
 | The register | Open 51 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country |
+| Inside | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
 | The quiz | Answer ten questions and get your ticket punched |
 | Chronicle | Browse dated events from 1798 to 2026 |
 
@@ -43,6 +44,7 @@ css/style.css       all styling, light and dark
 lang/               every word on the page, one file per language
 data/site.js        settings: maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
+data/interiors.js   the interiors gallery: photos and the vehicles they belong to
 data/credits.js     photo authors and licences
 data/journey.js     the route game: cities, borders, roads and railways by year
 data/map-paths.js   map drawings, generated
@@ -64,6 +66,12 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
 2. Add a line with the figures to `data/vehicles.js`. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish.
 3. Add the words under the same id in each file in `lang/`.
+
+**An interior**
+
+1. Add the photo and its credit as for a vehicle.
+2. Add a line to `data/interiors.js`, with the vehicle's id if it is in the register.
+3. Add a title and text under `inside.captions` in each file in `lang/`.
 
 **A language**
 

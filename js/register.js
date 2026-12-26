@@ -46,7 +46,7 @@ function move(step) {
 App.onChoice($('kinds'), key => { kind = key; cards(); });
 App.onChoice($('countries'), key => { country = key; cards(); });
 $('find').addEventListener('input', cards);
-// Any button with data-dossier opens a dossier, here or in the quiz.
+// Any button with data-dossier opens a dossier, here, in the gallery or in the quiz.
 document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) dossier(b.dataset.dossier); });
 box.addEventListener('click', e => {
   const step = e.target.closest('[data-go]')?.dataset.go;

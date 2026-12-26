@@ -84,6 +84,23 @@
     filter: 'Filtruj według rodzaju', country: 'Filtruj według kraju', countries: {all: 'Wszystkie kraje', pl: 'Polska', es: 'Hiszpania'}, find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
     count: 'Pokazano {n} z {all} pojazdów', none: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.'
   },
+  inside: {
+    nav: 'Wnętrza', title: 'Zajrzyj do środka',
+    intro: 'Drewniane ławki, pościelone łóżko, kuchnia na kołach. Wnętrza polskie i hiszpańskie oraz kilka z wagonów towarzystwa Wagons-Lits.',
+    open: 'Otwórz kartę pojazdu',
+    captions: {
+      i_fresa: {title: 'Drewniany wagon', text: 'Wnętrze drewnianego wagonu Pociągu Truskawkowego, zabytkowego składu kursującego z Madrytu do Aranjuezu.'},
+      c31: {title: 'Goły metal i drewno', text: 'Zabytkowy wagon madryckiego metra z drewnianymi siedzeniami i odsłoniętym nitowanym metalem, na wystawie na stacji Chamartín w 2024 roku.'},
+      i_lits: {title: 'Intarsjowane ściany', text: 'Wagon towarzystwa Wagons-Lits, ze ścianami wyłożonymi intarsjowanym drewnem.'},
+      i_ciwl: {title: 'Wagon restauracyjny', text: 'Wagon restauracyjny Wagons-Lits numer 4216.'},
+      i_kitchen: {title: 'Kuchnia', text: 'Kuchnia w wagonie restauracyjnym Wagons-Lits numer 3348 D z 1928 roku.'},
+      i_wars: {title: 'Łóżko na noc', text: 'Łóżko w polskim wagonie sypialnym firmy WARS.'},
+      i_sollercab: {title: 'Miejsce motorniczego', text: 'Pulpit tramwaju w Sóller na Majorce.'},
+      i_7000: {title: 'Metro bez drzwi między wagonami', text: 'Pociąg serii 7000 madryckiego metra. Można przejść z jednego wagonu do drugiego.'},
+      i_s103: {title: 'Bar', text: 'Wagon barowy pociągu dużych prędkości Renfe S-103.'},
+      i_varsovia: {title: 'Warszawskie metro', text: 'Wnętrze pociągu Škoda Varsovia, który jeździ w warszawskim metrze od 2022 roku.'}
+    }
+  },
   dossier: {
     speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano',
     photo: 'Zdjęcie', platform: 'Peron warszawskiego metra', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
@@ -107,7 +124,7 @@
     ],
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane i zabarwione.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Wnętrza są pokazane w kolorze.',
     credits: 'Autorzy zdjęć',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku'
