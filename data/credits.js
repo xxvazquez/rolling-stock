@@ -1,4 +1,4 @@
-// Picture credits, one per file in photos/, plus the engraving in the logo (img/engine.png). All images come from Wikimedia Commons.
+// Picture credits, one per file in photos/, plus the engraving in the logo (img/engine.png) and the drawings in data/drawings.js (d_*). All images come from Wikimedia Commons.
 const CREDITS = {
  "engine": {
   "title": "Early steam locomotive pulling open passenger carriages (Kolej zelazna), ca. 1840-1850 engraving (Polona G.5578-I).jpg",
@@ -728,5 +728,23 @@ const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:New_%C5%81%C3%B3d%C5%BA_Fabryczna_station,_main_entrance,_oct_2016.jpg",
   "w": 1000,
   "h": 572
+ },
+ "d_tram": {
+  "title": "Technical drawing TW6000.svg",
+  "by": "Ivangricenko",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Technical_drawing_TW6000.svg",
+  "w": 1557,
+  "h": 498
+ },
+ "d_steam": {
+  "title": "Steam locomotive.svg",
+  "by": "Jooja",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive.svg",
+  "w": 512,
+  "h": 362
  }
 };

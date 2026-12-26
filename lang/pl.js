@@ -16,6 +16,7 @@
     title: 'Jak to działa',
     intro: 'Stalowe koła toczą się po stalowych szynach prawie bez oporu, ale mają też słabą przyczepność i długą drogę hamowania. Maszyny różni przede wszystkim to, skąd biorą energię. Chwyć nastawnik i sprawdź.',
     choose: 'Wybierz maszynę', handle: 'Nastawnik jazdy', speed: 'Prędkość',
+    drawing: 'Rysunek', changed: 'Przycięty, z dodanymi oznaczeniami i ruchem.',
     acts: {on: 'Rozruch', off: 'Wybieg', brake: 'Hamowanie'}
   },
   map: {
@@ -141,7 +142,7 @@
     ],
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki techniczne tramwaju i parowozu.',
     credits: 'Autorzy zdjęć',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku'
@@ -155,15 +156,16 @@
   machines: {
     tram: {
       label: 'Tramwaj',
-      caption: 'Rys. 1. Tramwaj elektryczny. W Warszawie sieć trakcyjna jest zasilana prądem stałym o napięciu 600 V.',
+      caption: 'Rys. 1. Przegubowy tramwaj TW 6000 z Hanoweru: 28,28 m długości i prędkość maksymalna 80 km/h. Droga prądu wewnątrz wagonu jest schematyczna.',
       on: 'Prąd płynie z przewodu w dół, przez silniki, i wraca szynami.',
       off: 'Silniki odpoczywają. Po stalowych szynach tramwaj toczy się jeszcze bardzo długo.',
       brake: 'Silniki stają się prądnicami. Spowalniają tramwaj i oddają prąd do sieci, gdzie mogą go zużyć inni.',
       parts: [
-        'Przewód jezdny nad torem doprowadza prąd.',
+        'Przewód jezdny nad torem doprowadza prąd stały. W Warszawie ma on napięcie 600 V.',
         'Pantograf dociska się od dołu do przewodu i ślizga się po nim.',
-        'Przekształtnik zamienia prąd stały na impulsy, których potrzebują silniki.',
-        'Silniki w wózkach napędzają koła przez przekładnie.',
+        'Elektronika mieści się pod podłogą środkowego członu. Dzieli prąd na impulsy i tak steruje silnikami.',
+        'W każdym skrajnym wózku jest jeden silnik o mocy 217 kW, który napędza obie osie. Drugi taki wózek jest na końcu, którego tu nie widać.',
+        'Środkowe wózki nie mają silników. Podpierają przeguby między członami.',
         'Szyny odprowadzają prąd, więc koła zamykają obwód.'
       ]
     },
@@ -197,16 +199,19 @@
     },
     steam: {
       label: 'Parowóz',
-      caption: 'Rys. 4. Parowóz. Wozi ze sobą własną elektrownię.',
+      caption: 'Rys. 4. Parowóz o układzie osi 1-3-1, z zewnątrz i w przekroju. Wozi ze sobą własną elektrownię.',
       on: 'Para przesuwa tłok tam i z powrotem. Po wykonaniu pracy każda jej porcja z sapnięciem ulatuje kominem.',
       off: 'Przy zamkniętej przepustnicy parowóz toczy się cicho.',
       brake: 'Żeliwne klocki dociskają się do kół. Cała energia ucieka jako ciepło.',
       parts: [
         'W palenisku spala się węgiel.',
         'Gorące spaliny płyną rurami i doprowadzają do wrzenia wodę wokół nich.',
-        'Sucha para zbiera się u góry, a wypuszcza ją przepustnica.',
-        'Para pcha tłok w jedną stronę, potem w drugą.',
-        'Korbowody i wiązary zamieniają ten ruch na obrót i łączą koła ze sobą.'
+        'Para zbiera się w kołpaku u góry, a wypuszcza ją przepustnica.',
+        'W przegrzewaczu para płynie cienkimi rurkami wewnątrz gorących rur. Im gorętsza, tym więcej pracy może wykonać.',
+        'W cylindrze para pcha tłok w jedną stronę, potem w drugą.',
+        'Zużyta para uchodzi dyszą do komina. Po drodze porywa spaliny i podsyca ogień.',
+        'Stawidło decyduje, kiedy para wpływa do cylindra i kiedy z niego wypływa.',
+        'Korbowody i wiązary zamieniają ten ruch na obrót i łączą koła napędne ze sobą.'
       ]
     }
   },

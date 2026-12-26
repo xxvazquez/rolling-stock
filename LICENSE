@@ -8,6 +8,8 @@ Not covered by this notice
 
 - Photographs in photos/ belong to their authors and keep their own licences.
   Each one is listed in CREDITS.md.
+- The tram and steam engine in data/drawings.js are adapted from drawings on
+  Wikimedia Commons and stay under their own CC BY-SA licences. See CREDITS.md.
 - Map paths in data/map-paths.js are drawn from OpenStreetMap data,
   (c) OpenStreetMap contributors, under the Open Database Licence (ODbL) 1.0,
   and from Natural Earth, which is in the public domain. The paths stay

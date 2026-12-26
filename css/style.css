@@ -44,8 +44,9 @@ button,.tabs button{font:inherit;color:inherit}
 .lab{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:18px}
 .lab figure{margin:0}
 #cut{width:100%;border:2px solid var(--ink);border-radius:var(--r) var(--r) 0 0;background:light-dark(#f0d06a,#1b2a22)}
-.desk{display:flex;justify-content:space-between;align-items:center;gap:12px;border:2px solid var(--ink);border-top:0;padding:8px 14px 8px 8px;border-radius:0 0 var(--r) var(--r)}
-#handle{display:flex;gap:6px}
+.desk{border:2px solid var(--ink);border-top:0;border-radius:0 0 var(--r) var(--r)}
+.desk p{display:flex;justify-content:space-between;align-items:baseline;margin:0;padding:10px 20px 8px;border-bottom:2px solid var(--ink)}
+#handle{display:flex;gap:6px;padding:10px}#handle button{flex:1 1 0;padding-inline:8px}
 #speed{font:34px/1 var(--plate);white-space:nowrap}
 #figcap{font-style:italic;font-size:15px;margin-top:8px}
 #now{font-size:19px;line-height:1.45;margin:0 0 14px;padding-bottom:14px;border-bottom:2px solid var(--ink);min-height:6.6em}
@@ -56,6 +57,11 @@ button,.tabs button{font:inherit;color:inherit}
 #cut .solid{fill:var(--ink)}#cut .r{fill:var(--block)}#cut .g{fill:var(--rail)}#cut .thin{fill:none;stroke:var(--ink);stroke-width:2}
 #cut .flow{fill:none;stroke:var(--red);stroke-width:6;stroke-dasharray:16 12;stroke-linejoin:round}
 #cut .off{opacity:.18}
+#cut.sheet{color-scheme:light;background:var(--white)}
+.sheet .wire,.sheet .rail,.sheet .ties,.sheet .mark{fill:none;stroke:var(--ink);stroke-width:2}.sheet .rail{stroke-width:4}.sheet .ties{stroke:var(--soft);stroke-width:8;stroke-dasharray:22 26}.sheet .mark{stroke:var(--white);stroke-width:2.5}
+#cut.sheet .flow{stroke-width:4.5;stroke-dasharray:13 9}#cut.sheet .off{opacity:0}#cut.sheet .back{stroke:var(--green)}#cut.sheet .steam{stroke:var(--blue);stroke-width:4}#cut.sheet .gas{stroke:var(--onblock)}
+#motor{fill:none;stroke-width:4}#motor.pull{stroke:var(--red)}.hot{--shoe:#e2571f}
+.sheet .n>g{transform:scale(var(--k,1))}.sheet.tram{--k:.74}.sheet.steam{--k:1.15}
 #cut .n circle{fill:var(--block);stroke:var(--white);stroke-width:3}#cut .n text{fill:var(--onblock);font:30px var(--plate);text-anchor:middle}
 
 /* maps */
@@ -227,7 +233,7 @@ dd.note{font:14px/1.3 var(--text)}
 }
 @media(max-width:520px){
 .tabs button{padding:4px 11px 2px;font-size:22px}#modes{display:grid;grid-template-columns:1fr 1fr}
-.desk{flex-wrap:wrap;padding:8px}#handle{width:100%}#handle button,.nav button{flex:1 1 auto;padding:4px 8px 2px;font-size:22px}#speed{margin-left:6px}
+.nav button{flex:1 1 auto;padding:4px 8px 2px;font-size:22px}.sheet.tram{--k:1.05}.sheet.steam{--k:1.8}
 .trip label{flex:1 1 40%}.trip select{width:100%}
 }
 @media(prefers-reduced-motion:reduce){*,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

@@ -47,9 +47,10 @@ data/site.js        settings: maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
 data/stations.js    the stations section: order, years and photos
 data/interiors.js   the interiors gallery: photos and the vehicles they belong to
-data/credits.js     photo authors and licences
+data/credits.js     photo and drawing authors and licences
 data/journey.js     the route game: cities, borders, roads and railways by year
 data/map-paths.js   map drawings, generated
+data/drawings.js    technical drawings of the tram and the steam engine
 js/core.js          shared helpers: language, text, photos
 js/*.js             one file per section; main.js runs last
 photos/             one JPG per photo
@@ -107,4 +108,4 @@ Facts and figures were checked in December 2026 against operators, makers, the c
 
 © 2026 Laura. All rights reserved: please do not copy or reuse the code, text or design without permission. See [LICENSE](LICENSE).
 
-Photographs and map data keep their own open licences, listed in [CREDITS.md](CREDITS.md).
+Photographs, the technical drawings and map data keep their own open licences, listed in [CREDITS.md](CREDITS.md).

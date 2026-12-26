@@ -86,6 +86,15 @@ The notice in [LICENSE](LICENSE) does not cover the photographs or the map data.
 | `photos/s_gdansk.jpg` (cropped) | [2024-08-23 Gdańsk Główny - 1 - orig.jpg](<https://commons.wikimedia.org/wiki/File:2024-08-23_Gda%C5%84sk_G%C5%82%C3%B3wny_-_1_-_orig.jpg>) | Paju~commonswiki | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/s_lodz.jpg` | [New Łódź Fabryczna station, main entrance, oct 2016.jpg](<https://commons.wikimedia.org/wiki/File:New_%C5%81%C3%B3d%C5%BA_Fabryczna_station,_main_entrance,_oct_2016.jpg>) | Adam Rędzikowski | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 
+## Drawings
+
+Both drawings in `data/drawings.js` were cropped, freed of their own labels and measurements, and given numbers, movement and marks. The changed versions stay under the licence of the original.
+
+| Drawing | Original | Author | Licence |
+|---|---|---|---|
+| Tram | [Technical drawing TW6000.svg](https://commons.wikimedia.org/wiki/File:Technical_drawing_TW6000.svg) | Ivangricenko | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| Steam engine | [Steam locomotive.svg](https://commons.wikimedia.org/wiki/File:Steam_locomotive.svg) | Jooja, after [Steam locomotive scheme new.png](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+
 ## Maps
 
 - Warsaw tram, metro, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.

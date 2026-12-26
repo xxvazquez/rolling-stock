@@ -16,6 +16,7 @@
     title: 'Cómo funcionan',
     intro: 'Las ruedas de acero ruedan sobre raíles de acero casi sin esfuerzo, pero también se agarran mal y tardan mucho en detenerse. Lo que distingue a unas máquinas de otras es cómo les llega la energía. Toma el mando y compruébalo.',
     choose: 'Elige una máquina', handle: 'Mando de conducción', speed: 'Velocidad',
+    drawing: 'Dibujo', changed: 'Recortado, con marcas y movimiento añadidos.',
     acts: {on: 'Tracción', off: 'Deriva', brake: 'Freno'}
   },
   map: {
@@ -141,7 +142,7 @@
     ],
     sourcesTitle: 'Fuentes',
     sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante.',
-    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color.',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos técnicos del tranvía y de la locomotora de vapor.',
     credits: 'Créditos de las fotografías',
     ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
     ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917'
@@ -155,15 +156,16 @@
   machines: {
     tram: {
       label: 'Tranvía',
-      caption: 'Fig. 1. Un tranvía eléctrico. En Varsovia la catenaria se alimenta con corriente continua a 600 V.',
+      caption: 'Fig. 1. Tranvía articulado TW 6000 de Hannover, de 28,28 m de largo y 80 km/h de velocidad máxima. El recorrido de la corriente dentro del coche es esquemático.',
       on: 'La corriente baja del hilo, pasa por los motores y vuelve por los raíles.',
       off: 'Los motores descansan. Sobre raíles de acero, el tranvía sigue rodando un buen trecho.',
       brake: 'Los motores se convierten en generadores. Frenan el tranvía y devuelven corriente al hilo para que la usen otros.',
       parts: [
-        'El hilo de contacto lleva la corriente.',
+        'El hilo de contacto lleva corriente continua. En Varsovia es de 600 V.',
         'El pantógrafo aprieta el hilo desde abajo y se desliza por él.',
-        'El convertidor transforma la corriente continua en los impulsos que necesitan los motores.',
-        'Los motores de los bogies mueven las ruedas mediante engranajes.',
+        'La electrónica va bajo el piso del módulo central. Corta la corriente en impulsos para regular los motores.',
+        'Cada bogie extremo tiene un solo motor de 217 kW, que mueve sus dos ejes. El otro está en la punta que aquí no se ve.',
+        'Los bogies centrales no llevan motor. Sostienen las articulaciones entre los módulos.',
         'Los raíles devuelven la corriente, así que las ruedas cierran el circuito.'
       ]
     },
@@ -197,16 +199,19 @@
     },
     steam: {
       label: 'Vapor',
-      caption: 'Fig. 4. Una locomotora de vapor. Lleva a cuestas su propia central de energía.',
+      caption: 'Fig. 4. Una locomotora de vapor de tipo 1-3-1, por fuera y en sección. Lleva a cuestas su propia central de energía.',
       on: 'El vapor empuja el pistón adelante y atrás. Hecho el trabajo, cada bocanada sale resoplando por la chimenea.',
       off: 'Con el regulador cerrado, la locomotora rueda en silencio.',
       brake: 'Unas zapatas de hierro aprietan las ruedas. Toda esa energía se pierde en forma de calor.',
       parts: [
         'El carbón arde en el hogar.',
         'Los gases calientes recorren los tubos y hacen hervir el agua que los rodea.',
-        'El vapor seco se acumula arriba y el regulador le da salida.',
-        'El vapor empuja el pistón hacia un lado y luego hacia el otro.',
-        'Las bielas convierten ese empuje en giro y unen las ruedas entre sí.'
+        'El vapor se acumula en el domo y el regulador le da salida.',
+        'En el recalentador, el vapor pasa por tubos finos metidos dentro de los tubos calientes. Cuanto más caliente, más trabajo puede hacer.',
+        'En el cilindro, el vapor empuja el pistón hacia un lado y luego hacia el otro.',
+        'El vapor usado sale por la tobera de escape y sube por la chimenea. A su paso arrastra los gases y aviva el fuego.',
+        'La distribución decide cuándo entra y cuándo sale el vapor del cilindro.',
+        'Las bielas convierten el empuje en giro y unen entre sí las ruedas motrices.'
       ]
     }
   },

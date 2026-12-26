@@ -63,7 +63,7 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 
 ## Resting on Wikipedia and the works it cites
 
-Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here.
+Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here. So do the TW 6000 tram in the machines section ([English](https://en.wikipedia.org/wiki/TW_6000) and [German](https://de.wikipedia.org/wiki/%C3%9Cstra-Reihe_TW_6000) articles) and the names of the steam engine’s parts, which come from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png).
 
 ## Resting on a weaker source
 
@@ -71,6 +71,7 @@ Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP0
 - **Madrid 7000:** the length of 108.3 m comes from [UrbanRail.Net](https://urbanrail.net/eu/es/mad/mad-trains.htm). A search extract gives 108.06 m.
 - **Madrid PCC:** length and capacity come from the magazine Motorpasión.
 - **Civia:** Renfe’s and Vía Libre’s dates for the first trip were re-read only in search extracts.
+- **TW 6000 tram:** only [villamosok.hu](https://villamosok.hu/tipus/tw6000_a.html) says that the electronics sit under the floor of the middle section.
 
 ## The journey game
 
@@ -84,6 +85,7 @@ The network is simplified and distances are rounded.
 
 ## Where sources disagree
 
+- **TW 6000 tram:** each motor has 217 kW in two sources and 218 kW in one. The page uses 217. Its supply is given as 600 or 750 V, so the page gives none.
 - **EN57:** totals of 1,412, 1,429 and 1,452 are quoted. The page uses 1,452, which is 1,412 for Poland and 40 for Yugoslavia.
 - **EP08:** 15 is the usual count; one author gives 14.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW, so the page gives none.

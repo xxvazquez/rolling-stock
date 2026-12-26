@@ -11,7 +11,7 @@ const files = [...page.matchAll(/<script src="((?:lang|data)\/[^"]+)"/g)].map(m 
 const box = vm.createContext({});
 vm.runInContext('globalThis.window = globalThis', box);
 files.forEach(file => vm.runInContext(read(file), box, {filename: file}));
-const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY})', box);
+const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY, DRAWINGS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, MAPS, JOURNEY, DRAWINGS})', box);
 
 const problems = [];
 const need = (ok, text) => { if (!ok) problems.push(text); };
@@ -60,6 +60,11 @@ for (const key of used) {
   need(existsSync(`${root}photos/${key}.jpg`), `photo ${key}: no file`);
 }
 for (const file of readdirSync(root + 'photos').filter(f => f.endsWith('.jpg'))) need(used.has(file.slice(0, -4)), `photos/${file} is not used`);
+
+for (const id of Object.keys(DRAWINGS)) {
+  need(CREDITS[`d_${id}`], `drawing ${id}: no credit`);
+  need(words.machines[id], `drawing ${id}: no text`);
+}
 
 for (const {id, kind, labels} of SITE.regions) {
   need(MAPS[id], `map ${id}: no paths`);

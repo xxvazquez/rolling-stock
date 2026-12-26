@@ -21,7 +21,7 @@ const App = (() => {
 
   const photo = (key, alt = '', lazy = true) => `<img src="photos/${key}.jpg" width="${CREDITS[key].w}" height="${CREDITS[key].h}" alt="${alt}"${lazy ? ' loading="lazy"' : ''}>`;
   // The author of a photo and the licence, linked to its page.
-  const credit = key => `${t('dossier.photo')}: ${CREDITS[key].by}, <a href="${CREDITS[key].page}">${CREDITS[key].lic}</a>`;
+  const credit = (key, label = 'dossier.photo') => `${t(label)}: ${CREDITS[key].by}, <a href="${CREDITS[key].page}">${CREDITS[key].lic}</a>`;
   // A photo in a .gallery with words and a credit below. at is the part of the photo kept in the crop, in per cent from the top.
   const exhibit = (key, at, alt, words) => `<figure style="--at:${at}%">${photo(key, alt)}<figcaption>${words}<small>${credit(key)}</small></figcaption></figure>`;
   // A row of buttons where one is chosen.

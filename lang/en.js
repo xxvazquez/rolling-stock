@@ -16,6 +16,7 @@
     title: 'How they work',
     intro: 'Steel wheels on steel rails roll almost without effort, but they also grip poorly and take a long time to stop. What sets the machines apart is how the power gets in. Take the handle and see.',
     choose: 'Choose a machine', handle: 'Driver’s handle', speed: 'Speed',
+    drawing: 'Drawing', changed: 'Cropped, with markings and movement added.',
     acts: {on: 'Power', off: 'Coast', brake: 'Brake'}
   },
   map: {
@@ -141,7 +142,7 @@
     ],
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first.',
-    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour.',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The technical drawings of the tram and the steam engine come from there too.',
     credits: 'Photograph credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917'
@@ -155,15 +156,16 @@
   machines: {
     tram: {
       label: 'Tram',
-      caption: 'Fig. 1. An electric tram. Warsaw feeds its overhead wire with 600 V direct current.',
+      caption: 'Fig. 1. An articulated TW 6000 tram from Hannover, 28.28 m long, with a top speed of 80 km/h. The path of the current inside the car is schematic.',
       on: 'Current runs down from the wire, through the motors and home along the rails.',
       off: 'The motors rest. On steel rails the tram rolls on for a long way.',
       brake: 'The motors become generators. They slow the tram and push current back up the wire for others to use.',
       parts: [
-        'The overhead wire carries the current.',
+        'The overhead wire carries direct current. In Warsaw it is 600 V.',
         'The pantograph presses up against the wire and slides along it.',
-        'The converter turns steady current into the pulses the motors need.',
-        'Motors in the bogies turn the wheels through gears.',
+        'The electronics sit under the floor of the middle section. They chop the current into pulses to control the motors.',
+        'Each end bogie has a single 217 kW motor that drives both its axles. The other one is at the end you cannot see here.',
+        'The middle bogies have no motors. They carry the joints between the sections.',
         'The rails carry the current back, so the wheels complete the circuit.'
       ]
     },
@@ -197,16 +199,19 @@
     },
     steam: {
       label: 'Steam engine',
-      caption: 'Fig. 4. A steam locomotive. It carries its own power station.',
+      caption: 'Fig. 4. A 2-6-2 steam locomotive, from outside and cut open. It carries its own power station.',
       on: 'Steam pushes the piston back and forth. Each spent breath leaves through the chimney with a chuff.',
       off: 'With the regulator shut the engine rolls quietly.',
       brake: 'Iron blocks press on the wheels. All that energy is lost as heat.',
       parts: [
         'Coal burns in the firebox.',
         'Hot gas passes through tubes and boils the water around them.',
-        'Dry steam gathers at the top and is let out by the regulator.',
-        'Steam pushes the piston one way, then the other.',
-        'Rods turn that push into rotation and join the wheels together.'
+        'Steam gathers in the dome and is let out by the regulator.',
+        'In the superheater the steam runs through thin pipes inside the hot tubes. The hotter it gets, the more work it can do.',
+        'In the cylinder, steam pushes the piston one way, then the other.',
+        'Used steam leaves through the blastpipe and up the chimney. On its way it pulls the hot gas along and fans the fire.',
+        'The valve gear decides when steam enters and leaves the cylinder.',
+        'Rods turn the push into rotation and join the driving wheels together.'
       ]
     }
   },
