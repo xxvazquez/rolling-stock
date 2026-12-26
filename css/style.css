@@ -31,6 +31,7 @@ a{color:inherit}
 .menu{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:22px;padding:9px max(5vw,16px);background:var(--white);border-bottom:2px solid var(--ink)}
 .menu>a{flex:none}.menu img{border-radius:0}
 .menu nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}.menu nav a{flex:none;padding:9px 0;font-size:16px;text-decoration:none}.menu nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.up{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:5;width:52px;height:52px;display:grid;place-items:center;font-size:26px;line-height:1;text-decoration:none;background:var(--block);color:var(--onblock);border:2px solid var(--onblock);border-radius:var(--r)}.up[hidden]{display:none}.up:hover{background:#1d2a22}
 
 /* buttons and tabs */
 button,.tabs button{font:inherit;color:inherit}

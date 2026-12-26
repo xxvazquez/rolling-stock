@@ -11,9 +11,9 @@ const link = (href, text) => `<a href="${href}">${text}</a>`;
 
 App.view(() => {
   document.title = t('title');
-  // data-t fills the text of an element; data-t-placeholder, data-t-alt and data-t-aria-label fill an attribute.
+  // data-t fills the text of an element; data-t-placeholder, data-t-alt, data-t-title and data-t-aria-label fill an attribute.
   for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
-  for (const name of ['placeholder', 'alt', 'aria-label'])
+  for (const name of ['placeholder', 'alt', 'title', 'aria-label'])
     for (const el of document.querySelectorAll(`[data-t-${name}]`)) el.setAttribute(name, t(el.getAttribute(`data-t-${name}`)));
   for (const nav of document.querySelectorAll('[data-nav]'))
     nav.innerHTML = sections.map(id => link(`#${id}`, t(`${regions.includes(id) ? 'regions.' : ''}${id}.nav`))).join('');
@@ -27,6 +27,14 @@ App.view(() => {
 });
 document.querySelectorAll('.languages').forEach(group => App.onChoice(group, App.setLanguage));
 $('credits').innerHTML = Object.values(CREDITS).map(c => `<li>${link(c.page, c.title.replace(/\.\w+$/, ''))}, ${c.by}, ${c.licurl ? link(c.licurl, c.lic) : c.lic}</li>`).join('');
+
+// The button back to the top shows between the cover and the footer.
+const ends = new Set();
+const watch = new IntersectionObserver(seen => {
+  for (const {target, isIntersecting} of seen) ends[isIntersecting ? 'add' : 'delete'](target);
+  $('up').hidden = ends.size > 0;
+});
+document.querySelectorAll('.cover, .foot').forEach(el => watch.observe(el));
 
 App.start();
 // The map sections are drawn by script, so a link straight to a section has to be followed again.
