@@ -5,7 +5,7 @@
   title: 'Wagonarium',
   subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Polski i Hiszpanii',
   coverAlt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku',
-  coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
+  coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
   logo: {admit: 'BILET WSTĘPU', tagline: 'Tramwaje, metro i pociągi'},
   language: 'Język',
   contents: 'Spis treści',
@@ -58,15 +58,15 @@
     filter: 'Filtruj według miejsca', regions: {all: 'Wszystkie', warsaw: 'Warszawa', poland: 'Reszta Polski'},
     items: {
       wilson: {name: 'Plac Wilsona', text: 'Stacja metra z płaską, eliptyczną kopułą nad schodami na peron. Jej architekt, Andrzej Chołdzyński, nazwał ją nieboskłonem.', facts: ['Otwarto ją 8 kwietnia 2005 roku bez uroczystości i wcześniej, niż planowano, aby ludzie mogli dojechać na uroczystości żałobne po śmierci Jana Pawła II.']},
-      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'Najmniejsza i najgłębsza stacja centralnego odcinka linii M2. Peron leży 23 m pod ulicą.', facts: ['Ściany za torami zaprojektował malarz Wojciech Fangor.', 'Stację otwarto razem z linią 8 marca 2015 roku.']},
+      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'Najmniejsza i najgłębsza stacja centralnego odcinka linii M2. Peron leży 23 m pod ulicą.', facts: ['Ściany za torami zaprojektował malarz Wojciech Fangor.', 'Stację otwarto razem z linią 8 marca 2015 roku.']},
       centralna: {name: 'Warszawa Centralna', text: 'Główny dworzec dalekobieżny Warszawy otwarto 5 grudnia 1975 roku po trzech latach budowy. Zaprojektowali go Arseniusz Romanowicz i Piotr Szymaniak.', facts: ['Od 2019 roku jest w rejestrze zabytków jako przykład późnego modernizmu.', 'Korzysta z niego ponad 20 milionów pasażerów rocznie.']},
       ochota: {name: 'Warszawa Ochota', text: 'Mały przystanek podmiejski architektów Dworca Centralnego. Przeszklony pawilon kasowy nakrywa cienka betonowa łupina wygięta jak siodło.', facts: ['Matematycy nazywają ten kształt paraboloidą hiperboliczną.', 'Oryginalne neony się nie zachowały.']},
       krakow: {name: 'Kraków Główny', text: 'Budynek starego dworca powstał w latach 1844–1847 według projektu Piotra Rosenbauma. Pierwszy pociąg odjechał do Mysłowic 13 października 1847 roku.', facts: ['Przebudowa z 1910 roku gruntownie zmieniła jego pierwotny wygląd.', 'Budynek jest wpisany do rejestru zabytków.']},
       wroclaw: {name: 'Wrocław Główny', text: 'Dworzec jak zamek, zbudowany w latach 1855–1857 według projektu Wilhelma Grapowa, w duchu angielskiego gotyku Tudorów. W XIX wieku należał do największych w Europie.', facts: ['Wojenne schrony pod placem ustąpiły miejsca parkingowi przed Euro 2012.', 'Tu 8 stycznia 1967 roku zginął aktor Zbigniew Cybulski, próbując wskoczyć do jadącego pociągu.']},
-      skierniewice: {name: 'Skierniewice', text: 'Ceglany dworzec Kolei Warszawsko-Wiedeńskiej, długi na około 160 m. Zaprojektował go Jan Heurich ojciec, a budowę ukończono w 1875 roku.', facts: ['Spłonął w 1914 roku, odbudowano go w latach 1919–1921.', 'W hali kasowej zachowały się sgraffita z 1954 roku.', 'Gruntowny remont zakończył się w grudniu 2025 roku.']},
+      skierniewice: {name: 'Skierniewice', text: 'Ceglany dworzec Kolei Warszawsko-Wiedeńskiej, długi na około 160 m. Zaprojektował go Jan Heurich ojciec, a budowę ukończono w 1875 roku.', facts: ['Spłonął w 1914 roku, odbudowano go w latach 1919–1921.', 'W hali kasowej zachowały się sgraffita z 1954 roku.', 'Gruntowny remont zakończył się w grudniu 2025 roku.']},
       przemysl: {name: 'Przemyśl Główny', text: 'Dworzec blisko granicy z Ukrainą zawdzięcza neobarokowy wygląd przebudowie z 1895 roku.', facts: ['Remont rozpoczęty w 2010 roku kosztował 25 milionów złotych. Dworzec oficjalnie otwarto 26 stycznia 2012 roku.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Po czterech latach budowy dworzec otwarto 30 października 1900 roku. Zaprojektowali go Alexander Rüdell, Paul Thoemer i Georg Cuny w stylu gdańskiego neorenesansu.', facts: ['PKP zalicza do jego bliźniaczych dworców ten w Colmar we Francji.']},
-      lodz: {name: 'Łódź Fabryczna', text: 'Podziemna stacja, która zastąpiła dworzec na poziomie ulicy. Pierwszy pociąg wjechał 11 grudnia 2016 roku o 5:40, po ponad pięciu latach budowy.', facts: ['Perony leżą 16 m pod ziemią. Trzy mają po 400 m długości, a jeden 300 m.', 'Światło dzienne wpada przez dach ze szkła i stali.']}
+      lodz: {name: 'Łódź Fabryczna', text: 'Podziemna stacja, która zastąpiła dworzec na poziomie ulicy. Pierwszy pociąg wjechał 11 grudnia 2016 roku o 5:40, po ponad pięciu latach budowy.', facts: ['Perony leżą 16 m pod ziemią. Trzy mają po 400 m długości, a jeden 300 m.', 'Światło dzienne wpada przez dach ze szkła i stali.']}
     }
   },
   journey: {
@@ -155,7 +155,7 @@
   machines: {
     tram: {
       label: 'Tramwaj',
-      caption: 'Rys. 1. Tramwaj elektryczny. W Warszawie sieć trakcyjna jest zasilana prądem stałym o napięciu 600 V.',
+      caption: 'Rys. 1. Tramwaj elektryczny. W Warszawie sieć trakcyjna jest zasilana prądem stałym o napięciu 600 V.',
       on: 'Prąd płynie z przewodu w dół, przez silniki, i wraca szynami.',
       off: 'Silniki odpoczywają. Po stalowych szynach tramwaj toczy się jeszcze bardzo długo.',
       brake: 'Silniki stają się prądnicami. Spowalniają tramwaj i oddają prąd do sieci, gdzie mogą go zużyć inni.',
@@ -169,7 +169,7 @@
     },
     metro: {
       label: 'Metro',
-      caption: 'Rys. 2. Pociąg warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru.',
+      caption: 'Rys. 2. Pociąg warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru.',
       on: 'Odbierak zbiera prąd z trzeciej szyny i wszystkie wagony silnikowe ruszają naraz.',
       off: 'Między stacjami pociąg jedzie głównie z wybiegu, a to oszczędza energię.',
       brake: 'Przy hamowaniu prąd wraca do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
@@ -183,13 +183,13 @@
     },
     train: {
       label: 'Pociąg elektryczny',
-      caption: 'Rys. 3. Elektrowóz z pierwszym wagonem. Główne linie w Polsce są zasilane prądem stałym o napięciu 3000 V.',
+      caption: 'Rys. 3. Elektrowóz z pierwszym wagonem. Główne linie w Polsce są zasilane prądem stałym o napięciu 3000 V.',
       on: 'Kilka tysięcy kilowatów przechodzi przez cienkie nakładki węglowe na szczycie pantografu.',
       off: 'Po wyłączeniu napędu ciężki pociąg może toczyć się kilometrami.',
-      brake: 'Najpierw hamują silniki, a resztę robią hamulce pneumatyczne. Ze 160 km/h może to zająć około kilometra.',
+      brake: 'Najpierw hamują silniki, a resztę robią hamulce pneumatyczne. Ze 160 km/h może to zająć około kilometra.',
       parts: [
         'Przewód wisi na słupach. Wyższe napięcie oznacza mniejsze straty na długich odcinkach.',
-        'Pantograf podąża za przewodem przy prędkości do 250 km/h.',
+        'Pantograf podąża za przewodem przy prędkości do 250 km/h.',
         'Przekształtnik wypełnia środek lokomotywy.',
         'Każda oś ma własny silnik trakcyjny.',
         'Szyny odprowadzają prąd do podstacji.'
@@ -216,28 +216,28 @@
       lead: 'Parowóz Borsiga z Drogi Żelaznej Warszawsko-Wiedeńskiej, pierwszej kolei w Królestwie Polskim. Jej pierwszy odcinek, z Warszawy do Grodziska, ruszył w czerwcu 1845 roku.',
       facts: [
         'W 1848 roku linia dotarła do granicy austriackiej na stacji Granica, dziś w Sosnowcu.',
-        'Zbudowano ją na rozstaw 1435 mm, a późniejsze linie na wschód od Warszawy miały szerszy rozstaw rosyjski.',
+        'Zbudowano ją na rozstaw 1435 mm, a późniejsze linie na wschód od Warszawy miały szerszy rozstaw rosyjski.',
         'Projektanci najpierw rozważali, czy wybrać parę, czy wagony ciągnięte przez konie.',
         'Pierwsze pięć parowozów dostarczyły zakłady Johna Cockerilla w Seraing w Belgii.'
       ]
     },
     gkw: {
       name: 'Górnośląska wąskotorówka', years: 'od 1853', where: 'Bytom i Górny Śląsk',
-      lead: 'Sieć o rozstawie 785 mm, która połączyła kopalnie i huty Górnego Śląska. Zaczynała od koni. Pierwsze parowozy pojawiły się w 1855 roku.',
+      lead: 'Sieć o rozstawie 785 mm, która połączyła kopalnie i huty Górnego Śląska. Zaczynała od koni. Pierwsze parowozy pojawiły się w 1855 roku.',
       facts: [
         'Rozstaw szyn to 30 cali pruskich w zaokrągleniu do milimetra.',
         'W 1870 roku sieć przewoziła już ponad milion ton rocznie.',
         'Według operatora to najstarsza na świecie kolej wąskotorowa działająca bez przerwy.',
-        'Odcinek o długości 21 km z Bytomia do Miasteczka Śląskiego przetrwał jako linia turystyczna. Na zdjęciu jedna z późniejszych lokomotyw spalinowych.'
+        'Odcinek o długości 21 km z Bytomia do Miasteczka Śląskiego przetrwał jako linia turystyczna. Na zdjęciu jedna z późniejszych lokomotyw spalinowych.'
       ]
     },
     horse: {
       name: 'Tramwaj konny', where: 'Warszawa',
       lead: 'Pierwszy warszawski tramwaj był kolejowym skrótem. Linię otwarto 11 grudnia 1866 roku, aby połączyć Dworzec Wiedeński na lewym brzegu Wisły z dworcami Petersburskim i Terespolskim na prawym.',
       facts: [
-        'Pierwsza trasa miała 7,6 km, a wagon zabierał około 30 osób.',
+        'Pierwsza trasa miała 7,6 km, a wagon zabierał około 30 osób.',
         'Pierwszą linię zbudowaną z myślą o pasażerach miejskich otworzyła w 1881 roku spółka belgijska.',
-        'W 1899 roku sieć miała 30 km torów, 234 tramwaje i 17 linii.',
+        'W 1899 roku sieć miała 30 km torów, 234 tramwaje i 17 linii.',
         'Linie oznaczano kolorami, prawdopodobnie dlatego, że około połowa mieszkańców nie umiała czytać.'
       ]
     },
@@ -255,7 +255,7 @@
       lead: 'Wagon, który zastąpił konie. Pierwszy tramwaj elektryczny odjechał z placu Krasińskich 26 marca 1908 roku o 9:35 i po 25 minutach dotarł na plac Unii Lubelskiej.',
       facts: [
         'Liczba pasażerów wzrosła z 42 milionów w 1908 roku do 76 milionów w 1911.',
-        'Jeździł po torach o rosyjskim rozstawie 1525 mm, który utrzymał się w Warszawie do czasów po drugiej wojnie światowej.',
+        'Jeździł po torach o rosyjskim rozstawie 1525 mm, który utrzymał się w Warszawie do czasów po drugiej wojnie światowej.',
         'Wagon 43 odrestaurowano i nadal wyjeżdża na specjalne przejazdy.'
       ]
     },
@@ -282,7 +282,7 @@
       lead: 'Ciężki parowóz pospieszny Kazimierza Zembrzuskiego, stworzony do prowadzenia pociągów o masie do 650 ton.',
       facts: [
         'Fablok zbudował 98 sztuk przed wojną i 12 kolejnych pod okupacją niemiecką.',
-        'Tender mieścił 32 m³ wody i 10 ton węgla.',
+        'Tender mieścił 32 m³ wody i 10 ton węgla.',
         'Ostatni, Pt31-49, zakończył służbę w lutym 1980 roku.'
       ]
     },
@@ -302,7 +302,7 @@
         'Parowóz z otuliną był cięższy o 2,7 tony, a mimo to szybszy od siostry.',
         'Pm36-1 zdobyła złoty medal w Paryżu w 1937 roku. Przepadła w czasie wojny.',
         'Pm36-2 przetrwała. Znana jako „Piękna Helena”, stacjonuje w Wolsztynie.',
-        'W 2003 roku Helena osiągnęła 128 km/h między Lesznem a Poznaniem.'
+        'W 2003 roku Helena osiągnęła 128 km/h między Lesznem a Poznaniem.'
       ]
     },
     k: {
@@ -328,7 +328,7 @@
       lead: 'Pierwszy tramwaj wyprodukowany w Polsce po wojnie. Był kopią prostej niemieckiej konstrukcji wojennej, którą dało się budować szybko i z małej ilości materiału.',
       facts: [
         'Motorniczy kręcił korbą nastawnika, która miała 23 pozycje jazdy i 16 hamowania.',
-        'W latach 1945–1950 Warszawa zwęziła tory z 1525 do 1435 mm i dzięki temu mogła przyjąć takie wagony.'
+        'W latach 1945–1950 Warszawa zwęziła tory z 1525 do 1435 mm i dzięki temu mogła przyjąć takie wagony.'
       ]
     },
     ol49: {
@@ -355,7 +355,7 @@
       facts: [
         'Zaprojektowano go do obsługi zarówno niskich, jak i wysokich peronów.',
         'Miłośnicy kolei mówią na niego „kibel”, i to z czułością.',
-        'Wiele sztuk zmodernizowano. Nowe silniki podniosły prędkość maksymalną do 120 km/h.',
+        'Wiele sztuk zmodernizowano. Nowe silniki podniosły prędkość maksymalną do 120 km/h.',
         'Czarno-białe zdjęcie przedstawia numer 001.'
       ]
     },
@@ -378,7 +378,7 @@
     },
     ep08: {
       where: 'Linie ekspresowe',
-      lead: 'EU07 o dłuższych nogach. Zmiana przełożenia podniosła prędkość maksymalną do 140 km/h, z myślą o ekspresach.',
+      lead: 'EU07 o dłuższych nogach. Zmiana przełożenia podniosła prędkość maksymalną do 140 km/h, z myślą o ekspresach.',
       facts: [
         'Planowano 100 sztuk. Skończyło się na 15, bo zabrakło dewiz na importowane łożyska.',
         'Fabrykę opuszczała w jaskrawym pomarańczowym malowaniu.'
@@ -395,7 +395,7 @@
     },
     ep09: {
       where: 'Centralna Magistrala Kolejowa',
-      lead: 'Elektrowóz ekspresowy na 160 km/h, zaprojektowany dla Centralnej Magistrali Kolejowej. Wszedł do służby w maju 1988 roku.',
+      lead: 'Elektrowóz ekspresowy na 160 km/h, zaprojektowany dla Centralnej Magistrali Kolejowej. Wszedł do służby w maju 1988 roku.',
       facts: [
         'Drugi prototyp pomalowano na złoto na targi w Poznaniu.',
         'PKP Intercity wycofuje tę serię od 2024 roku i chce zakończyć do 2031.'
@@ -414,7 +414,7 @@
       where: 'Warszawa, linia M1', maker: 'Alstom, Barcelona i Chorzów',
       lead: 'Pierwszy zachodni pociąg warszawskiego metra. Cztery przypłynęły morzem z Barcelony, a pozostałe czternaście zbudowano w Chorzowie, w dawnej fabryce tramwajów Konstal.',
       facts: [
-        'Nowe pociągi holowano z Chorzowa do Warszawy, około 260 km, z prędkością 20 km/h.',
+        'Nowe pociągi holowano z Chorzowa do Warszawy, około 260 km, z prędkością 20 km/h.',
         'Każdy przechodził miesiąc prób, zanim zabrał pasażerów.'
       ]
     },
@@ -431,22 +431,22 @@
       where: 'Warszawa – Grodzisk (WKD)',
       lead: 'Nowoczesny następca niebieskich wagonów EKD, na tej samej linii z centrum Warszawy do Podkowy Leśnej i Grodziska.',
       facts: [
-        'Zbudowano go do jazdy pod dwoma napięciami. Linię przełączono z 600 V na 3000 V 28 maja 2016 roku.'
+        'Zbudowano go do jazdy pod dwoma napięciami. Linię przełączono z 600 V na 3000 V 28 maja 2016 roku.'
       ]
     },
     impuls: {
       years: 'od 2012', where: 'Linie regionalne w całej Polsce',
       lead: 'Rodzina pociągów regionalnych, od dwóch do sześciu członów, budowana w Nowym Sączu.',
       facts: [
-        'W dniach 28–29 sierpnia 2015 roku pięcioczłonowy Impuls osiągnął 225 km/h. To rekord pociągu zaprojektowanego i zbudowanego w Polsce.',
+        'W dniach 28–29 sierpnia 2015 roku pięcioczłonowy Impuls osiągnął 225 km/h. To rekord pociągu zaprojektowanego i zbudowanego w Polsce.',
         'Istnieją wersje elektryczne, spalinowe i hybrydowe.'
       ]
     },
     griffin: {
       years: 'od 2012', where: 'Linie dalekobieżne',
-      lead: 'Lokomotywa, która przejmuje dziś pracę po EU07 i EP09. EU160 jeździ do 160 km/h, a EU200 do 200 km/h.',
+      lead: 'Lokomotywa, która przejmuje dziś pracę po EU07 i EP09. EU160 jeździ do 160 km/h, a EU200 do 200 km/h.',
       facts: [
-        'W październiku 2023 roku Griffin osiągnął w próbach na Centralnej Magistrali Kolejowej 240 km/h.',
+        'W październiku 2023 roku Griffin osiągnął w próbach na Centralnej Magistrali Kolejowej 240 km/h.',
         'Może ciągnąć pociągi towarowe o masie do 3200 ton.'
       ]
     },
@@ -471,8 +471,8 @@
       where: 'Z Warszawy do Gdyni, Krakowa, Katowic i Wrocławia',
       lead: 'Najszybszy pociąg, jaki kiedykolwiek jeździł w Polsce. Wozi pasażerów od 14 grudnia 2014 roku.',
       facts: [
-        '24 listopada 2013 roku osiągnął 293 km/h na Centralnej Magistrali Kolejowej. To rekord Polski.',
-        'Może jechać 250 km/h, ale pasażerów wozi z prędkością do 200 km/h. Szybsza jazda jest planowana od grudnia 2027 roku.',
+        '24 listopada 2013 roku osiągnął 293 km/h na Centralnej Magistrali Kolejowej. To rekord Polski.',
+        'Może jechać 250 km/h, ale pasażerów wozi z prędkością do 200 km/h. Szybsza jazda jest planowana od grudnia 2027 roku.',
         'W odróżnieniu od większości Pendolino polskie nie mają wychylnego pudła.'
       ]
     },
@@ -481,7 +481,7 @@
       lead: 'Olbrzym z rodziny Pesa Twist. Ma prawie 43 metry, trzy razy więcej niż 105Na.',
       facts: [
         'W 2015 roku zdobył nagrodę Dobry Wzór.',
-        'Tramwaje jeżdżą w Krakowie od 1882 roku, początkowo po torach o rozstawie 900 mm.'
+        'Tramwaje jeżdżą w Krakowie od 1882 roku, początkowo po torach o rozstawie 900 mm.'
       ]
     },
     dart: {
@@ -529,7 +529,7 @@
       where: 'Barcelona',
       lead: '„Niebieski tramwaj” zaczął kursować w stronę wzgórza Tibidabo 29 października 1901 roku. Gdy w 1971 roku Barcelona zamknęła dawną sieć, została tylko ta linia.',
       facts: [
-        'Linia ma 1276 m długości i pokonuje 93 m różnicy wysokości.',
+        'Linia ma 1276 m długości i pokonuje 93 m różnicy wysokości.',
         'Zaczynała z czterema wagonami na 45 osób. Były zielone, niebieskie stały się później.',
         'Nie kursuje od 28 stycznia 2018 roku, kiedy stanęła na czas wymiany torów i sieci trakcyjnej.',
         '23 maja 2023 roku wagony wpisano na listę zabytków.'
@@ -540,7 +540,7 @@
       lead: 'Tramwaj, który łączy miasteczko Sóller z portem. Jeździ od 4 października 1913 roku.',
       facts: [
         'Wagony od 1 do 3 są oryginalne. Wagony od 20 do 24 przyjechały z Lizbony; na zdjęciu jest wóz numer 21.',
-        'Rozstaw szyn wynosi 914 mm, czyli trzy stopy angielskie.',
+        'Rozstaw szyn wynosi 914 mm, czyli trzy stopy angielskie.',
         'Woził nie tylko ludzi, ale też ryby, węgiel, a nawet miny i torpedy.'
       ]
     },
@@ -564,7 +564,7 @@
     },
     conf: {
       where: 'Ávila – Alsasua',
-      lead: 'Szczyt hiszpańskiej pary. Na próbach przekroczył 140 km/h, co jest hiszpańskim rekordem parowozu.',
+      lead: 'Szczyt hiszpańskiej pary. Na próbach przekroczył 140 km/h, co jest hiszpańskim rekordem parowozu.',
       facts: [
         'Zamiast węgla spalał olej.',
         'Zielony kolor dał mu przydomek „lagarto”, czyli jaszczurka.',
@@ -576,7 +576,7 @@
       where: 'Cała Hiszpania',
       lead: 'Lokomotywa elektryczna japońskiej konstrukcji Mitsubishi, stąd jej przydomek „Japonesa”, czyli Japonka.',
       facts: [
-        'Prędkość maksymalna to 140 albo 160 km/h, zależnie od wersji.',
+        'Prędkość maksymalna to 140 albo 160 km/h, zależnie od wersji.',
         'Budowano ją przez dwanaście lat i powstało 265 sztuk.'
       ]
     },
@@ -629,15 +629,15 @@
     },
     s103: {
       years: 'od 2007', where: 'Linie dużych prędkości z Madrytu',
-      lead: 'Najszybszy pociąg w tym rejestrze. Zaprojektowano go na 350 km/h, a pasażerów wozi od 22 czerwca 2007 roku.',
+      lead: 'Najszybszy pociąg w tym rejestrze. Zaprojektowano go na 350 km/h, a pasażerów wozi od 22 czerwca 2007 roku.',
       facts: [
-        'Na próbach jeden z nich osiągnął 404 km/h.',
+        'Na próbach jeden z nich osiągnął 404 km/h.',
         'Na drugim zdjęciu wagon z kafeterią.'
       ]
     },
     zaragoza: {
       years: 'od 2011', where: 'Saragossa',
-      lead: 'Tramwaj, który na części trasy obywa się bez przewodu nad torami. Przejeżdża tak około 2 km, na energii z superkondensatorów.',
+      lead: 'Tramwaj, który na części trasy obywa się bez przewodu nad torami. Przejeżdża tak około 2 km, na energii z superkondensatorów.',
       facts: [
         'Linię otwarto 19 kwietnia 2011 roku.',
         'Siedzenia są z drewna.'
@@ -645,7 +645,7 @@
     },
     s106: {
       years: 'od 2024', where: 'Linie dużych prędkości w całej Hiszpanii',
-      lead: 'Pociąg dużych prędkości firmy Talgo dla Renfe, w ruchu od 21 maja 2024 roku. Może jechać 330 km/h, ale na hiszpańskich liniach obowiązuje limit 300.',
+      lead: 'Pociąg dużych prędkości firmy Talgo dla Renfe, w ruchu od 21 maja 2024 roku. Może jechać 330 km/h, ale na hiszpańskich liniach obowiązuje limit 300.',
       facts: [
         'Podana liczba miejsc dotyczy wersji AVE. Tańszy Avlo mieści 581.',
         'Połowa z 30 pociągów może zmieniać rozstaw kół, więc zjeżdża z sieci dużych prędkości na starsze linie.'
@@ -669,7 +669,7 @@
     1951: {text: 'Górnicy zaczynają drążyć głębokie metro pod Pragą. W 1957 roku budowę porzucono, a tunele później zalano.'},
     1992: {text: '14 kwietnia rusza pierwsza hiszpańska linia dużych prędkości, z Madrytu do Sewilli.', caption: 'Zbudowany dla niej pociąg, tu na stacji Lyon Part-Dieu'},
     1995: {text: '7 kwietnia wreszcie rusza warszawskie metro, z jedenastoma stacjami.', caption: 'Plac Wilsona, stacja otwarta w 2005 roku'},
-    2013: {text: 'Pendolino osiąga 293 km/h. To wciąż rekord Polski.', caption: 'Pociąg tej samej serii na stacji Warszawa Wschodnia, 2026'},
+    2013: {text: 'Pendolino osiąga 293 km/h. To wciąż rekord Polski.', caption: 'Pociąg tej samej serii na stacji Warszawa Wschodnia, 2026'},
     2015: {text: 'Linia M2 przechodzi pod Wisłą.', caption: 'Dworzec Wileński w dniu otwarcia, 8 marca 2015'},
     2026: {text: 'Gotowe są trzy nowe stacje M2: Lazurowa, Chrzanów i Karolin. Mają zostać otwarte na początku 2027 roku.'}
   }

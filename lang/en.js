@@ -5,7 +5,7 @@
   title: 'Wagonarium',
   subtitle: 'An illustrated register of the trams, metros and trains of Poland and Spain',
   coverAlt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937',
-  coverCaption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h',
+  coverCaption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h',
   logo: {admit: 'ADMIT ONE', tagline: 'Trams, metros and trains'},
   language: 'Language',
   contents: 'Contents',
@@ -58,15 +58,15 @@
     filter: 'Filter by place', regions: {all: 'All', warsaw: 'Warsaw', poland: 'Rest of Poland'},
     items: {
       wilson: {name: 'Plac Wilsona', text: 'A metro station with a flat elliptical dome over the stairs to the platform. Its architect, Andrzej Chołdzyński, called it the firmament.', facts: ['It opened on 8 April 2005 without a ceremony, sooner than planned, so that people could reach the mourning for Pope John Paul II.']},
-      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'The smallest and deepest station on the central part of line M2. The platform lies 23 m below the street.', facts: ['The painter Wojciech Fangor designed the walls behind the tracks.', 'It opened with the line on 8 March 2015.']},
+      nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'The smallest and deepest station on the central part of line M2. The platform lies 23 m below the street.', facts: ['The painter Wojciech Fangor designed the walls behind the tracks.', 'It opened with the line on 8 March 2015.']},
       centralna: {name: 'Warszawa Centralna', text: 'Warsaw’s main long-distance station opened on 5 December 1975 after three years of work. Arseniusz Romanowicz and Piotr Szymaniak designed it.', facts: ['It has been on the heritage register since 2019, as an example of late modernism.', 'More than 20 million passengers a year use it.']},
       ochota: {name: 'Warszawa Ochota', text: 'A small suburban stop by the architects of Warszawa Centralna. A thin concrete shell, curved like a saddle, covers the glass ticket hall.', facts: ['Mathematicians call the shape a hyperbolic paraboloid.', 'Its original neon signs are lost.']},
       krakow: {name: 'Kraków Główny', text: 'The old station building went up in 1844–1847, to a design by Piotr Rosenbaum. The first train left for Mysłowice on 13 October 1847.', facts: ['A rebuilding in 1910 changed its original look thoroughly.', 'The building is on the heritage register.']},
       wroclaw: {name: 'Wrocław Główny', text: 'A station that looks like a castle, built in 1855–1857 by Wilhelm Grapow in the manner of English Tudor Gothic. It was one of the largest in Europe in its century.', facts: ['Wartime shelters under the square made way for a car park before Euro 2012.', 'The actor Zbigniew Cybulski died here on 8 January 1967, trying to jump onto a moving train.']},
-      skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
+      skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
       przemysl: {name: 'Przemyśl Główny', text: 'The station near the Ukrainian border owes its neo-baroque look to a rebuilding in 1895.', facts: ['A renovation begun in 2010 cost 25 million zloty. The station reopened officially on 26 January 2012.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Four years of work ended with the opening on 30 October 1900. Alexander Rüdell, Paul Thoemer and Georg Cuny designed it in the style of the Gdańsk Renaissance.', facts: ['Polish State Railways counts Colmar in France among its twin stations.']},
-      lodz: {name: 'Łódź Fabryczna', text: 'An underground station that replaced one at street level. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']}
+      lodz: {name: 'Łódź Fabryczna', text: 'An underground station that replaced one at street level. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']}
     }
   },
   journey: {
@@ -155,7 +155,7 @@
   machines: {
     tram: {
       label: 'Tram',
-      caption: 'Fig. 1. An electric tram. Warsaw feeds its overhead wire with 600 V direct current.',
+      caption: 'Fig. 1. An electric tram. Warsaw feeds its overhead wire with 600 V direct current.',
       on: 'Current runs down from the wire, through the motors and home along the rails.',
       off: 'The motors rest. On steel rails the tram rolls on for a long way.',
       brake: 'The motors become generators. They slow the tram and push current back up the wire for others to use.',
@@ -169,7 +169,7 @@
     },
     metro: {
       label: 'Metro',
-      caption: 'Fig. 2. A Warsaw metro train. There is no wire overhead: a third rail beside the track supplies 750 V direct current.',
+      caption: 'Fig. 2. A Warsaw metro train. There is no wire overhead: a third rail beside the track supplies 750 V direct current.',
       on: 'The shoe picks up current from the third rail and every motor car pushes at once.',
       off: 'Between stations the train mostly coasts, which saves energy.',
       brake: 'Braking feeds current back to the third rail, where a train pulling away nearby can use it.',
@@ -183,13 +183,13 @@
     },
     train: {
       label: 'Electric train',
-      caption: 'Fig. 3. An electric locomotive with its first carriage. Polish main lines use 3,000 V direct current.',
+      caption: 'Fig. 3. An electric locomotive with its first carriage. Polish main lines use 3,000 V direct current.',
       on: 'A few thousand kilowatts pass through the thin carbon strips on top of the pantograph.',
       off: 'With the power off, a heavy train can roll for kilometres.',
-      brake: 'The motors brake first and air brakes finish the job. From 160 km/h that can take about a kilometre.',
+      brake: 'The motors brake first and air brakes finish the job. From 160 km/h that can take about a kilometre.',
       parts: [
         'The wire hangs from masts. A higher voltage means less is lost over long distances.',
-        'The pantograph follows the wire at up to 250 km/h.',
+        'The pantograph follows the wire at up to 250 km/h.',
         'The converter fills the middle of the locomotive.',
         'Each axle has its own motor.',
         'The rails return the current to the substation.'
@@ -216,28 +216,28 @@
       lead: 'A Borsig locomotive of the Warsaw–Vienna Railway, the first railway in the Kingdom of Poland. Its opening section ran from Warsaw to Grodzisk in June 1845.',
       facts: [
         'The line reached the Austrian border at Granica, now part of Sosnowiec, in 1848.',
-        'It was built to the 1435 mm gauge, while later lines east of Warsaw used the wider Russian gauge.',
+        'It was built to the 1435 mm gauge, while later lines east of Warsaw used the wider Russian gauge.',
         'The planners first weighed up steam against carriages pulled by horses.',
         'The first five engines came from John Cockerill’s works at Seraing in Belgium.'
       ]
     },
     gkw: {
       name: 'Upper Silesian narrow gauge', years: 'since 1853', where: 'Bytom and Upper Silesia',
-      lead: 'A 785 mm network that tied together the mines, smelters and ironworks of Upper Silesia. It began with horses. The first steam engines arrived in 1855.',
+      lead: 'A 785 mm network that tied together the mines, smelters and ironworks of Upper Silesia. It began with horses. The first steam engines arrived in 1855.',
       facts: [
         'The gauge is 30 Prussian inches, rounded to the millimetre.',
         'By 1870 it moved more than a million tonnes a year.',
         'Its operator calls it the oldest narrow-gauge railway in the world to have run without a break.',
-        'A 21 km stretch from Bytom to Miasteczko Śląskie survives as a tourist line. The photograph shows one of its later diesels.'
+        'A 21 km stretch from Bytom to Miasteczko Śląskie survives as a tourist line. The photograph shows one of its later diesels.'
       ]
     },
     horse: {
       name: 'Horse tram', where: 'Warsaw',
       lead: 'Warsaw’s first tram was a railway shortcut. The line opened on 11 December 1866 to join the Vienna station on the left bank to the Petersburg and Terespol stations across the Vistula.',
       facts: [
-        'The first route was 7.6 km long and a car took about 30 people.',
+        'The first route was 7.6 km long and a car took about 30 people.',
         'A Belgian company opened the first line built for city passengers in 1881.',
-        'By 1899 the network had 30 km of track, 234 trams and 17 lines.',
+        'By 1899 the network had 30 km of track, 234 trams and 17 lines.',
         'Lines were marked by colour, probably because about half the city could not read.'
       ]
     },
@@ -255,7 +255,7 @@
       lead: 'The car that replaced the horses. The first electric tram left Krasiński Square at 9:35 on 26 March 1908 and reached Union of Lublin Square 25 minutes later.',
       facts: [
         'Passenger numbers rose from 42 million in 1908 to 76 million in 1911.',
-        'It ran on 1525 mm Russian-gauge track, which Warsaw kept until after the Second World War.',
+        'It ran on 1525 mm Russian-gauge track, which Warsaw kept until after the Second World War.',
         'Car 43 has been restored and still comes out for special runs.'
       ]
     },
@@ -282,7 +282,7 @@
       lead: 'Kazimierz Zembrzuski’s heavy express engine, made to haul trains of up to 650 tonnes.',
       facts: [
         'Fablok built 98 before the war and 12 more under German occupation.',
-        'The tender carried 32 m³ of water and 10 tonnes of coal.',
+        'The tender carried 32 m³ of water and 10 tonnes of coal.',
         'The last one, Pt31-49, retired in February 1980.'
       ]
     },
@@ -302,7 +302,7 @@
         'The streamlined engine was 2.7 tonnes heavier, yet it was the faster of the two.',
         'Pm36-1 won a gold medal in Paris in 1937. It was lost in the war.',
         'Pm36-2 survives as “Beautiful Helena” (Piękna Helena) and is based at Wolsztyn.',
-        'In 2003 Helena reached 128 km/h between Leszno and Poznań.'
+        'In 2003 Helena reached 128 km/h between Leszno and Poznań.'
       ]
     },
     k: {
@@ -328,7 +328,7 @@
       lead: 'The first tram made in Poland after the war. It was a copy of a plain German wartime design that could be built quickly with little material.',
       facts: [
         'The driver worked a hand crank with 23 positions for power and 16 for braking.',
-        'Warsaw narrowed its tracks from 1525 to 1435 mm between 1945 and 1950, which let it take cars like this.'
+        'Warsaw narrowed its tracks from 1525 to 1435 mm between 1945 and 1950, which let it take cars like this.'
       ]
     },
     ol49: {
@@ -355,7 +355,7 @@
       facts: [
         'It was designed to serve both low and high platforms.',
         'Enthusiasts call it kibel, which is slang for a toilet, and with affection.',
-        'Many have been rebuilt with new motors that lift the top speed to 120 km/h.',
+        'Many have been rebuilt with new motors that lift the top speed to 120 km/h.',
         'The black and white picture shows number 001.'
       ]
     },
@@ -378,7 +378,7 @@
     },
     ep08: {
       where: 'Express lines',
-      lead: 'An EU07 with longer legs. A change of gearing raised its top speed to 140 km/h for express trains.',
+      lead: 'An EU07 with longer legs. A change of gearing raised its top speed to 140 km/h for express trains.',
       facts: [
         'The plan was for 100. Work stopped at 15 because there was no foreign currency for imported bearings.',
         'It left the factory in bright orange.'
@@ -395,7 +395,7 @@
     },
     ep09: {
       where: 'Central Trunk Line',
-      lead: 'A 160 km/h express locomotive designed for the Central Trunk Line. It entered service in May 1988.',
+      lead: 'A 160 km/h express locomotive designed for the Central Trunk Line. It entered service in May 1988.',
       facts: [
         'The second prototype was painted gold for the Poznań trade fair.',
         'PKP Intercity has been withdrawing the class since 2024 and plans to finish by 2031.'
@@ -414,7 +414,7 @@
       where: 'Warsaw, line M1', maker: 'Alstom, Barcelona and Chorzów',
       lead: 'Warsaw’s first western metro train. Four came by sea from Barcelona and the other fourteen were built in the old Konstal tram works at Chorzów.',
       facts: [
-        'New trains were towed from Chorzów to Warsaw, about 260 km, at 20 km/h.',
+        'New trains were towed from Chorzów to Warsaw, about 260 km, at 20 km/h.',
         'Each one spent a month in tests before carrying passengers.'
       ]
     },
@@ -431,22 +431,22 @@
       where: 'Warsaw – Grodzisk (WKD)',
       lead: 'The modern successor to the blue EKD cars, on the same line from central Warsaw to Podkowa Leśna and Grodzisk.',
       facts: [
-        'It was built to run on two voltages. The line changed from 600 V to 3,000 V on 28 May 2016.'
+        'It was built to run on two voltages. The line changed from 600 V to 3,000 V on 28 May 2016.'
       ]
     },
     impuls: {
       years: 'since 2012', where: 'Regional lines across Poland',
       lead: 'A family of regional trains from two to six cars long, built in Nowy Sącz.',
       facts: [
-        'On 28–29 August 2015 a five-car Impuls reached 225 km/h, a record for a train designed and built in Poland.',
+        'On 28–29 August 2015 a five-car Impuls reached 225 km/h, a record for a train designed and built in Poland.',
         'There are electric, diesel and hybrid versions.'
       ]
     },
     griffin: {
       years: 'since 2012', where: 'Intercity lines',
-      lead: 'The locomotive now taking over from the EU07 and EP09. The EU160 runs at 160 km/h and the EU200 at 200 km/h.',
+      lead: 'The locomotive now taking over from the EU07 and EP09. The EU160 runs at 160 km/h and the EU200 at 200 km/h.',
       facts: [
-        'A Griffin reached 240 km/h in tests on the Central Trunk Line in October 2023.',
+        'A Griffin reached 240 km/h in tests on the Central Trunk Line in October 2023.',
         'It can pull freight trains of up to 3,200 tonnes.'
       ]
     },
@@ -471,8 +471,8 @@
       where: 'Warsaw to Gdynia, Kraków, Katowice, Wrocław',
       lead: 'The fastest train ever to run in Poland. It has carried passengers since 14 December 2014.',
       facts: [
-        'On 24 November 2013 it reached 293 km/h on the Central Trunk Line, the Polish record.',
-        'It can do 250 km/h but passengers travel at up to 200. Faster running is planned from December 2027.',
+        'On 24 November 2013 it reached 293 km/h on the Central Trunk Line, the Polish record.',
+        'It can do 250 km/h but passengers travel at up to 200. Faster running is planned from December 2027.',
         'Unlike most Pendolinos, the Polish ones do not tilt.'
       ]
     },
@@ -481,7 +481,7 @@
       lead: 'A giant from the Pesa Twist family. At nearly 43 metres it is three times as long as a 105Na.',
       facts: [
         'It won a Polish Good Design award in 2015.',
-        'Kraków has had trams since 1882, at first on a 900 mm gauge.'
+        'Kraków has had trams since 1882, at first on a 900 mm gauge.'
       ]
     },
     dart: {
@@ -529,7 +529,7 @@
       where: 'Barcelona',
       lead: 'The “blue tram” began climbing towards Tibidabo on 29 October 1901. When Barcelona closed its old network in 1971, this was the only line left.',
       facts: [
-        'The line is 1,276 m long and rises 93 m.',
+        'The line is 1,276 m long and rises 93 m.',
         'It began with four cars for 45 people each. They were green; the blue came later.',
         'It has not run since 28 January 2018, when it stopped for the track and wires to be renewed.',
         'The cars were listed as heritage on 23 May 2023.'
@@ -540,7 +540,7 @@
       lead: 'A tram that links the town of Sóller with its harbour. It has run since 4 October 1913.',
       facts: [
         'Cars 1 to 3 are the originals. Cars 20 to 24 came from Lisbon; the photograph shows number 21.',
-        'The gauge is 914 mm, or three English feet.',
+        'The gauge is 914 mm, or three English feet.',
         'It once carried more than people: fish, coal, and mines and torpedoes too.'
       ]
     },
@@ -564,7 +564,7 @@
     },
     conf: {
       where: 'Ávila – Alsasua',
-      lead: 'The peak of Spanish steam. In tests it passed 140 km/h, the Spanish record for a steam engine.',
+      lead: 'The peak of Spanish steam. In tests it passed 140 km/h, the Spanish record for a steam engine.',
       facts: [
         'It burned oil instead of coal.',
         'Green paint earned it the nickname “lagarto”, the lizard.',
@@ -576,7 +576,7 @@
       where: 'All Spain',
       lead: 'An electric locomotive with a Japanese design by Mitsubishi, which is why it is nicknamed “Japonesa”.',
       facts: [
-        'The top speed is 140 or 160 km/h, depending on the version.',
+        'The top speed is 140 or 160 km/h, depending on the version.',
         'It stayed in production for twelve years, and 265 were built.'
       ]
     },
@@ -629,15 +629,15 @@
     },
     s103: {
       years: 'since 2007', where: 'High-speed lines from Madrid',
-      lead: 'The fastest train in this register. It was designed for 350 km/h and has carried passengers since 22 June 2007.',
+      lead: 'The fastest train in this register. It was designed for 350 km/h and has carried passengers since 22 June 2007.',
       facts: [
-        'In tests one reached 404 km/h.',
+        'In tests one reached 404 km/h.',
         'The second photograph shows the cafeteria car.'
       ]
     },
     zaragoza: {
       years: 'since 2011', where: 'Zaragoza',
-      lead: 'A tram that does without the overhead wire for part of its route. It covers about 2 km that way, on energy stored in supercapacitors.',
+      lead: 'A tram that does without the overhead wire for part of its route. It covers about 2 km that way, on energy stored in supercapacitors.',
       facts: [
         'The line opened on 19 April 2011.',
         'The seats are made of wood.'
@@ -645,7 +645,7 @@
     },
     s106: {
       years: 'since 2024', where: 'High-speed lines across Spain',
-      lead: 'Talgo’s high-speed train for Renfe, in service since 21 May 2024. It can do 330 km/h, but the limit on Spanish lines is 300.',
+      lead: 'Talgo’s high-speed train for Renfe, in service since 21 May 2024. It can do 330 km/h, but the limit on Spanish lines is 300.',
       facts: [
         'The seats given here are for the AVE version. The low-cost Avlo fits in 581.',
         'Half of the 30 trains can change gauge, so they can leave the high-speed network for older lines.'
@@ -669,7 +669,7 @@
     1951: {text: 'Miners start a deep metro under Praga. It is abandoned in 1957 and later flooded.'},
     1992: {text: 'Spain’s first high-speed line opens on 14 April, from Madrid to Seville.', caption: 'The train built for it, here at Lyon Part-Dieu'},
     1995: {text: 'The Warsaw metro opens at last on 7 April, with eleven stations.', caption: 'Plac Wilsona, added in 2005'},
-    2013: {text: 'A Pendolino reaches 293 km/h, still the Polish record.', caption: 'The same class at Warsaw East, 2026'},
+    2013: {text: 'A Pendolino reaches 293 km/h, still the Polish record.', caption: 'The same class at Warsaw East, 2026'},
     2015: {text: 'Line M2 passes under the Vistula.', caption: 'Dworzec Wileński on opening day, 8 March 2015'},
     2026: {text: 'Three new M2 stations are finished: Lazurowa, Chrzanów and Karolin. They are due to open in early 2027.'}
   }
