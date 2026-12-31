@@ -30,6 +30,14 @@ for (const code of Object.keys(I18N)) {
   for (const path of words.keys()) need(base.has(path), `${code}${path}: not in ${SITE.language}`);
 }
 
+// A translation gives the same figures. Only the digits count, so 1.5 billion matches 1500 millones.
+const figures = text => (text.replace(/(\d)[\s.,](?=\d{3}(?!\d))/g, '$1').match(/\d+(?:[.,:]\d+)?/g) ?? []).map(n => n.replace(/\D/g, '').replace(/0+$/, '')).sort().join(' ');
+function sameFigures(node, other, path) {
+  if (typeof node === 'string') need(figures(node) === figures(other ?? ''), `${path}: the figures differ from ${SITE.language}`);
+  else for (const key of Object.keys(node)) sameFigures(node[key], other?.[key], `${path}/${key}`);
+}
+for (const code of Object.keys(I18N)) for (const part of ['vehicles', 'events', 'stations']) sameFigures(I18N[SITE.language][part], I18N[code][part], `${code}/${part}`);
+
 const words = I18N[SITE.language];
 const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.id ?? e.y));
 need(new Set(ids).size === ids.length, 'two vehicles share an id');
@@ -63,7 +71,22 @@ for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREE
   for (const id of Object.keys(texts)) need(list.includes(id), `film ${id}: text but no entry`);
 }
 
-for (const {name, vehicle} of TRAMS.series) need(!vehicle || ids.includes(vehicle), `tram ${name}: ${vehicle} is not a vehicle`);
+// Figures of a vehicle that cannot both be true, and the note on Wikipedia, which SOURCES.md must repeat.
+const [, onWikipedia] = read('SOURCES.md').split('## Resting on Wikipedia');
+for (const v of VEHICLES) {
+  need(!v.seats || !v.total || v.seats <= v.total, `vehicle ${v.id}: more seats than passengers`);
+  const [first, last] = (v.years?.match(/\d{4}/g) ?? []).map(Number);
+  need(!first || (v.y >= first && v.y <= (last ?? first)), `vehicle ${v.id}: ${v.y} is outside ${v.years}`);
+  need(!v.wiki || onWikipedia.includes((v.name ?? words.vehicles[v.id].name).replace('Konstal 1', '1')), `vehicle ${v.id}: wiki is set but SOURCES.md does not list it`);
+}
+
+// A tram that a text calls historic must be among the preserved cars of its series.
+for (const {name, vehicle, from, to, numbers, kept = {}} of TRAMS.series) {
+  need(!vehicle || ids.includes(vehicle), `tram ${name}: ${vehicle} is not a vehicle`);
+  need(!from || !to || from <= to, `tram ${name}: it ends before it begins`);
+  for (const text of words.vehicles[vehicle]?.facts ?? []) for (const [, n] of text.matchAll(/\b[Cc]ar (\d+)/g))
+    if (/histor|preserv|museum/i.test(text) && numbers.flat().length) need(n in kept, `tram ${name}: the register calls car ${n} historic but the lookup does not`);
+}
 
 const used = new Set([...Object.values(SITE.countries).map(c => c.cover.photo), ...rooms, ...STATIONS.map(s => s.photo), ...VEHICLES.flatMap(v => v.photos), ...CHRONICLE.map(e => e.photo).filter(Boolean), ...[...page.matchAll(/photos\/(\w+)\.jpg/g)].map(m => m[1])]);
 for (const key of used) {
@@ -87,12 +110,13 @@ for (const id of Object.keys(DRAWINGS)) {
   need(words.machines[id], `drawing ${id}: no text`);
 }
 
-for (const {id, kind, labels} of SITE.regions) {
+for (const {id, kind, labels, from, to} of SITE.regions) {
   need(MAPS[id], `map ${id}: no paths`);
   need(words.regions[id], `map ${id}: no text`);
   if (!MAPS[id]) continue;
   const names = (kind === 'city' ? MAPS[id].stations : MAPS[id].cities).map(s => s[0]);
   for (const name of Object.keys(labels)) need(names.includes(name), `map ${id}: label ${name} is not on the map`);
+  if (kind === 'country') for (const [year] of MAPS[id].lines) need(year >= from && year <= to, `map ${id}: a line of ${year} is outside the slider`);
   if (kind === 'country') for (const [, line] of MAPS[id].lines) need(words.regions[id].lines[line], `map ${id}: line ${line} has no name`);
 }
 
