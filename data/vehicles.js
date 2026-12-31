@@ -57,23 +57,23 @@ const VEHICLES = [
   {id: 's106', kind: 'train', country: 'es', name: 'Renfe S-106', y: 2024, maker: 'Talgo', built: 30, speed: 330, len: 202, power: 8000, seats: 507, photos: ['s106']}
 ];
 
-// Dated events. Text and captions live in lang/ under the year, or under id when two events share a year.
+// Dated events. country works as above. Text and captions live in lang/ under the year, or under id when two events share a year.
 const CHRONICLE = [
   {y: 1798},
   {y: 1842},
   {y: 1845, photo: 'ww2'},
-  {y: 1848, photo: 'mataro'},
+  {y: 1848, country: 'es', photo: 'mataro'},
   {y: 1866, photo: 'horse'},
-  {y: 1871},
+  {y: 1871, country: 'es'},
   {y: 1893},
   {y: 1908, photo: 'x_1907'},
-  {y: 1919},
+  {y: 1919, country: 'es'},
   {y: 1925},
   {y: 1936},
   {y: 1939, photo: 'x_barricade'},
-  {y: 1950, photo: 'talgo2'},
+  {y: 1950, country: 'es', photo: 'talgo2'},
   {y: 1951},
-  {y: 1992, photo: 's100'},
+  {y: 1992, country: 'es', photo: 's100'},
   {y: 1995, photo: 'x_wilson'},
   {y: 2013, photo: 'ed2501'},
   {y: 2015, photo: 'inspiro'},

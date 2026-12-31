@@ -10,26 +10,28 @@ An illustrated register of the trams, metros and trains of Poland and Spain, fro
 
 ## What is on the page
 
-| Section | What you can do |
-| --- | --- |
-| How they work | Drive a cutaway tram, metro, electric train or steam engine |
-| Map of Warsaw | Slide through the years and watch the metro grow, or tap a station |
-| Map of Poland | See the main railway lines appear between 1842 and 1977 |
-| Map of Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
-| The journey | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
-| Stations | Read about ten stations in Warsaw and the rest of Poland |
-| The race | Send vehicles down 100 km at top speed |
-| The register | Open 52 vehicles from Poland and Spain with photos, figures and facts, and filter them by kind and country. Type a Warsaw tram number to see every tram that has worn it |
-| Inside | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
-| Films | Watch six old films from Spain and Warsaw, and find newsreels at the Polish film archive |
-| The quiz | Answer ten questions and get your ticket punched |
-| Chronicle | Browse dated events from 1798 to 2026 |
+A switch in the menu chooses Poland or Spain, and the whole page follows it: cover, maps, register, interiors, games, films and chronicle. How they work is the same for both.
+
+| Section | Country | What you can do |
+| --- | --- | --- |
+| Map of Warsaw | Poland | Slide through the years and watch the metro grow, or tap a station |
+| Map of Poland | Poland | See the main railway lines appear between 1842 and 1977 |
+| Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
+| Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
+| How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
+| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, and filter them by kind. For Poland, type a Warsaw tram number to see every tram that has worn it |
+| Inside | Both | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
+| The race | Both | Send vehicles down 100 km at top speed |
+| The journey | Poland | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
+| The quiz | Both | Answer ten questions and get your ticket punched |
+| Films | Both | Watch old films, two from Warsaw and four from Spain. For Poland, find newsreels at the Polish film archive |
+| Chronicle | Both | Browse dated events from 1798 to 2026 |
 
 ## Open it
 
 Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the fonts and the films. YouTube does not play inside a page opened from disk, so there the films open on YouTube instead.
 
-`?lang=en`, `?lang=pl` or `?lang=es` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language.
+`?lang=en`, `?lang=pl` or `?lang=es` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language. `?country=pl` or `?country=es` picks the country in the same way; without a choice it is Poland.
 
 ## Put it online with GitHub Pages
 
@@ -45,7 +47,7 @@ The site appears at `https://<user>.github.io/<repository name>/`. It sits besid
 index.html          page skeleton, no text
 css/style.css       all styling, light and dark
 lang/               every word on the page, one file per language
-data/site.js        settings: maps, race, links, default language
+data/site.js        settings: countries, maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
 data/stations.js    the stations section: order, years and photos
 data/trams.js       Warsaw tram numbers by series, from the first electric cars to today
@@ -55,7 +57,7 @@ data/credits.js     photo and drawing authors and licences
 data/journey.js     the route game: cities, borders, roads and railways by year
 data/map-paths.js   map drawings, generated
 data/drawings.js    technical drawings of the tram and the steam engine
-js/core.js          shared helpers: language, text, photos
+js/core.js          shared helpers: language, country, text, photos
 js/*.js             one file per section; main.js runs last
 photos/             one JPG per photo
 img/engine.png      the engraving in the big ticket logo
@@ -82,7 +84,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **An interior**
 
 1. Add the photo and its credit as for a vehicle.
-2. Add a line to `data/interiors.js`, with the vehicle's id if it is in the register.
+2. Add a line to `data/interiors.js`, with the vehicle's id if it is in the register, and `country: 'es'` for Spain or `'both'` for both countries.
 3. Add a title and text under `inside.captions` in each file in `lang/`.
 
 **A station**
@@ -94,7 +96,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A film**
 
 1. Use only a video published by its owner, an archive or a museum, and that allows embedding.
-2. Add a line to `data/films.js`.
+2. Add a line to `data/films.js`, with `country: 'es'` for Spain.
 3. Add the words under `films.items` in each file in `lang/`.
 
 **A language**
@@ -105,7 +107,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A city or country map**
 
 1. Describe it in `tools/maps.json`, then run `python3 tools/build_maps.py`. The first run downloads about 50 MB of open map data.
-2. Add an entry to `regions` in `data/site.js` and its words to each file in `lang/`.
+2. Add an entry to `regions` in `data/site.js`, with its country, and its words to each file in `lang/`.
 
 A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 

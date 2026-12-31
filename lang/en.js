@@ -4,11 +4,16 @@
   locale: 'en-GB',
   title: 'Wagonarium',
   subtitle: 'An illustrated register of the trams, metros and trains of Poland and Spain',
-  coverAlt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937',
-  coverCaption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h',
+  cover: {
+    pl: {alt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937', caption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h'},
+    es: {alt: 'Replica of the first Barcelona to Mataró engine, pulling carriages through dry hills', caption: 'Replica of the first engine from Barcelona to Mataró, seen in 1956'}
+  },
   logo: {admit: 'ADMIT ONE', tagline: 'Trams, metros and trains'},
   language: 'Language',
   contents: 'Contents',
+  menu: {maps: 'Maps', works: 'How they work', register: 'Register', games: 'Games', history: 'History'},
+  country: 'Country',
+  countries: {pl: 'Poland', es: 'Spain'},
   kinds: {all: 'All', tram: 'Trams', metro: 'Metros', train: 'Trains'},
   kind: {tram: 'Tram', metro: 'Metro', train: 'Train'},
   works: {
@@ -129,12 +134,12 @@
   register: {
     nav: 'The register', title: 'The register',
     intro: 'Pick a ticket to open its dossier. The line at the foot of a ticket shows the vehicle’s length, all to one scale.',
-    filter: 'Filter by kind', country: 'Filter by country', countries: {all: 'All countries', pl: 'Poland', es: 'Spain'}, find: 'Find', placeholder: 'Name, maker or city',
-    count: '{n} of {all} vehicles', none: 'Nothing matches. Try a city or a maker, such as Kraków or Pesa.'
+    filter: 'Filter by kind', find: 'Find', placeholder: 'Name, maker or city',
+    count: '{n} of {all} vehicles', none: {pl: 'Nothing matches. Try a city or a maker, such as Kraków or Pesa.', es: 'Nothing matches. Try a city or a maker, such as Madrid or CAF.'}
   },
   inside: {
     nav: 'Inside', title: 'Step inside',
-    intro: 'Wooden benches, a made-up bed, a kitchen on wheels. Polish and Spanish interiors, with a few from the Wagons-Lits company.',
+    intro: 'Wooden benches, a dining car, a kitchen on wheels. The Wagons-Lits cars belonged to an international company, so they show under both countries.',
     open: 'Open the dossier',
     captions: {
       i_fresa: {title: 'Wooden carriage', text: 'Inside a wooden carriage of the Strawberry Train, a heritage train that runs from Madrid to Aranjuez.'},
@@ -157,7 +162,7 @@
   },
   films: {
     nav: 'Films', title: 'How it was, on film',
-    intro: 'Trams, stations and trains filmed in their own time, from 1909 to the 1970s.',
+    intro: 'Trams, stations and trains filmed in their own time.',
     play: 'Play', source: 'Film', notice: 'Your browser contacts YouTube only when you press Play. YouTube may show adverts.', terms: 'Terms', privacy: 'privacy',
     items: {
       barcelona: {when: '1909', name: 'Barcelona by tram', about: 'Barcelona, 1½ minutes', text: 'The camera rides at the front of a tram, among carts, bicycles and people waving at it. Ricardo de Baños made the film.'},

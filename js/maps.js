@@ -1,7 +1,7 @@
 // One interactive map per entry in SITE.regions.
 {
 const {t, date} = App;
-const scaler = new ResizeObserver(entries => entries.forEach(e => e.target.style.setProperty('--k', 1000 / e.contentRect.width)));
+const scaler = new ResizeObserver(entries => entries.forEach(e => { if (e.contentRect.width) e.target.style.setProperty('--k', 1000 / e.contentRect.width); }));
 const yearOf = iso => +iso.slice(0, 4);
 
 function label(name, x, y, {side = 'right', dx = 0, dy = 0, minor} = {}, gap) {
@@ -79,6 +79,7 @@ for (const region of SITE.regions) {
   const root = document.createElement('section');
   root.id = region.id;
   root.className = `band ${region.tone}`;
+  root.dataset.country = region.country;
   App.$('maps').append(root);
   let year = region.start, timer = 0;
 

@@ -4,11 +4,16 @@
   locale: 'pl-PL',
   title: 'Wagonarium',
   subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Polski i Hiszpanii',
-  coverAlt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku',
-  coverCaption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h',
+  cover: {
+    pl: {alt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku', caption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h'},
+    es: {alt: 'Replika pierwszej lokomotywy linii Barcelona–Mataró z wagonami wśród suchych wzgórz', caption: 'Replika pierwszej lokomotywy linii Barcelona–Mataró, widziana w 1956 roku'}
+  },
   logo: {admit: 'BILET WSTĘPU', tagline: 'Tramwaje, metro i pociągi'},
   language: 'Język',
   contents: 'Spis treści',
+  menu: {maps: 'Mapy', works: 'Jak to działa', register: 'Rejestr', games: 'Gry', history: 'Historia'},
+  country: 'Kraj',
+  countries: {pl: 'Polska', es: 'Hiszpania'},
   kinds: {all: 'Wszystkie', tram: 'Tramwaje', metro: 'Metro', train: 'Pociągi'},
   kind: {tram: 'Tramwaj', metro: 'Metro', train: 'Pociąg'},
   works: {
@@ -129,12 +134,12 @@
   register: {
     nav: 'Rejestr', title: 'Rejestr',
     intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Linia u dołu biletu pokazuje długość pojazdu, wszystkie w jednej skali.',
-    filter: 'Filtruj według rodzaju', country: 'Filtruj według kraju', countries: {all: 'Wszystkie kraje', pl: 'Polska', es: 'Hiszpania'}, find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
-    count: 'Pokazano {n} z {all} pojazdów', none: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.'
+    filter: 'Filtruj według rodzaju', find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
+    count: 'Pokazano {n} z {all} pojazdów', none: {pl: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.', es: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Madryt albo CAF.'}
   },
   inside: {
     nav: 'Wnętrza', title: 'Zajrzyj do środka',
-    intro: 'Drewniane ławki, pościelone łóżko, kuchnia na kołach. Wnętrza polskie i hiszpańskie oraz kilka z wagonów towarzystwa Wagons-Lits.',
+    intro: 'Drewniane ławki, wagon restauracyjny, kuchnia na kołach. Wagony Wagons-Lits należały do międzynarodowego towarzystwa, więc są pokazane przy obu krajach.',
     open: 'Otwórz kartę pojazdu',
     captions: {
       i_fresa: {title: 'Drewniany wagon', text: 'Wnętrze drewnianego wagonu Pociągu Truskawkowego, zabytkowego składu kursującego z Madrytu do Aranjuezu.'},
@@ -157,7 +162,7 @@
   },
   films: {
     nav: 'Filmy', title: 'Tak było, na filmie',
-    intro: 'Tramwaje, dworce i pociągi sfilmowane w swoich czasach, od 1909 roku do lat 70.',
+    intro: 'Tramwaje, dworce i pociągi sfilmowane w swoich czasach.',
     play: 'Odtwórz', source: 'Film', notice: 'Przeglądarka łączy się z YouTube dopiero po naciśnięciu przycisku. YouTube może wyświetlić reklamy.', terms: 'Warunki', privacy: 'prywatność',
     items: {
       barcelona: {when: '1909', name: 'Barcelona z tramwaju', about: 'Barcelona, 1,5 minuty', text: 'Kamera jedzie z przodu tramwaju, wśród wozów, rowerów i machających do niej ludzi. Film nakręcił Ricardo de Baños.'},

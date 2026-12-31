@@ -11,9 +11,9 @@
 </head>
 <body id="top">
 <!-- Words come from lang/. data-t names the text for an element, data-t-* the text for an attribute. -->
-<div class="menu"><a class="home" href="#top" data-t="title"></a><nav data-nav data-t-aria-label="contents"></nav><div class="languages" role="group" data-t-aria-label="language"></div></div>
+<div class="menu"><a class="home" href="#top" data-t="title"></a><div class="countries" role="group" data-t-aria-label="country"></div><nav data-t-aria-label="contents"></nav><div class="languages" role="group" data-t-aria-label="language"></div></div>
 <header class="cover">
-  <img src="photos/pm36.jpg" width="1280" height="878" alt="" data-t-alt="coverAlt">
+  <img id="cover" src="photos/pm36.jpg" width="1280" height="878" alt="">
   <div class="plate">
     <h1><svg class="logo" viewBox="0 0 720 260" role="img" data-t-aria-label="title"><g id="ticket">
       <path class="stub" d="M14 4H706a10 10 0 0 1 10 10V108a22 22 0 0 0 0 44V246a10 10 0 0 1-10 10H14a10 10 0 0 1-10-10V152a22 22 0 0 0 0-44V14A10 10 0 0 1 14 4Z"/><path class="tear" d="M254 22V240"/>
@@ -22,11 +22,20 @@
     </g></svg></h1>
     <p data-t="subtitle"></p>
   </div>
-  <p class="cap" data-t="coverCaption"></p>
+  <p class="cap" id="cover-caption"></p>
 </header>
 <noscript><p class="band">This page needs JavaScript. Ta strona wymaga JavaScriptu. Esta página necesita JavaScript.</p></noscript>
 
 <main>
+<div id="maps"></div>
+
+<section id="stations" data-country="pl" class="band">
+  <h2 data-t="stations.title"></h2>
+  <p class="intro" data-t="stations.intro"></p>
+  <div class="tabs" role="group" id="station-regions" data-t-aria-label="stations.filter"></div>
+  <ul id="stops" class="gallery"></ul>
+</section>
+
 <section id="works" class="band white">
   <h2 data-t="works.title"></h2>
   <p class="intro" data-t="works.intro"></p>
@@ -44,9 +53,41 @@
   </div>
 </section>
 
-<div id="maps"></div>
+<section id="register" class="band">
+  <h2 data-t="register.title"></h2>
+  <p class="intro" data-t="register.intro"></p>
+  <div id="numbers" class="slip" data-country="pl">
+    <div>
+      <h3 data-t="numbers.title"></h3>
+      <p data-t="numbers.text"></p>
+      <div class="ask"><input id="tram-number" type="text" inputmode="numeric" maxlength="4" autocomplete="off" data-t-aria-label="numbers.label"><button type="button" id="tram-random" data-t="numbers.random"></button></div>
+      <p id="tram-check"></p>
+    </div>
+    <div id="tram-found" aria-live="polite"></div>
+    <p id="tram-source" class="small"></p>
+  </div>
+  <div class="filters">
+    <div class="tabs" role="group" id="kinds" data-t-aria-label="register.filter"></div>
+    <label class="find"><span data-t="register.find"></span> <input type="search" id="find" data-t-placeholder="register.placeholder"></label>
+  </div>
+  <p id="count" class="small" aria-live="polite"></p>
+  <div id="cards"></div>
+</section>
 
-<section id="journey" class="band white">
+<section id="inside" class="band white">
+  <h2 data-t="inside.title"></h2>
+  <p class="intro" data-t="inside.intro"></p>
+  <ul id="rooms" class="gallery"></ul>
+</section>
+
+<section id="race" class="band green">
+  <h2 data-t="race.title"></h2>
+  <p class="intro" id="race-intro"></p>
+  <div class="starter"><button type="button" id="go" data-t="race.start"></button><select id="entrant" data-t-aria-label="race.addLabel"></select></div>
+  <ol id="lanes"></ol>
+</section>
+
+<section id="journey" data-country="pl" class="band white">
   <h2 data-t="journey.title"></h2>
   <p class="intro" data-t="journey.intro"></p>
   <div class="trip">
@@ -66,46 +107,13 @@
   <p id="journey-note" class="small"></p>
 </section>
 
-<section id="stations" class="band">
-  <h2 data-t="stations.title"></h2>
-  <p class="intro" data-t="stations.intro"></p>
-  <div class="tabs" role="group" id="station-regions" data-t-aria-label="stations.filter"></div>
-  <ul id="stops" class="gallery"></ul>
-</section>
-
-<section id="race" class="band green">
-  <h2 data-t="race.title"></h2>
-  <p class="intro" id="race-intro"></p>
-  <div class="starter"><button type="button" id="go" data-t="race.start"></button><select id="entrant" data-t-aria-label="race.addLabel"></select></div>
-  <ol id="lanes"></ol>
-</section>
-
-<section id="register" class="band">
-  <h2 data-t="register.title"></h2>
-  <p class="intro" data-t="register.intro"></p>
-  <div id="numbers" class="slip">
-    <div>
-      <h3 data-t="numbers.title"></h3>
-      <p data-t="numbers.text"></p>
-      <div class="ask"><input id="tram-number" type="text" inputmode="numeric" maxlength="4" autocomplete="off" data-t-aria-label="numbers.label"><button type="button" id="tram-random" data-t="numbers.random"></button></div>
-      <p id="tram-check"></p>
-    </div>
-    <div id="tram-found" aria-live="polite"></div>
-    <p id="tram-source" class="small"></p>
+<section id="quiz" class="band blue">
+  <h2 data-t="quiz.title"></h2>
+  <p class="intro" data-t="quiz.intro"></p>
+  <div class="slip">
+    <ol id="punches" data-t-aria-label="quiz.ticket"></ol>
+    <div id="stage"></div>
   </div>
-  <div class="filters">
-    <div class="tabs" role="group" id="kinds" data-t-aria-label="register.filter"></div>
-    <div class="tabs" role="group" id="countries" data-t-aria-label="register.country"></div>
-    <label class="find"><span data-t="register.find"></span> <input type="search" id="find" data-t-placeholder="register.placeholder"></label>
-  </div>
-  <p id="count" class="small" aria-live="polite"></p>
-  <div id="cards"></div>
-</section>
-
-<section id="inside" class="band white">
-  <h2 data-t="inside.title"></h2>
-  <p class="intro" data-t="inside.intro"></p>
-  <ul id="rooms" class="gallery"></ul>
 </section>
 
 <section id="films" class="band">
@@ -116,17 +124,10 @@
     <ul id="reels"></ul>
     <p id="film-source"></p>
   </div>
-  <h3 data-t="films.more"></h3>
-  <p data-t="films.moreText"></p>
-  <ul id="newsreels"></ul>
-</section>
-
-<section id="quiz" class="band blue">
-  <h2 data-t="quiz.title"></h2>
-  <p class="intro" data-t="quiz.intro"></p>
-  <div class="slip">
-    <ol id="punches" data-t-aria-label="quiz.ticket"></ol>
-    <div id="stage"></div>
+  <div id="archive" data-country="pl">
+    <h3 data-t="films.more"></h3>
+    <p data-t="films.moreText"></p>
+    <ul id="newsreels"></ul>
   </div>
 </section>
 
@@ -151,6 +152,7 @@
 <footer class="band foot">
   <div class="cols">
     <div><svg class="logo" viewBox="0 0 720 260" role="img" data-t-aria-label="title"><use href="#ticket"/></svg><div class="languages" role="group" data-t-aria-label="language"></div></div>
+    <div><h2 data-t="contents"></h2><ul id="contents"></ul></div>
     <div><h2 data-t="footer.project"></h2><ul><li data-link="code"></li><li data-link="mistake"></li><li data-link="licence"></li><li data-link="credits"></li></ul></div>
     <div><h2 data-t="footer.data"></h2><ul><li data-link="osm"></li><li data-link="earth"></li><li data-link="commons"></li></ul></div>
   </div>

@@ -1,9 +1,9 @@
-// Shared helpers: language, text, vehicles and photos. Views register with App.view and redraw on a language change.
+// Shared helpers: language, country, text, vehicles and photos. Views register with App.view and redraw when the language or the country changes.
 const App = (() => {
-  const KEY = 'wagonarium-language';
+  const KEY = 'wagonarium-language', PLACE = 'wagonarium-country';
   const views = [];
   const merged = {};
-  let lang;
+  let lang, country;
 
   const find = (code, path) => path.split('.').reduce((node, key) => node?.[key], I18N[code]);
   const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, key) => vars[key] ?? '');
@@ -23,9 +23,12 @@ const App = (() => {
   const plain = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ł', 'l');
   const date = iso => new Date(`${iso}T12:00`).toLocaleDateString(I18N[lang].locale, {day: 'numeric', month: 'long', year: 'numeric'});
 
+  // Whether a thing belongs to the chosen country. Without a country it is Polish; 'both' shows everywhere.
+  const local = ({country: home = 'pl'}) => home === country || home === 'both';
   // Figures from data/vehicles.js joined with the words of the current language.
-  const vehicles = () => merged[lang] ??= VEHICLES.map(v => ({...v, ...I18N[SITE.language].vehicles[v.id], ...I18N[lang].vehicles[v.id]})).sort((a, b) => a.y - b.y);
-  const vehicle = id => vehicles().find(v => v.id === id);
+  const everyVehicle = () => merged[lang] ??= VEHICLES.map(v => ({...v, ...I18N[SITE.language].vehicles[v.id], ...I18N[lang].vehicles[v.id]})).sort((a, b) => a.y - b.y);
+  const vehicles = () => everyVehicle().filter(local);
+  const vehicle = id => everyVehicle().find(v => v.id === id);
 
   const photo = (key, alt = '', lazy = true) => `<img src="photos/${key}.jpg" width="${CREDITS[key].w}" height="${CREDITS[key].h}" alt="${alt}"${lazy ? ' loading="lazy"' : ''}>`;
   // The author of a photo and the licence, linked to its page.
@@ -44,24 +47,31 @@ const App = (() => {
     });
   }
 
-  function saved() { try { return localStorage.getItem(KEY); } catch { return null; } }
+  function saved(key) { try { return localStorage.getItem(key); } catch { return null; } }
   function firstLanguage() {
-    const wanted = [new URLSearchParams(location.search).get('lang'), saved(), ...navigator.languages.map(l => l.slice(0, 2))];
+    const wanted = [new URLSearchParams(location.search).get('lang'), saved(KEY), ...navigator.languages.map(l => l.slice(0, 2))];
     return wanted.find(code => Object.hasOwn(I18N, code ?? '')) ?? SITE.language;
   }
-  function setLanguage(code, keep = true) {
-    lang = code;
-    if (keep) try { localStorage.setItem(KEY, code); } catch { /* storage is off: the choice lasts for this visit */ }
-    document.documentElement.lang = code;
+  // A link to a section of one country opens that country.
+  function firstCountry() {
+    const wanted = [document.getElementById(location.hash.slice(1))?.dataset.country, new URLSearchParams(location.search).get('country'), saved(PLACE)];
+    return wanted.find(code => Object.hasOwn(SITE.countries, code ?? '')) ?? Object.keys(SITE.countries)[0];
+  }
+  function keep(key, value) { try { localStorage.setItem(key, value); } catch { /* storage is off: the choice lasts for this visit */ } }
+  function redraw() {
+    document.documentElement.lang = lang;
     views.forEach(draw => draw());
   }
+  function setLanguage(code) { lang = code; keep(KEY, code); redraw(); }
+  function setCountry(code) { country = code; keep(PLACE, code); redraw(); }
 
   return {
     $: id => document.getElementById(id),
     still: matchMedia('(prefers-reduced-motion: reduce)'),
     view: draw => views.push(draw),
-    start: () => setLanguage(firstLanguage(), false),
+    start: () => { lang = firstLanguage(); country = firstCountry(); redraw(); },
     get language() { return lang; },
-    setLanguage, t, number, measure, duration, plain, date, vehicles, vehicle, photo, credit, exhibit, choices, onChoice
+    get country() { return country; },
+    setLanguage, setCountry, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, credit, exhibit, choices, onChoice
   };
 })();

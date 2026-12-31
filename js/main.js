@@ -2,17 +2,20 @@
 {
 const {$, t} = App;
 const regions = SITE.regions.map(r => r.id);
-const sections = ['works', ...regions, 'journey', 'stations', 'race', 'register', 'inside', 'films', 'quiz', 'chronicle', 'about'];
+// The menu names groups of neighbouring sections; the footer lists every section.
+const MENU = {maps: [...regions, 'stations'], works: ['works'], register: ['register', 'inside'], games: ['race', 'journey', 'quiz'], history: ['films', 'chronicle']};
+const sections = [...Object.values(MENU).flat(), 'about'];
+const shown = ids => ids.filter(id => !$(id).hidden);
 const LINKS = {
   code: SITE.repo, mistake: `${SITE.repo}/issues`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
   osm: 'https://www.openstreetmap.org/copyright', earth: 'https://www.naturalearthdata.com/', commons: 'https://commons.wikimedia.org/'
 };
 let current = '';
-// Marks the section being read in the menu and brings its link into view.
+// Marks the group being read in the menu and brings its link into view.
 function mark() {
-  const nav = document.querySelector('[data-nav]');
+  const nav = document.querySelector('.menu nav');
   nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
-  const here = current && nav.querySelector(`[href="#${current}"]`);
+  const here = nav.children[Object.values(MENU).findIndex(ids => ids.includes(current))];
   if (!here) return;
   here.setAttribute('aria-current', 'true');
   nav.scrollTo({left: here.offsetLeft - nav.offsetLeft - (nav.clientWidth - here.offsetWidth) / 2});
@@ -25,8 +28,15 @@ App.view(() => {
   for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
   for (const name of ['placeholder', 'alt', 'title', 'aria-label'])
     for (const el of document.querySelectorAll(`[data-t-${name}]`)) el.setAttribute(name, t(el.getAttribute(`data-t-${name}`)));
-  for (const nav of document.querySelectorAll('[data-nav]'))
-    nav.innerHTML = sections.map(id => link(`#${id}`, t(`${regions.includes(id) ? 'regions.' : ''}${id}.nav`))).join('');
+  for (const el of document.querySelectorAll('[data-country]')) el.hidden = !App.local(el.dataset);
+  document.querySelector('.menu nav').innerHTML = Object.entries(MENU).map(([key, ids]) => link(`#${shown(ids)[0]}`, t(`menu.${key}`))).join('');
+  $('contents').innerHTML = shown(sections).map(id => `<li>${link(`#${id}`, t(`${regions.includes(id) ? 'regions.' : ''}${id}.nav`))}</li>`).join('');
+  document.querySelector('.countries').innerHTML = App.choices(t('countries'), App.country);
+  const {photo, at} = SITE.countries[App.country].cover, cover = $('cover');
+  if (!cover.src.endsWith(`/${photo}.jpg`)) cover.src = `photos/${photo}.jpg`;
+  Object.assign(cover, {width: CREDITS[photo].w, height: CREDITS[photo].h, alt: t(`cover.${App.country}.alt`)});
+  cover.style.setProperty('--at', at);
+  $('cover-caption').textContent = t(`cover.${App.country}.caption`);
   for (const el of document.querySelectorAll('[data-link]')) el.innerHTML = link(LINKS[el.dataset.link], t(`footer.${el.dataset.link}`));
   for (const group of document.querySelectorAll('.languages')) {
     group.innerHTML = App.choices(Object.fromEntries(Object.entries(I18N).map(([code, words]) => [code, words.label])), App.language);
@@ -42,11 +52,15 @@ App.view(() => {
   $('rights').textContent = t('footer.rights', {year: SITE.year, owner: SITE.owner});
 });
 // Texts differ in length, so the section being read is put back where it was on the screen.
-document.querySelectorAll('.languages').forEach(group => App.onChoice(group, code => {
-  const top = () => $(current)?.getBoundingClientRect().top ?? 0, before = top();
-  App.setLanguage(code);
-  scrollBy({top: top() - before, behavior: 'instant'});
-}));
+// If the other country lacks that section, the first one of its group takes its place.
+function hold(change) {
+  const id = current, top = () => $(id)?.getBoundingClientRect().top ?? 0, before = top();
+  change();
+  if ($(id)?.hidden) $(shown(Object.values(MENU).find(ids => ids.includes(id)))[0]).scrollIntoView({behavior: 'instant'});
+  else scrollBy({top: top() - before, behavior: 'instant'});
+}
+document.querySelectorAll('.languages').forEach(group => App.onChoice(group, code => hold(() => App.setLanguage(code))));
+App.onChoice(document.querySelector('.countries'), code => { if (code !== App.country) hold(() => App.setCountry(code)); });
 $('credits').innerHTML = Object.values(CREDITS).map(c => `<li>${link(c.page, c.title.replace(/\.\w+$/, ''))}, ${c.by}, ${c.licurl ? link(c.licurl, c.lic) : c.lic}</li>`).join('');
 
 // The button back to the top shows between the cover and the footer, and only while scrolling up, so that it does not cover what is being read.
@@ -70,5 +84,11 @@ const reading = new IntersectionObserver(seen => {
 }, {rootMargin: '-30% 0px -70%'});
 sections.forEach(id => reading.observe($(id)));
 // The map sections are drawn by script, so a link straight to a section has to be followed again.
-if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+function follow() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.hidden) App.setCountry(target.dataset.country);
+  target?.scrollIntoView();
+}
+if (location.hash) follow();
+addEventListener('hashchange', () => { if (document.getElementById(location.hash.slice(1))?.hidden) follow(); });
 }

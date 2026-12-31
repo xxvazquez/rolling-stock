@@ -4,11 +4,16 @@
   locale: 'es-ES',
   title: 'Wagonarium',
   subtitle: 'Registro ilustrado de los tranvías, metros y trenes de Polonia y España',
-  coverAlt: 'Locomotora de vapor carenada Pm36-1 ante su depósito en 1937',
-  coverCaption: 'Pm36-1, construida en Chrzanów en 1937 para alcanzar 140 km/h',
+  cover: {
+    pl: {alt: 'Locomotora de vapor carenada Pm36-1 ante su depósito en 1937', caption: 'Pm36-1, construida en Chrzanów en 1937 para alcanzar 140 km/h'},
+    es: {alt: 'Réplica de la primera locomotora de Barcelona a Mataró, con sus coches entre colinas secas', caption: 'Réplica de la primera locomotora de Barcelona a Mataró, vista en 1956'}
+  },
   logo: {admit: 'BILLETE SENCILLO', tagline: 'Tranvías, metros y trenes'},
   language: 'Idioma',
   contents: 'Contenido',
+  menu: {maps: 'Mapas', works: 'Cómo funcionan', register: 'Registro', games: 'Juegos', history: 'Historia'},
+  country: 'País',
+  countries: {pl: 'Polonia', es: 'España'},
   kinds: {all: 'Todos', tram: 'Tranvías', metro: 'Metros', train: 'Trenes'},
   kind: {tram: 'Tranvía', metro: 'Metro', train: 'Tren'},
   works: {
@@ -129,12 +134,12 @@
   register: {
     nav: 'El registro', title: 'El registro',
     intro: 'Elige un billete para abrir su ficha. La línea al pie del billete indica la longitud del vehículo, siempre a la misma escala.',
-    filter: 'Filtrar por tipo', country: 'Filtrar por país', countries: {all: 'Todos los países', pl: 'Polonia', es: 'España'}, find: 'Buscar', placeholder: 'Nombre, fabricante o ciudad',
-    count: '{n} de {all} vehículos', none: 'No hay resultados. Prueba con una ciudad o un fabricante, como Cracovia o Pesa.'
+    filter: 'Filtrar por tipo', find: 'Buscar', placeholder: 'Nombre, fabricante o ciudad',
+    count: '{n} de {all} vehículos', none: {pl: 'No hay resultados. Prueba con una ciudad o un fabricante, como Cracovia o Pesa.', es: 'No hay resultados. Prueba con una ciudad o un fabricante, como Madrid o CAF.'}
   },
   inside: {
     nav: 'Por dentro', title: 'Pasa al interior',
-    intro: 'Bancos de madera, una cama hecha, una cocina sobre ruedas. Interiores polacos y españoles, con algunos de la compañía Wagons-Lits.',
+    intro: 'Bancos de madera, un coche restaurante, una cocina sobre ruedas. Los coches de Wagons-Lits eran de una compañía internacional, así que aparecen en los dos países.',
     open: 'Abrir la ficha',
     captions: {
       i_fresa: {title: 'Coche de madera', text: 'Interior de un coche de madera del Tren de la Fresa, un tren histórico que va de Madrid a Aranjuez.'},
@@ -157,7 +162,7 @@
   },
   films: {
     nav: 'Películas', title: 'Así era, en película',
-    intro: 'Tranvías, estaciones y trenes filmados en su época, desde 1909 hasta los años setenta.',
+    intro: 'Tranvías, estaciones y trenes filmados en su época.',
     play: 'Reproducir', source: 'Película', notice: 'Tu navegador se conecta a YouTube solo cuando pulsas el botón. YouTube puede mostrar anuncios.', terms: 'Condiciones', privacy: 'privacidad',
     items: {
       barcelona: {when: '1909', name: 'Barcelona en tranvía', about: 'Barcelona, 1,5 minutos', text: 'La cámara viaja en la parte delantera de un tranvía, entre carros, bicicletas y gente que la saluda. La película es de Ricardo de Baños.'},

@@ -35,10 +35,14 @@ const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.id ?? 
 need(new Set(ids).size === ids.length, 'two vehicles share an id');
 for (const id of ids) need(words.vehicles[id], `vehicle ${id}: no text`);
 for (const id of Object.keys(words.vehicles)) need(ids.includes(id), `vehicle ${id}: text but no figures`);
-for (const {id, country} of VEHICLES) need(!country || words.register.countries[country], `vehicle ${id}: country ${country} has no name`);
+for (const {id, y, photo, country} of [...VEHICLES, ...CHRONICLE, ...INTERIORS, ...FILMS, ...SITE.regions]) need(!country || SITE.countries[country] || country === 'both', `${id ?? photo ?? y}: country ${country} is not in SITE.countries`);
+for (const code of Object.keys(SITE.countries)) need(words.countries[code] && words.cover[code] && words.register.none[code], `country ${code}: no name, cover text or empty-search text`);
 for (const id of events) need(words.events[id], `event ${id}: no text`);
 for (const id of SITE.quiz.skip) need(ids.includes(id), `quiz: ${id} is not a vehicle`);
-for (const id of SITE.race.starters) need(VEHICLES.find(v => v.id === id)?.speed, `race: ${id} has no speed`);
+for (const [code, {starters}] of Object.entries(SITE.countries)) for (const id of starters) {
+  const v = VEHICLES.find(v => v.id === id);
+  need(v?.speed && (v.country ?? 'pl') === code, `race ${code}: ${id} has no speed or is from another country`);
+}
 
 const stops = words.stations.items;
 for (const {id, region} of STATIONS) {
@@ -61,7 +65,7 @@ for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREE
 
 for (const {name, vehicle} of TRAMS.series) need(!vehicle || ids.includes(vehicle), `tram ${name}: ${vehicle} is not a vehicle`);
 
-const used = new Set([...rooms, ...STATIONS.map(s => s.photo), ...VEHICLES.flatMap(v => v.photos), ...CHRONICLE.map(e => e.photo).filter(Boolean), ...[...page.matchAll(/photos\/(\w+)\.jpg/g)].map(m => m[1])]);
+const used = new Set([...Object.values(SITE.countries).map(c => c.cover.photo), ...rooms, ...STATIONS.map(s => s.photo), ...VEHICLES.flatMap(v => v.photos), ...CHRONICLE.map(e => e.photo).filter(Boolean), ...[...page.matchAll(/photos\/(\w+)\.jpg/g)].map(m => m[1])]);
 for (const key of used) {
   need(CREDITS[key], `photo ${key}: no credit`);
   need(existsSync(`${root}photos/${key}.jpg`), `photo ${key}: no file`);

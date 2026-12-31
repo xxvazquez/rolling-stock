@@ -4,7 +4,7 @@ const {$, t, measure} = App;
 const {rounds, zoom, skip} = SITE.quiz;
 const BEST = 'wagonarium-best';
 const shuffle = list => list.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]);
-const pool = VEHICLES.filter(v => !skip.includes(v.id));
+const pool = () => VEHICLES.filter(v => App.local(v) && !skip.includes(v.id));
 
 // Two-vehicle questions: the figure compared, how far apart the two must be, and which end wins.
 const PAIRS = {
@@ -12,19 +12,19 @@ const PAIRS = {
   faster: {key: 'speed', gap: 10, wins: (a, b) => a > b, show: v => measure(v.speed, 'km/h')},
   longer: {key: 'len', gap: 5, wins: (a, b) => a > b, show: v => measure(v.len, 'm')}
 };
-let game = null; // {questions, at, picked: [ids]}
+let game = null; // {country, questions, at, picked: [ids]}
 
 function photoQuestion(fresh) {
-  const [answer] = fresh(pool);
+  const [answer] = fresh(pool());
   // Wrong options are of the same kind and close in age, so the photo has to decide.
   const distance = v => Math.abs(v.y - answer.y) + (v.kind === answer.kind ? 0 : 1000);
-  const near = pool.filter(v => v !== answer).sort((a, b) => distance(a) - distance(b)).slice(0, 5);
+  const near = pool().filter(v => v !== answer).sort((a, b) => distance(a) - distance(b)).slice(0, 5);
   const others = shuffle(near).sort((a, b) => (b.kind === answer.kind) - (a.kind === answer.kind)).slice(0, 3);
   return {type: 'photo', answer: answer.id, options: shuffle([answer, ...others]).map(v => v.id), spot: [30, 30].map(least => Math.round(least + Math.random() * 40))};
 }
 function pairQuestion(type, fresh) {
   const {key, gap, wins} = PAIRS[type];
-  const known = pool.filter(v => v[key]);
+  const known = pool().filter(v => v[key]);
   for (const a of fresh(known)) {
     const b = fresh(known).find(v => Math.abs(v[key] - a[key]) >= gap);
     if (b) return {type, answer: (wins(a[key], b[key]) ? a : b).id, options: [a.id, b.id]};
@@ -35,7 +35,7 @@ function start() {
   // Vehicles not asked about yet come first, so repeats happen only when they run out.
   const fresh = list => shuffle(list).sort((a, b) => used.has(a.id) - used.has(b.id));
   const types = shuffle(Array.from({length: rounds}, (_, i) => ['photo', ...Object.keys(PAIRS)][i % 4]));
-  game = {at: 0, picked: [], questions: types.map(type => {
+  game = {country: App.country, at: 0, picked: [], questions: types.map(type => {
     const q = type === 'photo' ? photoQuestion(fresh) : pairQuestion(type, fresh);
     (type === 'photo' ? [q.answer] : q.options).forEach(id => used.add(id));
     return q;
@@ -92,5 +92,8 @@ $('stage').addEventListener('click', e => {
   else if ('next' in b.dataset) { game.at++; draw(true); }
   else if (b.dataset.pick) { game.picked.push(b.dataset.pick); draw(); $('stage').querySelector('[data-next]').focus({preventScroll: true}); }
 });
-App.view(() => draw());
+App.view(() => {
+  if (game?.country !== App.country) game = null;
+  draw();
+});
 }
