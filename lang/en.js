@@ -201,7 +201,8 @@
     text: [
       'Wagonarium is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It covers Poland and Spain, with a closer look at Warsaw, and other places may follow.',
       'The register is a selection, not a full list. It has no year limit, so horse trams stand beside the newest metro trains. Where a figure could not be found, it is left out.',
-      'The project is private, educational and earns no money. It is not run, approved or sponsored by any railway, tram operator, manufacturer, museum or archive. Names of companies and vehicles belong to their owners and are used only to say what is shown.'
+      'The project is private, educational and earns no money. It is not run, approved or sponsored by any railway, tram operator, manufacturer, museum or archive. Names of companies and vehicles belong to their owners and are used only to say what is shown.',
+      'This is a history reference, not a travel guide. It gives no timetables, and the times in the journey game are not meant for planning a trip.'
     ],
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
@@ -212,11 +213,11 @@
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917',
     privacyTitle: 'Privacy',
     privacy: {
-      none: 'Wagonarium has no accounts, adverts, analytics or cookies of its own, and it does not collect data about its visitors.',
+      none: 'Wagonarium has no accounts, adverts, analytics or cookies of its own, and its owner receives no data about who visits.',
       hosting: 'The page is stored on GitHub Pages. {github}, in the United States, logs the IP address of each visitor for security. It decides how long to keep it, and the project cannot see it. The legal basis is the legitimate interest in showing the page and keeping it safe, Article 6(1)(f) of the GDPR.',
       films: 'Films play from YouTube, and nothing is sent there until you press Play. Pressing it is your consent: {google} then receives your IP address, details of your browser and the address of this site, and may store data on your device. To stop, reload the page. To remove what was stored, clear your browser’s data for YouTube.',
       browser: 'Your choice of language and country and your best quiz score are kept in your browser so that the page remembers them. They have no end date, are sent to nobody, and go when you clear the data of this site.',
-      contact: '{owner}, a private person, runs the project. For questions, use {issues}. It is public, so leave out private details. You may ask for access to your data, its correction or erasure, a limit on its use or a copy of it, object to its use, withdraw consent, and complain to a data protection authority, in Poland {uodo}.'
+      contact: '{owner}, a private person, runs the project. For questions, use {issues}. You need a GitHub account for it, and what you write there is public together with your account name, so leave out private details. The project itself holds no visitor data. What GitHub and Google store is described on their pages, linked above. You may ask for access to your data, its correction or erasure, a limit on its use or a copy of it, object to its use, withdraw consent, and complain to a data protection authority, in Poland {uodo}.'
     }
   },
   footer: {
@@ -516,7 +517,7 @@
       years: 'since 2012', where: 'Regional lines across Poland',
       lead: 'A family of regional trains from two to six cars long, built in Nowy Sącz.',
       facts: [
-        'On 28–29 August 2015 a five-car Impuls reached 225 km/h, a record for a train designed and built in Poland.',
+        'On 28–29 August 2015 a five-car Impuls reached 225 km/h, then a record for a train designed and built in Poland.',
         'There are electric, diesel and hybrid versions.'
       ]
     },

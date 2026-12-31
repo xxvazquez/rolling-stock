@@ -201,7 +201,8 @@
     text: [
       'Wagonarium es un proyecto independiente sobre las máquinas que llevan a la gente sobre raíles: cómo funcionan, qué aspecto tienen y cuándo aparecieron. Abarca Polonia y España, con especial atención a Varsovia, y puede que lleguen otros lugares.',
       'El registro es una selección, no una lista completa. No tiene límite de años, así que los tranvías de caballos conviven con los trenes de metro más nuevos. Cuando no se ha podido encontrar un dato, se ha omitido.',
-      'El proyecto es privado y educativo y no genera ingresos. No lo dirige, aprueba ni patrocina ninguna compañía ferroviaria, operador de tranvías, fabricante, museo ni archivo. Los nombres de empresas y vehículos pertenecen a sus titulares y se usan solo para decir qué se muestra.'
+      'El proyecto es privado y educativo y no genera ingresos. No lo dirige, aprueba ni patrocina ninguna compañía ferroviaria, operador de tranvías, fabricante, museo ni archivo. Los nombres de empresas y vehículos pertenecen a sus titulares y se usan solo para decir qué se muestra.',
+      'Es una referencia histórica, no una guía de viaje. No ofrece horarios, y los tiempos del juego del viaje no sirven para planear un trayecto.'
     ],
     sourcesTitle: 'Fuentes',
     sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
@@ -212,11 +213,11 @@
     ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917',
     privacyTitle: 'Privacidad',
     privacy: {
-      none: 'Wagonarium no tiene cuentas, anuncios, estadísticas ni cookies propias, y no recoge datos de quienes lo visitan.',
+      none: 'Wagonarium no tiene cuentas, anuncios, estadísticas ni cookies propias, y su responsable no recibe datos sobre quién lo visita.',
       hosting: 'La página está alojada en GitHub Pages. {github}, en Estados Unidos, registra por seguridad la dirección IP de cada visitante. Decide cuánto tiempo la conserva y el proyecto no puede verla. La base jurídica es el interés legítimo en mostrar la página y mantenerla segura, artículo 6.1.f del RGPD.',
       films: 'Las películas se reproducen desde YouTube y no se envía nada hasta que pulsas «Reproducir». Al pulsarlo das tu consentimiento: {google} recibe tu dirección IP, datos de tu navegador y la dirección de este sitio, y puede guardar datos en tu dispositivo. Para pararlo, recarga la página. Para quitar lo guardado, borra los datos de YouTube en tu navegador.',
       browser: 'El idioma y el país elegidos y tu mejor resultado del examen se guardan en tu navegador para que la página los recuerde. No caducan, no se envían a nadie y desaparecen al borrar los datos de este sitio.',
-      contact: 'El proyecto lo lleva {owner}, a título particular. Para cualquier pregunta: {issues}. Es un espacio público, así que no incluyas datos privados. Puedes pedir acceso a tus datos, su rectificación, supresión, limitación o portabilidad, oponerte a su uso, retirar el consentimiento y reclamar ante una autoridad de protección de datos, en Polonia {uodo}.'
+      contact: 'El proyecto lo lleva {owner}, a título particular. Para cualquier pregunta: {issues}. Hace falta una cuenta de GitHub y lo que escribas será público junto con el nombre de tu cuenta, así que no incluyas datos privados. El proyecto no guarda datos de los visitantes. Lo que almacenan GitHub y Google se explica en sus páginas, enlazadas más arriba. Puedes pedir acceso a tus datos, su rectificación, supresión, limitación o portabilidad, oponerte a su uso, retirar el consentimiento y reclamar ante una autoridad de protección de datos, en Polonia {uodo}.'
     }
   },
   footer: {
@@ -516,7 +517,7 @@
       years: 'desde 2012', where: 'Líneas regionales de toda Polonia',
       lead: 'Una familia de trenes regionales de dos a seis coches, construida en Nowy Sącz.',
       facts: [
-        'El 28 y 29 de agosto de 2015 un Impuls de cinco coches alcanzó 225 km/h, récord para un tren diseñado y construido en Polonia.',
+        'El 28 y 29 de agosto de 2015 un Impuls de cinco coches alcanzó 225 km/h, entonces récord para un tren diseñado y construido en Polonia.',
         'Hay versiones eléctricas, diésel e híbridas.'
       ]
     },

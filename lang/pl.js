@@ -201,7 +201,8 @@
     text: [
       'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Obejmuje Polskę i Hiszpanię, ze szczególnym miejscem dla Warszawy, a z czasem mogą dojść inne kraje.',
       'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
-      'Projekt jest prywatny i edukacyjny i nie przynosi dochodu. Nie prowadzi go, nie zatwierdza ani nie sponsoruje żadna kolej, przewoźnik tramwajowy, producent, muzeum ani archiwum. Nazwy firm i pojazdów należą do ich właścicieli i służą tylko do wskazania, co jest pokazane.'
+      'Projekt jest prywatny i edukacyjny i nie przynosi dochodu. Nie prowadzi go, nie zatwierdza ani nie sponsoruje żadna kolej, przewoźnik tramwajowy, producent, muzeum ani archiwum. Nazwy firm i pojazdów należą do ich właścicieli i służą tylko do wskazania, co jest pokazane.',
+      'To źródło wiedzy o historii, a nie przewodnik dla podróżnych. Nie ma tu rozkładów jazdy, a czasy w grze o podróży nie służą do planowania przejazdu.'
     ],
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
@@ -212,11 +213,11 @@
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku',
     privacyTitle: 'Prywatność',
     privacy: {
-      none: 'Wagonarium nie ma kont, reklam, statystyk ani własnych plików cookie i nie zbiera danych o odwiedzających.',
+      none: 'Wagonarium nie ma kont, reklam, statystyk ani własnych plików cookie, a jego właściciel nie otrzymuje danych o tym, kto odwiedza stronę.',
       hosting: 'Strona jest umieszczona w serwisie GitHub Pages. {github}, w Stanach Zjednoczonych, zapisuje ze względów bezpieczeństwa adres IP każdego odwiedzającego. Sam decyduje, jak długo go przechowuje, a projekt nie ma do niego dostępu. Podstawą prawną jest prawnie uzasadniony interes, czyli wyświetlenie strony i jej bezpieczeństwo, art. 6 ust. 1 lit. f RODO.',
       films: 'Filmy są odtwarzane z YouTube i nic nie jest tam wysyłane przed naciśnięciem przycisku „Odtwórz”. Jego naciśnięcie oznacza zgodę: {google} otrzymuje wtedy adres IP, dane o przeglądarce i adres tej strony oraz może zapisać dane na urządzeniu. Aby to przerwać, wystarczy odświeżyć stronę. Aby usunąć zapisane dane, trzeba wyczyścić w przeglądarce dane YouTube.',
       browser: 'Wybrany język i kraj oraz najlepszy wynik quizu są zapisywane w przeglądarce, żeby strona je pamiętała. Nie mają daty ważności, nie są nikomu wysyłane i znikają po wyczyszczeniu danych tej strony.',
-      contact: 'Projekt prowadzi {owner}, osoba prywatna. Pytania można zadać tutaj: {issues}. To miejsce jest publiczne, więc nie należy podawać tam prywatnych informacji. Można żądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, wnieść sprzeciw, wycofać zgodę oraz złożyć skargę do organu ochrony danych, w Polsce {uodo}.'
+      contact: 'Projekt prowadzi {owner}, osoba prywatna. Pytania można zadać tutaj: {issues}. Potrzebne jest do tego konto GitHub, a wpis jest publiczny razem z nazwą konta, więc nie należy podawać tam prywatnych informacji. Sam projekt nie przechowuje danych o odwiedzających. To, co zapisują GitHub i Google, opisują ich strony, do których prowadzą linki powyżej. Można żądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, wnieść sprzeciw, wycofać zgodę oraz złożyć skargę do organu ochrony danych, w Polsce {uodo}.'
     }
   },
   footer: {
@@ -516,7 +517,7 @@
       years: 'od 2012', where: 'Linie regionalne w całej Polsce',
       lead: 'Rodzina pociągów regionalnych, od dwóch do sześciu członów, budowana w Nowym Sączu.',
       facts: [
-        'W dniach 28–29 sierpnia 2015 roku pięcioczłonowy Impuls osiągnął 225 km/h. To rekord pociągu zaprojektowanego i zbudowanego w Polsce.',
+        'W dniach 28–29 sierpnia 2015 roku pięcioczłonowy Impuls osiągnął 225 km/h. Był to wtedy rekord pociągu zaprojektowanego i zbudowanego w Polsce.',
         'Istnieją wersje elektryczne, spalinowe i hybrydowe.'
       ]
     },

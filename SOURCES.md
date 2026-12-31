@@ -128,6 +128,7 @@ The network is simplified and distances are rounded.
 - **EP08:** 15 is the usual count; one author gives 14.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW, so the page gives none.
 - **Impuls:** the record is quoted as 225 or 226 km/h.
+- **ED250:** the headline of PKP Intercity gives 293 km/h, its text 291 km/h on a Saturday, while 24 November 2013 was a Sunday. The page uses 293 km/h and 24 November.
 - **Varsovia:** 1,440 people according to the metro, 1,500 or 1,680 elsewhere.
 - **Civia:** Renfe dates the first trip with passengers to 1 July 2003, Vía Libre the start of service to 20 January 2004. The page follows Renfe.
 - **S-100:** 329, 332 or 347 seats are quoted, so the page gives none.
