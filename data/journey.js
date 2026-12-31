@@ -15,8 +15,8 @@ const JOURNEY = {
   },
   // side is where the name sits. A stop can be passed through but is not offered as a start or a destination.
   cities: {
-    Warszawa: {}, Łódź: {side: 'left'}, Kraków: {}, Częstochowa: {side: 'left'}, Wrocław: {side: 'left'}, Opole: {side: 'below'}, Poznań: {side: 'left'},
-    Szczecin: {}, Bydgoszcz: {side: 'left'}, Gdańsk: {}, Białystok: {side: 'above'}, Lublin: {side: 'below'}, Radom: {}, Krzyż: {side: 'left', stop: true}
+    Warszawa: {}, Łódź: {side: 'left'}, Kraków: {}, Częstochowa: {side: 'above'}, Wrocław: {side: 'left'}, Opole: {side: 'left'}, Poznań: {side: 'left'},
+    Szczecin: {}, Bydgoszcz: {side: 'above'}, Gdańsk: {}, Białystok: {side: 'above'}, Lublin: {side: 'below'}, Radom: {}, Krzyż: {side: 'left', stop: true}
   },
   // coach: km by road. rail: km by rail. from: year the railway could be used all the way; coaches stop then, or in the year until.
   // now: minutes by train in 2026. km: distances that differed in one year.
