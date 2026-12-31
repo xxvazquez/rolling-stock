@@ -1,7 +1,7 @@
 /* Colours follow Polish station posters: departures are printed on yellow, arrivals on white. */
 :root{color-scheme:light dark;
 --yellow:#f0d06a;--dark:#1d2a22;--brick:#a81c22;--cream:#fbf5e3;
---paper:light-dark(var(--yellow),#1b2a22);--white:light-dark(var(--cream),#223329);--ink:light-dark(var(--dark),#f1e6c8);--red:light-dark(var(--brick),#e8675a);
+--paper:light-dark(var(--yellow),#1b2a22);--white:light-dark(var(--cream),#223329);--ink:light-dark(var(--dark),#f1e6c8);--red:light-dark(var(--brick),#f08a7c);
 --block:light-dark(var(--brick),#7c1a1e);--onblock:#fdf3d7;--green:light-dark(#1f4a38,#8cc3a2);--blue:light-dark(#1d4b7a,#8db8e0);--soft:light-dark(#5b5a45,#bdb592);--rail:light-dark(#b9b092,#4c5e52);
 --r:3px;--bar:48px;--edge:max(16px,3vw,50vw - 700px);--tap:36px;--plate:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;--text:"Poltawski Nowy","Iowan Old Style",Palatino,Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -85,7 +85,7 @@ button{font:inherit;color:inherit}
 /* maps */
 /* A map is as tall as the screen allows. --ratio is its width over its height, --above what stands over it. */
 .mapwrap{--above:200px;display:grid;grid-template-columns:min(62%,calc(var(--ratio)*max(400px,100dvh - var(--above)))) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
-.map{width:calc(100% - 12px);height:auto;border:2px solid var(--ink);outline:2px solid var(--ink);outline-offset:4px;background:var(--white);margin:6px}
+.map{--name:14px;width:calc(100% - 12px);height:auto;border:2px solid var(--ink);outline:2px solid var(--ink);outline-offset:4px;background:var(--white);margin:6px}
 .map.country{background:light-dark(#e3c25a,#16231c)}.white .map.country{background:var(--paper)}
 .year{font:clamp(64px,6.4vw,84px)/.85 var(--plate);color:var(--red);margin:4px 0 10px;font-variant-numeric:tabular-nums}
 .side label{display:block;font-size:15px}
@@ -95,11 +95,11 @@ input[type=range]{width:100%;height:var(--tap);accent-color:var(--red);margin:0 
 .legend li{display:flex;align-items:center;gap:12px;padding:3px 0;font-size:16px}
 .legend i{width:38px;height:6px;flex:none}.legend .m1{background:var(--blue)}.legend .m2{background:var(--red)}.legend .tram{background:var(--ink);height:2px}.legend .wkd{background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 13px);height:4px}
 .map path{fill:none;stroke-linejoin:round;stroke-linecap:round}
-.map .river{stroke:light-dark(#9fc0c4,#3d6670)}.map .city{stroke:var(--soft);stroke-width:2;stroke-dasharray:2 7}
+.map .river{stroke:light-dark(#9fc0c4,#34545d)}.map .city{stroke:var(--soft);stroke-width:2;stroke-dasharray:2 7}
 .map .tram{stroke:var(--ink);stroke-width:1.7}.map .wkd{stroke:var(--ink);stroke-width:3.5;stroke-dasharray:9 6;stroke-linecap:butt}
 .map .m1{stroke:var(--blue);stroke-width:9}.map .m2{stroke:var(--red);stroke-width:9}
 .map .st{cursor:pointer}.map .st circle.dot{fill:var(--white);stroke:var(--ink);stroke-width:3}.map .st.on circle.dot{fill:var(--paper);stroke-width:5}
-.map text{fill:var(--ink);font-family:var(--text);font-weight:600;font-size:calc(14px*var(--k,1));paint-order:stroke;stroke:var(--white);stroke-width:calc(4px*var(--k,1));stroke-linejoin:round;pointer-events:none}
+.map text{fill:var(--ink);font-family:var(--text);font-weight:600;font-size:calc(var(--name)*var(--k,1));paint-order:stroke;stroke:var(--white);stroke-width:calc(5px*var(--k,1));stroke-linejoin:round;pointer-events:none}
 .map .rname{font-style:italic;font-weight:400}
 .map .hide{display:none}
 .map .land{fill:var(--white);stroke:var(--ink);stroke-width:2.5}.map .rail{stroke:var(--rail);stroke-width:1}
@@ -283,6 +283,8 @@ dl{display:block;padding:6px 14px}dl div{display:flex;flex-wrap:wrap;justify-con
 .nav button{flex:1 1 auto;padding:4px 8px 2px;font-size:22px}.sheet.tram{--k:1.05}.sheet.steam{--k:1.8}
 .trip label{flex:1 1 40%;display:block}.trip select{width:100%}
 }
+/* Larger names where the map is big enough to keep them apart. */
+@media(min-width:1240px) and (min-height:780px){.map{--name:16px}}
 /* With room to spare a lane is one row: name, track, figures. */
 @media(min-width:821px){#lanes li{display:grid;grid-template-columns:170px minmax(0,1fr) 76px 84px 44px;gap:0 16px;align-items:center}#lanes p{display:contents}#lanes b{order:-1}#lanes span{text-align:end}}
 @media(prefers-reduced-motion:reduce){*,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
