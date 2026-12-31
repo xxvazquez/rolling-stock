@@ -75,8 +75,12 @@ for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREE
 const [onWikipedia] = read('SOURCES.md').split(/^## /m).filter(part => part.startsWith('Resting on Wikipedia'));
 for (const v of VEHICLES) {
   need(!v.seats || !v.total || v.seats <= v.total, `vehicle ${v.id}: more seats than passengers`);
-  const [first, last] = (v.years?.match(/\d{4}/g) ?? []).map(Number);
-  need(!first || (v.y >= first && v.y <= (last ?? first)), `vehicle ${v.id}: ${v.y} is outside ${v.years}`);
+  // Years in lang/ are years in service, and one year alone there has no end. Years in the data are years of building.
+  const service = words.vehicles[v.id].years, years = service ?? v.years;
+  const [first, last = service ? Infinity : first] = (years?.match(/\d{4}/g) ?? []).map(Number);
+  need(!(service && v.years), `vehicle ${v.id}: years are both in the data and in lang/`);
+  need(!first || (v.y >= first && v.y <= last), `vehicle ${v.id}: ${v.y} is outside ${years}`);
+  need(!v.made || (v.made <= v.y && (service || !first || v.made === first)), `vehicle ${v.id}: built in ${v.made}, which does not fit ${v.y} or ${years}`);
   need(!v.wiki || onWikipedia.includes((v.name ?? words.vehicles[v.id].name).replace('Konstal 1', '1')), `vehicle ${v.id}: wiki is set but SOURCES.md does not list it`);
 }
 

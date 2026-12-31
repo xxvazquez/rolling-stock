@@ -161,7 +161,7 @@
     }
   },
   dossier: {
-    speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano',
+    speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano', made: 'Pierwszy zbudowany w {y} roku',
     photo: 'Zdjęcie', platform: {pl: 'Peron warszawskiego metra', es: 'Peron linii 6 metra w Madrycie'},
     wiki: 'Dane liczbowe pochodzą z Wikipedii i cytowanych w niej prac.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
   },
@@ -190,7 +190,7 @@
     nav: 'Quiz', title: 'Bilety do kontroli',
     intro: 'Dziesięć pytań z rejestru. Za każdą dobrą odpowiedź konduktor kasuje kolejne pole na bilecie.',
     ticket: 'Twój bilet', start: 'Zacznij quiz', next: 'Następne pytanie', finish: 'Zobacz wynik', again: 'Zagraj jeszcze raz', more: 'Otwórz kartę pojazdu',
-    ask: {photo: 'Co to za pojazd?', older: 'Co było pierwsze?', faster: 'Co jest szybsze?', longer: 'Co jest dłuższe?'},
+    ask: {photo: 'Co to za pojazd?', older: 'Co zbudowano wcześniej?', faster: 'Co jest szybsze?', longer: 'Co jest dłuższe?'},
     hidden: 'Zbliżenie pojazdu', hit: 'Dobrze.', miss: 'Tym razem nie.',
     score: 'Wynik: {n} z {all}', best: 'Najlepszy wynik do tej pory: {n} z {all}, zapisany w tej przeglądarce.',
     ranks: {first: 'Pierwsza klasa. Konduktor salutuje.', second: 'Druga klasa. Miejsce przy oknie jest Twoje.', third: 'Trzecia klasa. Drewniana ławka, ale dobre towarzystwo.', none: 'Brak ważnego biletu. Prosimy wysiąść na następnym przystanku.'}
@@ -311,7 +311,7 @@
       ]
     },
     horse: {
-      name: 'Tramwaj konny', where: 'Warszawa',
+      years: 'w ruchu 1866–1908', name: 'Tramwaj konny', where: 'Warszawa',
       lead: 'Pierwszy warszawski tramwaj był kolejowym skrótem. Linię otwarto 11 grudnia 1866 roku, aby połączyć Dworzec Wiedeński na lewym brzegu Wisły z dworcami Petersburskim i Terespolskim na prawym.',
       facts: [
         'Pierwsza trasa miała 7,6 km, a wagon zabierał około 30 osób.',
@@ -347,7 +347,7 @@
       ]
     },
     ekd: {
-      where: 'Warszawa – Podkowa Leśna – Grodzisk',
+      years: 'w ruchu 1927–1972', where: 'Warszawa – Podkowa Leśna – Grodzisk',
       lead: 'Brytyjskie wagony dla pierwszej w Polsce normalnotorowej kolei elektrycznej, otwartej 11 grudnia 1927 roku. W Warszawie jeździły ulicami jak tramwaj.',
       facts: [
         'Zamówienie objęło 20 wagonów silnikowych i 20 doczepnych z drewnianymi pudłami.',
@@ -366,7 +366,7 @@
       ]
     },
     lux: {
-      where: 'Kraków – Zakopane',
+      years: 'w ruchu 1933–1954', where: 'Kraków – Zakopane',
       lead: 'Opływowy wagon spalinowy, który jeździł z Krakowa do modnego Zakopanego. PKP kupiły jeden w Austrii, a Fablok zbudował pięć szybszych.',
       facts: [
         'W 1936 roku jeden z nich pokonał trasę z Krakowa do Zakopanego w 2 godziny i 18 minut, w specjalnym przejeździe niedostępnym dla podróżnych.',
@@ -579,7 +579,7 @@
       ]
     },
     hyundai: {
-      years: 'od 2020', where: 'Warszawa', builtNote: 'razem z 141N i 142N',
+      years: 'od 2021', where: 'Warszawa', builtNote: 'razem z 141N i 142N',
       lead: 'Najnowszy warszawski tramwaj przyjechał z Korei Południowej. Mieszkańcy głosowali nad wyglądem jego przodu i wybrali ten, który się uśmiecha.',
       facts: [
         '14 grudnia 2021 roku wszedł do ruchu na linii 17.',
@@ -632,7 +632,7 @@
       ]
     },
     talgo2: {
-      where: 'Madryt – Irun',
+      years: 'w ruchu 1950–1972', where: 'Madryt – Irun',
       lead: 'Niski, lekki pociąg z aluminium na prowadzonych kołach, zaprojektowany w Hiszpanii i zbudowany w 1949 roku w Stanach Zjednoczonych. Pierwszych pasażerów powiózł z Madrytu do Irun 14 lipca 1950 roku.',
       facts: [
         'Miał klimatyzację i rozkładane fotele, a posiłki podawano na miejsce.',

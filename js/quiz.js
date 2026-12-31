@@ -8,7 +8,7 @@ const asked = VEHICLES.filter(v => !skip.includes(v.id)), pool = () => asked.fil
 
 // Two-vehicle questions: the figure compared, how far apart the two must be, and which end wins.
 const PAIRS = {
-  older: {key: 'y', gap: 5, wins: (a, b) => a < b, show: v => v.y},
+  older: {key: 'made', gap: 5, wins: (a, b) => a < b, show: v => v.made},
   faster: {key: 'speed', gap: 10, wins: (a, b) => a > b, show: v => measure(v.speed, 'km/h')},
   longer: {key: 'len', gap: 5, wins: (a, b) => a > b, show: v => measure(v.len, 'm')}
 };

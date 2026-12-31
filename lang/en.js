@@ -161,7 +161,7 @@
     }
   },
   dossier: {
-    speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built',
+    speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built', made: 'First built in {y}',
     photo: 'Photo', platform: {pl: 'A Warsaw metro platform', es: 'A platform on line 6 of the Madrid metro'},
     wiki: 'The figures rest on Wikipedia and the works it cites.', sources: 'Sources and open questions', earlier: 'Earlier', close: 'Close', later: 'Later'
   },
@@ -190,7 +190,7 @@
     nav: 'The quiz', title: 'Tickets, please',
     intro: 'Ten questions from the register. The conductor punches your ticket for each right answer.',
     ticket: 'Your ticket', start: 'Start the quiz', next: 'Next question', finish: 'See the result', again: 'Play again', more: 'Open the dossier',
-    ask: {photo: 'Which vehicle is this?', older: 'Which came first?', faster: 'Which is faster?', longer: 'Which is longer?'},
+    ask: {photo: 'Which vehicle is this?', older: 'Which was built first?', faster: 'Which is faster?', longer: 'Which is longer?'},
     hidden: 'Close-up of a vehicle', hit: 'Right.', miss: 'Not this time.',
     score: '{n} out of {all}', best: 'Your best so far: {n} out of {all}, kept in this browser.',
     ranks: {first: 'First class. The conductor salutes you.', second: 'Second class. A window seat is yours.', third: 'Third class. Wooden bench, good company.', none: 'No valid ticket. Please leave at the next stop.'}
@@ -311,7 +311,7 @@
       ]
     },
     horse: {
-      name: 'Horse tram', where: 'Warsaw',
+      years: 'in service 1866–1908', name: 'Horse tram', where: 'Warsaw',
       lead: 'Warsaw’s first tram was a railway shortcut. The line opened on 11 December 1866 to join the Vienna station on the left bank to the Petersburg and Terespol stations across the Vistula.',
       facts: [
         'The first route was 7.6 km long and a car took about 30 people.',
@@ -347,7 +347,7 @@
       ]
     },
     ekd: {
-      where: 'Warsaw – Podkowa Leśna – Grodzisk',
+      years: 'in service 1927–1972', where: 'Warsaw – Podkowa Leśna – Grodzisk',
       lead: 'British-built cars for Poland’s first standard-gauge electric railway, opened on 11 December 1927. In Warsaw they ran through the streets like a tram.',
       facts: [
         'The order was for 20 motor cars and 20 trailers with wooden bodies.',
@@ -366,7 +366,7 @@
       ]
     },
     lux: {
-      where: 'Kraków – Zakopane',
+      years: 'in service 1933–1954', where: 'Kraków – Zakopane',
       lead: 'A streamlined railcar that ran from Kraków to the fashionable mountain resort of Zakopane. PKP bought one from Austria and Fablok built five faster ones.',
       facts: [
         'In 1936 one covered Kraków to Zakopane in 2 hours 18 minutes, on a special run that passengers could not book.',
@@ -579,7 +579,7 @@
       ]
     },
     hyundai: {
-      years: 'since 2020', where: 'Warsaw', builtNote: 'with the 141N and 142N',
+      years: 'since 2021', where: 'Warsaw', builtNote: 'with the 141N and 142N',
       lead: 'Warsaw’s newest tram came from South Korea. Residents voted on its face and chose the one that smiles.',
       facts: [
         'It entered service on line 17 on 14 December 2021.',
@@ -632,7 +632,7 @@
       ]
     },
     talgo2: {
-      where: 'Madrid – Irún',
+      years: 'in service 1950–1972', where: 'Madrid – Irún',
       lead: 'A low, light aluminium train on guided wheels, designed in Spain and built in the United States in 1949. It first carried passengers from Madrid to Irún on 14 July 1950.',
       facts: [
         'It had air conditioning and reclining seats, and meals were served at your place.',

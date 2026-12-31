@@ -114,6 +114,17 @@ These figures are shown in the register, but where they came from was not writte
 - **Capacity:** Konstal 13N, EKD EN80, Jazz, Hyundai.
 - **Top speed:** Konstal 13N, EN57, Hyundai.
 
+## Years of building
+
+The quiz asks which of two vehicles was built first, and compares only the years in `made`. Years in service are kept apart, in the words of each vehicle.
+
+- **Polish and Warsaw vehicles:** the first year of building in the Polish Wikipedia article on each type. EN57 also follows PKP, Ol49 Stacja Muzeum, and type K the ZTM vehicle database, which dates car 403 to 1940.
+- **Talgo II, 1949, and Confederación, 1955:** Madrid Railway Museum. **Renfe 269 and 440:** Vía Libre.
+- **S-100, 1991:** [Spanish Wikipedia](https://es.wikipedia.org/wiki/Serie_100_de_Renfe).
+- **Madrid 7000, 2002:** the first of the years given by CRTM. An [article in Intelligent Transport](https://www.intelligenttransport.com/?p=630), seen as a search summary, calls 2002 to 2005 the years of building.
+- **Bilbao 500, 1995:** [nycsubway.org](https://nycsubway.org/wiki/Bilbao,_Spain).
+- **Left out, because no source for the year of building was found or sources disagree:** the Mataró and Borsig engines, the Upper Silesian narrow gauge, the horse tram, type A, Tramvia Blau, Sóller, Cuatro Caminos, Madrid PCC, series 81, S-103, S-106, Civia, Barcelona 9000, Zaragoza, Inspiro, Jazz, Krakowiak and Varsovia.
+
 ## Resting on a weaker source
 
 - **Madrid PCC:** length and capacity come from the magazine Motorpasión.

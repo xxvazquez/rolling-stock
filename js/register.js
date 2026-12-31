@@ -37,8 +37,10 @@ function figure(key, v) {
 const picture = (key, name) => `<figure>${App.photo(key, name, false)}<figcaption>${App.credit(key)}</figcaption></figure>`;
 function dossier(id) {
   const v = App.vehicle(id), {platform} = SITE.countries[App.homeOf(v)], figures = Object.keys(UNITS).map(key => figure(key, v)).join('');
+  // The year of building is added where the years beside it do not show it, because they are years in service.
+  const made = v.made && !v.years?.includes(v.made) && t('dossier.made', {y: v.made}), years = [made, v.years].filter(Boolean).join(', ');
   open = id;
-  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname" tabindex="-1" autofocus>${v.name}</h2><p class="kind">${[v.years, v.maker, v.where].filter(Boolean).join('. ')}</p></div>
+  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname" tabindex="-1" autofocus>${v.name}</h2><p class="kind">${[years, v.maker, v.where].filter(Boolean).join('. ')}</p></div>
     <div class="dpics">${v.photos.map(key => picture(key, v.name)).join('')}</div>
     <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
     ${figures && `<dl>${figures}</dl>`}

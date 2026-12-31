@@ -161,7 +161,7 @@
     }
   },
   dossier: {
-    speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos',
+    speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos', made: 'Primera unidad de {y}',
     photo: 'Foto', platform: {pl: 'Un andén del metro de Varsovia', es: 'Un andén de la línea 6 del metro de Madrid'},
     wiki: 'Las cifras proceden de Wikipedia y de las obras que cita.', sources: 'Fuentes y dudas pendientes', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
   },
@@ -190,7 +190,7 @@
     nav: 'El examen', title: 'Billetes, por favor',
     intro: 'Diez preguntas sobre el registro. El revisor te pica el billete por cada acierto.',
     ticket: 'Tu billete', start: 'Empezar', next: 'Siguiente pregunta', finish: 'Ver el resultado', again: 'Jugar otra vez', more: 'Abrir la ficha',
-    ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál fue el primero?', faster: '¿Cuál es más rápido?', longer: '¿Cuál es más largo?'},
+    ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál se construyó antes?', faster: '¿Cuál es más rápido?', longer: '¿Cuál es más largo?'},
     hidden: 'Primer plano de un vehículo', hit: 'Correcto.', miss: 'Esta vez no.',
     score: '{n} de {all}', best: 'Tu mejor resultado hasta ahora: {n} de {all}, guardado en este navegador.',
     ranks: {first: 'Primera clase. El revisor te saluda con la mano en la gorra.', second: 'Segunda clase. Tienes asiento de ventanilla.', third: 'Tercera clase. Banco de madera y buena compañía.', none: 'Sin billete válido. Haz el favor de bajar en la próxima parada.'}
@@ -311,7 +311,7 @@
       ]
     },
     horse: {
-      name: 'Tranvía de caballos', where: 'Varsovia',
+      years: 'en servicio 1866–1908', name: 'Tranvía de caballos', where: 'Varsovia',
       lead: 'El primer tranvía de Varsovia fue un atajo ferroviario. La línea abrió el 11 de diciembre de 1866 para unir la estación de Viena, en la orilla izquierda, con las de San Petersburgo y Terespol, al otro lado del Vístula.',
       facts: [
         'La primera línea medía 7,6 km y en cada coche cabían unas 30 personas.',
@@ -347,7 +347,7 @@
       ]
     },
     ekd: {
-      where: 'Varsovia – Podkowa Leśna – Grodzisk',
+      years: 'en servicio 1927–1972', where: 'Varsovia – Podkowa Leśna – Grodzisk',
       lead: 'Coches de fabricación británica para el primer ferrocarril eléctrico de ancho normal de Polonia, abierto el 11 de diciembre de 1927. En Varsovia iban por las calles como un tranvía.',
       facts: [
         'El pedido fue de 20 coches motores y 20 remolques con caja de madera.',
@@ -366,7 +366,7 @@
       ]
     },
     lux: {
-      where: 'Cracovia – Zakopane',
+      years: 'en servicio 1933–1954', where: 'Cracovia – Zakopane',
       lead: 'Un automotor aerodinámico que iba de Cracovia a Zakopane, la localidad de montaña de moda. PKP compró uno en Austria y Fablok construyó cinco más rápidos.',
       facts: [
         'En 1936 uno cubrió el trayecto de Cracovia a Zakopane en 2 horas y 18 minutos, en un viaje especial sin venta de billetes.',
@@ -579,7 +579,7 @@
       ]
     },
     hyundai: {
-      years: 'desde 2020', where: 'Varsovia', builtNote: 'con los 141N y 142N',
+      years: 'desde 2021', where: 'Varsovia', builtNote: 'con los 141N y 142N',
       lead: 'El tranvía más nuevo de Varsovia vino de Corea del Sur. Los vecinos votaron su cara y eligieron la que sonríe.',
       facts: [
         'Entró en servicio en la línea 17 el 14 de diciembre de 2021.',
@@ -632,7 +632,7 @@
       ]
     },
     talgo2: {
-      where: 'Madrid – Irún',
+      years: 'en servicio 1950–1972', where: 'Madrid – Irún',
       lead: 'Un tren bajo y ligero de aluminio, con ruedas guiadas, diseñado en España y construido en Estados Unidos en 1949. Llevó viajeros por primera vez de Madrid a Irún el 14 de julio de 1950.',
       facts: [
         'Tenía aire acondicionado y asientos reclinables, y las comidas se servían en la propia plaza.',
