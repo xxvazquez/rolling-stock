@@ -49,7 +49,9 @@ function dossier(id) {
 }
 // An open dossier has its own address, so it can be shared and the Back button closes it.
 const hash = id => `#vehicle-${id}`;
+let opener = null, place = 0; // the button that opened the dossier, and how far down the page it was
 function visit(id) {
+  opener = document.activeElement; place = scrollY;
   dossier(id);
   App.address(hash(id), 'pushState', {dossier: true});
 }
@@ -65,6 +67,13 @@ box.addEventListener('close', () => {
   else App.address(location.pathname + location.search);
 });
 addEventListener('popstate', follow);
+// Going back to an address that names a section would move the page and the focus there.
+addEventListener('hashchange', () => {
+  if (!opener || App.linked()) return;
+  opener.focus({preventScroll: true});
+  scrollTo({top: place, behavior: 'instant'});
+  opener = null;
+});
 document.addEventListener('DOMContentLoaded', () => { if (App.linked()) follow(); });
 
 function move(step) {
