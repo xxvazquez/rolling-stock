@@ -10,5 +10,5 @@ function draw() {
   }).join('');
 }
 App.onChoice($('station-regions'), key => { region = key; draw(); });
-App.view(draw);
+App.view('stations', draw);
 }

@@ -6,9 +6,21 @@ const longest = Math.max(...VEHICLES.map(v => v.len ?? 0));
 const bar = len => `<i class="bar" style="--part:${len / longest * 100}%"></i>`;
 let kind = 'all', shown = [], open = '';
 
+const squash = text => plain(text).replace(/[^\p{L}\p{N}]/gu, '');
+const split = text => plain(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+// Spaces and dashes do not count, so "en 57" finds EN57. If no name, maker, place or year matches, every word is looked for in the descriptions.
+function search(list, query) {
+  const words = split(query), whole = squash(query);
+  const named = list.filter(v => [v.name, v.maker, v.where, v.years].some(text => squash(text ?? '').includes(whole)));
+  if (named.length || !words.length) return named;
+  return list.filter(v => {
+    const text = split([t(`kind.${v.kind}`), v.name, v.maker, v.where, v.years, v.lead, ...v.facts].join(' '));
+    return words.every(word => text.some(other => other.startsWith(word)));
+  });
+}
 function cards() {
-  const query = plain($('find').value.trim()), all = App.vehicles();
-  shown = all.filter(v => (kind === 'all' || v.kind === kind) && plain([v.name, v.maker, v.where, v.years].join(' ')).includes(query));
+  const all = App.vehicles();
+  shown = search(all.filter(v => kind === 'all' || v.kind === kind), $('find').value);
   $('kinds').innerHTML = App.choices(t('kinds'), kind);
   $('count').textContent = shown.length ? t('register.count', {n: shown.length, all: all.length}) : t(`register.none.${App.country}`);
   $('cards').innerHTML = shown.map(v => `<button type="button" class="card ${v.kind}" data-dossier="${v.id}"><div class="front"><div class="top"><span>${t(`kind.${v.kind}`)}</span><span>${v.y}</span></div>
@@ -23,26 +35,49 @@ function figure(key, v) {
 }
 const picture = (key, name) => `<figure>${App.photo(key, name, false)}<figcaption>${App.credit(key)}</figcaption></figure>`;
 function dossier(id) {
-  const v = App.vehicle(id), figures = Object.keys(UNITS).map(key => figure(key, v)).join('');
+  const v = App.vehicle(id), {platform} = SITE.countries[App.homeOf(v)], figures = Object.keys(UNITS).map(key => figure(key, v)).join('');
   open = id;
-  $('dbody').innerHTML = `<div class="dgrid"><div>${v.photos.map(key => picture(key, v.name)).join('')}</div>
-    <div class="dtext"><h2 id="dname">${v.name}</h2><p class="kind">${[v.years, v.maker, v.where].filter(Boolean).join('. ')}</p><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
+  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname">${v.name}</h2><p class="kind">${[v.years, v.maker, v.where].filter(Boolean).join('. ')}</p></div>
+    <div class="dpics">${v.photos.map(key => picture(key, v.name)).join('')}</div>
+    <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
     ${figures && `<dl>${figures}</dl>`}
-    ${v.len ? `<div class="scale"><p>${v.name}, ${measure(v.len, 'm')}</p>${bar(v.len)}<p>${t('dossier.platform')}, ${measure(SITE.platform, 'm')}</p>${bar(SITE.platform)}</div>` : ''}
+    ${v.len ? `<div class="scale"><p>${v.name}, ${measure(v.len, 'm')}</p>${bar(v.len)}<p>${t(`dossier.platform.${App.homeOf(v)}`)}, ${measure(platform, 'm')}</p>${bar(platform)}</div>` : ''}
+    <p class="small basis">${v.wiki ? `${t('dossier.wiki')} ` : ''}${App.link(App.LINKS.sources, t('dossier.sources'))}. ${App.link(`${App.LINKS.mistake}/new?title=${encodeURIComponent(`${v.name}: `)}`, t('footer.mistake'))}.</p>
     <div class="nav"><button type="button" data-go="-1">${t('dossier.earlier')}</button><button type="button" data-go="0">${t('dossier.close')}</button><button type="button" data-go="1">${t('dossier.later')}</button></div>`;
   if (!box.open) box.showModal();
   box.scrollTop = 0;
 }
+// An open dossier has its own address, so it can be shared and the Back button closes it.
+const hash = id => `#vehicle-${id}`;
+function visit(id) {
+  dossier(id);
+  App.address(hash(id), 'pushState', {dossier: true});
+}
+function follow() {
+  const v = App.linked();
+  if (!v) return box.close();
+  if (!App.local(v)) App.setCountry(App.homeOf(v), false);
+  dossier(v.id);
+}
+box.addEventListener('close', () => {
+  if (!App.linked()) return;
+  if (history.state?.dossier) history.back();
+  else App.address(location.pathname + location.search);
+});
+addEventListener('popstate', follow);
+document.addEventListener('DOMContentLoaded', () => { if (App.linked()) follow(); });
+
 function move(step) {
   const list = shown.some(v => v.id === open) ? shown : App.vehicles();
   dossier(list[(list.findIndex(v => v.id === open) + step + list.length) % list.length].id);
+  App.address(hash(open));
   box.querySelector(`[data-go="${step}"]`).focus({preventScroll: true});
 }
 
 App.onChoice($('kinds'), key => { kind = key; cards(); });
 $('find').addEventListener('input', cards);
 // Any button with data-dossier opens a dossier, here, in the gallery or in the quiz.
-document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) dossier(b.dataset.dossier); });
+document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) visit(b.dataset.dossier); });
 box.addEventListener('click', e => {
   const step = e.target.closest('[data-go]')?.dataset.go;
   if (e.target === box || step === '0') box.close();
@@ -52,5 +87,5 @@ box.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') move(-1);
   if (e.key === 'ArrowRight') move(1);
 });
-App.view(cards);
+App.view('register', cards);
 }

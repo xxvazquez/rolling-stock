@@ -17,37 +17,39 @@ const KINDS = {
       return all;
     }, {}));
     const first = s => Math.min(...s.openings.map(o => yearOf(o.opened)));
-    const dot = (s, i) => `<g class="st" data-i="${i}" data-year="${first(s)}" tabindex="0" role="button" aria-label="${s.name}">
+    const dot = (s, i) => `<g class="st" data-i="${i}" data-year="${first(s)}"><title>${s.name}</title>
       <circle cx="${s.x}" cy="${s.y}" r="17" fill="transparent"/><circle class="dot" cx="${s.x}" cy="${s.y}" r="${s.openings.length > 1 ? 12 : 8}"/>
       ${region.labels[s.name] ? label(s.name, s.x, s.y + 6, region.labels[s.name], 18) : ''}</g>`;
     const words = key => t(`regions.${region.id}.${key}`);
+    // The list does what a tap on a dot does. On a phone and for the keyboard it is the easier way.
+    const list = line => stations.map((s, i) => [s, i]).filter(([s]) => s.openings.some(o => o.line === line)).sort(([a], [b]) => a.name.localeCompare(b.name, 'pl')).map(([s, i]) => `<option value="${i}">${s.name}</option>`).join('');
+    const finder = () => `<label for="${region.id}-station">${t('map.find')}</label><select id="${region.id}-station"><option value="">${t('map.choose')}</option>${[...new Set(paths.stations.map(s => s[1]))].sort().map(line => `<optgroup label="M${line}">${list(line)}</optgroup>`).join('')}</select>`;
     return {
       years: [region.from, ...new Set(paths.stations.map(s => yearOf(s[2])).sort()), region.to],
       svg: () => `<path class="river" stroke-width="${region.river.width}" d="${paths.river}"/><path class="city" d="${paths.city}"/><path class="tram" d="${paths.tram}"/><path class="wkd" d="${paths.wkd}"/>
         ${paths.metro.map(([line, opened, d]) => `<path class="m${line}" data-year="${yearOf(opened)}" d="${d}"/>`).join('')}
         ${stations.map(dot).join('')}<text class="rname" x="${region.river.x}" y="${region.river.y}">${words('river')}</text>`,
-      panel: () => `<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li><i class="${key}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
+      panel: () => `${finder()}<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li><i class="${key}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
       show(root, year) {
         for (const el of root.querySelectorAll('[data-year]')) el.classList.toggle('hide', +el.dataset.year > year);
         root.querySelector('.on')?.classList.remove('on');
+        root.querySelector('select').value = '';
         const n = stations.filter(s => first(s) <= year).length;
         const names = stations.filter(s => s.openings.some(o => yearOf(o.opened) === year)).map(s => s.name);
         root.querySelector('.info').textContent = names.length ? t('map.opened', {n, names: names.length > 4 ? t('map.range', {first: names[0], last: names.at(-1)}) : names.join(', ')})
           : !n ? words('before') : year === region.to ? words('latest') : t('map.quiet', {n});
       },
-      bind(root) {
-        const pick = g => {
-          const s = stations[g.dataset.i];
+      bind(root, go) {
+        const pick = i => {
+          const s = stations[i], g = root.querySelector(`.st[data-i="${i}"]`);
+          if (g.classList.contains('hide')) go(region.to);
           root.querySelector('.on')?.classList.remove('on');
           g.classList.add('on');
+          root.querySelector('select').value = i;
           root.querySelector('.info').textContent = `${s.name}. ${s.openings.map(o => t('map.station', {line: `M${o.line}`, date: date(o.opened)})).join(' ')}`;
         };
-        const map = root.querySelector('.map');
-        map.addEventListener('click', e => { const g = e.target.closest('.st'); if (g) pick(g); });
-        map.addEventListener('keydown', e => {
-          const g = e.target.closest('.st');
-          if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pick(g); }
-        });
+        root.querySelector('.map').addEventListener('click', e => { const g = e.target.closest('.st'); if (g) pick(g.dataset.i); });
+        root.querySelector('select').addEventListener('change', e => { if (e.target.value) pick(e.target.value); });
       }
     };
   },
@@ -60,7 +62,7 @@ const KINDS = {
         <g clip-path="url(#clip-${region.id})"><path class="river" stroke-width="${region.river.width}" d="${paths.rivers}"/><path class="rail" d="${paths.rail}"/></g>
         ${paths.lines.map(([year, , d, speed = '']) => `<path class="line ${speed}" data-year="${year}" d="${d}"/>`).join('')}
         ${paths.cities.map(([name, x, y]) => `<circle class="town ${region.labels[name]?.minor ? 'minor' : ''}" cx="${x}" cy="${y}" r="7"/>${label(words('cities')[name] ?? name, x, y - 8, region.labels[name], 12)}`).join('')}`,
-      panel: () => `<ol class="lines"></ol><p class="small">${words('note')}</p>`,
+      panel: () => `<ol class="lines"></ol><p class="small">${words('note')} ${t('map.last', {y: Math.max(...paths.lines.map(line => line[0]))})}</p>`,
       show(root, year) {
         const seen = paths.lines.filter(line => line[0] <= year), newest = seen.at(-1)?.[0];
         for (const el of root.querySelectorAll('.line')) {
@@ -75,19 +77,21 @@ const KINDS = {
 };
 
 for (const region of SITE.regions) {
-  const paths = MAPS[region.id], kind = KINDS[region.kind](region, paths);
   const root = document.createElement('section');
   root.id = region.id;
   root.className = `band ${region.tone}`;
   root.dataset.country = region.country;
   App.$('maps').append(root);
-  let year = region.start, timer = 0;
+  let paths, kind, year = region.to, timer = 0;
 
-  App.view(() => {
+  App.view(region.id, () => {
     clearInterval(timer); timer = 0;
+    root.innerHTML = `<h2>${t(`regions.${region.id}.title`)}</h2>`;
+    paths ??= MAPS[region.id];
+    kind ??= KINDS[region.kind](region, paths);
     const words = key => t(`regions.${region.id}.${key}`);
     root.innerHTML = `<h2>${words('title')}</h2><p class="intro">${words('intro')}</p>
-      <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="group" aria-label="${words('alt')}">${kind.svg()}</svg>
+      <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="img" aria-label="${words('alt')}">${kind.svg()}</svg>
       <div class="side"><p class="year"></p><label for="${region.id}-year">${t('map.year')}</label>
       <input type="range" id="${region.id}-year" min="${region.from}" max="${region.to}" value="${year}">
       <button type="button">${t('map.play')}</button>${kind.panel()}<p class="small">${t('map.data')}: ${region.data.map(key => App.link(SITE.mapData[key], t(`footer.${key}`)) + (key === 'osm' ? ' (ODbL)' : '')).join(', ')}</p></div></div>`;
@@ -102,7 +106,7 @@ for (const region of SITE.regions) {
       play.textContent = t('map.stop');
       timer = setInterval(() => ++i < kind.years.length ? show(kind.years[i]) : stop(), 1100);
     });
-    kind.bind(root);
+    kind.bind(root, y => { stop(); show(y); });
     scaler.disconnect();
     document.querySelectorAll('.map').forEach(map => scaler.observe(map));
     show(year);

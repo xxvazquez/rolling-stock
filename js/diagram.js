@@ -114,7 +114,7 @@ function tick(now) {
 App.onChoice($('modes'), key => { mode = key; act = 'on'; v = .35; draw(); });
 App.onChoice($('handle'), key => { act = key; if (still.matches) v = {on: 1, off: .8, brake: 0}[act]; state(); pose(); });
 let running = still.matches;
-App.view(() => {
+App.view('works', () => {
   draw();
   // The loop needs a drawing to move, so it starts after the first one.
   if (!running) { running = true; requestAnimationFrame(tick); }

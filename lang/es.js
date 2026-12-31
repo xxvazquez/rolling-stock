@@ -3,6 +3,8 @@
   label: 'Español',
   locale: 'es-ES',
   title: 'Wagonarium',
+  skip: 'Ir al contenido',
+  trouble: 'Esta parte no se ha cargado. Vuelve a cargar la página para intentarlo de nuevo.',
   subtitle: 'Registro ilustrado de los tranvías, metros y trenes de Polonia y España',
   cover: {
     pl: {alt: 'Locomotora de vapor carenada Pm36-1 ante su depósito en 1937', caption: 'Pm36-1, construida en Chrzanów en 1937 para alcanzar 140 km/h'},
@@ -25,6 +27,7 @@
     acts: {on: 'Acelerar', off: 'Dejar rodar', brake: 'Frenar'}
   },
   map: {
+    find: 'Busca una estación', choose: 'Elige una estación', last: 'La línea más reciente de este mapa se abrió en {y}.',
     year: 'Año', play: 'Ver pasar los años', stop: 'Parar',
     opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
     quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
@@ -135,7 +138,7 @@
   register: {
     nav: 'El registro', title: 'El registro',
     intro: 'Elige un billete para abrir su ficha. La línea al pie del billete indica la longitud del vehículo, siempre a la misma escala.',
-    filter: 'Filtrar por tipo', find: 'Buscar', placeholder: 'Nombre, fabricante o ciudad',
+    filter: 'Filtrar por tipo', find: 'Buscar', placeholder: 'Nombre, ciudad o palabra',
     count: '{n} de {all} vehículos', none: {pl: 'No hay resultados. Prueba con una ciudad o un fabricante, como Cracovia o Pesa.', es: 'No hay resultados. Prueba con una ciudad o un fabricante, como Madrid o CAF.'}
   },
   inside: {
@@ -159,7 +162,8 @@
   },
   dossier: {
     speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos',
-    photo: 'Foto', platform: 'Un andén del metro de Varsovia', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
+    photo: 'Foto', platform: {pl: 'Un andén del metro de Varsovia', es: 'Un andén de la línea 6 del metro de Madrid'},
+    wiki: 'Las cifras proceden de Wikipedia y de las obras que cita.', sources: 'Fuentes y dudas pendientes', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
   },
   films: {
     nav: 'Películas', title: 'Así era, en película',

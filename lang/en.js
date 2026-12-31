@@ -3,6 +3,8 @@
   label: 'English',
   locale: 'en-GB',
   title: 'Wagonarium',
+  skip: 'Skip to the content',
+  trouble: 'This part did not load. Reload the page to try again.',
   subtitle: 'An illustrated register of the trams, metros and trains of Poland and Spain',
   cover: {
     pl: {alt: 'Streamlined steam locomotive Pm36-1 outside its shed in 1937', caption: 'Pm36-1, built at Chrzanów in 1937 for 140 km/h'},
@@ -25,6 +27,7 @@
     acts: {on: 'Speed up', off: 'Roll', brake: 'Brake'}
   },
   map: {
+    find: 'Find a station', choose: 'Choose a station', last: 'The newest line on this map opened in {y}.',
     year: 'Year', play: 'Play the years', stop: 'Stop',
     opened: 'Opened this year: {names}. Stations so far: {n}.', range: '{first} to {last}',
     quiet: 'No new stations. Stations so far: {n}.',
@@ -135,7 +138,7 @@
   register: {
     nav: 'The register', title: 'The register',
     intro: 'Pick a ticket to open its dossier. The line at the foot of a ticket shows the vehicle’s length, all to one scale.',
-    filter: 'Filter by kind', find: 'Find', placeholder: 'Name, maker or city',
+    filter: 'Filter by kind', find: 'Find', placeholder: 'Name, city or any word',
     count: '{n} of {all} vehicles', none: {pl: 'Nothing matches. Try a city or a maker, such as Kraków or Pesa.', es: 'Nothing matches. Try a city or a maker, such as Madrid or CAF.'}
   },
   inside: {
@@ -159,7 +162,8 @@
   },
   dossier: {
     speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built',
-    photo: 'Photo', platform: 'A Warsaw metro platform', earlier: 'Earlier', close: 'Close', later: 'Later'
+    photo: 'Photo', platform: {pl: 'A Warsaw metro platform', es: 'A platform on line 6 of the Madrid metro'},
+    wiki: 'The figures rest on Wikipedia and the works it cites.', sources: 'Sources and open questions', earlier: 'Earlier', close: 'Close', later: 'Later'
   },
   films: {
     nav: 'Films', title: 'How it was, on film',

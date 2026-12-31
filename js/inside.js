@@ -1,7 +1,7 @@
 // The gallery of interiors, in colour. Its buttons open a dossier through the listener in register.js.
 {
 const {$, t} = App;
-App.view(() => {
+App.view('inside', () => {
   $('rooms').innerHTML = INTERIORS.filter(App.local).map(({photo, vehicle, at = 50}) => {
     const {title, text} = t('inside.captions')[photo];
     return `<li>${App.exhibit(photo, at, title, `<h3>${title}</h3><p>${text}</p>`)}

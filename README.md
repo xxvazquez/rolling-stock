@@ -14,12 +14,12 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 
 | Section | Country | What you can do |
 | --- | --- | --- |
-| Map of Warsaw | Poland | Slide through the years and watch the metro grow, or tap a station |
+| Map of Warsaw | Poland | Slide through the years and watch the metro grow, or tap a station or pick it from a list |
 | Map of Poland | Poland | See the main railway lines appear between 1842 and 1977 |
 | Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
 | Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
-| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, and filter them by kind. For Poland, type a Warsaw tram number to see every tram that has worn it |
+| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
 | Inside | Both | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
 | The race | Both | Send vehicles down 100 km at top speed |
 | The journey | Poland | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
@@ -32,6 +32,10 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the films. YouTube does not play inside a page opened from disk, so there the films open on YouTube instead.
 
 `?lang=en`, `?lang=pl` or `?lang=es` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language. `?country=pl` or `?country=es` picks the country in the same way; without a choice it is Poland.
+
+Every vehicle has its own address, such as `#vehicle-ed250`, which opens its dossier and its country. The address changes as dossiers open, so it can be copied from the browser.
+
+If a script fails to load, only its section is replaced by a short notice; the rest of the page keeps working.
 
 ## Put it online with GitHub Pages
 
@@ -74,7 +78,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A vehicle**
 
 1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
-2. Add a line with the figures to `data/vehicles.js`. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish.
+2. Add a line with the figures to `data/vehicles.js`. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish. Add `wiki: true` if the figures rest on Wikipedia, and list the vehicle in SOURCES.md.
 3. Add the words under the same id in each file in `lang/`.
 
 **A series of Warsaw trams**

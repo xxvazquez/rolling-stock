@@ -4,7 +4,7 @@ const {$, t, measure} = App;
 const {rounds, zoom, skip} = SITE.quiz;
 const BEST = 'wagonarium-best';
 const shuffle = list => list.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]);
-const pool = () => VEHICLES.filter(v => App.local(v) && !skip.includes(v.id));
+const asked = VEHICLES.filter(v => !skip.includes(v.id)), pool = () => asked.filter(App.local);
 
 // Two-vehicle questions: the figure compared, how far apart the two must be, and which end wins.
 const PAIRS = {
@@ -92,7 +92,7 @@ $('stage').addEventListener('click', e => {
   else if ('next' in b.dataset) { game.at++; draw(true); }
   else if (b.dataset.pick) { game.picked.push(b.dataset.pick); draw(); $('stage').querySelector('[data-next]').focus({preventScroll: true}); }
 });
-App.view(() => {
+App.view('quiz', () => {
   if (game?.country !== App.country) game = null;
   draw();
 });

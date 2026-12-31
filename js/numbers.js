@@ -25,5 +25,5 @@ const alive = (s, n) => !s.to || Boolean(s.kept && n in s.kept);
 input.value = first;
 input.addEventListener('input', draw);
 $('tram-random').addEventListener('click', () => { input.value = all[Math.floor(Math.random() * all.length)]; draw(); });
-App.view(() => { $('tram-source').textContent = t('numbers.source', {date: App.date(read)}); draw(); });
+App.view('numbers', () => { $('tram-source').textContent = t('numbers.source', {date: App.date(read)}); draw(); });
 }

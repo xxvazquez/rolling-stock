@@ -5,11 +5,19 @@
 <title>Wagonarium</title>
 <meta name="description" content="An illustrated register of the trams, metros and trains of Poland and Spain, in English, Polish and Spanish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wagonarium">
+<meta property="og:description" content="An illustrated register of the trams, metros and trains of Poland and Spain, in English, Polish and Spanish.">
+<meta property="og:url" content="https://xxvazquez.github.io/rolling-stock/">
+<meta property="og:image" content="https://xxvazquez.github.io/rolling-stock/docs/cover.jpg">
+<meta property="og:image:alt" content="The cover of Wagonarium">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
 <!-- Words come from lang/. data-t names the text for an element, data-t-* the text for an attribute. -->
+<a class="skip" href="#main" data-t="skip"></a>
 <div class="menu"><a class="home" href="#top" data-t="title"></a><div class="countries" role="group" data-t-aria-label="country" data-t-title="footer.stored"></div><nav data-t-aria-label="contents"></nav><div class="languages" role="group" data-t-aria-label="language" data-t-title="footer.stored"></div></div>
 <header class="cover">
   <img id="cover" src="photos/pm36.jpg" width="1280" height="878" alt="">
@@ -25,7 +33,9 @@
 </header>
 <noscript><p class="band">This page needs JavaScript. Ta strona wymaga JavaScriptu. Esta página necesita JavaScript.</p></noscript>
 
-<main>
+<p id="failed" class="band" hidden>This page did not load completely. Please reload it. Strona nie wczytała się w całości. Odśwież ją. La página no se ha cargado del todo. Vuelve a cargarla.</p>
+
+<main id="main" tabindex="-1">
 <div id="maps"></div>
 
 <section id="stations" data-country="pl" class="band">
@@ -43,7 +53,7 @@
     <figure>
       <svg id="cut" viewBox="0 0 900 430" role="img" aria-labelledby="figcap"></svg>
       <div class="desk">
-        <p><span data-t="works.speed"></span><output id="speed" data-t-aria-label="works.speed"></output></p>
+        <p><span data-t="works.speed"></span><b id="speed"></b></p>
         <div role="group" id="handle" data-t-aria-label="works.handle"></div>
       </div>
       <figcaption id="figcap"></figcaption>
@@ -120,13 +130,15 @@
   <p class="intro" data-t="films.intro"></p>
   <div class="cinema">
     <div id="screen"></div>
-    <ul id="reels"></ul>
+    <div class="playlist">
+      <ul id="reels"></ul>
+      <div id="archive" data-country="pl">
+        <h3 data-t="films.more"></h3>
+        <p data-t="films.moreText"></p>
+        <ul id="newsreels"></ul>
+      </div>
+    </div>
     <p id="film-source"></p>
-  </div>
-  <div id="archive" data-country="pl">
-    <h3 data-t="films.more"></h3>
-    <p data-t="films.moreText"></p>
-    <ul id="newsreels"></ul>
   </div>
 </section>
 
@@ -190,5 +202,6 @@
 <script src="js/quiz.js"></script>
 <script src="js/chronicle.js"></script>
 <script src="js/main.js"></script>
+<script>document.getElementById('failed').hidden = 'ready' in document.documentElement.dataset;</script>
 </body>
 </html>

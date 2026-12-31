@@ -136,7 +136,7 @@ $('journey').addEventListener('click', e => {
 $('journey-from').addEventListener('change', e => begin({from: e.target.value}));
 $('journey-to').addEventListener('change', e => begin({to: e.target.value}));
 App.onChoice($('journey-years'), key => begin({year: +key}));
-App.view(() => {
+App.view('journey', () => {
   $('journey-map').setAttribute('viewBox', `0 0 ${w} ${h}`);
   $('journey-map').closest('.mapwrap').style.setProperty('--ratio', w / h);
   $('journey-note').textContent = t('journey.note', {change: time(change), border: time(border)});

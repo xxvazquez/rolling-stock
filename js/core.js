@@ -1,9 +1,9 @@
-// Shared helpers: language, country, text, vehicles and photos. Views register with App.view and redraw when the language or the country changes.
+// Shared helpers: language, country, text, vehicles and photos. Views register with App.view under the id of their section and redraw when the language or the country changes.
 const App = (() => {
   const KEY = 'wagonarium-language', PLACE = 'wagonarium-country';
-  const views = [];
+  const views = []; // {id, draw}
   const merged = {};
-  let lang, country;
+  let lang, country, needed = [];
 
   const find = (code, path) => path.split('.').reduce((node, key) => node?.[key], I18N[code]);
   const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, key) => vars[key] ?? '');
@@ -26,11 +26,15 @@ const App = (() => {
   // Whether a thing belongs to the chosen country. Without a country it is Polish; 'both' shows everywhere.
   const local = ({country: home = 'pl'}) => home === country || home === 'both';
   // Figures from data/vehicles.js joined with the words of the current language.
-  const everyVehicle = () => merged[lang] ??= VEHICLES.map(v => ({...v, ...I18N[SITE.language].vehicles[v.id], ...I18N[lang].vehicles[v.id]})).sort((a, b) => a.y - b.y);
+  const everyVehicle = () => merged[lang] ??= VEHICLES.map(v => ({...v, ...find(SITE.language, 'vehicles')?.[v.id], ...I18N[lang].vehicles[v.id]})).sort((a, b) => a.y - b.y);
   const vehicles = () => everyVehicle().filter(local);
   const vehicle = id => everyVehicle().find(v => v.id === id);
 
   const photo = (key, alt = '', lazy = true) => `<img src="photos/${key}.jpg" width="${CREDITS[key].w}" height="${CREDITS[key].h}" alt="${alt}"${lazy ? ' loading="lazy"' : ''}>`;
+  const LINKS = {
+    code: SITE.repo, mistake: `${SITE.repo}/issues`, sources: `${SITE.repo}/blob/main/SOURCES.md`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
+    ...SITE.mapData, commons: 'https://commons.wikimedia.org/'
+  };
   const link = (href, text) => `<a href="${href}">${text}</a>`;
   // The author of a photo, linked to its page, and the licence, linked to its text.
   const credit = (key, label = 'dossier.photo') => `${t(label)}: ${link(CREDITS[key].page, CREDITS[key].by)}, ${licence(CREDITS[key])}`;
@@ -52,29 +56,54 @@ const App = (() => {
   function saved(key) { try { return localStorage.getItem(key); } catch { return null; } }
   function firstLanguage() {
     const wanted = [new URLSearchParams(location.search).get('lang'), saved(KEY), ...navigator.languages.map(l => l.slice(0, 2))];
-    return wanted.find(code => Object.hasOwn(I18N, code ?? '')) ?? SITE.language;
+    return wanted.find(code => Object.hasOwn(I18N, code ?? '')) ?? (I18N[SITE.language] ? SITE.language : Object.keys(I18N)[0]);
   }
-  // A link to a section of one country opens that country.
+  // The vehicle that the address points to, as in #vehicle-ed250.
+  const linked = () => typeof VEHICLES === 'undefined' ? undefined : VEHICLES.find(v => location.hash === `#vehicle-${v.id}`);
+  const homeOf = v => v.country ?? 'pl';
+  // A link to a vehicle or a section of one country opens that country.
   function firstCountry() {
-    const wanted = [document.getElementById(location.hash.slice(1))?.dataset.country, new URLSearchParams(location.search).get('country'), saved(PLACE)];
+    const wanted = [linked() && homeOf(linked()), document.getElementById(location.hash.slice(1))?.dataset.country, new URLSearchParams(location.search).get('country'), saved(PLACE)];
     return wanted.find(code => Object.hasOwn(SITE.countries, code ?? '')) ?? Object.keys(SITE.countries)[0];
   }
   function keep(key, value) { try { localStorage.setItem(key, value); } catch { /* storage is off: the choice lasts for this visit */ } }
+  // A section that cannot be drawn says so and leaves the rest of the page alone.
+  function report(id, broken) {
+    const section = document.getElementById(id);
+    if (!section) return;
+    section.querySelector(':scope>.trouble')?.remove();
+    section.classList.toggle('broken', broken);
+    if (broken) section.insertAdjacentHTML('beforeend', `<p class="trouble">${t('trouble')}</p>`);
+  }
   function redraw() {
     document.documentElement.lang = lang;
-    views.forEach(draw => draw());
+    for (const {id, draw} of views) {
+      try { draw(); report(id, false); } catch (error) { console.error(error); report(id, true); }
+    }
+    // A section without a view has lost its script.
+    needed.filter(id => !views.some(view => view.id === id)).forEach(id => report(id, true));
   }
-  function setLanguage(code) { lang = code; keep(KEY, code); redraw(); }
+  // Changes the address without loading anything. Browsers may refuse this for a page opened from disk.
+  function address(url, how = 'replaceState', state = history.state) { try { history[how](state, '', url); } catch { /* the page works without it */ } }
+  // Keeps a language or country named in the address in step with the choice, and drops a link to the other country, so that a reload shows the same page.
+  function follow(key, code) {
+    const url = new URL(location.href), target = document.getElementById(url.hash.slice(1));
+    if (url.searchParams.has(key)) url.searchParams.set(key, code);
+    if (target && !local(target.dataset) && target.dataset.country) url.hash = '';
+    address(url);
+  }
+  function setLanguage(code) { lang = code; keep(KEY, code); follow('lang', code); redraw(); }
   // A link that opens a country is not a choice to remember, so it passes remember = false.
-  function setCountry(code, remember = true) { country = code; if (remember) keep(PLACE, code); redraw(); }
+  function setCountry(code, remember = true) { country = code; if (remember) { keep(PLACE, code); follow('country', code); } redraw(); }
 
   return {
     $: id => document.getElementById(id),
     still: matchMedia('(prefers-reduced-motion: reduce)'),
-    view: draw => views.push(draw),
-    start: () => { lang = firstLanguage(); country = firstCountry(); redraw(); },
+    view: (id, draw) => views.push({id, draw}),
+    // ids: the sections that must have a view.
+    start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
-    setLanguage, setCountry, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, link, licence, credit, exhibit, choices, onChoice
+    LINKS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, link, licence, credit, exhibit, choices, onChoice
   };
 })();

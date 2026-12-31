@@ -35,5 +35,5 @@ $('lanes').addEventListener('click', e => {
   const id = e.target.closest('button')?.dataset.id;
   if (id) { runners.delete(id); lanes(); $('entrant').focus({preventScroll: true}); }
 });
-App.view(() => { $('race-intro').textContent = t('race.intro', {km}); lanes(); });
+App.view('race', () => { $('race-intro').textContent = t('race.intro', {km}); lanes(); });
 }

@@ -43,6 +43,11 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 | Sóller tram | Opening, cars, gauge, freight | [Tren de Sóller](https://trendesoller.com/) |
 | Zaragoza tram | Opening, length, capacity, stretch without a wire | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/), the city council |
 
+## Platforms shown beside a vehicle's length
+
+- **Warsaw metro, 120 m:** the figure used in the text on the Inspiro.
+- **Line 6 of the Madrid metro, 115 m:** [Spanish Wikipedia](https://es.wikipedia.org/wiki/L%C3%ADnea_6_(Metro_de_Madrid)) and [UrbanRail.Net](https://urbanrail.net/eu/es/mad/madrid.htm). No figure from the operator was found.
+
 ## Films
 
 Years and descriptions follow each publisher. What is seen on screen was checked by watching parts of each film.
@@ -128,7 +133,7 @@ The network is simplified and distances are rounded.
 - **S-100:** 329, 332 or 347 seats are quoted, so the page gives none.
 - **Barcelona 9000:** 959 people in one TMB source, over 1,300 in another. The page uses 959.
 - **Bilbao 500:** 600 people at four to a square metre, 712 at six. The page uses 600.
-- **Madrid 7000:** no official train length was found and others give 107, 108.06 or 108.3 m, so the page gives none.
+- **Madrid 7000:** 108.06 m according to the [Comunidad de Madrid](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid). Others give 107 or 108.3 m.
 - **Madrid 7000:** 110 km/h according to CRTM. Vía Libre gave 120 km/h in 2000, before the first train was delivered.
 - **Talgo II:** the museum gives 14 July 1950 for the first service, Wikipedia 2 March.
 - **Confederación:** 1,986 kW according to the museum. A figure of 2,700 kW is a confusion with its 2,700 horsepower.

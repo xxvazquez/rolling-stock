@@ -27,5 +27,5 @@ $('screen').addEventListener('click', e => {
   $('screen').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${film.video}?autoplay=1&rel=0&playsinline=1&start=${film.start ?? 0}" title="${words(film).name}" allow="autoplay; encrypted-media; fullscreen"></iframe>`;
   $('screen').firstChild.focus();
 });
-App.view(draw);
+App.view('films', draw);
 }

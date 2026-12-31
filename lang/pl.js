@@ -3,6 +3,8 @@
   label: 'Polski',
   locale: 'pl-PL',
   title: 'Wagonarium',
+  skip: 'Przejdź do treści',
+  trouble: 'Ta część się nie wczytała. Odśwież stronę, aby spróbować ponownie.',
   subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Polski i Hiszpanii',
   cover: {
     pl: {alt: 'Parowóz Pm36-1 w opływowej otulinie przed parowozownią w 1937 roku', caption: 'Pm36-1, zbudowany w Chrzanowie w 1937 roku na prędkość 140 km/h'},
@@ -25,6 +27,7 @@
     acts: {on: 'Przyspiesz', off: 'Z rozpędu', brake: 'Hamuj'}
   },
   map: {
+    find: 'Znajdź stację', choose: 'Wybierz stację', last: 'Najnowszą linię na tej mapie otwarto w {y} roku.',
     year: 'Rok', play: 'Odtwórz lata', stop: 'Zatrzymaj',
     opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
     quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
@@ -135,7 +138,7 @@
   register: {
     nav: 'Rejestr', title: 'Rejestr',
     intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Linia u dołu biletu pokazuje długość pojazdu, wszystkie w jednej skali.',
-    filter: 'Filtruj według rodzaju', find: 'Szukaj', placeholder: 'Nazwa, producent lub miasto',
+    filter: 'Filtruj według rodzaju', find: 'Szukaj', placeholder: 'Nazwa, miasto lub słowo',
     count: 'Pokazano {n} z {all} pojazdów', none: {pl: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.', es: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Madryt albo CAF.'}
   },
   inside: {
@@ -159,7 +162,8 @@
   },
   dossier: {
     speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano',
-    photo: 'Zdjęcie', platform: 'Peron warszawskiego metra', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
+    photo: 'Zdjęcie', platform: {pl: 'Peron warszawskiego metra', es: 'Peron linii 6 metra w Madrycie'},
+    wiki: 'Dane liczbowe pochodzą z Wikipedii i cytowanych w niej prac.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
   },
   films: {
     nav: 'Filmy', title: 'Tak było, na filmie',
