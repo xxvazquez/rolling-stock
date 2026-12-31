@@ -83,9 +83,9 @@ const CREDITS = {
  },
  "lux": {
   "title": "Luxtorpeda Fablok Zakopane 1936.jpg",
-  "by": "Unknown author",
+  "by": "Unknown author, Narodowe Archiwum Cyfrowe",
   "lic": "Public domain",
-  "licurl": "",
+  "licurl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5966773",
   "page": "https://commons.wikimedia.org/wiki/File:Luxtorpeda_Fablok_Zakopane_1936.jpg",
   "w": 1000,
   "h": 691
@@ -161,15 +161,6 @@ const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:EN57-1703_(1),_Grodzisk_Mazowiecki,_2017-01-19.jpg",
   "w": 800,
   "h": 511
- },
- "en571": {
-  "title": "EN57-001.jpg",
-  "by": "Domański E., Kowalczyk E., Skoniecki J.",
-  "lic": "Public domain",
-  "licurl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:EN57-001.jpg",
-  "w": 1000,
-  "h": 710
  },
  "eu07": {
   "title": "PKP EU07 between Stare Bojanowo and Górka Duchowna.jpg",
@@ -368,15 +359,6 @@ const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Bilet1917tramwajeWarszawa.jpg",
   "w": 1000,
   "h": 605
- },
- "x_barricade": {
-  "title": "Barykada z wozów tramwajowych w Warszawie we wrześniu 1939 roku.jpg",
-  "by": "Unknown author",
-  "lic": "Public domain",
-  "licurl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Barykada_z_woz%C3%B3w_tramwajowych_w_Warszawie_we_wrze%C5%9Bniu_1939_roku.jpg",
-  "w": 500,
-  "h": 389
  },
  "x_wilson": {
   "title": "Warsaw Metro Plac Wilsona 2.jpg",

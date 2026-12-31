@@ -751,7 +751,7 @@
     1919: {text: 'Madrid inaugura su metro el 17 de octubre, con ocho estaciones entre Sol y Cuatro Caminos.'},
     1925: {text: 'Varsovia decide construir un metro. Tendrá que esperar setenta años.'},
     1936: {text: 'Empiezan a circular trenes eléctricos entre Otwock, Varsovia y Pruszków, por un túnel urbano que las locomotoras de vapor usaban desde 1933.'},
-    1939: {text: 'Los tranvías se convierten en barricadas en la defensa de Varsovia.', caption: 'Varsovia, septiembre de 1939'},
+    1939: {text: 'Los tranvías se convierten en barricadas en la defensa de Varsovia.'},
     1950: {text: 'El Talgo II, un tren ligero de ruedas guiadas, empieza a circular de Madrid a Irún el 14 de julio.', caption: 'Coches del Talgo II en la factoría de Rivabellosa'},
     1951: {text: 'Unos mineros empiezan un metro profundo bajo Praga, el barrio de la orilla derecha. Se abandona en 1957 y más tarde se inunda.'},
     1992: {text: 'El 14 de abril se inaugura la primera línea de alta velocidad de España, de Madrid a Sevilla.', caption: 'El tren construido para ella, aquí en Lyon Part-Dieu'},

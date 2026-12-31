@@ -13,7 +13,7 @@ The notice in [LICENSE](LICENSE) does not cover anything on this page. Every pho
 | `photos/ok22.jpg` | [Ok22-31 locomotive.jpg](https://commons.wikimedia.org/wiki/File:Ok22-31_locomotive.jpg) | Qbas81 | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | `photos/ekd.jpg` | [2021-09-19 EN80 Grodzisk Mazowiecki Hala WKD.jpg](https://commons.wikimedia.org/wiki/File:2021-09-19_EN80_Grodzisk_Mazowiecki_Hala_WKD.jpg) | Borowiecki.km | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/pt31.jpg` | [Pt31-64 Chabówka (Nemo5576).jpg](https://commons.wikimedia.org/wiki/File:Pt31-64_Chab%C3%B3wka_(Nemo5576).jpg) | Tomasz Górny (Nemo5576) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| `photos/lux.jpg` | [Luxtorpeda Fablok Zakopane 1936.jpg](https://commons.wikimedia.org/wiki/File:Luxtorpeda_Fablok_Zakopane_1936.jpg) | Unknown author | Public domain |
+| `photos/lux.jpg` | [Luxtorpeda Fablok Zakopane 1936.jpg](https://commons.wikimedia.org/wiki/File:Luxtorpeda_Fablok_Zakopane_1936.jpg) | Unknown author, Narodowe Archiwum Cyfrowe | [Public domain](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5966773), as the archive states |
 | `photos/pm36.jpg` | [Parowóz z otuliną aerodynamiczną serii Pm36.jpg](https://commons.wikimedia.org/wiki/File:Parow%C3%B3z_z_otulin%C4%85_aerodynamiczn%C4%85_serii_Pm36.jpg) | Unknown author, Narodowe Archiwum Cyfrowe | [Public domain](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5966798), as the archive states. The Commons page gives CC BY-SA 4.0 |
 | `photos/pm361.jpg` | [Parowoz Pm36-2.jpg](https://commons.wikimedia.org/wiki/File:Parowoz_Pm36-2.jpg) | Qbas81 | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | `photos/k.jpg` | [K-403.JPG](https://commons.wikimedia.org/wiki/File:K-403.JPG) | TWMichal | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -22,7 +22,6 @@ The notice in [LICENSE](LICENSE) does not cover anything on this page. Every pho
 | `photos/ol49.jpg` | [Ol49-59 Wolsztyn 05.16 066.JPG](https://commons.wikimedia.org/wiki/File:Ol49-59_Wolsztyn_05.16_066.JPG) | Marek Mróz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/n13.jpg` | [Tramwaj Konstal 13 na linii 36 w Warszawie 2019b.jpg](https://commons.wikimedia.org/wiki/File:Tramwaj_Konstal_13_na_linii_36_w_Warszawie_2019b.jpg) | Adrian Grycuk | [CC BY-SA 3.0 pl](https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en) |
 | `photos/en57.jpg` | [EN57-1703 (1), Grodzisk Mazowiecki, 2017-01-19.jpg](https://commons.wikimedia.org/wiki/File:EN57-1703_(1),_Grodzisk_Mazowiecki,_2017-01-19.jpg) | Ficek | [CC BY 2.5 pl](https://creativecommons.org/licenses/by/2.5/pl/deed.en) |
-| `photos/en571.jpg` | [EN57-001.jpg](https://commons.wikimedia.org/wiki/File:EN57-001.jpg) | Domański E., Kowalczyk E., Skoniecki J. | Public domain |
 | `photos/eu07.jpg` | [PKP EU07 between Stare Bojanowo and Górka Duchowna.jpg](https://commons.wikimedia.org/wiki/File:PKP_EU07_between_Stare_Bojanowo_and_G%C3%B3rka_Duchowna.jpg) | Kabelleger / David Gubler | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | `photos/k102.jpg` | [Konstal 102Na 606, Museum of Technology and Transport, Szczecin, 2022.jpg](https://commons.wikimedia.org/wiki/File:Konstal_102Na_606,_Museum_of_Technology_and_Transport,_Szczecin,_2022.jpg) | Szczecinolog | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/ep08.jpg` | [EP08-006.JPG](https://commons.wikimedia.org/wiki/File:EP08-006.JPG) | wolinlbn | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -45,7 +44,6 @@ The notice in [LICENSE](LICENSE) does not cover anything on this page. Every pho
 | `photos/hyundai.jpg` | [2022 Warszawa Jana Pawła II, tramwaj Hyundai Rotem 140N na linii 17, 1.jpg](https://commons.wikimedia.org/wiki/File:2022_Warszawa_Jana_Paw%C5%82a_II,_tramwaj_Hyundai_Rotem_140N_na_linii_17,_1.jpg) | Cybularny | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | `photos/varsovia.jpg` | [Skoda Varsovia 59WE, Warszawa, Stacja metra Bródno.jpg](https://commons.wikimedia.org/wiki/File:Skoda_Varsovia_59WE,_Warszawa,_Stacja_metra_Br%C3%B3dno.jpg) | Lisowokeris2000 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/x_ticket.jpg` | [Bilet1917tramwajeWarszawa.jpg](https://commons.wikimedia.org/wiki/File:Bilet1917tramwajeWarszawa.jpg) | User:Julo | Public domain |
-| `photos/x_barricade.jpg` | [Barykada z wozów tramwajowych w Warszawie we wrześniu 1939 roku.jpg](https://commons.wikimedia.org/wiki/File:Barykada_z_woz%C3%B3w_tramwajowych_w_Warszawie_we_wrze%C5%9Bniu_1939_roku.jpg) | Unknown author | Public domain |
 | `photos/x_wilson.jpg` | [Warsaw Metro Plac Wilsona 2.jpg](https://commons.wikimedia.org/wiki/File:Warsaw_Metro_Plac_Wilsona_2.jpg) | tomo (foTOmo) from warsaw / wroclaw, poland | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | `photos/x_1907.jpg` | [Electric tramway establishment, Warsaw Marszałkowska Street and Jerusalem Avenue crossing, 1907.jpg](https://commons.wikimedia.org/wiki/File:Electric_tramway_establishment,_Warsaw_Marsza%C5%82kowska_Street_and_Jerusalem_Avenue_crossing,_1907.jpg) | Unknown author, *Świat* 1907 no. 29, p. 17, copy by Jedrzej1224 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/ww2.jpg` | [Skierniewice rail station 1872.jpg](https://commons.wikimedia.org/wiki/File:Skierniewice_rail_station_1872.jpg) | Unknown author | Public domain |
@@ -110,16 +108,6 @@ The drawings are in `data/drawings.js`, and the one of the locomotive in `img/et
 ## Typefaces
 
 - [League Gothic](https://github.com/theleagueof/league-gothic) and [Poltawski Nowy](https://github.com/kosmynkab/Poltawski-Nowy), both under the [SIL Open Font License 1.1](https://openfontlicense.org/), copied into `fonts/` with their licences. The files are the Latin parts of the versions published by Google Fonts.
-
-## Public domain claims that are not certain
-
-Commons marks these as public domain in Poland, on the rule that a photograph published before 23 May 1994 without a clear copyright notice was not protected.
-
-| File | What is missing |
-|---|---|
-| `photos/en571.jpg` | Taken from a book of 1974 with named authors. Whether the book or the photo carries a copyright notice was not checked |
-| `photos/x_barricade.jpg` | Taken from the magazine *Stolica*, 2 September 1984. The photographer and the first publication are unknown |
-| `photos/lux.jpg` | Photographer and first publication unknown. The original is in Narodowe Archiwum Cyfrowe, 1-G-2970 |
 
 ## Data
 

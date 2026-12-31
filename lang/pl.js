@@ -751,7 +751,7 @@
     1919: {text: '17 października Madryt otwiera metro. Między Sol a Cuatro Caminos jest osiem stacji.'},
     1925: {text: 'Warszawa postanawia zbudować metro. Poczeka na nie siedemdziesiąt lat.'},
     1936: {text: 'Ruszają pociągi elektryczne z Otwocka przez Warszawę do Pruszkowa. Jadą tunelem, z którego od 1933 roku korzystały parowozy.'},
-    1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.', caption: 'Warszawa, wrzesień 1939'},
+    1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.'},
     1950: {text: '14 lipca z Madrytu do Irun wyrusza Talgo II, lekki pociąg na prowadzonych kołach.', caption: 'Wagony Talgo II w zakładach w Rivabellosa'},
     1951: {text: 'Górnicy zaczynają drążyć głębokie metro pod Pragą. W 1957 roku budowę porzucono, a tunele później zalano.'},
     1992: {text: '14 kwietnia rusza pierwsza hiszpańska linia dużych prędkości, z Madrytu do Sewilli.', caption: 'Zbudowany dla niej pociąg, tu na stacji Lyon Part-Dieu'},

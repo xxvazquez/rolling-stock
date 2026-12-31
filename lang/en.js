@@ -751,7 +751,7 @@
     1919: {text: 'Madrid opens its metro on 17 October, with eight stations between Sol and Cuatro Caminos.'},
     1925: {text: 'Warsaw resolves to build a metro. It will wait seventy years.'},
     1936: {text: 'Electric trains start between Otwock, Warsaw and Pruszków, through a city tunnel that steam engines had used since 1933.'},
-    1939: {text: 'Trams become barricades in the defence of Warsaw.', caption: 'Warsaw, September 1939'},
+    1939: {text: 'Trams become barricades in the defence of Warsaw.'},
     1950: {text: 'The Talgo II, a light train on guided wheels, starts running from Madrid to Irún on 14 July.', caption: 'Talgo II cars at the works in Rivabellosa'},
     1951: {text: 'Miners start a deep metro under Praga. It is abandoned in 1957 and later flooded.'},
     1992: {text: 'Spain’s first high-speed line opens on 14 April, from Madrid to Seville.', caption: 'The train built for it, here at Lyon Part-Dieu'},
