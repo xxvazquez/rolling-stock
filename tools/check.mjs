@@ -30,8 +30,8 @@ for (const code of Object.keys(I18N)) {
   for (const path of words.keys()) need(base.has(path), `${code}${path}: not in ${SITE.language}`);
 }
 
-// A translation gives the same figures. Only the digits count, so 1.5 billion matches 1500 millones.
-const figures = text => (text.replace(/(\d)[\s.,](?=\d{3}(?!\d))/g, '$1').match(/\d+(?:[.,:]\d+)?/g) ?? []).map(n => n.replace(/\D/g, '').replace(/0+$/, '')).sort().join(' ');
+// A translation gives the same figures. Spanish counts billions in thousands of millions, so 1.5 billion is read as 1500.
+const figures = text => (text.replace(/(\d)[.,](\d) (?:billion|miliard)/g, (_, a, b) => `${a}${b}00 `).replace(/(\d)[\s.,](?=\d{3}(?!\d))/g, '$1').match(/\d+(?:[.,:]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort().join(' ');
 function sameFigures(node, other, path) {
   if (typeof node === 'string') need(figures(node) === figures(other ?? ''), `${path}: the figures differ from ${SITE.language}`);
   else for (const key of Object.keys(node)) sameFigures(node[key], other?.[key], `${path}/${key}`);
@@ -72,7 +72,7 @@ for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREE
 }
 
 // Figures of a vehicle that cannot both be true, and the note on Wikipedia, which SOURCES.md must repeat.
-const [, onWikipedia] = read('SOURCES.md').split('## Resting on Wikipedia');
+const [onWikipedia] = read('SOURCES.md').split(/^## /m).filter(part => part.startsWith('Resting on Wikipedia'));
 for (const v of VEHICLES) {
   need(!v.seats || !v.total || v.seats <= v.total, `vehicle ${v.id}: more seats than passengers`);
   const [first, last] = (v.years?.match(/\d{4}/g) ?? []).map(Number);
@@ -105,6 +105,8 @@ for (const [key, {by, lic, page: source}] of Object.entries(CREDITS)) {
 // Nothing loads from another server when the page opens.
 for (const [file, pattern] of [['index.html', /<(?:link|script|img|iframe|image)\b[^>]*\b(?:href|src)="(?:https?:)?\/\//], ['css/style.css', /(?:url\(|@import)\s*["']?(?:https?:)?\/\//]]) need(!pattern.test(read(file)), `${file} loads a file from another server`);
 
+for (const [, file] of (page + Object.values(DRAWINGS).join('')).matchAll(/(?:href|src)="(img\/[^"]+)"/g)) need(existsSync(root + file), `${file}: no file`);
+for (const {id, data = []} of SITE.regions) need(data.length && data.every(key => SITE.mapData[key]), `map ${id}: data does not name its sources in mapData`);
 for (const id of Object.keys(DRAWINGS)) {
   need(CREDITS[`d_${id}`], `drawing ${id}: no credit`);
   need(words.machines[id], `drawing ${id}: no text`);
