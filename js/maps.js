@@ -76,6 +76,8 @@ const KINDS = {
   }
 };
 
+// Stands for this script: without it there are no map sections to carry the notice.
+App.view('maps', () => {});
 for (const region of SITE.regions) {
   const root = document.createElement('section');
   root.id = region.id;

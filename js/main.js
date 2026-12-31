@@ -84,7 +84,7 @@ addEventListener('scroll', () => {
 }, {passive: true});
 document.querySelectorAll('.cover, .foot').forEach(el => watch.observe(el));
 
-App.start([...sections.filter(id => id !== 'about'), 'numbers']);
+App.start([...sections.filter(id => id !== 'about'), 'maps', 'numbers']);
 const reading = new IntersectionObserver(seen => {
   for (const {target, isIntersecting} of seen) if (isIntersecting) current = target.id; else if (current === target.id) current = '';
   mark();

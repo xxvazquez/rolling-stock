@@ -38,7 +38,7 @@ h1,h2,h3,h4,b,button,label,dt{text-align:start;hyphens:manual;-webkit-hyphens:ma
 .skip{position:fixed;left:var(--edge);top:0;z-index:6;padding:12px 16px;background:var(--yellow);color:var(--dark);transform:translateY(-110%)}.skip:focus{transform:none}main:focus{outline:0}
 
 /* A section that could not be drawn keeps its title and says what happened. */
-.broken>:not(h2,.trouble){display:none!important}.trouble{margin:12px 0}
+.broken>:not(h2,.trouble){display:none!important}.trouble{margin:12px 0}#maps>.trouble{margin:24px var(--edge)}
 
 /* cover */
 .cover{position:relative;background:var(--yellow);color:var(--dark);border-bottom:6px solid var(--dark)}
@@ -296,6 +296,8 @@ dl{display:block;padding:6px 14px}dl div{display:flex;flex-wrap:wrap;justify-con
 }
 /* Larger names where the map is big enough to keep them apart. */
 @media(min-width:1240px) and (min-height:780px){.map{--name:16px}}
+@media(max-width:350px){.map{--name:12px}}
+@media(max-width:599px){p,li,figcaption,dd.note{text-align:start;hyphens:manual;-webkit-hyphens:manual}}
 /* With room to spare a lane is one row: name, track, figures. */
 @media(min-width:821px){#lanes li{display:grid;grid-template-columns:170px minmax(0,1fr) 76px 84px 44px;gap:0 16px;align-items:center}#lanes p{display:contents}#lanes b{order:-1}#lanes span{text-align:end}}
 @media(prefers-reduced-motion:reduce){*,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
