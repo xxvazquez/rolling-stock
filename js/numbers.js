@@ -17,7 +17,8 @@ function draw() {
   // Series run from new to old. Trams that still exist come first.
   const found = series.filter(s => has(s, n) || (s.kept && n in s.kept)).sort((a, b) => alive(b, n) - alive(a, n));
   $('tram-found').innerHTML = found.length ? `<ul>${found.map(s => entry(s, n)).join('')}</ul>` : `<p>${t(n ? 'numbers.none' : 'numbers.hint', {n})}</p>`;
-  $('tram-check').innerHTML = n ? `<a href="${look}${n}">${t('numbers.check', {n})}</a>` : '';
+  const full = found.find(s => s.tag?.[n])?.tag[n] ?? n;
+  $('tram-check').innerHTML = n ? `<a href="${look}${full}">${t('numbers.check', {n: full})}</a>` : '';
 }
 const alive = (s, n) => !s.to || Boolean(s.kept && n in s.kept);
 

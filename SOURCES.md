@@ -79,8 +79,10 @@ Years and descriptions follow each publisher. What is seen on screen was checked
 
 ## Warsaw tram numbers
 
-- **Preserved cars and their types:** [ZTM vehicle database](https://www.ztm.waw.pl/baza-danych-pojazdow/?ztm_traction=4), read on 26 December 2026.
-- **Number ranges, years in service and years built:** [Polish Wikipedia](https://pl.wikipedia.org/wiki/Tramwaje_w_Warszawie). Its list of numbers in use can lag behind deliveries and withdrawals, so each result links to the same number at ZTM.
+- **Preserved cars and their types:** [ZTM vehicle database](https://www.ztm.waw.pl/baza-danych-pojazdow/?ztm_traction=4), read on 31 December 2026.
+- **Car 403:** ZTM lists it as 403-1, type K, built in 1940. [KMKM](https://kmkm.waw.pl/k-403/3/) says that it was built in Danzig, ran in Berlin from February 1942 and in Warsaw from 11 October 1946, stopped carrying passengers in February 1968, joined the historic fleet in the 1990s and took the number 403-1 in April 2018.
+- **Years built:** cars 504 (1959) and 734 (1952) follow ZTM. Polish Wikipedia gives 1951 for car 734.
+- **Number ranges, years in service and the other years built:** [Polish Wikipedia](https://pl.wikipedia.org/wiki/Tramwaje_w_Warszawie). Its list of numbers in use can lag behind deliveries and withdrawals, so each result links to the same number at ZTM.
 - **Grouping:** ZTM files all versions of the 105N, 116N and 120N under one name each. The page keeps the usual finer names.
 - **Terms:** ZTM allows [reuse](https://ztm.bip.warszawa.pl/ponowne-wykorzystanie-informacji) if the source, the date and any processing are stated. The page states all three.
 

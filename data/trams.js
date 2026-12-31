@@ -1,8 +1,8 @@
 // Warsaw's motor trams by fleet number. A number is often used again, so one number can match several series.
 // numbers: single cars and [first, last] ranges. from, to: years in service in Warsaw; no to means still running.
-// kept: preserved cars on ZTM's list, with the year each was built (null when unknown). vehicle: the type's entry in the register.
+// kept: preserved cars on ZTM's list, with the year each was built (null when unknown). tag: a preserved car's full number, where it has an ending to tell it from a later car. vehicle: the type's entry in the register.
 const TRAMS = {
-  read: '2026-12-26', // the day the numbers were read
+  read: '2026-12-31', // the day the numbers were read
   look: 'https://www.ztm.waw.pl/baza-danych-pojazdow/?ztm_traction=4&ztm_vehicle_number=',
   first: 43, // shown before anything is typed
   series: [
@@ -23,14 +23,14 @@ const TRAMS = {
     {name: 'Konstal 105N', from: 1975, to: 1993, numbers: [[1000, 1099]], kept: {1000: 1975, 1001: 1975, 1006: 1990}},
     {name: 'Konstal 102N', numbers: [], kept: {5: 1969}},
     {name: 'Konstal 102Na', numbers: [], kept: {42: 1971}, vehicle: '102na'},
-    {name: 'Konstal 13N', from: 1961, to: 2012, numbers: [[1, 500], [503, 840]], kept: {407: 1967, 503: 1959, 504: null, 534: 1968, 535: 1968, 642: 1968, 795: 1969, 818: 1969, 821: 1969}, vehicle: '13n'},
+    {name: 'Konstal 13N', from: 1961, to: 2012, numbers: [[1, 500], [503, 840]], kept: {407: 1967, 503: 1959, 504: 1959, 534: 1968, 535: 1968, 642: 1968, 795: 1969, 818: 1969, 821: 1969}, vehicle: '13n'},
     {name: 'Konstal 4N', from: 1956, to: 1969, numbers: [817, [823, 878]], kept: {838: 1957, 873: 1961}},
     {name: 'Tatra T1', from: 1956, to: 1968, numbers: [[501, 502]]},
     {name: '4EGTw (Credé)', numbers: [], kept: {205: 1956}},
-    {name: 'Konstal N', from: 1949, to: 1969, numbers: [[601, 816], [818, 822]], kept: {607: 1949, 716: 1953, 734: 1951, 775: 1955}, vehicle: 'n'},
+    {name: 'Konstal N', from: 1949, to: 1969, numbers: [[601, 816], [818, 822]], kept: {607: 1949, 716: 1953, 734: 1952, 775: 1955}, vehicle: 'n'},
     {name: 'Lw (Linke-Hofmann)', from: 1949, to: 1968, numbers: [[526, 540]], kept: {541: 1925}},
     {name: 'L (Falkenried)', from: 1946, to: 1955, numbers: [[500, 525]]},
-    {name: 'K (Danzig, Katowice)', from: 1946, to: 1975, numbers: [[403, 453]], kept: {445: 1940, 446: 1940}, vehicle: 'k'},
+    {name: 'K (Danzig, Katowice)', from: 1946, to: 1975, numbers: [[403, 453]], kept: {403: 1940, 445: 1940, 446: 1940}, tag: {403: '403-1'}, vehicle: 'k'},
     {name: 'J (Katowice)', from: 1938, to: 1968, numbers: [[391, 402]]},
     {name: 'H (Katowice)', from: 1936, to: 1968, numbers: [[372, 390]]},
     {name: 'G (Scemia)', from: 1933, to: 1944, numbers: [371]},
