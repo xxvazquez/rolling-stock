@@ -103,7 +103,7 @@ A line carries the year in which its last stretch opened.
 
 ## Resting on Wikipedia and the works it cites
 
-Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here. So do the TW 6000 tram in the machines section ([English](https://en.wikipedia.org/wiki/TW_6000) and [German](https://de.wikipedia.org/wiki/%C3%9Cstra-Reihe_TW_6000) articles) and the names of the steam engine’s parts, which come from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png).
+Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here. So do the figures of the [ET22](https://pl.wikipedia.org/wiki/Pafawag_201E) and the TW 6000 tram in the machines section ([English](https://en.wikipedia.org/wiki/TW_6000) and [German](https://de.wikipedia.org/wiki/%C3%9Cstra-Reihe_TW_6000) articles) and the names of the steam engine’s parts, which come from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png).
 
 ## Resting on a weaker source
 

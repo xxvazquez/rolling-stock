@@ -23,7 +23,7 @@
     title: 'Cómo funcionan',
     intro: 'Las ruedas de acero ruedan sobre raíles de acero casi sin esfuerzo, pero también se agarran mal y tardan mucho en detenerse. Lo que distingue a unas máquinas de otras es cómo les llega la energía. Toma el mando y compruébalo.',
     choose: 'Elige una máquina', handle: 'Mando de conducción', speed: 'Velocidad',
-    drawing: 'Dibujo', changed: 'Recortado, con marcas y movimiento añadidos.',
+    drawing: 'Dibujo', changed: 'Adaptado, con marcas y movimiento añadidos.',
     acts: {on: 'Acelerar', off: 'Dejar rodar', brake: 'Frenar'}
   },
   map: {
@@ -206,7 +206,7 @@
     sourcesTitle: 'Fuentes',
     sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
     sourcesList: 'lista de fuentes (en inglés)',
-    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos técnicos del tranvía y de la locomotora de vapor y el grabado del logotipo, recortados y modificados.',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados.',
     credits: 'Créditos de las imágenes',
     ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
     ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917',
@@ -244,29 +244,29 @@
     },
     metro: {
       label: 'Metro',
-      caption: 'Fig. 2. Un tren del metro de Varsovia. No hay hilo aéreo: un tercer carril junto a la vía suministra corriente continua a 750 V.',
+      caption: 'Fig. 2. El coche de cabeza de un 81-717, la familia de los primeros trenes del metro de Varsovia. No hay hilo aéreo: un tercer carril junto a la vía suministra corriente continua a 750 V. El recorrido de la corriente es esquemático.',
       on: 'El patín toma corriente del tercer carril y todos los coches motores empujan a la vez.',
       off: 'Entre estaciones el tren circula sobre todo en deriva, y así ahorra energía.',
-      brake: 'Al frenar, la corriente vuelve al tercer carril, donde puede aprovecharla un tren que arranque cerca.',
+      brake: 'Los motores se convierten en generadores y frenan el tren. Los trenes más nuevos devuelven esa corriente al tercer carril, donde puede aprovecharla un tren que arranque cerca.',
       parts: [
         'El tercer carril corre junto a la vía y lleva la corriente.',
         'Un patín deslizante en el bogie toma la corriente.',
-        'El convertidor va bajo el piso.',
+        'Los equipos de control cuelgan en cajas bajo el piso.',
         'Los motores, repartidos por la mayoría de los coches, permiten arrancar rápido entre estaciones cercanas.',
         'Los carriles de rodadura devuelven la corriente.'
       ]
     },
     train: {
       label: 'Tren eléctrico',
-      caption: 'Fig. 3. Una locomotora eléctrica con su primer coche. Las líneas principales polacas usan corriente continua a 3000 V.',
-      on: 'Unos miles de kilovatios pasan por las finas bandas de carbón que coronan el pantógrafo.',
+      caption: 'Fig. 3. Una ET22, locomotora polaca de mercancías construida de 1969 a 1989, con una velocidad máxima de 125 km/h. Toma corriente continua a 3000 V, la habitual en las líneas principales de Polonia y en las más antiguas de España. El recorrido de la corriente es esquemático.',
+      on: 'Hasta 3000 kilovatios pasan por la fina banda de contacto que corona el pantógrafo.',
       off: 'Sin tracción, un tren pesado puede rodar kilómetros.',
-      brake: 'Primero frenan los motores y el freno de aire remata el trabajo. Desde 160 km/h puede hacer falta alrededor de un kilómetro.',
+      brake: 'El aire comprimido aprieta los frenos. Las locomotoras más nuevas frenan primero con los motores. Un tren rápido puede necesitar alrededor de un kilómetro para detenerse.',
       parts: [
         'El hilo cuelga de postes. Con más tensión se pierde menos energía en las largas distancias.',
-        'El pantógrafo sigue el hilo hasta a 250 km/h.',
-        'El convertidor ocupa el centro de la locomotora.',
-        'Cada eje tiene su propio motor.',
+        'El pantógrafo se aprieta contra el hilo y se desliza por él.',
+        'La sala de alta tensión, en el centro, aloja el interruptor principal y las resistencias que dejan entrar la corriente poco a poco.',
+        'Cada uno de los seis ejes tiene su propio motor.',
         'Los raíles devuelven la corriente a la subestación.'
       ]
     },

@@ -60,12 +60,13 @@ data/films.js       the films and the links to newsreels
 data/credits.js     photo and drawing authors and licences
 data/journey.js     the route game: cities, borders, roads and railways by year
 data/map-paths.js   map drawings, generated
-data/drawings.js    technical drawings of the tram and the steam engine
+data/drawings.js    drawings of the four machines
 js/core.js          shared helpers: language, country, text, photos
 js/*.js             one file per section; main.js runs last
 photos/             one JPG per photo
 fonts/              the two typefaces, with their licences
 img/engine.png      the engraving in the big ticket logo
+img/et22.png        drawing of the electric locomotive
 icon.svg            browser tab icon
 tools/              map builder and data check
 docs/               pictures for this file
@@ -138,9 +139,11 @@ Facts and figures were checked in December 2026 against operators, makers, the c
 
 | Part | Terms |
 | --- | --- |
-| Code, texts, translations, page design, own diagrams | © 2026 Laura, all rights reserved. Please ask before reuse. See [LICENSE](LICENSE) |
+| Code, texts, translations, page design | © 2026 Laura, all rights reserved. Please ask before reuse. See [LICENSE](LICENSE) |
 | Photographs, logo engraving | The licence of each picture, or public domain. See [CREDITS.md](CREDITS.md) |
-| Technical drawings of the tram and the steam engine | CC BY-SA 3.0 and CC BY-SA 4.0, changed versions included |
+| Drawings of the tram, the electric train and the steam engine | CC BY-SA 3.0 and CC BY-SA 4.0, changed versions included |
+| Drawing of the metro car | CC0 |
+| Warsaw tram numbers in `data/trams.js` | CC BY-SA 4.0, partly from Polish Wikipedia |
 | Map paths | ODbL 1.0, © OpenStreetMap contributors, with public domain data from Natural Earth |
 | Typefaces | SIL Open Font License 1.1, in `fonts/` |
 

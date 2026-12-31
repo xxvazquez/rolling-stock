@@ -23,7 +23,7 @@
     title: 'How they work',
     intro: 'Steel wheels on steel rails roll almost without effort, but they also grip poorly and take a long time to stop. What sets the machines apart is how the power gets in. Take the handle and see.',
     choose: 'Choose a machine', handle: 'Driver’s handle', speed: 'Speed',
-    drawing: 'Drawing', changed: 'Cropped, with markings and movement added.',
+    drawing: 'Drawing', changed: 'Adapted, with markings and movement added.',
     acts: {on: 'Speed up', off: 'Roll', brake: 'Brake'}
   },
   map: {
@@ -206,7 +206,7 @@
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
     sourcesList: 'list of sources',
-    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The technical drawings of the tram and the steam engine and the engraving in the logo come from there too, and were cropped and changed.',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed.',
     credits: 'Picture credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917',
@@ -244,29 +244,29 @@
     },
     metro: {
       label: 'Metro',
-      caption: 'Fig. 2. A Warsaw metro train. There is no wire overhead: a third rail beside the track supplies 750 V direct current.',
+      caption: 'Fig. 2. The end car of an 81-717, the family of Warsaw’s first metro trains. There is no wire overhead: a third rail beside the track supplies 750 V direct current. The path of the current is schematic.',
       on: 'The shoe picks up current from the third rail and every motor car pushes at once.',
       off: 'Between stations the train mostly coasts, which saves energy.',
-      brake: 'Braking feeds current back to the third rail, where a train pulling away nearby can use it.',
+      brake: 'The motors become generators and slow the train. Newer trains feed that current back to the third rail, where a train pulling away nearby can use it.',
       parts: [
         'The third rail runs beside the track and carries the current.',
         'A sliding shoe on the bogie picks the current up.',
-        'The converter sits under the floor.',
+        'The control equipment hangs in boxes under the floor.',
         'Motors on most of the cars give quick starts between close stations.',
         'The running rails take the current back.'
       ]
     },
     train: {
       label: 'Electric train',
-      caption: 'Fig. 3. An electric locomotive with its first carriage. Polish main lines use 3,000 V direct current.',
-      on: 'A few thousand kilowatts pass through the thin carbon strips on top of the pantograph.',
+      caption: 'Fig. 3. An ET22, a Polish freight locomotive built from 1969 to 1989, with a top speed of 125 km/h. It takes 3,000 V direct current, the standard on main lines in Poland and on older ones in Spain. The path of the current is schematic.',
+      on: 'Up to 3,000 kilowatts pass through the thin contact strip on top of the pantograph.',
       off: 'With the power off, a heavy train can roll for kilometres.',
-      brake: 'The motors brake first and air brakes finish the job. From 160 km/h that can take about a kilometre.',
+      brake: 'Compressed air presses the brakes on. Newer locomotives brake with their motors first. A fast train can need about a kilometre to stop.',
       parts: [
         'The wire hangs from masts. A higher voltage means less is lost over long distances.',
-        'The pantograph follows the wire at up to 250 km/h.',
-        'The converter fills the middle of the locomotive.',
-        'Each axle has its own motor.',
+        'The pantograph presses up against the wire and slides along it.',
+        'The high-voltage room in the middle holds the main switch and the resistors that let the current in step by step.',
+        'Each of the six axles has its own motor.',
         'The rails return the current to the substation.'
       ]
     },

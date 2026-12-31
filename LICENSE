@@ -3,8 +3,7 @@ Copyright (c) 2026 Laura. All rights reserved.
 What this covers
 
 The original parts of Wagonarium: the code, the texts and their translations,
-the page design, the ticket logo apart from its engraving, and the diagrams
-drawn for the project (the metro and the electric train).
+the page design, and the ticket logo apart from its engraving.
 
 You may view the page, read the source and link to both. Any other use of the
 original parts needs written permission from the owner, except where the law
@@ -18,12 +17,15 @@ These belong to others or to no one. This notice adds no restriction to them.
 - Photographs in photos/ keep the licences of their authors, listed one by one
   in CREDITS.md. This includes the scaled and cropped copies.
 - The engraving in img/engine.png is in the public domain.
-- The tram and steam engine in data/drawings.js are adapted from drawings on
+- The tram, the steam engine and the locomotive in img/et22.png are adapted from drawings on
   Wikimedia Commons and stay under CC BY-SA 3.0 and CC BY-SA 4.0. See CREDITS.md.
 - The map paths in data/map-paths.js are drawn from OpenStreetMap data,
   (c) OpenStreetMap contributors, and from Natural Earth, which is in the
   public domain. The paths are available under the Open Database License
   (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+- The metro car in data/drawings.js is adapted from a drawing under CC0.
+- The number ranges in data/trams.js come partly from Polish Wikipedia. That
+  file is available under CC BY-SA 4.0.
 - The typefaces in fonts/ are under the SIL Open Font License 1.1, in the
   files beside them.
 - The pictures of the page in docs/ show some of the photographs and maps above,

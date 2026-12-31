@@ -23,7 +23,7 @@
     title: 'Jak to działa',
     intro: 'Stalowe koła toczą się po stalowych szynach prawie bez oporu, ale mają też słabą przyczepność i długą drogę hamowania. Maszyny różni przede wszystkim to, skąd biorą energię. Chwyć nastawnik i sprawdź.',
     choose: 'Wybierz maszynę', handle: 'Nastawnik jazdy', speed: 'Prędkość',
-    drawing: 'Rysunek', changed: 'Przycięty, z dodanymi oznaczeniami i ruchem.',
+    drawing: 'Rysunek', changed: 'Zmieniony: dodano oznaczenia i ruch.',
     acts: {on: 'Przyspiesz', off: 'Z rozpędu', brake: 'Hamuj'}
   },
   map: {
@@ -206,7 +206,7 @@
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
     sourcesList: 'Lista źródeł (po angielsku)',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki techniczne tramwaju i parowozu oraz rycina w logo, przycięte i zmienione.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione.',
     credits: 'Autorzy zdjęć i rysunków',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku',
@@ -244,29 +244,29 @@
     },
     metro: {
       label: 'Metro',
-      caption: 'Rys. 2. Pociąg warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru.',
+      caption: 'Rys. 2. Wagon czołowy 81-717, z rodziny pierwszych pociągów warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru. Droga prądu jest schematyczna.',
       on: 'Odbierak zbiera prąd z trzeciej szyny i wszystkie wagony silnikowe ruszają naraz.',
       off: 'Między stacjami pociąg jedzie głównie z wybiegu, a to oszczędza energię.',
-      brake: 'Przy hamowaniu prąd wraca do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
+      brake: 'Silniki stają się prądnicami i zwalniają pociąg. Nowsze pociągi oddają ten prąd do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
       parts: [
         'Trzecia szyna biegnie obok toru i doprowadza prąd.',
         'Prąd zbiera ślizgowy odbierak na wózku.',
-        'Przekształtnik mieści się pod podłogą.',
+        'Aparatura sterująca wisi w skrzyniach pod podłogą.',
         'Silniki w większości wagonów zapewniają szybki rozruch między bliskimi stacjami.',
         'Szyny jezdne odprowadzają prąd.'
       ]
     },
     train: {
       label: 'Pociąg elektryczny',
-      caption: 'Rys. 3. Elektrowóz z pierwszym wagonem. Główne linie w Polsce są zasilane prądem stałym o napięciu 3000 V.',
-      on: 'Kilka tysięcy kilowatów przechodzi przez cienkie nakładki węglowe na szczycie pantografu.',
+      caption: 'Rys. 3. ET22, polska lokomotywa towarowa budowana w latach 1969–1989, o prędkości do 125 km/h. Pobiera prąd stały o napięciu 3000 V, standardowym na głównych liniach w Polsce i na starszych w Hiszpanii. Droga prądu jest schematyczna.',
+      on: 'Przez cienką nakładkę na szczycie pantografu przechodzi do 3000 kilowatów.',
       off: 'Po wyłączeniu napędu ciężki pociąg może toczyć się kilometrami.',
-      brake: 'Najpierw hamują silniki, a resztę robią hamulce pneumatyczne. Ze 160 km/h może to zająć około kilometra.',
+      brake: 'Hamulce dociska sprężone powietrze. Nowsze lokomotywy hamują najpierw silnikami. Szybki pociąg może potrzebować na zatrzymanie około kilometra.',
       parts: [
         'Przewód wisi na słupach. Wyższe napięcie oznacza mniejsze straty na długich odcinkach.',
-        'Pantograf podąża za przewodem przy prędkości do 250 km/h.',
-        'Przekształtnik wypełnia środek lokomotywy.',
-        'Każda oś ma własny silnik trakcyjny.',
+        'Pantograf dociska się do przewodu od dołu i ślizga się po nim.',
+        'W przedziale wysokiego napięcia pośrodku mieści się wyłącznik główny i oporniki, które wpuszczają prąd stopniowo.',
+        'Każda z sześciu osi ma własny silnik trakcyjny.',
         'Szyny odprowadzają prąd do podstacji.'
       ]
     },

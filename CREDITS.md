@@ -92,11 +92,13 @@ The notice in [LICENSE](LICENSE) does not cover anything on this page. Every pho
 
 ## Drawings
 
-Both drawings in `data/drawings.js` were cropped, freed of their own labels and measurements, and given numbers, movement and marks. The changed versions stay under the licence of the original.
+The drawings are in `data/drawings.js`, and the one of the locomotive in `img/et22.png`. All were given numbers, movement and marks. The tram and the steam engine were cropped and freed of their own labels and measurements, the metro car was cut to its side view and recoloured, and the locomotive was scaled down. The changed versions stay under the licence of the original.
 
 | Drawing | Original | Author | Licence |
 |---|---|---|---|
 | Tram | [Technical drawing TW6000.svg](https://commons.wikimedia.org/wiki/File:Technical_drawing_TW6000.svg) | Ivangricenko at ru.wikipedia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| Metro | [Metrowagonmash, 81-717, technical drawing, v2.svg](https://commons.wikimedia.org/wiki/File:Metrowagonmash,_81-717,_technical_drawing,_v2.svg) | Christo | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Electric train | [Elektrowóz.png](https://commons.wikimedia.org/wiki/File:Elektrow%C3%B3z.png) | Malyszkz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | Steam engine | [Steam locomotive.svg](https://commons.wikimedia.org/wiki/File:Steam_locomotive.svg) | Jooja, after [Steam locomotive scheme new.png](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png) by Panther, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 
 ## Maps
@@ -121,7 +123,7 @@ Commons marks these as public domain in Poland, on the rule that a photograph pu
 
 ## Data
 
-- Warsaw tram numbers in `data/trams.js`: vehicle database of [Zarząd Transportu Miejskiego w Warszawie](https://www.ztm.waw.pl/baza-danych-pojazdow/?ztm_traction=4), read on 26 December 2026 and grouped here, and [Polish Wikipedia](https://pl.wikipedia.org/wiki/Tramwaje_w_Warszawie), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), rearranged here.
+- Warsaw tram numbers in `data/trams.js`: vehicle database of [Zarząd Transportu Miejskiego w Warszawie](https://www.ztm.waw.pl/baza-danych-pojazdow/?ztm_traction=4), read on 31 December 2026 and grouped here, and [Polish Wikipedia](https://pl.wikipedia.org/wiki/Tramwaje_w_Warszawie), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), rearranged here.
 
 ## Pictures in the README
 

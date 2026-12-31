@@ -765,6 +765,24 @@ const CREDITS = {
   "w": 1000,
   "h": 572
  },
+ "d_metro": {
+  "title": "Metrowagonmash, 81-717, technical drawing, v2.svg",
+  "by": "Christo",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Metrowagonmash,_81-717,_technical_drawing,_v2.svg",
+  "w": 2350,
+  "h": 800
+ },
+ "d_train": {
+  "title": "Elektrowóz.png",
+  "by": "Malyszkz",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elektrow%C3%B3z.png",
+  "w": 2000,
+  "h": 620
+ },
  "d_tram": {
   "title": "Technical drawing TW6000.svg",
   "by": "Ivangricenko at ru.wikipedia",
