@@ -35,7 +35,7 @@ Open `index.html` in a browser. There is nothing to install or build. An interne
 
 Every vehicle has its own address, such as `#vehicle-ed250`, which opens its dossier and its country. The address changes as dossiers open, so it can be copied from the browser.
 
-If a script fails to load, only its section is replaced by a short notice; the rest of the page keeps working.
+If a script fails to load, only its section is replaced by a short notice; the rest of the page keeps working. The dossiers belong to the register, so without `js/register.js` no button opens one.
 
 ## Put it online with GitHub Pages
 
@@ -113,7 +113,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A city or country map**
 
 1. Describe it in `tools/maps.json`, then run `python3 tools/build_maps.py`. The first run downloads about 50 MB of open map data.
-2. Add an entry to `regions` in `data/site.js`, with its country, and its words to each file in `lang/`.
+2. Add an entry to `regions` in `data/site.js`, with its country, the keys of its sources in `mapData` as `data`, and its words to each file in `lang/`.
 
 A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 

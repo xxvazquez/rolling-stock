@@ -45,7 +45,7 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 
 ## Platforms shown beside a vehicle's length
 
-- **Warsaw metro, 120 m:** the figure used in the text on the Inspiro.
+- **Warsaw metro, 120 m:** technical data of the first line in [an article by Metro Warszawskie staff](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6e3df940-086f-41e2-988d-baf7995679f0/c/TMiR_11_2018_Lejk.pdf) (2018), seen as a search summary.
 - **Line 6 of the Madrid metro, 115 m:** [Spanish Wikipedia](https://es.wikipedia.org/wiki/L%C3%ADnea_6_(Metro_de_Madrid)) and [UrbanRail.Net](https://urbanrail.net/eu/es/mad/madrid.htm). No figure from the operator was found.
 
 ## Films
@@ -104,6 +104,15 @@ A line carries the year in which its last stretch opened.
 ## Resting on Wikipedia and the works it cites
 
 Borsig engine, Ok1, Pt31, Luxtorpeda, Ty2, Konstal N, 102Na and 105Na, EU07, EP08, EP09, and the figures of Ok22 and Pm36. Opening years on the map of Poland not listed above also belong here. So do the figures of the [ET22](https://pl.wikipedia.org/wiki/Pafawag_201E) and the TW 6000 tram in the machines section ([English](https://en.wikipedia.org/wiki/TW_6000) and [German](https://de.wikipedia.org/wiki/%C3%9Cstra-Reihe_TW_6000) articles) and the names of the steam engine’s parts, which come from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png).
+
+## Without a recorded source
+
+These figures are shown in the register, but where they came from was not written down. They still need checking.
+
+- **Length and power:** Ol49, Konstal 13N, EN57, EKD EN80; length only for the Jazz and the Hyundai.
+- **Seats:** Konstal 13N, EN57, EKD EN80, Jazz, Hyundai.
+- **Capacity:** Konstal 13N, EKD EN80, Jazz, Hyundai.
+- **Top speed:** Konstal 13N, EN57, Hyundai.
 
 ## Resting on a weaker source
 
