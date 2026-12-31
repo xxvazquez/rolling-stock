@@ -70,8 +70,8 @@ function question(q, picked) {
   const view = q.type === 'photo' ? `<div class="shot big" style="--x:${q.spot[0]}%;--y:${q.spot[1]}%;--zoom:${done ? 1 : zoom}">${App.photo(answer.photos[0], done ? answer.name : t('quiz.hidden'), false)}</div>` : '';
   return `<h3 id="ask" tabindex="-1">${t(`quiz.ask.${q.type}`)}</h3>
     <div class="${q.type === 'photo' ? 'spot' : 'pair'} ${done ? 'done' : ''}">${view}<div class="options">${q.options.map(option).join('')}</div></div>
-    <div class="verdict" aria-live="polite">${done ? `<p><b>${t(`quiz.${picked === q.answer ? 'hit' : 'miss'}`)}</b> ${answer.name}. ${answer.lead}</p>` : ''}</div>
-    ${done ? `<div class="after"><button type="button" class="go" data-next>${t(game.at + 1 < rounds ? 'quiz.next' : 'quiz.finish')}</button><button type="button" class="more" data-dossier="${q.answer}">${t('quiz.more')}</button></div>` : ''}`;
+    <div class="verdict" id="verdict">${done ? `<p><b>${t(`quiz.${picked === q.answer ? 'hit' : 'miss'}`)}</b> ${answer.name}. ${answer.lead}</p>` : ''}</div>
+    ${done ? `<div class="after"><button type="button" class="go" data-next aria-describedby="verdict">${t(game.at + 1 < rounds ? 'quiz.next' : 'quiz.finish')}</button><button type="button" class="more" data-dossier="${q.answer}">${t('quiz.more')}</button></div>` : ''}`;
 }
 function result() {
   const points = score(), rank = points >= rounds * .9 ? 'first' : points >= rounds * .6 ? 'second' : points >= rounds * .3 ? 'third' : 'none';

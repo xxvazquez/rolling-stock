@@ -434,8 +434,7 @@
       facts: [
         'Se diseñó para dar servicio tanto a andenes bajos como altos.',
         'Los aficionados lo llaman kibel, «retrete» en jerga, y lo dicen con cariño.',
-        'Muchos se han reformado con motores nuevos que suben la velocidad máxima a 120 km/h.',
-        'La imagen en blanco y negro muestra el número 001.'
+        'Muchos se han reformado con motores nuevos que suben la velocidad máxima a 120 km/h.'
       ]
     },
     eu07: {

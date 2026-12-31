@@ -248,7 +248,7 @@
       caption: 'Rys. 2. Wagon czołowy 81-717, z rodziny pierwszych pociągów warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru. Droga prądu jest schematyczna.',
       on: 'Odbierak zbiera prąd z trzeciej szyny i wszystkie wagony silnikowe ruszają naraz.',
       off: 'Między stacjami pociąg jedzie głównie z wybiegu, a to oszczędza energię.',
-      brake: 'Silniki stają się prądnicami i zwalniają pociąg. Nowsze pociągi oddają ten prąd do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
+      brake: 'Silniki stają się prądnicami i spowalniają pociąg. Nowsze pociągi oddają ten prąd do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
       parts: [
         'Trzecia szyna biegnie obok toru i doprowadza prąd.',
         'Prąd zbiera ślizgowy odbierak na wózku.',
@@ -434,8 +434,7 @@
       facts: [
         'Zaprojektowano go do obsługi zarówno niskich, jak i wysokich peronów.',
         'Miłośnicy kolei mówią na niego „kibel”, i to z czułością.',
-        'Wiele sztuk zmodernizowano. Nowe silniki podniosły prędkość maksymalną do 120 km/h.',
-        'Czarno-białe zdjęcie przedstawia numer 001.'
+        'Wiele sztuk zmodernizowano. Nowe silniki podniosły prędkość maksymalną do 120 km/h.'
       ]
     },
     eu07: {

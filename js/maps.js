@@ -39,10 +39,10 @@ const KINDS = {
         root.querySelector('.info').textContent = names.length ? t('map.opened', {n, names: names.length > 4 ? t('map.range', {first: names[0], last: names.at(-1)}) : names.join(', ')})
           : !n ? words('before') : year === region.to ? words('latest') : t('map.quiet', {n});
       },
-      bind(root, go) {
+      bind(root, go, stop) {
         const pick = i => {
           const s = stations[i], g = root.querySelector(`.st[data-i="${i}"]`);
-          if (g.classList.contains('hide')) go(region.to);
+          if (g.classList.contains('hide')) go(region.to); else stop();
           root.querySelector('.on')?.classList.remove('on');
           g.classList.add('on');
           root.querySelector('select').value = i;
@@ -57,7 +57,7 @@ const KINDS = {
   country(region, paths) {
     const words = key => t(`regions.${region.id}.${key}`);
     return {
-      years: [...new Set(paths.lines.map(line => line[0]))],
+      years: [...new Set([...paths.lines.map(line => line[0]), region.to])],
       svg: () => `<clipPath id="clip-${region.id}"><path d="${paths.land}"/></clipPath><path class="land" d="${paths.land}"/>
         <g clip-path="url(#clip-${region.id})"><path class="river" stroke-width="${region.river.width}" d="${paths.rivers}"/><path class="rail" d="${paths.rail}"/></g>
         ${paths.lines.map(([year, , d, speed = '']) => `<path class="line ${speed}" data-year="${year}" d="${d}"/>`).join('')}
@@ -108,7 +108,7 @@ for (const region of SITE.regions) {
       play.textContent = t('map.stop');
       timer = setInterval(() => ++i < kind.years.length ? show(kind.years[i]) : stop(), 1100);
     });
-    kind.bind(root, y => { stop(); show(y); });
+    kind.bind(root, y => { stop(); show(y); }, stop);
     scaler.disconnect();
     document.querySelectorAll('.map').forEach(map => scaler.observe(map));
     show(year);

@@ -8,15 +8,16 @@ let kind = 'all', shown = [], open = '';
 
 const squash = text => plain(text).replace(/[^\p{L}\p{N}]/gu, '');
 const split = text => plain(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-// Spaces and dashes do not count, so "en 57" finds EN57. If no name, maker, place or year matches, every word is looked for in the descriptions.
+// Spaces and dashes do not count, so "en 57" finds EN57. Matches in the name, maker, place or years come first, then vehicles whose kind and description hold every word.
 function search(list, query) {
   const words = split(query), whole = squash(query);
   const named = list.filter(v => [v.name, v.maker, v.where, v.years].some(text => squash(text ?? '').includes(whole)));
-  if (named.length || !words.length) return named;
-  return list.filter(v => {
+  if (!words.length) return named;
+  return [...named, ...list.filter(v => {
+    if (named.includes(v)) return false;
     const text = split([t(`kind.${v.kind}`), v.name, v.maker, v.where, v.years, v.lead, ...v.facts].join(' '));
     return words.every(word => text.some(other => other.startsWith(word)));
-  });
+  })];
 }
 function cards() {
   const all = App.vehicles();
@@ -37,7 +38,7 @@ const picture = (key, name) => `<figure>${App.photo(key, name, false)}<figcaptio
 function dossier(id) {
   const v = App.vehicle(id), {platform} = SITE.countries[App.homeOf(v)], figures = Object.keys(UNITS).map(key => figure(key, v)).join('');
   open = id;
-  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname">${v.name}</h2><p class="kind">${[v.years, v.maker, v.where].filter(Boolean).join('. ')}</p></div>
+  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname" tabindex="-1" autofocus>${v.name}</h2><p class="kind">${[v.years, v.maker, v.where].filter(Boolean).join('. ')}</p></div>
     <div class="dpics">${v.photos.map(key => picture(key, v.name)).join('')}</div>
     <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
     ${figures && `<dl>${figures}</dl>`}
@@ -89,7 +90,8 @@ $('find').addEventListener('input', cards);
 document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) visit(b.dataset.dossier); });
 box.addEventListener('click', e => {
   const step = e.target.closest('[data-go]')?.dataset.go;
-  if (e.target === box || step === '0') box.close();
+  // The second click of a double click on a ticket can land beside the dossier it opened.
+  if ((e.target === box && e.detail < 2) || step === '0') box.close();
   else if (step) move(+step);
 });
 box.addEventListener('keydown', e => {

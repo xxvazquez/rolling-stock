@@ -25,7 +25,7 @@ tram: {
 metro: {
   max: 90, box: '0 0 876 314', way: 1,
   svg: `<g transform="translate(0 4) scale(.74)">${DRAWINGS.metro}</g>${track(283, 876)}${marks(WHEELS.metro)}<path class="third" d="M0 268H876"/><path class="shoe" d="M256 262H280"/>${motors([146, 212, 244, 48])}
-    ${run('M0 268H268V222H525V250H343V283H876', 'on brake')}`,
+    ${run('M0 268H268V222H525V250H343V283H876', 'on')}`,
   tags: [[1, 60, 268], [2, 268, 292], [3, 548, 236], [4, 168, 224], [5, 800, 284]]
 },
 train: {

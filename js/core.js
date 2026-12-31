@@ -94,14 +94,14 @@ const App = (() => {
   }
   function setLanguage(code) { lang = code; keep(KEY, code); follow('lang', code); redraw(); }
   // A link that opens a country is not a choice to remember, so it passes remember = false.
-  function setCountry(code, remember = true) { country = code; if (remember) { keep(PLACE, code); follow('country', code); } redraw(); }
+  function setCountry(code, remember = true) { country = code; if (remember) keep(PLACE, code); follow('country', code); redraw(); }
 
   return {
     $: id => document.getElementById(id),
     still: matchMedia('(prefers-reduced-motion: reduce)'),
     view: (id, draw) => views.push({id, draw}),
     // ids: the sections that must have a view.
-    start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); redraw(); document.documentElement.dataset.ready = ''; },
+    start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); follow('country', country); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
     LINKS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, link, licence, credit, exhibit, choices, onChoice

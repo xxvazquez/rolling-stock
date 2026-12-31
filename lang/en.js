@@ -434,8 +434,7 @@
       facts: [
         'It was designed to serve both low and high platforms.',
         'Enthusiasts call it kibel, which is slang for a toilet, and with affection.',
-        'Many have been rebuilt with new motors that lift the top speed to 120 km/h.',
-        'The black and white picture shows number 001.'
+        'Many have been rebuilt with new motors that lift the top speed to 120 km/h.'
       ]
     },
     eu07: {
