@@ -46,7 +46,7 @@ for (const id of Object.keys(words.vehicles)) need(ids.includes(id), `vehicle ${
 for (const {id, y, photo, country} of [...VEHICLES, ...CHRONICLE, ...INTERIORS, ...FILMS, ...SITE.regions]) need(!country || SITE.countries[country] || country === 'both', `${id ?? photo ?? y}: country ${country} is not in SITE.countries`);
 for (const code of Object.keys(SITE.countries)) need(words.countries[code] && words.cover[code] && words.register.none[code], `country ${code}: no name, cover text or empty-search text`);
 for (const id of events) need(words.events[id], `event ${id}: no text`);
-for (const id of SITE.quiz.skip) need(ids.includes(id), `quiz: ${id} is not a vehicle`);
+for (const id of [...SITE.quiz.skip, ...SITE.quiz.telltale, ...Object.values(SITE.quiz.looks).flat()]) need(ids.includes(id), `quiz: ${id} is not a vehicle`);
 for (const [code, {starters}] of Object.entries(SITE.countries)) for (const id of starters) {
   const v = VEHICLES.find(v => v.id === id);
   need(v?.speed && (v.country ?? 'pl') === code, `race ${code}: ${id} has no speed or is from another country`);

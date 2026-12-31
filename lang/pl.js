@@ -190,7 +190,8 @@
     nav: 'Quiz', title: 'Bilety do kontroli',
     intro: 'Dziesięć pytań z rejestru. Za każdą dobrą odpowiedź konduktor kasuje kolejne pole na bilecie.',
     ticket: 'Twój bilet', start: 'Zacznij quiz', next: 'Następne pytanie', finish: 'Zobacz wynik', again: 'Zagraj jeszcze raz', more: 'Otwórz kartę pojazdu',
-    ask: {photo: 'Co to za pojazd?', older: 'Co zbudowano wcześniej?', faster: 'Co jest szybsze?', longer: 'Co jest dłuższe?'},
+    ask: {photo: 'Co to za pojazd?', older: 'Co zbudowano najwcześniej?', faster: 'Co ma największą prędkość maksymalną?', longer: 'Co jest najdłuższe?', stronger: 'Co ma największą moc?'},
+    correct: 'Dobra odpowiedź', yours: 'Twoja odpowiedź',
     hidden: 'Zbliżenie pojazdu', hit: 'Dobrze.', miss: 'Tym razem nie.',
     score: 'Wynik: {n} z {all}', best: 'Najlepszy wynik do tej pory: {n} z {all}, zapisany w tej przeglądarce.',
     ranks: {first: 'Pierwsza klasa. Konduktor salutuje.', second: 'Druga klasa. Miejsce przy oknie jest Twoje.', third: 'Trzecia klasa. Drewniana ławka, ale dobre towarzystwo.', none: 'Brak ważnego biletu. Prosimy wysiąść na następnym przystanku.'}
