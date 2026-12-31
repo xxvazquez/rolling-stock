@@ -24,8 +24,8 @@ These belong to others or to no one. This notice adds no restriction to them.
   public domain. The paths are available under the Open Database License
   (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
 - The metro car in data/drawings.js is adapted from a drawing under CC0.
-- The number ranges in data/trams.js come partly from Polish Wikipedia. That
-  file is available under CC BY-SA 4.0.
+- The number ranges in data/trams.js come partly from Polish Wikipedia, which
+  is under CC BY-SA 4.0. See CREDITS.md.
 - The typefaces in fonts/ are under the SIL Open Font License 1.1, in the
   files beside them.
 - The pictures of the page in docs/ show some of the photographs and maps above,

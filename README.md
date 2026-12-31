@@ -143,7 +143,7 @@ Facts and figures were checked in December 2026 against operators, makers, the c
 | Photographs, logo engraving | The licence of each picture, or public domain. See [CREDITS.md](CREDITS.md) |
 | Drawings of the tram, the electric train and the steam engine | CC BY-SA 3.0 and CC BY-SA 4.0, changed versions included |
 | Drawing of the metro car | CC0 |
-| Warsaw tram numbers in `data/trams.js` | CC BY-SA 4.0, partly from Polish Wikipedia |
+| Warsaw tram numbers in `data/trams.js` | Partly from Polish Wikipedia, which is under CC BY-SA 4.0 |
 | Map paths | ODbL 1.0, © OpenStreetMap contributors, with public domain data from Natural Earth |
 | Typefaces | SIL Open Font License 1.1, in `fonts/` |
 
