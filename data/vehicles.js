@@ -49,7 +49,7 @@ const VEHICLES = [
   {id: 'inspiro', kind: 'metro', name: 'Siemens Inspiro', y: 2013, years: '2013–2015', maker: 'Siemens, Newag', built: 35, speed: 90, len: 117.77, power: 2240, seats: 232, total: 1500, photos: ['inspiro']},
   {id: 'ed250', kind: 'train', name: 'ED250 Pendolino', y: 2014, years: '2011–2014', maker: 'Alstom, Savigliano', built: 20, speed: 250, len: 187.4, power: 5500, seats: 402, photos: ['ed250', 'ed2501']},
   {id: 'jazz', kind: 'tram', name: 'Pesa Jazz 134N', y: 2015, years: '2015', maker: 'Pesa, Bydgoszcz', built: 30, len: 19.3, seats: 27, total: 132, photos: ['jazz']},
-  {id: 'krakowiak', kind: 'tram', name: 'Krakowiak', y: 2015, years: '2015', maker: 'Pesa, Bydgoszcz', built: 36, speed: 80, len: 42.83, power: 630, seats: 93, photos: ['twist']},
+  {id: 'krakowiak', kind: 'tram', name: 'Krakowiak', y: 2015, years: '2015', maker: 'Pesa, Bydgoszcz', built: 36, speed: 80, len: 42.83, power: 630, seats: 93, photos: ['krakowiak']},
   {id: 'dart', kind: 'train', name: 'Pesa Dart', y: 2015, years: '2014–2016', maker: 'Pesa, Bydgoszcz', built: 20, speed: 160, len: 150.23, power: 2400, seats: 354, photos: ['dart1', 'dart']},
   {id: 'gamma', kind: 'tram', name: 'Moderus Gamma', y: 2016, maker: 'Modertrans, Biskupice', len: 32.01, seats: 66, total: 244, photos: ['gamma']},
   {id: 'hyundai', kind: 'tram', name: 'Hyundai Rotem 140N', y: 2021, maker: 'Hyundai Rotem, Changwon', built: 123, speed: 70, len: 32.9, seats: 31, total: 240, photos: ['hyundai']},

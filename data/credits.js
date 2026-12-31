@@ -92,9 +92,9 @@ const CREDITS = {
  },
  "pm36": {
   "title": "Parowóz z otuliną aerodynamiczną serii Pm36.jpg",
-  "by": "Narodowe Archiwum Cyfrowe",
-  "lic": "CC BY-SA 4.0",
-  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Unknown author, Narodowe Archiwum Cyfrowe",
+  "lic": "Public domain",
+  "licurl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5966798",
   "page": "https://commons.wikimedia.org/wiki/File:Parow%C3%B3z_z_otulin%C4%85_aerodynamiczn%C4%85_serii_Pm36.jpg",
   "w": 1280,
   "h": 878
@@ -306,14 +306,14 @@ const CREDITS = {
   "w": 1000,
   "h": 665
  },
- "twist": {
-  "title": "Twist Rondo Mickiewicza.jpg",
-  "by": "Igor Kmiecik",
+ "krakowiak": {
+  "title": "Krakow tramwaj HG931.jpg",
+  "by": "Andrzej Otrębski",
   "lic": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Twist_Rondo_Mickiewicza.jpg",
-  "w": 1000,
-  "h": 750
+  "page": "https://commons.wikimedia.org/wiki/File:Krakow_tramwaj_HG931.jpg",
+  "w": 960,
+  "h": 640
  },
  "dart": {
   "title": "ED161-010 w Błoniu.JPG",
@@ -389,7 +389,7 @@ const CREDITS = {
  },
  "x_1907": {
   "title": "Electric tramway establishment, Warsaw Marszałkowska Street and Jerusalem Avenue crossing, 1907.jpg",
-  "by": "Jedrzej1224",
+  "by": "Unknown author, Świat 1907 no. 29, copy by Jedrzej1224",
   "lic": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Electric_tramway_establishment,_Warsaw_Marsza%C5%82kowska_Street_and_Jerusalem_Avenue_crossing,_1907.jpg",
@@ -496,13 +496,13 @@ const CREDITS = {
   "h": 666
  },
  "bil1": {
-  "title": "Metro Bilbao Bolueta Station Trains.jpg",
-  "by": "Daniel Erler (Reveal)",
-  "lic": "CC BY-SA 2.0 de",
-  "licurl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
-  "page": "https://commons.wikimedia.org/wiki/File:Metro_Bilbao_Bolueta_Station_Trains.jpg",
-  "w": 1000,
-  "h": 750
+  "title": "Metro Bilbao 503-3 Bolueta 2014-09-09 (15094789607).jpg",
+  "by": "Patrick1977Bln",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Metro_Bilbao_503-3_Bolueta_2014-09-09_(15094789607).jpg",
+  "w": 960,
+  "h": 639
  },
  "m7000": {
   "title": "Serie 7000 Batán.jpg",
@@ -704,7 +704,7 @@ const CREDITS = {
  },
  "s_ochota": {
   "title": "Warszawa, Przystanek kolejowy Warszawa Ochota - fotopolska.eu (197449).jpg",
-  "by": "KazimierzP",
+  "by": "KazimierzP / fotopolska.eu",
   "lic": "CC BY-SA 3.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Warszawa,_Przystanek_kolejowy_Warszawa_Ochota_-_fotopolska.eu_(197449).jpg",
@@ -767,7 +767,7 @@ const CREDITS = {
  },
  "d_tram": {
   "title": "Technical drawing TW6000.svg",
-  "by": "Ivangricenko",
+  "by": "Ivangricenko at ru.wikipedia",
   "lic": "CC BY-SA 3.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Technical_drawing_TW6000.svg",
@@ -776,7 +776,7 @@ const CREDITS = {
  },
  "d_steam": {
   "title": "Steam locomotive.svg",
-  "by": "Jooja",
+  "by": "Jooja, after a drawing by Panther (CC BY-SA 3.0)",
   "lic": "CC BY-SA 4.0",
   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive.svg",
