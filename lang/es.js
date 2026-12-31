@@ -28,7 +28,8 @@
     year: 'Año', play: 'Ver pasar los años', stop: 'Parar',
     opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
     quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
-    station: 'La línea {line} llegó aquí el {date}.'
+    station: 'La línea {line} llegó aquí el {date}.',
+    data: 'Datos del mapa'
   },
   regions: {
     warsaw: {
@@ -163,7 +164,7 @@
   films: {
     nav: 'Películas', title: 'Así era, en película',
     intro: 'Tranvías, estaciones y trenes filmados en su época.',
-    play: 'Reproducir', source: 'Película', notice: 'Tu navegador se conecta a YouTube solo cuando pulsas el botón. YouTube puede mostrar anuncios.', terms: 'Condiciones', privacy: 'privacidad',
+    play: 'Reproducir', source: 'Película', notice: 'Tu navegador se conecta a YouTube solo cuando pulsas el botón. YouTube recibe entonces tu dirección IP, puede guardar datos en tu dispositivo y mostrar anuncios.', terms: 'Condiciones', privacy: 'privacidad',
     items: {
       barcelona: {when: '1909', name: 'Barcelona en tranvía', about: 'Barcelona, 1,5 minutos', text: 'La cámara viaja en la parte delantera de un tranvía, entre carros, bicicletas y gente que la saluda. La película es de Ricardo de Baños.'},
       tren: {when: '1940', name: 'El tren', about: 'España, 13,5 minutos', text: 'Estaciones, vías y coches a principios de los años cuarenta.'},
@@ -187,7 +188,7 @@
     ticket: 'Tu billete', start: 'Empezar', next: 'Siguiente pregunta', finish: 'Ver el resultado', again: 'Jugar otra vez', more: 'Abrir la ficha',
     ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál fue el primero?', faster: '¿Cuál es más rápido?', longer: '¿Cuál es más largo?'},
     hidden: 'Primer plano de un vehículo', hit: 'Correcto.', miss: 'Esta vez no.',
-    score: '{n} de {all}', best: 'Tu mejor resultado hasta ahora: {n} de {all}.',
+    score: '{n} de {all}', best: 'Tu mejor resultado hasta ahora: {n} de {all}, guardado en este navegador.',
     ranks: {first: 'Primera clase. El revisor te saluda con la mano en la gorra.', second: 'Segunda clase. Tienes asiento de ventanilla.', third: 'Tercera clase. Banco de madera y buena compañía.', none: 'Sin billete válido. Haz el favor de bajar en la próxima parada.'}
   },
   chronicle: {nav: 'Crónica', title: 'Crónica', events: 'Acontecimientos por orden', earlier: 'Acontecimientos anteriores', later: 'Acontecimientos posteriores'},
@@ -196,18 +197,28 @@
     text: [
       'Wagonarium es un proyecto independiente sobre las máquinas que llevan a la gente sobre raíles: cómo funcionan, qué aspecto tienen y cuándo aparecieron. Abarca Polonia y España, con especial atención a Varsovia, y puede que lleguen otros lugares.',
       'El registro es una selección, no una lista completa. No tiene límite de años, así que los tranvías de caballos conviven con los trenes de metro más nuevos. Cuando no se ha podido encontrar un dato, se ha omitido.',
-      'El proyecto no tiene relación con ninguna compañía ferroviaria, operador de tranvías ni fabricante.'
+      'El proyecto es privado y educativo y no genera ingresos. No lo dirige, aprueba ni patrocina ninguna compañía ferroviaria, operador de tranvías, fabricante, museo ni archivo. Los nombres de empresas y vehículos pertenecen a sus titulares y se usan solo para decir qué se muestra.'
     ],
     sourcesTitle: 'Fuentes',
-    sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante.',
-    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos técnicos del tranvía y de la locomotora de vapor.',
-    credits: 'Créditos de las fotografías',
+    sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
+    sourcesList: 'lista de fuentes (en inglés)',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos técnicos del tranvía y de la locomotora de vapor y el grabado del logotipo, recortados y modificados.',
+    credits: 'Créditos de las imágenes',
     ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
-    ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917'
+    ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917',
+    privacyTitle: 'Privacidad',
+    privacy: {
+      none: 'Wagonarium no tiene cuentas, anuncios, estadísticas ni cookies propias, y no recoge datos de quienes lo visitan.',
+      hosting: 'La página está alojada en GitHub Pages. {github}, en Estados Unidos, registra por seguridad la dirección IP de cada visitante. Decide cuánto tiempo la conserva y el proyecto no puede verla. La base jurídica es el interés legítimo en mostrar la página y mantenerla segura, artículo 6.1.f del RGPD.',
+      films: 'Las películas se reproducen desde YouTube y no se envía nada hasta que pulsas «Reproducir». Al pulsarlo das tu consentimiento: {google} recibe tu dirección IP, datos de tu navegador y la dirección de este sitio, y puede guardar datos en tu dispositivo. Para pararlo, recarga la página. Para quitar lo guardado, borra los datos de YouTube en tu navegador.',
+      browser: 'El idioma y el país elegidos y tu mejor resultado del examen se guardan en tu navegador para que la página los recuerde. No caducan, no se envían a nadie y desaparecen al borrar los datos de este sitio.',
+      contact: 'El proyecto lo lleva {owner}, a título particular. Para cualquier pregunta: {issues}. Es un espacio público, así que no incluyas datos privados. Puedes pedir acceso a tus datos, su rectificación, supresión, limitación o portabilidad, oponerte a su uso, retirar el consentimiento y reclamar ante una autoridad de protección de datos, en Polonia {uodo}.'
+    }
   },
   footer: {
     project: 'Proyecto', data: 'Mapas e imágenes',
     code: 'Código fuente', mistake: 'Avisar de un error', licence: 'Condiciones de uso', credits: 'Licencias de fotos y mapas',
+    stored: 'Tu elección se guarda en este navegador.',
     osm: '© colaboradores de OpenStreetMap', earth: 'Natural Earth', commons: 'Wikimedia Commons',
     rights: '© {year} {owner}. Todos los derechos reservados. Las fotografías y los mapas conservan sus propias licencias.', top: 'Volver arriba'
   },

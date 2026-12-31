@@ -28,7 +28,8 @@
     year: 'Year', play: 'Play the years', stop: 'Stop',
     opened: 'Opened this year: {names}. Stations so far: {n}.', range: '{first} to {last}',
     quiet: 'No new stations. Stations so far: {n}.',
-    station: 'Line {line} opened here on {date}.'
+    station: 'Line {line} opened here on {date}.',
+    data: 'Map data'
   },
   regions: {
     warsaw: {
@@ -163,7 +164,7 @@
   films: {
     nav: 'Films', title: 'How it was, on film',
     intro: 'Trams, stations and trains filmed in their own time.',
-    play: 'Play', source: 'Film', notice: 'Your browser contacts YouTube only when you press Play. YouTube may show adverts.', terms: 'Terms', privacy: 'privacy',
+    play: 'Play', source: 'Film', notice: 'Your browser contacts YouTube only when you press Play. YouTube then gets your IP address, may store data on your device and may show adverts.', terms: 'Terms', privacy: 'privacy',
     items: {
       barcelona: {when: '1909', name: 'Barcelona by tram', about: 'Barcelona, 1½ minutes', text: 'The camera rides at the front of a tram, among carts, bicycles and people waving at it. Ricardo de Baños made the film.'},
       tren: {when: '1940', name: 'The train', about: 'Spain, 13½ minutes', text: 'Stations, yards and carriages at the start of the 1940s.'},
@@ -187,7 +188,7 @@
     ticket: 'Your ticket', start: 'Start the quiz', next: 'Next question', finish: 'See the result', again: 'Play again', more: 'Open the dossier',
     ask: {photo: 'Which vehicle is this?', older: 'Which came first?', faster: 'Which is faster?', longer: 'Which is longer?'},
     hidden: 'Close-up of a vehicle', hit: 'Right.', miss: 'Not this time.',
-    score: '{n} out of {all}', best: 'Your best so far: {n} out of {all}.',
+    score: '{n} out of {all}', best: 'Your best so far: {n} out of {all}, kept in this browser.',
     ranks: {first: 'First class. The conductor salutes you.', second: 'Second class. A window seat is yours.', third: 'Third class. Wooden bench, good company.', none: 'No valid ticket. Please leave at the next stop.'}
   },
   chronicle: {nav: 'Chronicle', title: 'Chronicle', events: 'Events in order', earlier: 'Earlier events', later: 'Later events'},
@@ -196,18 +197,28 @@
     text: [
       'Wagonarium is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It covers Poland and Spain, with a closer look at Warsaw, and other places may follow.',
       'The register is a selection, not a full list. It has no year limit, so horse trams stand beside the newest metro trains. Where a figure could not be found, it is left out.',
-      'The project has no link to any railway, tram operator or manufacturer.'
+      'The project is private, educational and earns no money. It is not run, approved or sponsored by any railway, tram operator, manufacturer, museum or archive. Names of companies and vehicles belong to their owners and are used only to say what is shown.'
     ],
     sourcesTitle: 'Sources',
-    sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first.',
-    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The technical drawings of the tram and the steam engine come from there too.',
-    credits: 'Photograph credits',
+    sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
+    sourcesList: 'list of sources',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The technical drawings of the tram and the steam engine and the engraving in the logo come from there too, and were cropped and changed.',
+    credits: 'Picture credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
-    ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917'
+    ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917',
+    privacyTitle: 'Privacy',
+    privacy: {
+      none: 'Wagonarium has no accounts, adverts, analytics or cookies of its own, and it does not collect data about its visitors.',
+      hosting: 'The page is stored on GitHub Pages. {github}, in the United States, logs the IP address of each visitor for security. It decides how long to keep it, and the project cannot see it. The legal basis is the legitimate interest in showing the page and keeping it safe, Article 6(1)(f) of the GDPR.',
+      films: 'Films play from YouTube, and nothing is sent there until you press Play. Pressing it is your consent: {google} then receives your IP address, details of your browser and the address of this site, and may store data on your device. To stop, reload the page. To remove what was stored, clear your browser’s data for YouTube.',
+      browser: 'Your choice of language and country and your best quiz score are kept in your browser so that the page remembers them. They have no end date, are sent to nobody, and go when you clear the data of this site.',
+      contact: '{owner}, a private person, runs the project. For questions, use {issues}. It is public, so leave out private details. You may ask for access to your data, its correction or erasure, a limit on its use or a copy of it, object to its use, withdraw consent, and complain to a data protection authority, in Poland {uodo}.'
+    }
   },
   footer: {
     project: 'Project', data: 'Maps and pictures',
     code: 'Source code', mistake: 'Report a mistake', licence: 'Terms of use', credits: 'Photo and map licences',
+    stored: 'Your choice is kept in this browser.',
     osm: '© OpenStreetMap contributors', earth: 'Natural Earth', commons: 'Wikimedia Commons',
     rights: '© {year} {owner}. All rights reserved. Photographs and maps keep their own licences.', top: 'Back to top'
   },

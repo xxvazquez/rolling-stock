@@ -5,13 +5,12 @@
 <title>Wagonarium</title>
 <meta name="description" content="An illustrated register of the trams, metros and trains of Poland and Spain, in English, Polish and Spanish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Poltawski+Nowy:ital,wght@0,400..700;1,400..700&display=swap">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
 <!-- Words come from lang/. data-t names the text for an element, data-t-* the text for an attribute. -->
-<div class="menu"><a class="home" href="#top" data-t="title"></a><div class="countries" role="group" data-t-aria-label="country"></div><nav data-t-aria-label="contents"></nav><div class="languages" role="group" data-t-aria-label="language"></div></div>
+<div class="menu"><a class="home" href="#top" data-t="title"></a><div class="countries" role="group" data-t-aria-label="country" data-t-title="footer.stored"></div><nav data-t-aria-label="contents"></nav><div class="languages" role="group" data-t-aria-label="language" data-t-title="footer.stored"></div></div>
 <header class="cover">
   <img id="cover" src="photos/pm36.jpg" width="1280" height="878" alt="">
   <div class="plate">
@@ -142,16 +141,18 @@
     <h2 data-t="about.title"></h2>
     <div id="about-text"></div>
     <h3 data-t="about.sourcesTitle"></h3>
-    <p data-t="about.sources"></p>
+    <p id="sources"></p>
     <p data-t="about.pictures"></p>
     <details><summary data-t="about.credits"></summary><ul id="credits"></ul></details>
+    <h3 id="privacy" data-t="about.privacyTitle"></h3>
+    <div id="privacy-text"></div>
   </div>
 </section>
 </main>
 
 <footer class="band foot">
   <div class="cols">
-    <div><svg class="logo" viewBox="0 0 720 260" role="img" data-t-aria-label="title"><use href="#ticket"/></svg><div class="languages" role="group" data-t-aria-label="language"></div></div>
+    <div><svg class="logo" viewBox="0 0 720 260" role="img" data-t-aria-label="title"><use href="#ticket"/></svg><div class="languages" role="group" data-t-aria-label="language"></div><p class="stored"><span data-t="footer.stored"></span> <a href="#privacy" data-t="about.privacyTitle"></a></p></div>
     <div><h2 data-t="contents"></h2><ul id="contents"></ul></div>
     <div><h2 data-t="footer.project"></h2><ul><li data-link="code"></li><li data-link="mistake"></li><li data-link="licence"></li><li data-link="credits"></li></ul></div>
     <div><h2 data-t="footer.data"></h2><ul><li data-link="osm"></li><li data-link="earth"></li><li data-link="commons"></li></ul></div>

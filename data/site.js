@@ -3,6 +3,8 @@
 const SITE = {
   repo: 'https://github.com/xxvazquez/rolling-stock',
   owner: 'Laura',
+  // Where the map data comes from; each region names its sources.
+  mapData: {osm: 'https://www.openstreetmap.org/copyright', earth: 'https://www.naturalearthdata.com/'},
   year: 2026,
   language: 'en',
   // The countries of the switch in the menu; the first one opens by default. starters begin the race. at is the part of the cover photo kept in the crop.
@@ -19,7 +21,7 @@ const SITE = {
   // labels: side is where the name sits (left, right or above the dot), dx and dy nudge it, minor names are hidden on phones.
   regions: [
     {
-      id: 'warsaw', country: 'pl', kind: 'city', tone: '', from: 1994, to: 2026, start: 2026,
+      id: 'warsaw', country: 'pl', kind: 'city', data: ['osm'], tone: '', from: 1994, to: 2026, start: 2026,
       river: {width: 20, x: 625, y: 590},
       legend: ['m1', 'm2', 'tram', 'wkd'],
       labels: {
@@ -29,7 +31,7 @@ const SITE = {
       }
     },
     {
-      id: 'poland', country: 'pl', kind: 'country', tone: 'white', from: 1842, to: 1977, start: 1862,
+      id: 'poland', country: 'pl', kind: 'country', data: ['earth'], tone: 'white', from: 1842, to: 1977, start: 1862,
       river: {width: 5},
       labels: {
         Oława: {minor: true, dy: 12}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},
@@ -37,7 +39,7 @@ const SITE = {
       }
     },
     {
-      id: 'spain', country: 'es', kind: 'country', tone: '', from: 1848, to: 2023, start: 2023,
+      id: 'spain', country: 'es', kind: 'country', data: ['osm', 'earth'], tone: '', from: 1848, to: 2023, start: 2023,
       river: {width: 5},
       labels: {
         Portbou: {side: 'left', minor: true}, Vigo: {side: 'above'}, Santiago: {minor: true}, Irún: {minor: true}, Gijón: {minor: true}, Zaragoza: {side: 'left'}, Cádiz: {side: 'left'}, Tarragona: {minor: true, dy: 16}, Albacete: {side: 'above', minor: true}, Ourense: {minor: true},

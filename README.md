@@ -29,7 +29,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 
 ## Open it
 
-Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the fonts and the films. YouTube does not play inside a page opened from disk, so there the films open on YouTube instead.
+Open `index.html` in a browser. There is nothing to install or build. An internet connection is needed only for the films. YouTube does not play inside a page opened from disk, so there the films open on YouTube instead.
 
 `?lang=en`, `?lang=pl` or `?lang=es` at the end of the address picks the language. Otherwise the page uses the last choice, then the browser's language. `?country=pl` or `?country=es` picks the country in the same way; without a choice it is Poland.
 
@@ -60,6 +60,7 @@ data/drawings.js    technical drawings of the tram and the steam engine
 js/core.js          shared helpers: language, country, text, photos
 js/*.js             one file per section; main.js runs last
 photos/             one JPG per photo
+fonts/              the two typefaces, with their licences
 img/engine.png      the engraving in the big ticket logo
 icon.svg            browser tab icon
 tools/              map builder and data check
@@ -119,12 +120,24 @@ City maps expect the same layers as Warsaw: river, city border, trams, metro and
 node tools/check.mjs
 ```
 
+## Privacy
+
+- The page loads nothing from other servers until someone presses Play on a film. Then YouTube's player loads from `youtube-nocookie.com`. The data check fails if `index.html` or the stylesheet asks another server for a file.
+- It sets no cookies. The browser keeps the chosen language and country and the best quiz score in local storage.
+- GitHub logs visitors' IP addresses as the host. The About section tells visitors all of this under `about.privacy` in `lang/`; change it there when the page starts to load or store anything else.
+
 ## Sources
 
 Facts and figures were checked in December 2026 against operators, makers, the city and museums where possible. [SOURCES.md](SOURCES.md) lists what was checked where, what still rests on Wikipedia, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
 
 ## Licence
 
-© 2026 Laura. All rights reserved: please do not copy or reuse the code, text or design without permission. See [LICENSE](LICENSE).
+| Part | Terms |
+| --- | --- |
+| Code, texts, translations, page design, own diagrams | © 2026 Laura, all rights reserved. Please ask before reuse. See [LICENSE](LICENSE) |
+| Photographs, logo engraving | The licence of each picture, or public domain. See [CREDITS.md](CREDITS.md) |
+| Technical drawings of the tram and the steam engine | CC BY-SA 3.0 and CC BY-SA 4.0, changed versions included |
+| Map paths | ODbL 1.0, © OpenStreetMap contributors, with public domain data from Natural Earth |
+| Typefaces | SIL Open Font License 1.1, in `fonts/` |
 
-Photographs, the technical drawings and map data keep their own open licences, listed in [CREDITS.md](CREDITS.md).
+Wagonarium is a private, educational project that earns no money. No railway, operator, manufacturer, museum or archive runs, approves or sponsors it.

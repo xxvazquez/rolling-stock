@@ -72,6 +72,16 @@ for (const key of used) {
 }
 for (const file of readdirSync(root + 'photos').filter(f => f.endsWith('.jpg'))) need(used.has(file.slice(0, -4)), `photos/${file} is not used`);
 
+// Every credit on the page is also in CREDITS.md, with the same author and licence.
+const listed = read('CREDITS.md').split('\n').map(line => line.replace(/[*[\]]/g, ''));
+for (const [key, {by, lic, page: source}] of Object.entries(CREDITS)) {
+  const row = listed.find(line => line.includes(source) || line.includes(decodeURI(source)));
+  need(row?.includes(by.split(',')[0]) && row.includes(lic), `credit ${key}: CREDITS.md lacks it or gives another author or licence`);
+}
+
+// Nothing loads from another server when the page opens.
+for (const [file, pattern] of [['index.html', /<(?:link|script|img|iframe|image)\b[^>]*\b(?:href|src)="(?:https?:)?\/\//], ['css/style.css', /(?:url\(|@import)\s*["']?(?:https?:)?\/\//]]) need(!pattern.test(read(file)), `${file} loads a file from another server`);
+
 for (const id of Object.keys(DRAWINGS)) {
   need(CREDITS[`d_${id}`], `drawing ${id}: no credit`);
   need(words.machines[id], `drawing ${id}: no text`);

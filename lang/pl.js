@@ -28,7 +28,8 @@
     year: 'Rok', play: 'Odtwórz lata', stop: 'Zatrzymaj',
     opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
     quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
-    station: 'Linia {line}: otwarcie {date}.'
+    station: 'Linia {line}: otwarcie {date}.',
+    data: 'Dane mapy'
   },
   regions: {
     warsaw: {
@@ -163,7 +164,7 @@
   films: {
     nav: 'Filmy', title: 'Tak było, na filmie',
     intro: 'Tramwaje, dworce i pociągi sfilmowane w swoich czasach.',
-    play: 'Odtwórz', source: 'Film', notice: 'Przeglądarka łączy się z YouTube dopiero po naciśnięciu przycisku. YouTube może wyświetlić reklamy.', terms: 'Warunki', privacy: 'prywatność',
+    play: 'Odtwórz', source: 'Film', notice: 'Przeglądarka łączy się z YouTube dopiero po naciśnięciu przycisku. YouTube otrzymuje wtedy adres IP, może zapisać dane na urządzeniu i wyświetlić reklamy.', terms: 'Warunki', privacy: 'prywatność',
     items: {
       barcelona: {when: '1909', name: 'Barcelona z tramwaju', about: 'Barcelona, 1,5 minuty', text: 'Kamera jedzie z przodu tramwaju, wśród wozów, rowerów i machających do niej ludzi. Film nakręcił Ricardo de Baños.'},
       tren: {when: '1940', name: 'Pociąg', about: 'Hiszpania, 13,5 minuty', text: 'Dworce, tory i wagony z początku lat 40.'},
@@ -187,7 +188,7 @@
     ticket: 'Twój bilet', start: 'Zacznij quiz', next: 'Następne pytanie', finish: 'Zobacz wynik', again: 'Zagraj jeszcze raz', more: 'Otwórz kartę pojazdu',
     ask: {photo: 'Co to za pojazd?', older: 'Co było pierwsze?', faster: 'Co jest szybsze?', longer: 'Co jest dłuższe?'},
     hidden: 'Zbliżenie pojazdu', hit: 'Dobrze.', miss: 'Tym razem nie.',
-    score: 'Wynik: {n} z {all}', best: 'Najlepszy wynik do tej pory: {n} z {all}.',
+    score: 'Wynik: {n} z {all}', best: 'Najlepszy wynik do tej pory: {n} z {all}, zapisany w tej przeglądarce.',
     ranks: {first: 'Pierwsza klasa. Konduktor salutuje.', second: 'Druga klasa. Miejsce przy oknie jest Twoje.', third: 'Trzecia klasa. Drewniana ławka, ale dobre towarzystwo.', none: 'Brak ważnego biletu. Prosimy wysiąść na następnym przystanku.'}
   },
   chronicle: {nav: 'Kronika', title: 'Kronika', events: 'Wydarzenia po kolei', earlier: 'Wcześniejsze wydarzenia', later: 'Późniejsze wydarzenia'},
@@ -196,18 +197,28 @@
     text: [
       'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Obejmuje Polskę i Hiszpanię, ze szczególnym miejscem dla Warszawy, a z czasem mogą dojść inne kraje.',
       'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
-      'Projekt nie jest związany z żadną koleją, przewoźnikiem tramwajowym ani producentem pojazdów.'
+      'Projekt jest prywatny i edukacyjny i nie przynosi dochodu. Nie prowadzi go, nie zatwierdza ani nie sponsoruje żadna kolej, przewoźnik tramwajowy, producent, muzeum ani archiwum. Nazwy firm i pojazdów należą do ich właścicieli i służą tylko do wskazania, co jest pokazane.'
     ],
     sourcesTitle: 'Źródła',
-    sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent.',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki techniczne tramwaju i parowozu.',
-    credits: 'Autorzy zdjęć',
+    sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
+    sourcesList: 'Lista źródeł (po angielsku)',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki techniczne tramwaju i parowozu oraz rycina w logo, przycięte i zmienione.',
+    credits: 'Autorzy zdjęć i rysunków',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
-    ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku'
+    ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku',
+    privacyTitle: 'Prywatność',
+    privacy: {
+      none: 'Wagonarium nie ma kont, reklam, statystyk ani własnych plików cookie i nie zbiera danych o odwiedzających.',
+      hosting: 'Strona jest umieszczona w serwisie GitHub Pages. {github}, w Stanach Zjednoczonych, zapisuje ze względów bezpieczeństwa adres IP każdego odwiedzającego. Sam decyduje, jak długo go przechowuje, a projekt nie ma do niego dostępu. Podstawą prawną jest prawnie uzasadniony interes, czyli wyświetlenie strony i jej bezpieczeństwo, art. 6 ust. 1 lit. f RODO.',
+      films: 'Filmy są odtwarzane z YouTube i nic nie jest tam wysyłane przed naciśnięciem przycisku „Odtwórz”. Jego naciśnięcie oznacza zgodę: {google} otrzymuje wtedy adres IP, dane o przeglądarce i adres tej strony oraz może zapisać dane na urządzeniu. Aby to przerwać, wystarczy odświeżyć stronę. Aby usunąć zapisane dane, trzeba wyczyścić w przeglądarce dane YouTube.',
+      browser: 'Wybrany język i kraj oraz najlepszy wynik quizu są zapisywane w przeglądarce, żeby strona je pamiętała. Nie mają daty ważności, nie są nikomu wysyłane i znikają po wyczyszczeniu danych tej strony.',
+      contact: 'Projekt prowadzi {owner}, osoba prywatna. Pytania można zadać tutaj: {issues}. To miejsce jest publiczne, więc nie należy podawać tam prywatnych informacji. Można żądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, wnieść sprzeciw, wycofać zgodę oraz złożyć skargę do organu ochrony danych, w Polsce {uodo}.'
+    }
   },
   footer: {
     project: 'Projekt', data: 'Mapy i zdjęcia',
     code: 'Kod źródłowy', mistake: 'Zgłoś błąd', licence: 'Zasady korzystania', credits: 'Licencje zdjęć i map',
+    stored: 'Wybór jest zapisywany w tej przeglądarce.',
     osm: '© autorzy OpenStreetMap', earth: 'Natural Earth', commons: 'Wikimedia Commons',
     rights: '© {year} {owner}. Wszelkie prawa zastrzeżone. Zdjęcia i mapy zachowują własne licencje.', top: 'Do góry'
   },

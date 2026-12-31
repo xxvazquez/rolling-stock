@@ -31,8 +31,10 @@ const App = (() => {
   const vehicle = id => everyVehicle().find(v => v.id === id);
 
   const photo = (key, alt = '', lazy = true) => `<img src="photos/${key}.jpg" width="${CREDITS[key].w}" height="${CREDITS[key].h}" alt="${alt}"${lazy ? ' loading="lazy"' : ''}>`;
-  // The author of a photo and the licence, linked to its page.
-  const credit = (key, label = 'dossier.photo') => `${t(label)}: ${CREDITS[key].by}, <a href="${CREDITS[key].page}">${CREDITS[key].lic}</a>`;
+  const link = (href, text) => `<a href="${href}">${text}</a>`;
+  // The author of a photo, linked to its page, and the licence, linked to its text.
+  const credit = (key, label = 'dossier.photo') => `${t(label)}: ${link(CREDITS[key].page, CREDITS[key].by)}, ${licence(CREDITS[key])}`;
+  const licence = ({lic, licurl}) => licurl ? link(licurl, lic) : lic;
   // A photo in a .gallery with words and a credit below. at is the part of the photo kept in the crop, in per cent from the top.
   const exhibit = (key, at, alt, words) => `<figure style="--at:${at}%">${photo(key, alt)}<figcaption>${words}<small>${credit(key)}</small></figcaption></figure>`;
   // A row of buttons where one is chosen.
@@ -63,7 +65,8 @@ const App = (() => {
     views.forEach(draw => draw());
   }
   function setLanguage(code) { lang = code; keep(KEY, code); redraw(); }
-  function setCountry(code) { country = code; keep(PLACE, code); redraw(); }
+  // A link that opens a country is not a choice to remember, so it passes remember = false.
+  function setCountry(code, remember = true) { country = code; if (remember) keep(PLACE, code); redraw(); }
 
   return {
     $: id => document.getElementById(id),
@@ -72,6 +75,6 @@ const App = (() => {
     start: () => { lang = firstLanguage(); country = firstCountry(); redraw(); },
     get language() { return lang; },
     get country() { return country; },
-    setLanguage, setCountry, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, credit, exhibit, choices, onChoice
+    setLanguage, setCountry, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, link, licence, credit, exhibit, choices, onChoice
   };
 })();

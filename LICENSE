@@ -1,18 +1,36 @@
 Copyright (c) 2026 Laura. All rights reserved.
 
-This covers the code, text, translations, drawings and design of Wagonarium.
-You may view the page and read the source. You may not copy, change, publish,
-host or reuse any part of it without written permission from the owner.
+What this covers
+
+The original parts of Wagonarium: the code, the texts and their translations,
+the page design, the ticket logo apart from its engraving, and the diagrams
+drawn for the project (the metro and the electric train).
+
+You may view the page, read the source and link to both. Any other use of the
+original parts needs written permission from the owner, except where the law
+allows it without permission, such as quotation, and except for the rights
+that GitHub's Terms of Service give to its users, such as forking on GitHub.
 
 Not covered by this notice
 
-- Photographs in photos/ belong to their authors and keep their own licences.
-  Each one is listed in CREDITS.md.
-- The tram and steam engine in data/drawings.js are adapted from drawings on
-  Wikimedia Commons and stay under their own CC BY-SA licences. See CREDITS.md.
-- Map paths in data/map-paths.js are drawn from OpenStreetMap data,
-  (c) OpenStreetMap contributors, under the Open Database Licence (ODbL) 1.0,
-  and from Natural Earth, which is in the public domain. The paths stay
-  available under the ODbL.
+These belong to others or to no one. This notice adds no restriction to them.
 
-The software is provided "as is", without warranty of any kind.
+- Photographs in photos/ keep the licences of their authors, listed one by one
+  in CREDITS.md. This includes the scaled and cropped copies.
+- The engraving in img/engine.png is in the public domain.
+- The tram and steam engine in data/drawings.js are adapted from drawings on
+  Wikimedia Commons and stay under CC BY-SA 3.0 and CC BY-SA 4.0. See CREDITS.md.
+- The map paths in data/map-paths.js are drawn from OpenStreetMap data,
+  (c) OpenStreetMap contributors, and from Natural Earth, which is in the
+  public domain. The paths are available under the Open Database License
+  (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+- The typefaces in fonts/ are under the SIL Open Font License 1.1, in the
+  files beside them.
+- The pictures of the page in docs/ show some of the photographs and maps above,
+  which keep their licences there.
+- Facts and figures as such, and the names and marks of companies, which belong
+  to their owners.
+
+The project is provided "as is", without warranty of any kind, as far as the
+law allows. It is a hobby project, not a source for travel, safety or technical
+decisions.

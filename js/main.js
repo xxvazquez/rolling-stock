@@ -1,6 +1,6 @@
 // Fixed page text, navigation, language switch, about and footer. Runs last and starts the page.
 {
-const {$, t} = App;
+const {$, t, link} = App;
 const regions = SITE.regions.map(r => r.id);
 // The menu names groups of neighbouring sections; the footer lists every section.
 const MENU = {maps: [...regions, 'stations'], works: ['works'], register: ['register', 'inside'], games: ['race', 'journey', 'quiz'], history: ['films', 'chronicle']};
@@ -8,7 +8,13 @@ const sections = [...Object.values(MENU).flat(), 'about'];
 const shown = ids => ids.filter(id => !$(id).hidden);
 const LINKS = {
   code: SITE.repo, mistake: `${SITE.repo}/issues`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
-  osm: 'https://www.openstreetmap.org/copyright', earth: 'https://www.naturalearthdata.com/', commons: 'https://commons.wikimedia.org/'
+  ...SITE.mapData, commons: 'https://commons.wikimedia.org/'
+};
+// Named in the privacy text in place of its {marks}.
+const PRIVACY = {
+  github: link('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', 'GitHub'),
+  google: link('https://policies.google.com/privacy', 'Google'),
+  uodo: link('https://uodo.gov.pl/', 'UODO')
 };
 let current = '';
 // Marks the group being read in the menu and brings its link into view.
@@ -20,7 +26,6 @@ function mark() {
   here.setAttribute('aria-current', 'true');
   nav.scrollTo({left: here.offsetLeft - nav.offsetLeft - (nav.clientWidth - here.offsetWidth) / 2});
 }
-const link = (href, text) => `<a href="${href}">${text}</a>`;
 
 App.view(() => {
   document.title = t('title');
@@ -49,6 +54,8 @@ App.view(() => {
   }
   mark();
   $('about-text').innerHTML = t('about.text').map(p => `<p>${p}</p>`).join('');
+  $('sources').innerHTML = t('about.sources', {list: link(`${SITE.repo}/blob/main/SOURCES.md`, t('about.sourcesList'))});
+  $('privacy-text').innerHTML = Object.keys(t('about.privacy')).map(key => `<p>${t(`about.privacy.${key}`, {owner: SITE.owner, ...PRIVACY, issues: link(LINKS.mistake, t('footer.mistake'))})}</p>`).join('');
   $('rights').textContent = t('footer.rights', {year: SITE.year, owner: SITE.owner});
 });
 // Texts differ in length, so the section being read is put back where it was on the screen.
@@ -61,7 +68,7 @@ function hold(change) {
 }
 document.querySelectorAll('.languages').forEach(group => App.onChoice(group, code => hold(() => App.setLanguage(code))));
 App.onChoice(document.querySelector('.countries'), code => { if (code !== App.country) hold(() => App.setCountry(code)); });
-$('credits').innerHTML = Object.values(CREDITS).map(c => `<li>${link(c.page, c.title.replace(/\.\w+$/, ''))}, ${c.by}, ${c.licurl ? link(c.licurl, c.lic) : c.lic}</li>`).join('');
+$('credits').innerHTML = Object.values(CREDITS).map(c => `<li>${link(c.page, c.title.replace(/\.\w+$/, ''))}, ${c.by}, ${App.licence(c)}</li>`).join('');
 
 // The button back to the top shows between the cover and the footer, and only while scrolling up, so that it does not cover what is being read.
 const ends = new Set();
@@ -86,7 +93,7 @@ sections.forEach(id => reading.observe($(id)));
 // The map sections are drawn by script, so a link straight to a section has to be followed again.
 function follow() {
   const target = document.getElementById(location.hash.slice(1));
-  if (target?.hidden) App.setCountry(target.dataset.country);
+  if (target?.hidden) App.setCountry(target.dataset.country, false);
   target?.scrollIntoView();
 }
 if (location.hash) follow();

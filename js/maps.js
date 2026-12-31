@@ -90,7 +90,7 @@ for (const region of SITE.regions) {
       <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="group" aria-label="${words('alt')}">${kind.svg()}</svg>
       <div class="side"><p class="year"></p><label for="${region.id}-year">${t('map.year')}</label>
       <input type="range" id="${region.id}-year" min="${region.from}" max="${region.to}" value="${year}">
-      <button type="button">${t('map.play')}</button>${kind.panel()}</div></div>`;
+      <button type="button">${t('map.play')}</button>${kind.panel()}<p class="small">${t('map.data')}: ${region.data.map(key => App.link(SITE.mapData[key], t(`footer.${key}`)) + (key === 'osm' ? ' (ODbL)' : '')).join(', ')}</p></div></div>`;
     const slider = root.querySelector('input'), play = root.querySelector('.side button');
     const show = y => { year = y; slider.value = y; root.querySelector('.year').textContent = y; kind.show(root, y); };
     const stop = () => { clearInterval(timer); timer = 0; play.textContent = t('map.play'); };
