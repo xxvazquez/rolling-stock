@@ -107,6 +107,8 @@
       note: 'Las líneas clave son una selección, dibujada sobre vías reales. Donde no llegan a unirse, el mapa no da el año del tramo intermedio. Cada una aparece al abrirse su último tramo; hay partes más antiguas.',
       cities: {},
       lines: {
+        'barcelona-tarragona': 'Barcelona – Vilafranca – Tarragona', 'medina-zamora': 'Medina del Campo – Zamora', 'bobadilla-granada': 'Bobadilla – Granada',
+        'ourense-vigo': 'Ourense – Vigo', 'monforte-ourense': 'Monforte – Ourense', 'santiago-coruna': 'Santiago – A Coruña',
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madrid – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
         'valencia-jativa': 'Valencia – Játiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Córdoba – Sevilla',
         'jativa-almansa': 'Játiva – Almansa', 'sevilla-cadiz': 'Sevilla – Cádiz', 'zaragoza-barcelona': 'Zaragoza – Lérida – Barcelona',

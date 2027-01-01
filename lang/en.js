@@ -107,6 +107,8 @@
       note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the years of the stretch between are not on this map. Each appears when its last stretch opened; parts may be older.',
       cities: {Sevilla: 'Seville'},
       lines: {
+        'barcelona-tarragona': 'Barcelona – Vilafranca – Tarragona', 'medina-zamora': 'Medina del Campo – Zamora', 'bobadilla-granada': 'Bobadilla – Granada',
+        'ourense-vigo': 'Ourense – Vigo', 'monforte-ourense': 'Monforte – Ourense', 'santiago-coruna': 'Santiago – A Coruña',
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madrid – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
         'valencia-jativa': 'Valencia – Xàtiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Córdoba – Seville',
         'jativa-almansa': 'Xàtiva – Almansa', 'sevilla-cadiz': 'Seville – Cádiz', 'zaragoza-barcelona': 'Zaragoza – Lleida – Barcelona',

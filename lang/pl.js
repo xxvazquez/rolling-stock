@@ -107,6 +107,8 @@
       note: 'Główne linie to wybór, narysowany po prawdziwych torach. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Każda pojawia się z otwarciem ostatniego odcinka; części bywają starsze.',
       cities: {Sevilla: 'Sewilla', Córdoba: 'Kordoba', Valencia: 'Walencja', Madrid: 'Madryt', Zaragoza: 'Saragossa', Cádiz: 'Kadyks', Málaga: 'Malaga', Cartagena: 'Kartagena', Granada: 'Grenada'},
       lines: {
+        'barcelona-tarragona': 'Barcelona – Vilafranca – Tarragona', 'medina-zamora': 'Medina del Campo – Zamora', 'bobadilla-granada': 'Bobadilla – Grenada',
+        'ourense-vigo': 'Ourense – Vigo', 'monforte-ourense': 'Monforte – Ourense', 'santiago-coruna': 'Santiago – A Coruña',
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madryt – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
         'valencia-jativa': 'Walencja – Xàtiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Kordoba – Sewilla',
         'jativa-almansa': 'Xàtiva – Almansa', 'sevilla-cadiz': 'Sewilla – Kadyks', 'zaragoza-barcelona': 'Saragossa – Lleida – Barcelona',
