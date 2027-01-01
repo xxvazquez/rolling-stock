@@ -138,6 +138,7 @@ The network is simplified and distances are rounded.
 - **Valencia to Tarragona:** the Cronología has it in service in 1867, Wikipedia opens it in 1868. The map uses 1867.
 - **EP08:** 15 is the usual count; one author gives 14.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW, so the page gives none.
+- **Hyundai Rotem 140N:** 32.9 m long according to [Polish Wikipedia](https://pl.wikipedia.org/wiki/Hyundai_Rotem_140N), 32.5 m according to [Rzeczpospolita](https://www.rp.pl/transport/art9313501-warszawa-pojedzie-tramwajami-hyundaia), which wrote before the first tram was built. The page uses 32.9 m. No figure from the operator or the maker was found.
 - **Impuls:** the record is quoted as 225 or 226 km/h.
 - **ED250:** the headline of PKP Intercity gives 293 km/h, its text 291 km/h on a Saturday, while 24 November 2013 was a Sunday. The page uses 293 km/h and 24 November.
 - **Varsovia:** 1,440 people according to the metro, 1,500 or 1,680 elsewhere.
