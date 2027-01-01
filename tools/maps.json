@@ -6,6 +6,7 @@
     "queries": {
       "tram": "[out:json][timeout:150];way[\"railway\"=\"tram\"][\"service\"!~\".\"](52.09,20.85,52.37,21.28);out geom;",
       "metro": "[out:json][timeout:100];(node[\"railway\"=\"station\"][\"station\"=\"subway\"](52.09,20.8,52.37,21.28);way[\"railway\"=\"subway\"][\"service\"!~\".\"](52.09,20.8,52.37,21.28););out geom;",
+      "planned": "[out:json][timeout:100];(node[\"railway\"~\"^(proposed|construction)$\"][\"name\"][\"ref\"~\"^[CEG][0-9]+$\"](52.09,20.8,52.37,21.28);way[\"railway\"=\"proposed\"][\"proposed\"=\"subway\"](52.09,20.8,52.37,21.28););out geom;",
       "river": "[out:json][timeout:100];(way[\"waterway\"=\"river\"][\"name\"=\"Wisła\"](52.05,20.75,52.42,21.35);rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"8\"][\"name\"=\"Warszawa\"];);out geom;",
       "wkd": "[out:json][timeout:100];relation[\"route\"~\"train|light_rail\"][\"operator\"~\"Warszawska Kolej Dojazdowa\"];out geom;"
     },
@@ -29,7 +30,13 @@
         ["2019-09-15", ["Szwedzka", "Targówek Mieszkaniowy", "Trocka"]],
         ["2022-09-28", ["Zacisze", "Kondratowicza", "Bródno"]]
       ]
-    }
+    },
+    "planned": {
+      "2": ["Bemowo", "Lazurowa", "Chrzanów", "Karolin"],
+      "3": ["Stadion Narodowy", "Dworzec Wschodni", "Mińska", "Wiatraczna", "Ostrobramska", "Nowaka-Jeziorańskiego", "Gocław"],
+      "4": ["Myśliborska", "Obrazkowa", "Płochocińska", "Ruda", "Marymont", "Rydygiera", "Rondo Radosława", "Cmentarz Żydowski", "Okopowa", "Rondo Daszyńskiego", "Plac Zawiszy", "Plac Narutowicza", "Bitwy Warszawskiej 1920 roku", "Wiślicka", "Żwirki i Wigury", "Służewiec", "Rondo Unii Europejskiej", "Smoluchowskiego", "Wilanowska", "Dolina Służewiecka", "Patkowskiego", "Sobieskiego", "Wilanów"]
+    },
+    "rename": {"Wiatraczna": "Rondo Wiatraczna", "Nowaka-Jeziorańskiego": "Jana Nowaka-Jeziorańskiego"}
   },
   "poland": {
     "kind": "country",
@@ -79,8 +86,25 @@
       "Rzeszów": [22.0, 50.04],
       "Tarnów": [20.98, 50.01],
       "Przemyśl": [22.78, 49.78],
-      "Inowrocław": [18.26, 52.8]
+      "Inowrocław": [18.26, 52.8],
+      "Sieradz": [18.72, 51.615],
+      "Donaborów": [18.121, 51.334],
+      "Oleśnica": [17.5, 51.145],
+      "Czernica": [17.11, 51.044],
+      "Podłęże": [20.15, 50.01],
+      "Szczyrzyc": [20.2, 49.78],
+      "Tymbark": [20.32, 49.735],
+      "Mszana Dolna": [20.08, 49.675],
+      "Ełk": [22.37, 53.82],
+      "Trakiszki": [23.23, 54.27]
     },
+    "future": "[out:json][timeout:150];way[\"railway\"~\"^(proposed|construction)$\"][~\"^(proposed|construction)$\"~\"^rail$\"][\"ref\"~\"^(51|85|86|104|622|623|628)$\"](49.3,16.5,54.5,24);out geom;",
+    "planned": [
+      {"id": "y-lodz", "via": [["Warszawa", "Łódź"]]},
+      {"id": "y-west", "via": [["Łódź", "Sieradz", "Donaborów", "Oleśnica", "Czernica"], ["Sieradz", "Poznań"]], "today": [["Czernica", "Wrocław"]]},
+      {"id": "podleze", "via": [["Podłęże", "Szczyrzyc", "Tymbark"], ["Szczyrzyc", "Mszana Dolna"]]},
+      {"id": "baltica", "via": [["Ełk", "Trakiszki"]], "today": [["Białystok", "Ełk"]]}
+    ],
     "lines": [
       {"year": 1842, "id": "wroclaw-olawa", "via": [["Wrocław", "Oława"]]},
       {"year": 1842, "id": "olawa-brzeg", "via": [["Oława", "Brzeg"]]},

@@ -22,20 +22,22 @@ const SITE = {
     looks: {steam: ['mataro', 'borsig', 'ok1', 'ok22', 'pt31', 'pm36', 'ty2', 'ol49', 'conf'], engine: ['eu07', 'ep08', 'ep09', 'r269', 'griffin']}},
 
   // country is where the map shows. kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
-  // labels: side is where the name sits (left, right or above the dot), dx and dy nudge it, minor names are hidden on phones.
+  // labels: side is where the name sits (left, right or above the dot), dx and dy nudge it, minor names are hidden on phones, past ones beside the planned lines.
+  // planned: the lines in the legend of a city that show only at the slider's last stop, after the year in to.
   regions: [
     {
       id: 'warsaw', country: 'pl', kind: 'city', data: ['osm'], tone: '', from: 1994, to: 2026,
       river: {width: 20, x: 625, y: 590},
-      legend: ['m1', 'm2', 'tram', 'wkd'],
+      legend: ['m1', 'm2', 'm3', 'm4', 'tram', 'wkd'], planned: ['m3', 'm4'],
       labels: {
         Kabaty: {side: 'right'}, Wilanowska: {side: 'right', minor: true}, Politechnika: {side: 'right', minor: true},
-        Młociny: {side: 'left'}, 'Plac Wilsona': {side: 'left', dy: 22, minor: true}, Świętokrzyska: {side: 'left', dy: 40},
-        Bemowo: {side: 'above'}, Bródno: {side: 'left'}, 'Dworzec Wileński': {side: 'right', minor: true}
+        Młociny: {side: 'left'}, 'Plac Wilsona': {side: 'left', dy: 22, minor: true, past: true}, Świętokrzyska: {side: 'left', dy: 40, past: true},
+        Bemowo: {side: 'above'}, Bródno: {side: 'left'}, 'Dworzec Wileński': {side: 'right', minor: true, past: true},
+        Karolin: {side: 'right', dy: 12}, Gocław: {side: 'right', dy: -14}, Myśliborska: {side: 'left'}, Wilanów: {side: 'right'}
       }
     },
     {
-      id: 'poland', country: 'pl', kind: 'country', data: ['earth'], tone: 'white', from: 1842, to: 2026,
+      id: 'poland', country: 'pl', kind: 'country', data: ['osm', 'earth'], tone: 'white', from: 1842, to: 2026,
       river: {width: 5},
       labels: {
         Oława: {minor: true, dy: 12}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},

@@ -28,7 +28,7 @@
   },
   map: {
     find: 'Znajdź stację', choose: 'Wybierz stację', last: 'Najnowszą linię na tej mapie otwarto w {y} roku.',
-    year: 'Rok', play: 'Odtwórz lata', stop: 'Zatrzymaj',
+    year: 'Rok', planned: 'Przyszłość', play: 'Odtwórz lata', stop: 'Zatrzymaj',
     opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
     quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
     station: 'Linia {line}: otwarcie {date}.',
@@ -37,18 +37,26 @@
   regions: {
     warsaw: {
       nav: 'Warszawa', title: 'Warszawa na szynach',
-      intro: 'Przesuwaj rok i patrz, jak rośnie metro, albo dotknij stacji.',
+      intro: 'Przesuwaj rok i patrz, jak rośnie metro, albo dotknij stacji. Na końcu suwaka są linie, które dopiero powstaną.',
       alt: 'Mapa sieci tramwajowej i metra w Warszawie',
       before: 'Metra jeszcze nie ma. Tunele drąży się od jedenastu lat.',
       latest: 'Dwie linie i 38 stacji, licząc przesiadkową raz. Trzy kolejne, na zachód od Bemowa, są już zbudowane i mają zostać otwarte na początku 2027 roku.',
+      future: 'Linie przerywane nie są jeszcze otwarte. M2 zbudowano już do Karolina. Budowę M3 miasto chce zacząć w 2028 roku, a M4 mieć do 2050 roku. Przebieg może się zmienić.',
+      planned: {2: 'Stacja linii M2 jest zbudowana i ma zostać otwarta na początku 2027 roku.', 3: 'Przyszła linia M3. Miasto chce zacząć budowę w 2028 roku.', 4: 'Przyszła linia M4. Miasto chce ją mieć do 2050 roku.'},
       river: 'Wisła',
-      legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Tramwaje dziś', wkd: 'Podmiejska linia WKD dziś'}
+      legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Przyszłe metro M3', m4: 'Przyszłe metro M4', tram: 'Tramwaje dziś', wkd: 'Podmiejska linia WKD dziś'}
     },
     poland: {
       nav: 'Polska', title: 'Linie, z których powstała sieć',
       intro: 'Prusy, Rosja i Austria budowały tu koleje każde po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza.',
       alt: 'Mapa otwarć historycznych linii kolejowych w Polsce',
-      note: 'Wybór najważniejszych linii, narysowanych po dzisiejszych torach. Cienkie szare linie to obecna sieć.',
+      note: 'Wybór najważniejszych linii, narysowanych po dzisiejszych torach. Cienkie szare linie to obecna sieć. Zielone linie przerywane na końcu suwaka to przyszłe koleje w przybliżonym przebiegu.',
+      planned: {
+        'y-lodz': ['Kolej Dużych Prędkości: Warszawa – nowe lotnisko – Łódź', 'Przyszłość. Trwa wybór wykonawców. Cel to 2032 rok.'],
+        'y-west': ['Kolej Dużych Prędkości: Łódź – Wrocław i Poznań', 'Przyszłość. Linia w przygotowaniu. Cel to 2035 rok.'],
+        'podleze': ['Podłęże – Tymbark i Mszana Dolna', 'Przyszłość. Linia w budowie, krótsza droga z Krakowa do Nowego Sącza i Zakopanego. Cel to przełom 2030 i 2031 roku.'],
+        'baltica': ['Rail Baltica: Białystok – Ełk – Litwa', 'Przyszłość. Umowę na przebudowę linii do Ełku podpisano w 2026 roku. Reszta jest projektowana.']
+      },
       cities: {},
       lines: {
         'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',

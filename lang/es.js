@@ -28,7 +28,7 @@
   },
   map: {
     find: 'Busca una estación', choose: 'Elige una estación', last: 'La línea más reciente de este mapa se abrió en {y}.',
-    year: 'Año', play: 'Ver pasar los años', stop: 'Parar',
+    year: 'Año', planned: 'Futuro', play: 'Ver pasar los años', stop: 'Parar',
     opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
     quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
     station: 'La línea {line} llegó aquí el {date}.',
@@ -37,18 +37,26 @@
   regions: {
     warsaw: {
       nav: 'Varsovia', title: 'Varsovia sobre raíles',
-      intro: 'Mueve el año para ver crecer el metro o toca una estación.',
+      intro: 'Mueve el año para ver crecer el metro o toca una estación. Al final del control están las líneas que aún no existen.',
       alt: 'Mapa de la red de tranvía y metro de Varsovia',
       before: 'Todavía no hay metro. Hace once años que se excavan los túneles.',
       latest: 'Dos líneas y 38 estaciones, contando una sola vez la de transbordo. Otras tres, al oeste de Bemowo, ya están construidas y se abrirán previsiblemente a principios de 2027.',
+      future: 'Las líneas discontinuas aún no están abiertas. La M2 ya está construida hasta Karolin. La ciudad quiere empezar las obras de la M3 en 2028 y tener la M4 en 2050 como muy tarde. El trazado puede cambiar.',
+      planned: {2: 'Estación de la M2 ya construida; se abrirá previsiblemente a principios de 2027.', 3: 'Futura línea M3. La ciudad quiere empezar las obras en 2028.', 4: 'Futura línea M4, que la ciudad quiere tener en 2050 como muy tarde.'},
       river: 'Vístula',
-      legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Tranvías hoy', wkd: 'Línea de cercanías WKD hoy'}
+      legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Futuro metro M3', m4: 'Futuro metro M4', tram: 'Tranvías hoy', wkd: 'Línea de cercanías WKD hoy'}
     },
     poland: {
       nav: 'Polonia', title: 'Las líneas que formaron la red',
       intro: 'Prusia, Rusia y Austria construyeron aquí ferrocarriles, cada una por su lado, cuando Polonia no estaba en el mapa. Las costuras aún se notan: en el oeste la red es más tupida.',
       alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en Polonia',
-      note: 'Una selección de líneas clave, dibujadas sobre las vías actuales. Las líneas grises finas son la red de hoy.',
+      note: 'Una selección de líneas clave, dibujadas sobre las vías actuales. Las líneas grises finas son la red de hoy. Las líneas verdes discontinuas, al final del control, son ferrocarriles futuros con un trazado aproximado.',
+      planned: {
+        'y-lodz': ['Alta velocidad: Varsovia – nuevo aeropuerto – Łódź', 'Futuro. Se está eligiendo a los constructores. El objetivo es 2032.'],
+        'y-west': ['Alta velocidad: Łódź – Breslavia y Poznań', 'Futuro. En preparación. El objetivo es 2035.'],
+        'podleze': ['Podłęże – Tymbark y Mszana Dolna', 'Futuro. En construcción, un camino más corto de Cracovia a Nowy Sącz y Zakopane. El objetivo es el paso de 2030 a 2031.'],
+        'baltica': ['Rail Baltica: Białystok – Ełk – Lituania', 'Futuro. El contrato para reconstruir la línea hasta Ełk se firmó en 2026. El resto está en proyecto.']
+      },
       cities: {Warszawa: 'Varsovia', Kraków: 'Cracovia', Wrocław: 'Breslavia'},
       lines: {
         'wroclaw-olawa': 'Breslavia – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',

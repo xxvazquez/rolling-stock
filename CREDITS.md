@@ -101,7 +101,8 @@ The drawings are in `data/drawings.js`, and the one of the locomotive in `img/et
 
 ## Maps
 
-- Warsaw tram, metro, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.
+- Warsaw tram, metro with its planned lines, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.
+- Future railways in Poland: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0, as above.
 - Spanish high-speed tracks: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0, as above.
 - Outlines, rivers and other railways of Poland and Spain: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 

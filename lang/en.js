@@ -28,7 +28,7 @@
   },
   map: {
     find: 'Find a station', choose: 'Choose a station', last: 'The newest line on this map opened in {y}.',
-    year: 'Year', play: 'Play the years', stop: 'Stop',
+    year: 'Year', planned: 'Future', play: 'Play the years', stop: 'Stop',
     opened: 'Opened this year: {names}. Stations so far: {n}.', range: '{first} to {last}',
     quiet: 'No new stations. Stations so far: {n}.',
     station: 'Line {line} opened here on {date}.',
@@ -37,18 +37,26 @@
   regions: {
     warsaw: {
       nav: 'Warsaw', title: 'Warsaw by rail',
-      intro: 'Move the year to watch the metro grow, or tap a station.',
+      intro: 'Move the year to watch the metro grow, or tap a station. The last stop on the slider shows the lines still to come.',
       alt: 'Map of the Warsaw tram and metro network',
       before: 'No metro yet. Tunnelling has been under way for eleven years.',
       latest: 'Two lines and 38 stations, counting the interchange once. Three more, west of Bemowo, are built and due to open in early 2027.',
+      future: 'Dashed lines are not open yet. M2 is built as far as Karolin. The city wants to start building M3 in 2028 and to have M4 by 2050. Routes may change.',
+      planned: {2: 'Built, and due to open on line M2 in early 2027.', 3: 'Future line M3. The city wants to start building in 2028.', 4: 'Future line M4, which the city wants to have by 2050.'},
       river: 'Vistula',
-      legend: {m1: 'Metro M1', m2: 'Metro M2', tram: 'Trams today', wkd: 'WKD suburban line today'}
+      legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Metro M3, future', m4: 'Metro M4, future', tram: 'Trams today', wkd: 'WKD suburban line today'}
     },
     poland: {
       nav: 'Poland', title: 'The lines that made the network',
       intro: 'Prussia, Russia and Austria each built railways here while Poland was off the map. The seams still show in the denser web of the west.',
       alt: 'Map of historic railway openings in Poland',
-      note: 'A selection of key lines, drawn along today’s tracks. Thin grey lines are the present network.',
+      note: 'A selection of key lines, drawn along today’s tracks. Thin grey lines are the present network. Green dashed lines, at the end of the slider, are future railways on approximate routes.',
+      planned: {
+        'y-lodz': ['High-speed line: Warsaw – new airport – Łódź', 'Future. Contractors are being chosen. The target is 2032.'],
+        'y-west': ['High-speed line: Łódź – Wrocław and Poznań', 'Future. In preparation. The target is 2035.'],
+        'podleze': ['Podłęże – Tymbark and Mszana Dolna', 'Future. Under construction, a shorter way from Kraków to Nowy Sącz and Zakopane. The target is the turn of 2030 and 2031.'],
+        'baltica': ['Rail Baltica: Białystok – Ełk – Lithuania', 'Future. The contract to rebuild the line to Ełk was signed in 2026. The rest is being designed.']
+      },
       cities: {Warszawa: 'Warsaw'},
       lines: {
         'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',

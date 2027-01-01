@@ -14,8 +14,8 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 
 | Section | Country | What you can do |
 | --- | --- | --- |
-| Map of Warsaw | Poland | Slide through the years and watch the metro grow, or tap a station or pick it from a list |
-| Map of Poland | Poland | See the main railway lines appear between 1842 and 1977 |
+| Map of Warsaw | Poland | Slide through the years and watch the metro grow, see the future lines at the end of the slider, or tap a station or pick it from a list |
+| Map of Poland | Poland | See the main railway lines appear between 1842 and 1977, and the future ones at the end of the slider |
 | Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
 | Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
@@ -115,9 +115,16 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Describe it in `tools/maps.json`, then run `python3 tools/build_maps.py`. The first run downloads about 50 MB of open map data.
 2. Add an entry to `regions` in `data/site.js`, with its country, the keys of its sources in `mapData` as `data`, and its words to each file in `lang/`.
 
+A country map can show future railways: list them under `planned` with a `future` query, and put a name and a status for each under `planned` in `lang/`. Stretches under `today` follow existing tracks.
+
 A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 
-City maps expect the same layers as Warsaw: river, city border, trams, metro and one suburban line.
+City maps expect the same layers as Warsaw: river, city border, trams, metro, planned metro and one suburban line.
+
+**A planned metro line, or one that has opened**
+
+1. Planned stops are listed by line under `planned` in `tools/maps.json`, without dates. When a stretch opens, move its stops to `metro` with the date, and rebuild.
+2. A new line also needs its key in `legend` and `planned` in `data/site.js`, a colour in `css/style.css`, and its words under `regions` in each file in `lang/`.
 
 **Before you commit**, run the data check. It finds missing translations, photos, credits and map labels.
 

@@ -91,6 +91,33 @@ Years and descriptions follow each publisher. What is seen on screen was checked
 - **Grouping:** ZTM files all versions of the 105N, 116N and 120N under one name each. The page keeps the usual finer names.
 - **Terms:** ZTM allows [reuse](https://ztm.bip.warszawa.pl/ponowne-wykorzystanie-informacji) if the source, the date and any processing are stated. The page states all three.
 
+## Future metro in Warsaw
+
+Checked on 1 January 2027. Routes and station places come from [OpenStreetMap](https://www.openstreetmap.org/copyright), where volunteers draw them from published plans.
+
+| What was checked | Source |
+|---|---|
+| M3: station names, building from 2028 | [City of Warsaw](https://um.warszawa.pl/-/trzecia-linia-metra) |
+| M4: 23 stations, Tarchomin to Wilanów, by 2050 | [City of Warsaw](https://um.warszawa.pl/-/rozpoczecie-prac-nad-m4) |
+| M4: names of the stations | [Polish Wikipedia](https://pl.wikipedia.org/wiki/Linia_M4_metra_w_Warszawie), after the metro's plans of July 2026 |
+| M2 to Karolin: built, opening due in early 2027 | [Inżynieria.com](https://inzynieria.com/tunele/metro_warszawskie/wiadomosci/9949391,warszawa-ii-linia-metra-dluzsza-o-nowy-odcinek-ruszyly-odbiory), seen only as a search summary |
+
+The city also plans a fifth line by 2050. OpenStreetMap has no route for it, so it is not on the map.
+
+## Future railways in Poland
+
+Checked on 1 January 2027. Dates are the builders' own targets. Routes come from [OpenStreetMap](https://www.openstreetmap.org/copyright) and are approximate; the high-speed line near Kępno is not drawn there, so the map joins its ends with a straight line. The routes into Wrocław and from Białystok to Ełk follow today's tracks from Natural Earth.
+
+| What was checked | Source |
+|---|---|
+| High-speed line: Warsaw – Łódź by the end of 2032, Wrocław and Poznań by the end of 2035 | [Port Polska, August 2025](https://portpolska.pl/pl/aktualnosci-2/kolej-duzych-predkosci-pomiedzy-warszawa-a-lodzia-coraz-blizej-komplet-wnioskow-o-decyzje-lokalizacyjne-dla-szybkiej-kolei-na-odcinku-miedzy-warszawa-a-cpk-zlozony) |
+| High-speed line: contractors being chosen | [Nasza Kolej, May 2026](https://naszakolej.gov.pl/aktualnosci/port-polska-wybierze-wykonawce-dla-pierwszej-polskiej-kolei-duzych-predkosci/) |
+| Podłęże – Tymbark and Mszana Dolna: under construction, whole project due at the turn of 2030 and 2031 | [PKP PLK, December 2026](https://www.podleze-piekielko.pl/wazne-wydarzenia/rusza-budowa-kolejnego-tunelu-na-najwiekszej-inwestycji-kolejowej-w-polsce-id60/) |
+| Rail Baltica: contract for Białystok – Ełk, signed in September 2026 | [PKP PLK, December 2026](https://www.plk-sa.pl/o-nas/dla-mediow/informacja-prasowa/rail-baltica-jeszcze-blizej-mieszkancow/) |
+| Rail Baltica: Ełk – Trakiszki being designed | [PKP PLK](https://rail-baltica.pl/o-inwestycji/) |
+
+The map shows a selection. The government plans many more lines.
+
 ## Map of Spain
 
 A line carries the year in which its last stretch opened.
