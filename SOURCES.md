@@ -190,6 +190,27 @@ Years and descriptions follow each publisher. What is seen on screen was checked
 | Gdańsk Główny | Opening, building time, architects, style, twin stations | [PKP](https://pkp.pl/pl/historia-gdansk-glowny) |
 | Łódź Fabryczna | First train, building time | [City of Łódź](https://lodz.pl/artykul/wielki-remont-dworca-lodz-fabryczna-pierwszy-pociag-wjechal-na-peron-8-lat-temu-65303/) |
 | Łódź Fabryczna | Depth, platforms, roof | [PKP](https://www.pkp.pl/pl/pkp-aktualnosci/1329-pierwsze-pocigi-na-stacji-d-fabryczna-) |
+| Atocha | Opened 1892; Palacio signed the design in 1888, approved 1889; roof by Saint James, 152.90 × 48.76 m, 27 m high; Moneo works 1985–1992 | [City of Madrid, heritage](https://patrimonioypaisaje.madrid.es/portales/monumenta/es/Monumentos-y-Edificios-Singulares/Edificios-singulares/Estacion-de-Atocha/?vgnextfmt=default&vgnextoid=2f18f7d9560a4510f7d9560a45102e085a0aRCRD&vgnextchannel=83bc3cb702aa4510VgnVCM1000008a4a900aRCRD) |
+| Atocha | Trains use the new part, tropical garden in the old one | Madrid tourism, [station](https://www.madridcitytourism.com/en/points-of-interest/estacion-de-atocha) and [garden](https://www.esmadrid.com/en/tourist-information/jardin-tropical-estacion-de-atocha) |
+| Atocha | About 300 abandoned turtles moved to Navas del Rey, May 2018 | [Vía Libre, 9 May 2018](https://vialibre-ffe.com/noticias.asp?not=24663) |
+| Chamberí | First eight stations, 1919; closed 22 May 1966 and why; museum 2008; Palacios; ceramic advertisements of the 1920s | [Metro de Madrid museums](https://museosmetromadrid.es/estacion-de-chamberi/) |
+| Delicias | Opened 30 March 1880; line; first monumental station; Cachelièvre; last passenger train 30 June 1969 | [Museo del Ferrocarril](https://www.museodelferrocarril.org/estacion/index.asp) |
+| Delicias | Hall 170 × 35 m, no intermediate supports; museum since 1984 | [Museo del Ferrocarril, roof sheet (PDF)](https://www.museodelferrocarril.org/pdf/PiezasMuseo/2015_10_Destacamos_Colecciones_CubiertaDelicias.pdf) |
+| Canfranc | Once the largest in Spain; ticket hall, customs, post office, hotel; finished 1925; opened by both heads of state; bridge collapse 1970 | [Patrimonio Cultural de Aragón](https://patrimonioculturaldearagon.es/patrimonio/estacion-internacional-de-canfranc/) |
+| Canfranc | 18 July 1928 | [Government of Aragón](https://www.aragonhoy.es/presidencia/comienza-rehabilitacion-estacion-internacional-canfranc-2079), [Vía Libre](https://www.vialibre-ffe.com/noticias.asp?not=1094) |
+| Canfranc | New station opened 15 April 2021 | [La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes/Paginas/2021/150421-ferrocarril-canfranc.aspx) |
+| França | 1929, Exposition, Muntaner and Muguruza, double roof, twelve tracks, old name until 1988, reopened 1992 | [City of Barcelona](https://www.barcelona.cat/es/conocebcn/pics/estacion-de-francia-92318092327) |
+| França | 2,500 tonnes of iron and steel | [Vía Libre, on the Adif contract](https://vialibre-ffe.com/noticias.asp?not=32711) |
+| València Nord | Ribes, design 1906, opened August 1917, Secession, ceramics, roof 196 × 45 m, declared BIC 25 May 1983 | [City of València, heritage catalogue (PDF)](https://www.valencia.es/documents/20142/629631/3.04++ESTACION+DEL+NORTE_firmado.pdf/7352fe48-7254-7e00-2e8d-ae139ade0794) |
+| Toledo | Clavería, opened 1919, horseshoe arches, Teruel towers, craftsmen | [INHA, France's national art history institute (PDF)](https://imaneo-data.inha.fr/wp-content/uploads/2023/09/Notice_gare_tolede_impression-es-maj.pdf) |
+| Toledo | 1910 design, opened 1919, neo-Mudéjar | [City of Toledo, heritage catalogue (PDF)](https://www.toledo.es/wp-content/uploads/modificacion29/6%20-%20Fichas%20catalogo/Integral/10-Estaci%C3%B3n%20ferrocarril.pdf) |
+| La Concordia | 1902, Gorbeña and Achúcarro, viaduct over the hall, company name on the front, column gallery | [Vía Libre, 2001](https://vialibre-ffe.com/noticias.asp?not=319) |
+| La Concordia | 1902 | [Basque Government](https://www.euskadi.eus/ruta-del-cadagua/rutas-culturales-euskadi/web01-a2kulonr/es/) |
+| Almería | Built 1893–1895, Farge, Fives-Lille | [IAPH, revista PH (abstract)](https://www.iaph.es/revistaph/index.php/revistaph/article/view/4047) |
+| Almería | Iron and glass hall between brick wings; through station because the line was to reach the port | [IAPH, Guía Digital](https://guiadigital.iaph.es/bien/inmueble/2023/almeria/almeria/estacion-de-renfe) |
+| Almería | First section Guadix–Almería, 1895; Fives-Lille French; film scenes by Sergio Leone | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=1180) |
+| Zaragoza | May 2003, architects, trains and buses, glass and concrete | [City of Zaragoza, tourism](https://www.zaragoza.es/sede/portal/turismo/post/estacion-zgz-delicias) |
+| Zaragoza | Diagonal arches, no pillar in the platform area, 30 m high | [City of Zaragoza, film office](https://www.zaragoza.es/sede/portal/film-office/servicio/filmoffice/76098) |
 
 ## Night trains
 
@@ -449,4 +470,7 @@ The network is simplified and distances are rounded.
 - **Skierniewice station:** PKP gives 1875 for the present building, Zabytek.pl 1874. The page follows PKP.
 - **Łódź Fabryczna:** PKP gives 16 m below ground, the city 16.5 m.
 - **Kraków Główny:** the architect is Piotr Rosenbaum on Zabytek.pl and August Rosenbaum in the [report of the heritage institute](https://ksiegarnia.nid.pl/wp-content/uploads/2024/07/Zabytki-architektury-i-techniki-kolejowej-Raport.pdf).
+- **Toledo station:** opened in 1919 according to INHA and the city catalogue, in 1916 according to the [BOE notice of 1989](https://www.boe.es/boe/dias/1989/12/01/pdfs/A37627-37628.pdf). The page uses 1919.
+- **Almería station:** built in 1893–1895 according to the journal of the IAPH, 1890–1893 according to [Almería tourism](https://www.turismodealmeria.org/wp-content/uploads/2025/02/Ruta-de%20Hierro-y-Cristal-EN.pdf). The page follows the journal, which notes that few documents tie Farge to the building.
+- **Fives-Lille:** French in Vía Libre, Belgian in the railway museum's sheet on Delicias. The page says French.
 - **Horse railway near Chorzów:** the heritage institute dates it to about 1800 or 1801, with an extension underground from 1802.

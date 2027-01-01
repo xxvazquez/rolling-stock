@@ -77,7 +77,9 @@ for (const [code, {starters}] of Object.entries(SITE.countries)) for (const id o
 }
 
 const stops = words.stations.items;
-for (const {id, region} of STATIONS) {
+const places = {warsaw: 'pl', poland: 'pl', madrid: 'es', spain: 'es'};
+for (const {id, region, country = 'pl'} of STATIONS) {
+  need(places[region] === country, `station ${id}: region ${region} is not in country ${country}`);
   need(stops[id], `station ${id}: no text`);
   need(words.stations.regions[region], `station ${id}: region ${region} has no name`);
 }

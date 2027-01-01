@@ -747,6 +747,96 @@ const CREDITS = {
   "w": 1000,
   "h": 572
  },
+ "s_atocha": {
+  "title": "Estación de Atocha (Madrid) 19.jpg",
+  "by": "Luis García (Zaqarbal)",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Atocha_(Madrid)_19.jpg",
+  "w": 1000,
+  "h": 450
+ },
+ "s_chamberi": {
+  "title": "Andén 0 Estación de Chamberí en septiembre de 2022 21.jpg",
+  "by": "Emilio J. Rodríguez Posada",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:And%C3%A9n_0_Estaci%C3%B3n_de_Chamber%C3%AD_en_septiembre_de_2022_21.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "s_delicias": {
+  "title": "Madrid - Estación Delicias - 130120 123012.jpg",
+  "by": "Barcex",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estaci%C3%B3n_Delicias_-_130120_123012.jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "s_canfranc": {
+  "title": "Estación de Canfranc-1.jpg",
+  "by": "JLVwiki",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Canfranc-1.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "s_franca": {
+  "title": "620 Estació de França, av. Marquès de l'Argentera 6-20 (Barcelona).jpg",
+  "by": "Enric",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:620_Estaci%C3%B3_de_Fran%C3%A7a,_av._Marqu%C3%A8s_de_l%27Argentera_6-20_(Barcelona).jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "s_valencia": {
+  "title": "Estación del Norte, Valencia, España, 2014-06-30, DD 122.JPG",
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_del_Norte,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_122.JPG",
+  "w": 1000,
+  "h": 473
+ },
+ "s_toledo": {
+  "title": "Estación de trenes de Toledo (15056863702).jpg",
+  "by": "Francisco Anzola",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_trenes_de_Toledo_(15056863702).jpg",
+  "w": 1000,
+  "h": 687
+ },
+ "s_concordia": {
+  "title": "La Concordia geltokia (1895-1902) - Estación de La Concordia - Bilbo - Euskal Herria - Spain (51074621101).jpg",
+  "by": "Jens Cederskjold",
+  "lic": "CC BY-SA 2.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Concordia_geltokia_(1895-1902)_-_Estaci%C3%B3n_de_La_Concordia_-_Bilbo_-_Euskal_Herria_-_Spain_(51074621101).jpg",
+  "w": 1000,
+  "h": 666
+ },
+ "s_almeria": {
+  "title": "Estación de ferrocarril de Almería.jpg",
+  "by": "Matías!",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_ferrocarril_de_Almer%C3%ADa.jpg",
+  "w": 1000,
+  "h": 667
+ },
+ "s_zaragoza": {
+  "title": "Zaragoza - Estación de Delicias 05.jpg",
+  "by": "Zarateman",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Estaci%C3%B3n_de_Delicias_05.jpg",
+  "w": 1000,
+  "h": 665
+ },
  "d_metro": {
   "title": "Metrowagonmash, 81-717, technical drawing, v2.svg",
   "by": "Christo",

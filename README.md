@@ -19,7 +19,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | Map of Madrid | Spain | Slide through the years from 1919 and watch twelve metro lines and the short line R grow, or look up when a station opened |
 | Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
 | Night trains | Poland | See which cities you can sleep your way to, abroad and within the country |
-| Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
+| Stations | Both | Read about ten stations in Warsaw and the rest of Poland, or ten in Madrid and the rest of Spain |
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
 | The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, listen to six of them, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
 | Inside | Both | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
@@ -113,7 +113,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A station**
 
 1. Add the photo and its credit as for a vehicle.
-2. Add a line to `data/stations.js`.
+2. Add a line to `data/stations.js`, with `country: 'es'` for Spain.
 3. Add the name, text and facts under `stations.items` in each file in `lang/`.
 
 **A night train**
