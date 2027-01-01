@@ -53,12 +53,12 @@
       intro: 'Prussia, Russia and Austria each built railways here while Poland was off the map. The seams still show in the denser web of the west. Move the year to see key lines open. In {y} the map shows today’s network, simplified.',
       alt: 'Map of historic railway openings in Poland',
       legend: {new: 'Newest key line', key: 'Key lines already open', rail: 'Today’s railways'},
-      note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the years of the stretch between are not on this map. Dashed routes are approximate. Dotted lines join the towns named in the government’s plan, which sets no exact routes.',
+      note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the map gives no year for the stretch between. Dashed routes are approximate. Dotted lines join the towns named in the government’s plan, which sets no exact routes.',
       stages: {soon: 'Future, in preparation', later: 'Future, planned for after 2035'},
       planned: {
         'y-lodz': ['High-speed line: Warsaw – new airport – Łódź', 'Contractors are being chosen. The target is 2032.'],
         'y-west': ['High-speed line: Łódź – Wrocław and Poznań', 'The target is 2035.'],
-        'podleze': ['Podłęże – Tymbark and Mszana Dolna', 'Under construction, a shorter way from Kraków to Nowy Sącz and Zakopane. The target is the turn of 2030 and 2031.'],
+        'podleze': ['Podłęże – Tymbark and Mszana Dolna', 'Under construction, a shorter way from Kraków to Nowy Sącz and Zakopane. The target is late 2030 or early 2031.'],
         'baltica': ['Rail Baltica: Białystok – Ełk – Lithuania', 'The contract to rebuild the line to Ełk was signed in 2026. The rest is being designed.'],
         ostrava: ['High-speed line: Katowice – Ostrava', 'Being designed, up to 250 km/h. The route is chosen. The target is 2035.'],
         north: ['Central Trunk Line North', 'New airport – Płock – Toruń – Grudziądz – Gdańsk.'],
@@ -93,7 +93,7 @@
       intro: 'Move the year to watch the metro grow from eight stations in 1919, or tap a station. The last stop on the slider shows two lines being extended.',
       alt: 'Map of the Madrid metro network',
       before: 'No metro yet. The first line opens in 1919.',
-      latest: 'Twelve lines, the short line R and {n} stations, counting each interchange once. Lines have today’s colours, also where a stretch first belonged to another line.',
+      latest: 'Twelve lines, the short line R and {n} stations, counting each interchange once. Lines have today’s colours, even where a stretch first belonged to another line.',
       future: 'Dashed stretches are being built: line L11 from Plaza Elíptica to Conde de Casal, with work due to end in 2027, and line L5 to the airport, due to end in 2028. Routes are approximate. Also decided, but not drawn: L11 from Mar de Cristal to Valdebebas Norte.',
       planned: {5: 'Future end of line L5. Work on the extension is due to end in 2028.', 11: 'Future stretch of line L11. Work is due to end in 2027.'},
       river: 'Manzanares',
@@ -104,7 +104,7 @@
       intro: 'The first railway in mainland Spain ran along the coast from Barcelona. In 1992 the first line of a second network opened, for high-speed trains. Move the year to see key lines open. In {y} the map shows today’s network, simplified.',
       alt: 'Map of historic railway openings in mainland Spain',
       legend: {new: 'Newest key line', key: 'Key lines already open', fast: 'High-speed lines', rail: 'Today’s railways'},
-      note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the years of the stretch between are not on this map. Each appears when its last stretch opened; parts may be older.',
+      note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the map gives no year for the stretch between. Each appears when its last stretch opened; parts may be older.',
       cities: {Sevilla: 'Seville'},
       lines: {
         'barcelona-tarragona': 'Barcelona – Vilafranca – Tarragona', 'medina-zamora': 'Medina del Campo – Zamora', 'bobadilla-granada': 'Bobadilla – Granada',
@@ -129,7 +129,7 @@
     nav: 'Night trains', title: 'Poland by night',
     intro: 'Board in the evening, wake up by the sea, in the mountains or in another country. A sleeping car has compartments for one to three people, a couchette car for four or six. The attendant wakes you before your stop.',
     abroad: 'Across the border', home: 'Across Poland', stops: 'On the way: {cities}.', short: 'From {date} it ends in {city} on some days.',
-    source: 'A selection of routes, which run both ways. Read on {date} at {operator}. Routes and dates change, so check there before you travel.'
+    source: 'A selection of routes, which run both ways. Checked on {date} at {operator}. Routes and dates change, so check there before you travel.'
   },
   stations: {
     nav: 'Stations', title: 'Stations worth the stop',
@@ -139,17 +139,17 @@
     },
     filter: 'Filter by place', regions: {all: 'All', warsaw: 'Warsaw', poland: 'Rest of Poland', madrid: 'Madrid', spain: 'Rest of Spain'},
     items: {
-      wilson: {name: 'Plac Wilsona', text: 'A metro station with a flat elliptical dome over the stairs to the platform. Its architect, Andrzej Chołdzyński, called it the firmament.', facts: ['It opened on 8 April 2005 without a ceremony, sooner than planned, so that people could reach the mourning for Pope John Paul II.']},
+      wilson: {name: 'Plac Wilsona', text: 'A metro station with a flat elliptical dome over the stairs to the platform. Its architect, Andrzej Chołdzyński, called it the firmament.', facts: ['It opened on 8 April 2005 without a ceremony, sooner than planned, so that people could reach the mourning ceremonies for Pope John Paul II.']},
       nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'The smallest and deepest station on the central part of line M2. The platform lies 23 m below the street.', facts: ['The painter Wojciech Fangor designed the walls behind the tracks.', 'It opened with the line on 8 March 2015.']},
       centralna: {name: 'Warszawa Centralna', text: 'Warsaw’s main long-distance station opened on 5 December 1975 after three years of work. Arseniusz Romanowicz and Piotr Szymaniak designed it.', facts: ['It has been on the heritage register since 2019, as an example of late modernism.', 'More than 20 million passengers a year use it.']},
       ochota: {name: 'Warszawa Ochota', text: 'A small suburban stop by the architects of Warszawa Centralna. A thin concrete shell, curved like a saddle, covers the glass ticket hall.', facts: ['Mathematicians call the shape a hyperbolic paraboloid.', 'Its original neon signs are lost.']},
-      krakow: {name: 'Kraków Główny', text: 'The old station building went up in 1844–1847, to a design by Piotr Rosenbaum. The first train left for Mysłowice on 13 October 1847.', facts: ['A rebuilding in 1910 changed its original look thoroughly.', 'The building is on the heritage register.']},
-      wroclaw: {name: 'Wrocław Główny', text: 'A station that looks like a castle, built in 1855–1857 by Wilhelm Grapow in the manner of English Tudor Gothic. It was one of the largest in Europe in its century.', facts: ['Wartime shelters under the square made way for a car park before Euro 2012.', 'The actor Zbigniew Cybulski died here on 8 January 1967, trying to jump onto a moving train.']},
-      skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
+      krakow: {name: 'Kraków Główny', text: 'The old station building went up in 1844–1847, to a design by Piotr Rosenbaum. The first train left for Mysłowice on 13 October 1847.', facts: ['A rebuilding in 1910 thoroughly changed its original look.', 'The building is on the heritage register.']},
+      wroclaw: {name: 'Wrocław Główny', text: 'A station that looks like a castle, built in 1855–1857 by Wilhelm Grapow in the manner of English Tudor Gothic. It was one of the largest in Europe in the nineteenth century.', facts: ['Wartime shelters under the square made way for a car park before Euro 2012.', 'The actor Zbigniew Cybulski died here on 8 January 1967, trying to jump onto a moving train.']},
+      skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned down in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
       przemysl: {name: 'Przemyśl Główny', text: 'The station near the Ukrainian border owes its neo-baroque look to a rebuilding in 1895.', facts: ['A renovation begun in 2010 cost 25 million zloty. The station reopened officially on 26 January 2012.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Four years of work ended with the opening on 30 October 1900. Alexander Rüdell, Paul Thoemer and Georg Cuny designed it in the neo-Renaissance style of Gdańsk.', facts: ['Polish State Railways counts Colmar in France among its twin stations.']},
       lodz: {name: 'Łódź Fabryczna', text: 'An underground station with four platforms. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']},
-      atocha: {name: 'Madrid Atocha', text: 'The great iron and glass hall of 1892 is about 153 m long, 49 m wide and 27 m high. Alberto de Palacio designed the station and the engineer Saint James worked out the roof.', facts: ['After Rafael Moneo’s enlargement of 1985–1992 the trains stop next door, and the old hall became a tropical garden.', 'About 300 turtles, abandoned by their owners in its pond, moved to a wildlife centre in 2018.']},
+      atocha: {name: 'Madrid Atocha', text: 'The great iron and glass hall of 1892 is about 153 m long, 49 m wide and 27 m high. Alberto de Palacio designed the station and the engineer Saint James worked out the roof.', facts: ['After Rafael Moneo’s enlargement of 1985–1992 the trains stop next door, and the old hall became a tropical garden.', 'About 300 terrapins, abandoned by their owners in its pond, moved to a wildlife centre in 2018.']},
       chamberi: {name: 'Chamberí', text: 'One of the first eight stations of the Madrid metro, opened in 1919 and designed by Antonio Palacios. It closed on 22 May 1966, because its platforms could not be made longer for longer trains.', facts: ['It has been open as a museum since 2008.', 'The walls keep their ceramic advertisements from the twenties.']},
       delicias: {name: 'Madrid Delicias', text: 'Madrid’s first monumental station opened on 30 March 1880, on the line to Ciudad Real and the Portuguese border. The French engineer Émile Cachelièvre designed it.', facts: ['The train hall is 170 m long and 35 m wide, with no supports in the middle.', 'The last passenger train left on 30 June 1969. The Railway Museum has been here since 1984.']},
       canfranc: {name: 'Canfranc', text: 'A border station in the Pyrenees that was once the largest in Spain. King Alfonso XIII and the French president, Gaston Doumergue, opened it on 18 July 1928.', facts: ['Customs, a post office and a hotel shared the building with the ticket hall.', 'A bridge collapse on the French side cut the line in 1970.', 'Trains from Spain have used a new station beside it since 2021.']},
@@ -270,7 +270,7 @@
     text: [
       'Wagonarium is an independent project about the machines that carry people on rails: how they work, what they look like and when they arrived. It covers Poland and Spain, with a closer look at Warsaw, and other places may follow.',
       'The register is a selection, not a full list. It has no year limit, so horse trams stand beside the newest metro trains. Where a figure could not be found, it is left out.',
-      'The project is private, educational and earns no money. It is not run, approved or sponsored by any railway, tram operator, manufacturer, museum or archive. Names of companies and vehicles belong to their owners and are used only to say what is shown.',
+      'The project is private and educational, and earns no money. It is not run, approved or sponsored by any railway, tram operator, manufacturer, museum or archive. Names of companies and vehicles belong to their owners and are used only to say what is shown.',
       'This is a history reference, not a travel guide. It gives no timetables, and the times in the journey game are not meant for planning a trip.'
     ],
     sourcesTitle: 'Sources',
@@ -314,7 +314,7 @@
     },
     metro: {
       label: 'Metro',
-      caption: 'Fig. 2. The end car of an 81-717, the family of Warsaw’s first metro trains. There is no wire overhead: a third rail beside the track supplies 750 V direct current. The path of the current is schematic.',
+      caption: 'Fig. 2. The end car of an 81-717, from the family of Warsaw’s first metro trains. There is no wire overhead: a third rail beside the track supplies 750 V direct current. The path of the current is schematic.',
       on: 'The shoe picks up current from the third rail and every motor car pushes at once.',
       off: 'Between stations the train mostly coasts, which saves energy.',
       brake: 'The motors become generators and slow the train. Newer trains feed that current back to the third rail, where a train pulling away nearby can use it.',
@@ -456,7 +456,7 @@
     },
     k: {
       name: 'Type K', where: 'Warsaw', maker: 'Danzig and Katowice works',
-      lead: 'Warsaw ordered these cars before the war but never received them. They ran in Berlin until 1945, which is why they are nicknamed berlinka, and came to Warsaw once it was over.',
+      lead: 'Warsaw ordered these cars before the war but never received them. They ran in Berlin until 1945, which is why they are nicknamed berlinka, and came to Warsaw once the war was over.',
       facts: [
         'The first train of recovered cars left Berlin on 22 September 1945.',
         'Warsaw needed them badly: almost 600 of its trams had been destroyed or taken away in 1944.',
@@ -505,7 +505,7 @@
       lead: 'The everyday train of Poland. It was built from 1961 to 1993, and Poland’s rail regulator calls it the longest-produced rail vehicle series in the world.',
       facts: [
         'It was designed to serve both low and high platforms.',
-        'Enthusiasts call it kibel, which is slang for a toilet, and with affection.',
+        'Enthusiasts affectionately call it kibel, slang for a toilet.',
         'Many have been rebuilt with new motors that lift the top speed to 120 km/h.'
       ],
       heard: 'A train rolls slowly to the repair hall.'
@@ -720,8 +720,8 @@
       facts: [
         'It burned oil instead of coal.',
         'Green paint earned it the nickname “lagarto”, the lizard.',
-        'It hauled up to 18 cars, or 810 tonnes, between Ávila and Alsasua.',
-        'One survives: 2009, withdrawn in 1975, now in Madrid’s Railway Museum.'
+        'It hauled up to 18 coaches, or 810 tonnes, between Ávila and Alsasua.',
+        'One survives: No. 2009, withdrawn in 1975, now in Madrid’s Railway Museum.'
       ]
     },
     r269: {
@@ -809,7 +809,7 @@
       years: 'since 2024', where: 'High-speed lines across Spain',
       lead: 'Talgo’s high-speed train for Renfe, in service since 21 May 2024. It can do 330 km/h, but the limit on Spanish lines is 300.',
       facts: [
-        'The seats given here are for the AVE version. The low-cost Avlo fits in 581.',
+        'The seats given here are for the AVE version. The low-cost Avlo seats 581.',
         'Half of the 30 trains can change gauge, so they can leave the high-speed network for older lines.'
       ]
     }
@@ -831,7 +831,7 @@
     1951: {text: 'Miners start a deep metro with a tunnel under the Vistula. In 1953 it is cut back to a test section, and in 1957 the work stops for good.'},
     1992: {text: 'Spain’s first high-speed line opens on 14 April, from Madrid to Seville.', caption: 'The train built for it, here at Lyon Part-Dieu'},
     1995: {text: 'The Warsaw metro opens at last on 7 April, with eleven stations.', caption: 'Plac Wilsona, added in 2005'},
-    2013: {text: 'A Pendolino reaches 293 km/h, still the Polish record.', caption: 'The same class at Warsaw East, 2026'},
+    2013: {text: 'A Pendolino reaches 293 km/h, still the Polish record.', caption: 'The same class at Warszawa Wschodnia, 2026'},
     2015: {text: 'Line M2 passes under the Vistula.', caption: 'Dworzec Wileński on opening day, 8 March 2015'},
     2026: {text: 'Three new M2 stations are finished: Lazurowa, Chrzanów and Karolin. They are due to open in early 2027.'}
   }
