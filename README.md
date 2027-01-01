@@ -15,7 +15,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | Section | Country | What you can do |
 | --- | --- | --- |
 | Map of Warsaw | Poland | Slide through the years and watch the metro grow, see the future lines at the end of the slider, or tap a station or pick it from a list |
-| Map of Poland | Poland | See the main railway lines appear between 1842 and 1977, and the future ones at the end of the slider |
+| Map of Poland | Poland | See the main railway lines appear between 1842 and 1977, then today’s network in 2026 and the future lines at the end of the slider |
 | Map of Madrid | Spain | Slide through the years from 1919 and watch twelve metro lines and the short line R grow, or look up when a station opened |
 | Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
 | Night trains | Poland | See which cities you can sleep your way to, abroad and within the country |
@@ -146,6 +146,8 @@ A country map can show future railways: list them under `planned` with a `future
 | `today` | Along existing tracks |
 | `straight` | Straight from town to town, for a plan that names no route |
 | `later: true` | Dotted, in the second group of the list |
+
+The railways of today come from the `today` query. Key lines follow those tracks, or older ones from Natural Earth where a stretch is closed.
 
 A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 

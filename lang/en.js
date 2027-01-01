@@ -28,7 +28,7 @@
     acts: {on: 'Speed up', off: 'Roll', brake: 'Brake'}
   },
   map: {
-    find: 'Find a station', choose: 'Choose a station', last: 'The newest line on this map opened in {y}.',
+    find: 'Find a station', choose: 'Choose a station', lines: 'Key lines, newest first', last: 'The newest line on this map opened in {y}.',
     year: 'Year', planned: 'Future', play: 'Play the years', stop: 'Stop',
     opened: 'Opened this year: {names}. Stations so far: {n}.', range: '{first} to {last}',
     quiet: 'No new stations. Stations so far: {n}.',
@@ -50,9 +50,10 @@
     },
     poland: {
       nav: 'Poland', title: 'The lines that made the network',
-      intro: 'Prussia, Russia and Austria each built railways here while Poland was off the map. The seams still show in the denser web of the west.',
+      intro: 'Prussia, Russia and Austria each built railways here while Poland was off the map. The seams still show in the denser web of the west. Move the year to see key lines open. In {y} the map shows today’s network, simplified.',
       alt: 'Map of historic railway openings in Poland',
-      note: 'A selection of key lines, drawn along today’s tracks. Thin grey lines are the present network. Dashed routes are approximate. Dotted lines join the towns named in the government’s plan, which sets no exact routes.',
+      legend: {new: 'Newest key line', key: 'Key lines already open', rail: 'Today’s railways'},
+      note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the years of the stretch between are not on this map. Dashed routes are approximate. Dotted lines join the towns named in the government’s plan, which sets no exact routes.',
       stages: {soon: 'Future, in preparation', later: 'Future, planned for after 2035'},
       planned: {
         'y-lodz': ['High-speed line: Warsaw – new airport – Łódź', 'Contractors are being chosen. The target is 2032.'],
@@ -74,6 +75,9 @@
       },
       cities: {Warszawa: 'Warsaw', München: 'Munich', Wien: 'Vienna', Praha: 'Prague'},
       lines: {
+        'opole-myslowice': 'Opole – Gliwice – Mysłowice', 'lowicz-bydgoszcz': 'Łowicz – Kutno – Toruń – Bydgoszcz',
+        'deblin-dabrowa': 'Dęblin – Radom – Kielce – Tunel – Dąbrowa', 'poznan-strzalkowo': 'Poznań – Września – Strzałkowo',
+        'czestochowa-opole': 'Częstochowa – Herby – Opole', 'konin-strzalkowo': 'Konin – Strzałkowo',
         'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
         'warszawa-grodzisk': 'Warsaw – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
         'skierniewice-czestochowa': 'Skierniewice – Częstochowa', 'krakow-myslowice': 'Kraków – Mysłowice',
@@ -97,9 +101,10 @@
     },
     spain: {
       nav: 'Spain', title: 'From Mataró to high speed',
-      intro: 'The first railway in mainland Spain ran along the coast from Barcelona. In 1992 the first line of a second network opened, for high-speed trains.',
+      intro: 'The first railway in mainland Spain ran along the coast from Barcelona. In 1992 the first line of a second network opened, for high-speed trains. Move the year to see key lines open. In {y} the map shows today’s network, simplified.',
       alt: 'Map of historic railway openings in mainland Spain',
-      note: 'Key lines of mainland Spain on today’s tracks. Each appears when its last stretch opened; parts may be older. High-speed lines are blue, other railways thin grey.',
+      legend: {new: 'Newest key line', key: 'Key lines already open', fast: 'High-speed lines', rail: 'Today’s railways'},
+      note: 'Key lines are a selection, drawn along real tracks. Where they stop short of each other, the years of the stretch between are not on this map. Each appears when its last stretch opened; parts may be older.',
       cities: {Sevilla: 'Seville'},
       lines: {
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madrid – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',

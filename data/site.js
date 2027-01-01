@@ -28,6 +28,7 @@ const SITE = {
   // country is where the map shows. kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
   // labels: side is where the name sits (left, right, above or below the dot), dx and dy nudge it, minor names are hidden on phones, past ones beside the planned lines.
   // prefix: what stands before the number of a metro line. scale: how large its dots and lines are drawn, 1 if left out.
+  // legend: the kinds of line explained beside the map.
   // planned: the lines in the legend of a city that show only at the slider's last stop, after the year in to.
   regions: [
     {
@@ -44,6 +45,7 @@ const SITE = {
     {
       id: 'poland', country: 'pl', kind: 'country', data: ['osm', 'earth'], tone: 'white', from: 1842, to: 2026,
       river: {width: 5},
+      legend: ['new', 'key', 'rail'],
       labels: {
         Oława: {minor: true, dy: 12}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},
         Granica: {minor: true, side: 'left'}, Gdynia: {minor: true, side: 'left'}, Białystok: {side: 'above'}
@@ -62,6 +64,7 @@ const SITE = {
     {
       id: 'spain', country: 'es', kind: 'country', data: ['osm', 'earth'], tone: 'white', from: 1848, to: 2026,
       river: {width: 5},
+      legend: ['new', 'key', 'fast', 'rail'],
       labels: {
         Portbou: {side: 'left', minor: true}, Vigo: {side: 'above'}, Santiago: {minor: true}, Irún: {minor: true}, Gijón: {minor: true}, Zaragoza: {side: 'left'}, Cádiz: {side: 'left'}, Tarragona: {minor: true, dy: 16}, Albacete: {side: 'above', minor: true}, Ourense: {minor: true},
         Zamora: {side: 'left', minor: true}, Barcelona: {side: 'left'}, Málaga: {side: 'below'}

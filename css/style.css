@@ -124,10 +124,14 @@ input[type=range]{width:100%;height:var(--tap);accent-color:var(--red);margin:0 
 .map text{fill:var(--ink);font-family:var(--text);font-weight:600;font-size:calc(var(--name)*var(--k,1));paint-order:stroke;stroke:var(--white);stroke-width:calc(5px*var(--k,1));stroke-linejoin:round;pointer-events:none}
 .map .rname{font-style:italic;font-weight:400}
 .mapwrap .hide,.ahead .past{display:none}
-.map .land{fill:var(--white);stroke:var(--ink);stroke-width:2.5}.map .rail{stroke:var(--rail);stroke-width:1}
-.map .line{stroke:var(--ink);stroke-width:5}.map .line.fast{stroke:var(--blue)}.map .line.planned{stroke:var(--leaf);stroke-width:7}.map .line.later{stroke-width:6;stroke-dasharray:.1 10;stroke-linecap:round}.map .line.new{stroke:var(--red);stroke-width:8}
+.map .land{fill:var(--white);stroke:var(--ink);stroke-width:2.5}
+/* Before today the network is a pale ground for the key lines. Today every railway has one weight, so the network joins up. */
+.map .rail{stroke:var(--rail);stroke-width:1}.map.today .rail{stroke:var(--ink);stroke-width:2}
+.legend .new{background:var(--red)}.legend .key{background:var(--ink)}.legend .fast{background:var(--blue)}.legend .rail{background:var(--rail);height:2px}
+.today~.side .legend .rail{background:var(--ink)}.today~.side .legend li:has(.new,.key){display:none}
+.map .line{stroke:var(--ink);stroke-width:5}.map .line.fast{stroke:var(--blue)}.map .line.planned{stroke:var(--leaf);stroke-width:7}.map .line.later{stroke-width:6;stroke-dasharray:.1 10;stroke-linecap:round}.map .line.new{stroke:var(--red);stroke-width:8}.map.today .line:not(.planned){stroke-width:2}.map.today .line.fast{stroke-width:4}
 .map .town{fill:var(--ink)}
-.lines{margin:16px 0;border-top:2px solid var(--ink);max-height:max(200px,100dvh - 480px);overflow-y:auto}
+.side h3{font-size:24px;margin-top:16px}.lines{margin:8px 0 16px;border-top:2px solid var(--ink);max-height:max(200px,100dvh - 580px);overflow-y:auto}
 :is(.lines,.ages) li{display:grid;grid-template-columns:58px 1fr;align-items:baseline}
 .lines li{padding:5px 0;border-bottom:1px solid var(--rail);font-size:16px;line-height:1.35;text-align:start}
 .lines b{font:22px/1.1 var(--plate)}.lines .fast{color:var(--blue)}.lines .new{color:var(--red)}.lines .soon{display:block}.lines .stage{display:flex;align-items:center;gap:12px;padding-top:12px;font:24px/1.1 var(--plate)}.lines .stage i{width:38px;flex:none;border-top:6px dashed var(--leaf)}.lines .stage .later{border-top-style:dotted}.lines .soon b{display:block;color:var(--leaf)}
@@ -211,7 +215,7 @@ dl div{padding:12px 14px}dt{font-size:14px;white-space:nowrap}dd{margin:0;font:2
 
 /* journey */
 .trip{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.trip label{display:flex;align-items:center;gap:8px}.trip label span{font-size:15px}
-:is(.trip,.side) select:not(:focus-visible){border-color:var(--ink)}.side select{width:100%;min-height:var(--tap);margin:2px 0 12px}.side .act+label{margin-top:16px}:is(.trip,.side) select{background-color:var(--white);color:var(--ink)}
+:is(.trip,.side) select:not(:focus-visible){border-color:var(--ink)}.side select{width:100%;min-height:var(--tap);margin:2px 0 12px}.side .act+:is(label,.legend){margin-top:16px}:is(.trip,.side) select{background-color:var(--white);color:var(--ink)}
 #journey-era{margin:10px 0 12px}#journey .mapwrap{--above:260px}
 #journey-time{font-size:clamp(44px,4.4vw,58px)}#journey-panel h3{font-size:27px;outline:0}#journey-panel h4{font:26px/1.1 var(--plate);margin:18px 0 6px}
 #journey-panel p{margin:10px 0}.log{font-style:italic}

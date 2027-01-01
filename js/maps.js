@@ -7,6 +7,12 @@ const OTHER = ['tram', 'wkd']; // the lines of a city map that are not metro
 // Numbered lines in order, then those with a name.
 const byLine = (a, b) => (typeof a === 'string') - (typeof b === 'string') || a - b;
 
+// The kinds of line on a map. since gives the year a kind appears, if it is not there from the start; style gives the class that a line has beside its key.
+const legend = (region, words, since, style = () => '') => `<ul class="legend">${region.legend.map(key => {
+  const planned = region.planned?.includes(key), year = since(key);
+  return `<li${year ? ` data-year="${year}"` : ''}><i class="${[style(key), key, planned && 'planned'].filter(Boolean).join(' ')}"></i>${words(`legend.${key}`)}</li>`;
+}).join('')}</ul>`;
+
 // Each kind gives: svg (the drawing), panel (what sits under the slider), years (stops for the play button), show and bind.
 // words reads the texts of the region. future is the slider's stop after the last year, for lines that are planned and have no dates; a map without any has none.
 // Anything with data-year appears from that year on, and the view hides it before.
@@ -40,7 +46,7 @@ const KINDS = {
         ${paths.metro.map(([line, opened, d]) => `<path class="metro ${key(line)}" data-year="${yearOf(opened)}" d="${d}"/>`).join('')}
         ${planned.metro.map(([line, d]) => `<path class="metro ${key(line)} planned" data-year="${future}" d="${d}"/>`).join('')}
         ${stations.map(dot).join('')}<text class="rname past" x="${region.river.x}" y="${region.river.y}">${words('river')}</text>`,
-      panel: () => `${finder()}<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li${region.planned?.includes(key) ? ` data-year="${future}"` : ''}><i class="${OTHER.includes(key) ? '' : 'metro '}${key}${region.planned?.includes(key) ? ' planned' : ''}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
+      panel: () => `${finder()}<p class="info" aria-live="polite"></p>${legend(region, words, key => region.planned?.includes(key) && future, key => OTHER.includes(key) ? '' : 'metro')}`,
       show(root, year) {
         root.querySelector('.on')?.classList.remove('on');
         root.querySelector('select').value = '';
@@ -78,9 +84,9 @@ const KINDS = {
         ${paths.lines.map(([year, , d, speed = '']) => `<path class="line ${speed}" data-year="${year}" d="${d}"/>`).join('')}
         ${planned.map(([, d, stage = '']) => `<path class="line planned ${stage}" data-year="${future}" d="${d}"/>`).join('')}
         ${paths.cities.map(([name, x, y]) => `<circle class="town ${region.labels[name]?.minor ? 'minor' : ''}" cx="${x}" cy="${y}" r="7"/>${label(words('cities')[name] ?? name, x, y - 15, region.labels[name], 12)}`).join('')}`,
-      panel: () => `<ol class="lines"></ol><p class="small">${words('note')} ${t('map.last', {y: Math.max(...paths.lines.map(line => line[0]))})}</p>`,
+      panel: () => `${legend(region, words, key => key === 'fast' && paths.lines.find(line => line[3] === key)[0])}<h3>${t('map.lines')}</h3><ol class="lines"></ol><p class="small">${words('note')} ${t('map.last', {y: Math.max(...paths.lines.map(line => line[0]))})}</p>`,
       show(root, year) {
-        const seen = paths.lines.filter(line => line[0] <= year), newest = year === future ? future : seen.at(-1)?.[0];
+        const seen = paths.lines.filter(line => line[0] <= year), newest = year < region.to ? seen.at(-1)?.[0] : 0;
         for (const el of root.querySelectorAll('.line:not(.planned)')) el.classList.toggle('new', +el.dataset.year === newest);
         const stage = (key, lines) => `<li class="stage"><i class="${key}"></i>${words('stages')[key]}</li>${lines.map(([id]) => `<li class="soon"><b>${words('planned')[id][0]}</b><span>${words('planned')[id][1]}</span></li>`).join('')}`;
         const soon = year === future ? stage('soon', planned.filter(line => !line[2])) + stage('later', planned.filter(line => line[2])) : '';
@@ -109,7 +115,7 @@ for (const region of SITE.regions) {
     future ??= paths.planned && region.to + 1;
     kind ??= KINDS[region.kind](region, paths, words, future);
     stops ??= [...new Set([region.from, ...kind.years, region.to, future ?? region.to])].sort((a, b) => a - b);
-    root.innerHTML = `<h2>${words('title')}</h2><p class="intro">${words('intro')}</p>
+    root.innerHTML = `<h2>${words('title')}</h2><p class="intro">${words('intro', {y: region.to})}</p>
       <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="img" aria-label="${words('alt')}"${region.scale ? ` style="--scale:${region.scale}"` : ''}>${kind.svg()}</svg>
       <div class="side"><p class="year"></p><label for="${region.id}-year">${t('map.year')}</label>
       <input type="range" id="${region.id}-year" min="${region.from}" max="${future ?? region.to}" value="${year}">
@@ -122,6 +128,7 @@ for (const region of SITE.regions) {
       for (const el of root.querySelectorAll('[data-year]')) el.classList.toggle('hide', +el.dataset.year > y);
       for (const el of root.querySelectorAll('[data-closed]')) el.classList.toggle('shut', +el.dataset.closed <= y);
       root.querySelector('.map').classList.toggle('ahead', y === future);
+      root.querySelector('.map').classList.toggle('today', y >= region.to);
       kind.show(root, y);
     };
     const stop = () => { clearInterval(timer); timer = 0; play.textContent = t('map.play'); };

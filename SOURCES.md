@@ -316,8 +316,16 @@ Opening dates are those of each station on each line. Station places and tracks 
 | Skierniewice – Częstochowa 1846 | [City of Częstochowa](https://800.czestochowa.pl/timeline) |
 | Krzyż – Bydgoszcz 1851 | [Municipality of Krzyż Wielkopolski](https://samorzad.gov.pl/web/gmina-krzyz-wielkopolski/historia) |
 | Poznań – Wrocław 1856 | [City of Leszno](https://www.leszno.pl/Retro_podroz_na_160-lecie_kolei_w_Lesznie.html) |
+| Opole – Mysłowice 1846, Konin – Strzałkowo 1922 | [National Institute of Cultural Heritage, report on railway heritage](https://ksiegarnia.nid.pl/wp-content/uploads/2024/07/Zabytki-architektury-i-techniki-kolejowej-Raport.pdf) |
+| Łowicz – Bydgoszcz 1862, Dęblin – Dąbrowa 1885 | The same report, and [Stacja Muzeum](https://stacjamuzeum.pl/wystawy-czasowe/pierwsze-koleje-180-lat-drogi-zelaznej-warszawsko-wiedenskiej/) |
+| Poznań – Strzałkowo 1888 | [Regional Museum in Września](https://muzeum.wrzesnia.pl/aktualnosci/aktualnosci/347-poznaj-zabytki-swojego-miasta-dworzec-kolejowy.html) |
+| Częstochowa – Opole 1905 | [Encyclopedia of Częstochowa](https://encyklopedia.czestochowa.pl/hasla/kolej-herbska-herby-czestochowa) |
 | Kutno – Konin 1921 | [Journal of Laws 1921, item 704](https://eli.gov.pl/eli/DU/1921/704/ogl) |
 
+- **Each year** is when the last stretch of a line opened. The line from Łowicz to Bydgoszcz opened in parts in 1861 and 1862, for example.
+- **Częstochowa – Opole, 1905:** the year the line from Częstochowa met the Prussian one at Herby. Its first track was narrow.
+- **Konin – Strzałkowo, 1922:** full public service. The army used the line from Kutno in 1920.
+- **Poznań – Strzałkowo:** the [town of Września](https://www.wrzesnia.pl/asp/historia,23) gives 1882; the map follows the museum, which has the exact days.
 - **Łowicz, 1845:** only the railway's own page, no longer online, gave the date.
 - **Coal line:** the map shows the trunk line of 1933 from Herby Nowe. Its link from Częstochowa followed in 1938–1939.
 

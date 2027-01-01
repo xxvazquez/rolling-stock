@@ -28,7 +28,7 @@
     acts: {on: 'Acelerar', off: 'Dejar rodar', brake: 'Frenar'}
   },
   map: {
-    find: 'Busca una estación', choose: 'Elige una estación', last: 'La línea más reciente de este mapa se abrió en {y}.',
+    find: 'Busca una estación', choose: 'Elige una estación', lines: 'Líneas clave, primero las más recientes', last: 'La línea más reciente de este mapa se abrió en {y}.',
     year: 'Año', planned: 'Futuro', play: 'Ver pasar los años', stop: 'Parar',
     opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
     quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
@@ -50,9 +50,10 @@
     },
     poland: {
       nav: 'Polonia', title: 'Las líneas que formaron la red',
-      intro: 'Prusia, Rusia y Austria construyeron aquí ferrocarriles, cada una por su lado, cuando Polonia no estaba en el mapa. Las costuras aún se notan: en el oeste la red es más tupida.',
+      intro: 'Prusia, Rusia y Austria construyeron aquí ferrocarriles, cada una por su lado, cuando Polonia no estaba en el mapa. Las costuras aún se notan: en el oeste la red es más tupida. Mueve el año para ver cómo se abren las líneas clave. En {y} el mapa muestra la red actual, simplificada.',
       alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en Polonia',
-      note: 'Una selección de líneas clave, dibujadas sobre las vías actuales. Las líneas grises finas son la red de hoy. El trazado de las líneas de trazos es aproximado. Las de puntos unen las ciudades que nombra el plan del Gobierno, que no fija trazados exactos.',
+      legend: {new: 'Línea clave más reciente', key: 'Líneas clave ya abiertas', rail: 'Ferrocarriles de hoy'},
+      note: 'Las líneas clave son una selección, dibujada sobre vías reales. Donde no llegan a unirse, el mapa no da el año del tramo intermedio. El trazado de las líneas de trazos es aproximado. Las de puntos unen las ciudades que nombra el plan del Gobierno, que no fija trazados exactos.',
       stages: {soon: 'Futuro, en preparación', later: 'Futuro, previsto para después de 2035'},
       planned: {
         'y-lodz': ['Alta velocidad: Varsovia – nuevo aeropuerto – Łódź', 'Se está eligiendo a los constructores. El objetivo es 2032.'],
@@ -74,6 +75,9 @@
       },
       cities: {Warszawa: 'Varsovia', Kraków: 'Cracovia', Wrocław: 'Breslavia', München: 'Múnich', Wien: 'Viena', Praha: 'Praga', Salzburg: 'Salzburgo'},
       lines: {
+        'opole-myslowice': 'Opole – Gliwice – Mysłowice', 'lowicz-bydgoszcz': 'Łowicz – Kutno – Toruń – Bydgoszcz',
+        'deblin-dabrowa': 'Dęblin – Radom – Kielce – Tunel – Dąbrowa', 'poznan-strzalkowo': 'Poznań – Września – Strzałkowo',
+        'czestochowa-opole': 'Częstochowa – Herby – Opole', 'konin-strzalkowo': 'Konin – Strzałkowo',
         'wroclaw-olawa': 'Breslavia – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
         'warszawa-grodzisk': 'Varsovia – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
         'skierniewice-czestochowa': 'Skierniewice – Częstochowa', 'krakow-myslowice': 'Cracovia – Mysłowice',
@@ -97,9 +101,10 @@
     },
     spain: {
       nav: 'España', title: 'De Mataró a la alta velocidad',
-      intro: 'El primer ferrocarril de la España peninsular salía de Barcelona y seguía la costa. En 1992 se abrió la primera línea de una segunda red, la de alta velocidad.',
+      intro: 'El primer ferrocarril de la España peninsular salía de Barcelona y seguía la costa. En 1992 se abrió la primera línea de una segunda red, la de alta velocidad. Mueve el año para ver cómo se abren las líneas clave. En {y} el mapa muestra la red actual, simplificada.',
       alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en la España peninsular',
-      note: 'Líneas clave de la España peninsular sobre las vías actuales. Cada una aparece al abrirse su último tramo; hay partes más antiguas. En azul, la alta velocidad; en gris fino, otros ferrocarriles.',
+      legend: {new: 'Línea clave más reciente', key: 'Líneas clave ya abiertas', fast: 'Líneas de alta velocidad', rail: 'Ferrocarriles de hoy'},
+      note: 'Las líneas clave son una selección, dibujada sobre vías reales. Donde no llegan a unirse, el mapa no da el año del tramo intermedio. Cada una aparece al abrirse su último tramo; hay partes más antiguas.',
       cities: {},
       lines: {
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madrid – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',

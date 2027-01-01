@@ -194,10 +194,10 @@ for (const {id, kind, labels, from, to, prefix, legend, planned} of SITE.regions
   if (!MAPS[id]) continue;
   const names = (kind === 'city' ? [...MAPS[id].stations, ...MAPS[id].planned?.stations ?? []] : MAPS[id].cities).map(s => s[0]);
   for (const name of Object.keys(labels)) need(names.includes(name), `map ${id}: label ${name} is not on the map`);
+  for (const item of legend) need(words.regions[id].legend[item], `map ${id}: ${item} has no name in the legend`);
   if (kind === 'city') {
     const key = line => (typeof line === 'number' ? prefix + line : line).toLowerCase(), open = MAPS[id].stations;
     for (const line of [...open, ...MAPS[id].planned?.stations ?? []].map(s => s[1])) need(legend.includes(key(line)), `map ${id}: line ${line} is not in the legend`);
-    for (const item of legend) need(words.regions[id].legend[item], `map ${id}: ${item} has no name in the legend`);
     for (const item of planned ?? []) need(!open.some(s => key(s[1]) === item), `map ${id}: ${item} is called planned but has open stations`);
     for (const [name] of [...MAPS[id].earlier ?? [], ...Object.entries(MAPS[id].closed ?? {})]) need(open.some(s => s[0] === name), `map ${id}: ${name} has an earlier line or a closing date but is not on the map`);
     for (const [name, line, day] of [...open, ...MAPS[id].earlier ?? []]) need(+day.slice(0, 4) >= from && +day.slice(0, 4) <= to, `map ${id}: ${name} on line ${line} opened outside the slider`);

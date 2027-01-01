@@ -28,7 +28,7 @@
     acts: {on: 'Przyspiesz', off: 'Z rozpędu', brake: 'Hamuj'}
   },
   map: {
-    find: 'Znajdź stację', choose: 'Wybierz stację', last: 'Najnowszą linię na tej mapie otwarto w {y} roku.',
+    find: 'Znajdź stację', choose: 'Wybierz stację', lines: 'Główne linie, od najnowszej', last: 'Najnowszą linię na tej mapie otwarto w {y} roku.',
     year: 'Rok', planned: 'Przyszłość', play: 'Odtwórz lata', stop: 'Zatrzymaj',
     opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
     quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
@@ -50,9 +50,10 @@
     },
     poland: {
       nav: 'Polska', title: 'Linie, z których powstała sieć',
-      intro: 'Prusy, Rosja i Austria budowały tu koleje każde po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza.',
+      intro: 'Prusy, Rosja i Austria budowały tu koleje każde po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza. Przesuwaj rok i patrz, jak otwierano główne linie. W {y} roku mapa pokazuje dzisiejszą sieć, w uproszczeniu.',
       alt: 'Mapa otwarć historycznych linii kolejowych w Polsce',
-      note: 'Wybór najważniejszych linii, narysowanych po dzisiejszych torach. Cienkie szare linie to obecna sieć. Przebieg linii kreskowanych jest przybliżony. Kropkowane łączą miasta z rządowego planu, który nie wyznacza dokładnych tras.',
+      legend: {new: 'Najnowsza główna linia', key: 'Główne linie już otwarte', rail: 'Dzisiejsze linie kolejowe'},
+      note: 'Główne linie to wybór, narysowany po prawdziwych torach. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Przebieg linii kreskowanych jest przybliżony. Kropkowane łączą miasta z rządowego planu, który nie wyznacza dokładnych tras.',
       stages: {soon: 'Przyszłość, w przygotowaniu', later: 'Przyszłość, plany po 2035 roku'},
       planned: {
         'y-lodz': ['Kolej Dużych Prędkości: Warszawa – nowe lotnisko – Łódź', 'Trwa wybór wykonawców. Cel to 2032 rok.'],
@@ -74,6 +75,9 @@
       },
       cities: {München: 'Monachium', Wien: 'Wiedeń', Praha: 'Praga', Budapest: 'Budapeszt'},
       lines: {
+        'opole-myslowice': 'Opole – Gliwice – Mysłowice', 'lowicz-bydgoszcz': 'Łowicz – Kutno – Toruń – Bydgoszcz',
+        'deblin-dabrowa': 'Dęblin – Radom – Kielce – Tunel – Dąbrowa', 'poznan-strzalkowo': 'Poznań – Września – Strzałkowo',
+        'czestochowa-opole': 'Częstochowa – Herby – Opole', 'konin-strzalkowo': 'Konin – Strzałkowo',
         'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
         'warszawa-grodzisk': 'Warszawa – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
         'skierniewice-czestochowa': 'Skierniewice – Częstochowa', 'krakow-myslowice': 'Kraków – Mysłowice',
@@ -97,9 +101,10 @@
     },
     spain: {
       nav: 'Hiszpania', title: 'Od Mataró do dużych prędkości',
-      intro: 'Pierwsza kolej w kontynentalnej Hiszpanii biegła z Barcelony wzdłuż wybrzeża. W 1992 roku otwarto pierwszą linię drugiej sieci, dla pociągów dużych prędkości.',
+      intro: 'Pierwsza kolej w kontynentalnej Hiszpanii biegła z Barcelony wzdłuż wybrzeża. W 1992 roku otwarto pierwszą linię drugiej sieci, dla pociągów dużych prędkości. Przesuwaj rok i patrz, jak otwierano główne linie. W {y} roku mapa pokazuje dzisiejszą sieć, w uproszczeniu.',
       alt: 'Mapa otwarć historycznych linii kolejowych w kontynentalnej Hiszpanii',
-      note: 'Główne linie kontynentalnej Hiszpanii na dzisiejszych torach. Każda pojawia się z otwarciem ostatniego odcinka; części bywają starsze. Linie dużych prędkości są niebieskie, inne koleje cienkie i szare.',
+      legend: {new: 'Najnowsza główna linia', key: 'Główne linie już otwarte', fast: 'Linie dużych prędkości', rail: 'Dzisiejsze linie kolejowe'},
+      note: 'Główne linie to wybór, narysowany po prawdziwych torach. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Każda pojawia się z otwarciem ostatniego odcinka; części bywają starsze.',
       cities: {Sevilla: 'Sewilla', Córdoba: 'Kordoba', Valencia: 'Walencja', Madrid: 'Madryt', Zaragoza: 'Saragossa', Cádiz: 'Kadyks', Málaga: 'Malaga', Cartagena: 'Kartagena', Granada: 'Grenada'},
       lines: {
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madryt – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
