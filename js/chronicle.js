@@ -7,7 +7,7 @@ $('prev').addEventListener('click', () => slide(-1));
 $('next').addEventListener('click', () => slide(1));
 strip.addEventListener('keydown', e => {
   const way = {ArrowLeft: -1, ArrowRight: 1}[e.key];
-  if (way) { e.preventDefault(); slide(way); }
+  if (way && App.plainKey(e)) { e.preventDefault(); slide(way); }
 });
 App.view('chronicle', () => {
   strip.innerHTML = CHRONICLE.filter(App.local).map(({id, y, photo}) => {

@@ -106,6 +106,8 @@ const App = (() => {
   }
   // The second tap of a double tap lands on whatever the first one brought under the finger. since is when that happened.
   const doubled = since => performance.now() - since < 500;
+  // An arrow pressed with Alt, Ctrl or Cmd belongs to the browser, for example to go back.
+  const plainKey = e => !e.altKey && !e.ctrlKey && !e.metaKey;
   function setLanguage(code) { lang = code; keep(KEY, code); follow('lang', code); redraw(); }
   // A link that opens a country is not a choice to remember, so it passes remember = false.
   function setCountry(code, remember = true) { country = code; if (remember) keep(PLACE, code); follow('country', code); redraw(); }
@@ -118,6 +120,6 @@ const App = (() => {
     start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); follow('country', country); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
-    LINKS, UNITS, saved, keep, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, city, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice, doubled
+    LINKS, UNITS, saved, keep, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, city, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice, doubled, plainKey
   };
 })();

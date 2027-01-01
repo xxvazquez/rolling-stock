@@ -119,6 +119,7 @@ box.addEventListener('click', e => {
   else if (step) move(+step);
 });
 box.addEventListener('keydown', e => {
+  if (!App.plainKey(e)) return;
   if (e.key === 'ArrowLeft') move(-1);
   if (e.key === 'ArrowRight') move(1);
 });
