@@ -450,7 +450,7 @@ The network is simplified and distances are rounded.
 - **Madrid metro, larger differences:** for La Elipa the Comunidad de Madrid prints 16 March 2011, the date of the next stretch; the map uses 16 February 2007. For Colonia Jardín it says February 2002, and for Gregorio Marañón on line L7 February 1998, but its own brochures fit October 2002 and March 1998, which the map uses.
 - **TW 6000 tram:** each motor has 218 kW according to the [operator in Hanover](https://www.uestra.de/unternehmen/betrieb-und-technik/fahrzeuge/stadtbahn/), 217 kW elsewhere. The supply is given as 600 or 750 V, so the page gives none.
 - **EN57:** built 1961 to 1993, 1,452 in all according to UTK; from 1962, 1,429 according to Koleje Mazowieckie. The page follows UTK. Seats vary from 188 to 212 between versions; the page shows a train that was not rebuilt.
-- **Valencia to Tarragona:** the Cronología has it in service in 1867, other lists in 1868. The map uses 1867.
+- **Valencia to Tarragona:** the railway friends' Cronología has it in service in 1867, the Foundation's chronology has the last stretch in 1868. The map uses 1868.
 - **EP08:** Polregio writes of 160 km/h and about 3,500 kW. The page keeps 140 km/h and 2,000 kW, both from Wikipedia. A page of PKP PLK with 140 km/h was seen only in search results, never opened, so it does not count as a source.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW. The page follows the museum and the depot, which both give 787.
 - **Pm36:** 140 km/h according to the museum, 130 km/h in the papers of the Wolsztyn depot. The museum prints lengths of 24,843 and 14,843 mm, so the page follows the depot's 23.64 m.
