@@ -43,7 +43,7 @@ Checked in December 2026 and January 2027. Only operators, makers, public author
 | EN57, Pm36 medal, first lines, coal line, CMK, 1936 electrification | Years | [PKP timeline](https://100.pkp.pl/en/kalendarium/) |
 | ED250 | 293 km/h on 24 November 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/11/alstom-train-pendolino-broke-the-platforms-world-speed-record) |
 | ED250 | Faster running from December 2027 | [Ministry of Infrastructure, Nasza Kolej](https://naszakolej.gov.pl/szybkosc/) |
-| ED250 | No trains to Wrocław | [PKP Intercity, trains from Wrocław until 13 March 2027](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Wroclaw_Glowny-20261213_20270313-20261210.pdf) |
+| ED250 | Stations served in the timetable from 13 December 2026 to 13 March 2027 | PKP Intercity, trains from [Warszawa Centralna](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Warszawa_Centralna_13_12_2026.pdf) and [Wrocław Główny](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Wroclaw_Glowny-20261213_20270313-20261210.pdf) |
 | ED250 | First train ready in June 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
 | Dart | Award | [Pesa](https://pesa.pl/en/produkty/elektryczne-zespoly-trakcyjne/pesadart/) |
 | Impuls | 225 km/h | [Koleje Mazowieckie](https://www.mazowieckie.com.pl/pl/strefa-mediow/impuls-kolei-mazowieckich-pojechal-225-kmh) |
@@ -500,6 +500,7 @@ The network is simplified and distances are rounded.
 - **Ol49:** 116 built according to one page of the museum, 115 according to its catalogue. The page uses 116.
 - **Madrid PCC:** 100 people according to EMT Madrid in 2026, 70 according to its [article of 2024](https://blog.emtmadrid.es/2024/01/25/tranvias-fiat-pcc/).
 - **Dart:** 354 seats according to Pesa, 352 in the operator's [announcement of 2014](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/darty-dla-pkp-intercity.html).
+- **ED250 and Wrocław:** a [page of PKP Intercity](https://www.intercity.pl/en/site/for-passengers/trains/express-intercity-premium-eip/specyfikacja-i-uslugi-en.html), updated in January 2025, names Wrocław among the cities served. Its train lists from 13 December 2026 to 13 March 2027, read on 1 January 2027, have no EIP train, the category the ED250 runs as, between Warszawa Centralna and Wrocław Główny. The record here leaves Wrocław out. Later timetables were not checked, so this says nothing about service after 13 March 2027.
 - **Series 81:** the first ten cars came in 1990, according to the [metro’s report for 2004](https://metro.waw.pl/wp-content/uploads/2022/03/sprawozdanie_2004_do_druku.pdf), or at the turn of 1989 and 1990, according to its history page. The page says 1990.
 - **Warsaw metro:** work began on 15 April 1983 according to the metro's history page, 1985 according to its page for the 30th birthday. The page follows the first.
 - **Inspiro:** Siemens gives 234 seats and 1,502 people, the metro 232 and 1,500. The page follows the metro.
