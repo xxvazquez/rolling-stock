@@ -8,6 +8,7 @@ const ends = Object.keys(cities).filter(name => !cities[name].stop);
 const NOW = Math.max(...Object.keys(years));
 let {year, from, to} = JOURNEY.start;
 let trip = []; // legs taken so far
+let moved = -Infinity; // when the last one was taken or undone
 
 const name = App.city;
 const zone = (city, y) => Object.keys(years[y].zones).find(key => years[y].zones[key].includes(city));
@@ -122,6 +123,8 @@ function surprise() {
 
 $('journey').addEventListener('click', e => {
   const leg = e.target.closest('[data-leg]'), action = e.target.closest('[data-do]')?.dataset.do;
+  if ((leg || action === 'back') && App.doubled(moved)) return;
+  if (leg || action === 'back') moved = performance.now();
   if (leg) travel(+leg.dataset.leg);
   else if (action === 'back') { trip.pop(); draw(true); }
   else if (action === 'again') { begin(); $('journey-now').focus({preventScroll: true}); }

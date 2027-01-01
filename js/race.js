@@ -4,7 +4,7 @@ const {$, t, measure, duration, still} = App;
 const {km, most} = SITE.race;
 const RUN = 2600; // milliseconds the fastest vehicle in the race needs to finish
 const fields = Object.fromEntries(Object.entries(SITE.countries).map(([code, {starters}]) => [code, new Set(starters)]));
-let runners, fastest, frame = 0;
+let runners, fastest, frame = 0, removed = -Infinity; // removed: when the last vehicle left
 
 const place = progress => { for (const lane of $('lanes').children) lane.style.setProperty('--p', Math.min(1, progress * lane.dataset.speed / fastest)); };
 function lanes() {
@@ -33,7 +33,7 @@ $('go').addEventListener('click', run);
 $('entrant').addEventListener('change', e => { if (e.target.value) { runners.add(e.target.value); lanes(); } });
 $('lanes').addEventListener('click', e => {
   const id = e.target.closest('button')?.dataset.id;
-  if (id) { runners.delete(id); lanes(); $('entrant').focus({preventScroll: true}); }
+  if (id && !App.doubled(removed)) { removed = performance.now(); runners.delete(id); lanes(); $('entrant').focus({preventScroll: true}); }
 });
 App.view('race', () => { $('race-intro').textContent = t('race.intro', {km}); lanes(); });
 }

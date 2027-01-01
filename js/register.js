@@ -71,8 +71,7 @@ const hash = id => `#vehicle-${id}`;
 let opener = null, place = 0; // the button that opened the dossier, and how far down the page it was
 let shut = -Infinity; // when the last dossier closed
 function visit(id) {
-  // The second tap of a double tap on Close lands on whatever lies under the dossier.
-  if (!box.open && (App.linked() || performance.now() - shut < 500)) return;
+  if (!box.open && (App.linked() || App.doubled(shut))) return;
   opener = document.activeElement; place = scrollY;
   dossier(id);
   App.address(hash(id), 'pushState', {dossier: true});
