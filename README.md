@@ -79,7 +79,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A vehicle**
 
 1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
-2. Add a line with the figures to `data/vehicles.js`. `made` is the year the first one was built; without a source for it, leave it out and the quiz will not ask about the vehicle's age. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish. Add `wiki: true` if any of the figures rest on Wikipedia, and list the vehicle under "No official source yet" in SOURCES.md.
+2. Add a line with the figures to `data/vehicles.js`. `made` is the year the first one was built; without a source for it, leave it out and the quiz will not ask about the vehicle's age. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish. `from` lists the countries where it was built, such as `['pl', 'de']`; take it from an official source, list that in SOURCES.md, and leave it out if there is none. Add `wiki: true` if any of the figures rest on Wikipedia, and list the vehicle under "No official source yet" in SOURCES.md.
 3. Add the words under the same id in each file in `lang/`.
 
 **A series of Warsaw trams**

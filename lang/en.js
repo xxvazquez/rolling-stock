@@ -182,7 +182,7 @@
     }
   },
   dossier: {
-    speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built', made: 'First built in {y}',
+    speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built', made: 'First built in {y}', from: 'Made in',
     photo: 'Photo', platform: {pl: 'A Warsaw metro platform', es: 'A platform on line 6 of the Madrid metro'},
     wiki: 'Some of these figures have no official source and rest on Wikipedia.', sources: 'Sources and open questions', earlier: 'Earlier', close: 'Close', later: 'Later'
   },

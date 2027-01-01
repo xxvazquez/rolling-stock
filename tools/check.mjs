@@ -81,6 +81,7 @@ for (const v of VEHICLES) {
   need(!(service && v.years), `vehicle ${v.id}: years are both in the data and in lang/`);
   need(!first || (v.y >= first && v.y <= last), `vehicle ${v.id}: ${v.y} is outside ${years}`);
   need(!v.made || (v.made <= v.y && (service || !first || v.made === first)), `vehicle ${v.id}: built in ${v.made}, which does not fit ${v.y} or ${years}`);
+  need((v.from ?? []).every(code => /^[a-z]{2}$/.test(code)), `vehicle ${v.id}: from must hold two-letter country codes`);
   need(!v.wiki || unofficial.includes((v.name ?? words.vehicles[v.id].name).replace('Konstal 1', '1')), `vehicle ${v.id}: wiki is set but SOURCES.md does not list it`);
 }
 

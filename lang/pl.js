@@ -182,7 +182,7 @@
     }
   },
   dossier: {
-    speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano', made: 'Pierwszy zbudowany w {y} roku',
+    speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano', made: 'Pierwszy zbudowany w {y} roku', from: 'Kraj produkcji',
     photo: 'Zdjęcie', platform: {pl: 'Peron warszawskiego metra', es: 'Peron linii 6 metra w Madrycie'},
     wiki: 'Część tych danych nie ma oficjalnego źródła i pochodzi z Wikipedii.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
   },

@@ -8,14 +8,15 @@ let kind = 'all', shown = [], open = '';
 
 const squash = text => plain(text).replace(/[^\p{L}\p{N}]/gu, '');
 const split = text => plain(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-// Spaces and dashes do not count, so "en 57" finds EN57. Matches in the name, maker, place or years come first, then vehicles whose kind and description hold every word.
+const madeIn = v => (v.from ?? []).map(code => new Intl.DisplayNames([App.language], {type: 'region'}).of(code.toUpperCase())).join(', ');
+// Spaces and dashes do not count, so "en 57" finds EN57. Matches in the name, maker, place, years or country of manufacture come first, then vehicles whose kind and description hold every word.
 function search(list, query) {
   const words = split(query), whole = squash(query);
-  const named = list.filter(v => [v.name, v.maker, v.where, v.years].some(text => squash(text ?? '').includes(whole)));
+  const named = list.filter(v => [v.name, v.maker, v.where, v.years, madeIn(v)].some(text => squash(text ?? '').includes(whole)));
   if (!words.length) return named;
   return [...named, ...list.filter(v => {
     if (named.includes(v)) return false;
-    const text = split([t(`kind.${v.kind}`), v.name, v.maker, v.where, v.years, v.lead, ...v.facts].join(' '));
+    const text = split([t(`kind.${v.kind}`), v.name, v.maker, v.where, v.years, madeIn(v), v.lead, ...v.facts].join(' '));
     return words.every(word => text.some(other => other.startsWith(word)));
   })];
 }
@@ -40,7 +41,7 @@ function dossier(id) {
   // The year of building is added where the years beside it do not show it, because they are years in service.
   const made = v.made && !v.years?.includes(v.made) && t('dossier.made', {y: v.made}), years = [made, v.years].filter(Boolean).join(', ');
   open = id;
-  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname" tabindex="-1" autofocus>${v.name}</h2><p class="kind">${[years, v.maker, v.where].filter(Boolean).join('. ')}</p></div>
+  $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname" tabindex="-1" autofocus>${v.name}</h2><p class="kind">${[years, v.maker, v.where].filter(Boolean).join('. ')}</p>${v.from ? `<p class="kind">${t('dossier.from')}: ${madeIn(v)}</p>` : ''}</div>
     <div class="dpics">${v.photos.map(key => picture(key, v.name)).join('')}</div>
     <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
     ${figures && `<dl>${figures}</dl>`}
@@ -54,6 +55,7 @@ function dossier(id) {
 const hash = id => `#vehicle-${id}`;
 let opener = null, place = 0; // the button that opened the dossier, and how far down the page it was
 function visit(id) {
+  if (!box.open && App.linked()) return; // the last dossier is still closing, as after a double tap on Close
   opener = document.activeElement; place = scrollY;
   dossier(id);
   App.address(hash(id), 'pushState', {dossier: true});

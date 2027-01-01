@@ -182,7 +182,7 @@
     }
   },
   dossier: {
-    speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos', made: 'Primera unidad de {y}',
+    speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos', made: 'Primera unidad de {y}', from: 'País de fabricación',
     photo: 'Foto', platform: {pl: 'Un andén del metro de Varsovia', es: 'Un andén de la línea 6 del metro de Madrid'},
     wiki: 'Algunas de estas cifras no tienen fuente oficial y proceden de Wikipedia.', sources: 'Fuentes y dudas pendientes', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
   },

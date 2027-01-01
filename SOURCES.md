@@ -218,6 +218,67 @@ These rest on Wikipedia or on a hobby or trade source, and wait for an official 
 | Map of Spain | Most opening years, see [Opening years on the map of Spain](#opening-years-on-the-map-of-spain) |
 | Madrid PCC | Length, seats and capacity, from the magazine Motorpasión |
 
+## Country of manufacture
+
+Countries are today's. Where there are two, the first built more, or the larger part.
+
+| Vehicle | Country | Source |
+|---|---|---|
+| Mataró engine | United Kingdom | [Railway Museum of Catalonia](https://audioguia.museudelferrocarril.org/cas/11/Tren-del-centenario.asp) |
+| Borsig engine | Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| Tramvia Blau, first cars | Spain | [TMB Foundation](https://fundacio.tmb.cat/en/heritage/vehicle-collection/tramvia-blau) |
+| Ok1 | Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| Type A | Germany | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| Sóller tram, cars 1 to 3. The others came from Lisbon | Spain | [Tren de Sóller](https://trendesoller.com/eng/company/history-train-de-soller) |
+| Cuatro Caminos | Spain | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=616) |
+| Ok22, 185 and 5 | Poland, Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| EKD EN80 | United Kingdom | [WKD](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd) |
+| Pt31 | Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| Pm36 | Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| Luxtorpeda, 5 and 1 | Poland, Austria | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf), [Dzieje.pl, Polish Press Agency](https://dzieje.pl/wiadomosci/historia-jednej-fotografii-z-bazy-zdjec-pap-luxtorpeda-pociag-duzych-predkosci-naszych) |
+| Type K, from Gdańsk and Katowice, both under German rule in 1940 | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| Ty2, in Poland under occupation. Works in other occupied countries were not checked | Germany, Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| Madrid PCC, 110 and 50 | Spain, Italy | [EMT Madrid](https://blog.emtmadrid.es/2024/01/25/tranvias-fiat-pcc/) |
+| Konstal N | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/), [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-historyczne/) |
+| Talgo II | United States | [Madrid Railway Museum](https://museodelferrocarril.org/pdf/PiezasMuseo/2026_2_trim_Destacamos_Talgo%20II.pdf) |
+| Ol49 | Poland | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
+| Confederación | Spain | [Madrid Railway Museum](https://www.museodelferrocarril.org/pdf/PiezasMuseo/2013_10_DestacamosColecciones_Confederacion.pdf) |
+| 13N | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| EN57 | Poland | [PKP](https://100.pkp.pl/en/wystawa-100-lat-pkp/) |
+| EU07 | Poland | [Polregio](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
+| 102Na | Poland | [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-historyczne/) |
+| EP08 | Poland | [Polregio](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
+| Renfe 269, assembled there. Japanese-built parts were not checked | Spain | [Vía Libre](https://vialibre-ffe.com/pdf/10415_podf_06.pdf) |
+| Renfe 440 | Spain | [Vía Libre](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
+| 105Na | Poland | [MPK Kraków](https://mpk.krakow.pl/en/artykul/2534/wagony-105n-kursuja-w-krakowie-od-50-lat) |
+| EP09 | Poland | [Polregio](https://cs.polregio.pl/ep09-104e-1986/) |
+| Series 81, Soviet Union until 1991 | Russia | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/), [first trains](https://metro.waw.pl/aktualnosci/ostatni-taki-pociag-metra/) |
+| Metropolis, the first trains in Spain | Poland, Spain | [Alstom](https://www.alstom.com/press-releases-news/2005/7/ALSTOM-completes-the-delivery-of-18-trains-to-Warsaw-metro-20050704) |
+| Madrid 7000. Some final assembly was planned in Spain | Italy | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
+| Barcelona 9000 | Spain | [Alstom](https://www.alstom.com/press-releases-news/2006/8/new-series-9000-trains-presented-in-barcelona) |
+| S-103, cars of each train from both | Germany, Spain | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=491) |
+| Swing | Poland | [Pesa](https://pesa.pl/en/history/) |
+| Zaragoza tram | Spain | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/nuestro-tranvia/) |
+| EN97. The page names the maker, Pesa in Bydgoszcz | Poland | [WKD](https://wkd.com.pl/o-wkd/historia-ekd-wkd/od-2007-spolka-samorzadowa) |
+| Impuls | Poland | [Newag](https://newag.pl/en/?p=2541) |
+| Griffin | Poland | [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/pkp-intercity-odebralo-kolejne-lokomotywy-wyprodukowane-w-nowym-saczu.html) |
+| Inspiro, 25 assembled in Poland and 10 built in Austria | Poland, Austria | [Siemens](https://assets.new.siemens.com/siemens/assets/api/uuid:68efc7133287d03bf86a2acc6a3637d9b540ffad/metro-warsaw-en.pdf) |
+| ED250 | Italy | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
+| Jazz | Poland | [Pesa](https://pesa.pl/en/history/) |
+| Krakowiak | Poland | [MPK Kraków](https://mpk.krakow.pl/artykul/767/czwarty-krakowiak-przyjechal-z-bydgoszczy-do-mpk) |
+| Dart | Poland | [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/darty-dla-pkp-intercity.html) |
+| Gamma. The page lists the maker’s works, all in Poland | Poland | [Modertrans](https://www.modertrans.pl/o-firmie/) |
+| Hyundai Rotem 140N | South Korea | [City of Warsaw](https://en.um.warszawa.pl/-/new-trams-have-arrived-in-the-capital) |
+| Varsovia | Czechia | [Škoda](https://www.skodagroup.com/reference/metro-varsovia) |
+| S-106. The page speaks of Talgo’s trains for Renfe | Spain | [Ministry of Transport](https://www.transportes.gob.es/ministerio/comunicacion/sala-prensa/vie-09072021-1355) |
+
+**No country shown, because no official source settles it:**
+
+- **Upper Silesian narrow gauge:** a whole network, with vehicles from several countries.
+- **Horse tram:** sources disagree on where the first cars of 1866 came from.
+- **Bilbao 500 and Civia:** the makers have works in Spain, but no source says where these trains were built.
+- **S-100:** part of the trains came from Alstom's works in Catalonia. Sources disagree on how many were built in France.
+
 ## Years of building
 
 The quiz asks which of two vehicles was built first, and compares only the years in `made`. Years in service are kept apart, in the words of each vehicle.
