@@ -44,9 +44,11 @@ function listen(button) {
   if (audio) return hush();
   const sound = audio = new Audio(`sounds/${button.dataset.sound}.mp3`);
   button.textContent = t('dossier.stop');
+  // A missing file is reported twice, by the event and by play(), in either order.
+  const fail = () => { if (audio === sound) { hush(); button.nextElementSibling.textContent = t('trouble'); } };
   sound.addEventListener('ended', hush);
-  sound.addEventListener('error', () => { if (audio === sound) { hush(); button.nextElementSibling.textContent = t('trouble'); } });
-  sound.play().catch(() => { if (audio === sound) hush(); });
+  sound.addEventListener('error', fail);
+  sound.play().catch(fail);
 }
 function dossier(id) {
   hush();
