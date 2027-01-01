@@ -184,7 +184,7 @@
   dossier: {
     speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano', made: 'Pierwszy zbudowany w {y} roku',
     photo: 'Zdjęcie', platform: {pl: 'Peron warszawskiego metra', es: 'Peron linii 6 metra w Madrycie'},
-    wiki: 'Dane liczbowe pochodzą z Wikipedii i cytowanych w niej prac.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
+    wiki: 'Część tych danych nie ma oficjalnego źródła i pochodzi z Wikipedii.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
   },
   films: {
     nav: 'Filmy', title: 'Tak było, na filmie',
@@ -227,7 +227,7 @@
       'To źródło wiedzy o historii, a nie przewodnik dla podróżnych. Nie ma tu rozkładów jazdy, a czasy w grze o podróży nie służą do planowania przejazdu.'
     ],
     sourcesTitle: 'Źródła',
-    sources: 'Fakty i liczby sprawdzono w grudniu 2026 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
+    sources: 'Fakty i liczby sprawdzono w grudniu 2026 i styczniu 2027 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
     sourcesList: 'Lista źródeł (po angielsku)',
     pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione.',
     credits: 'Autorzy zdjęć i rysunków',
@@ -260,7 +260,7 @@
         'Przewód jezdny nad torem doprowadza prąd stały. W Warszawie ma on napięcie 600 V.',
         'Pantograf dociska się od dołu do przewodu i ślizga się po nim.',
         'Elektronika mieści się pod podłogą środkowego członu. Dzieli prąd na impulsy i tak steruje silnikami.',
-        'W każdym skrajnym wózku jest jeden silnik o mocy 217 kW, który napędza obie osie. Drugi taki wózek jest na końcu, którego tu nie widać.',
+        'W każdym skrajnym wózku jest jeden silnik o mocy 218 kW, który napędza obie osie. Drugi taki wózek jest na końcu, którego tu nie widać.',
         'Środkowe wózki nie mają silników. Podpierają przeguby między członami.',
         'Szyny odprowadzają prąd, więc koła zamykają obwód.'
       ]
@@ -275,14 +275,14 @@
         'Trzecia szyna biegnie obok toru i doprowadza prąd.',
         'Prąd zbiera ślizgowy odbierak na wózku.',
         'Aparatura sterująca wisi w skrzyniach pod podłogą.',
-        'Silniki w większości wagonów zapewniają szybki rozruch między bliskimi stacjami.',
+        'Silniki we wszystkich wagonach zapewniają szybki rozruch między bliskimi stacjami.',
         'Szyny jezdne odprowadzają prąd.'
       ]
     },
     train: {
       label: 'Pociąg elektryczny',
       caption: 'Rys. 3. ET22, polska lokomotywa towarowa budowana w latach 1969–1989, o prędkości do 125 km/h. Pobiera prąd stały o napięciu 3000 V, standardowym na głównych liniach w Polsce i na starszych w Hiszpanii. Droga prądu jest schematyczna.',
-      on: 'Przez cienką nakładkę na szczycie pantografu przechodzi do 3000 kilowatów.',
+      on: 'Przez cienką nakładkę na szczycie pantografu przechodzi około 3000 kilowatów.',
       off: 'Po wyłączeniu napędu ciężki pociąg może toczyć się kilometrami.',
       brake: 'Hamulce dociska sprężone powietrze. Nowsze lokomotywy hamują najpierw silnikami. Szybki pociąg może potrzebować na zatrzymanie około kilometra.',
       parts: [
@@ -344,9 +344,9 @@
     },
     ok1: {
       where: 'Cała Polska', maker: 'Henschel i inni',
-      lead: 'Pruska P8, jeden z najbardziej udanych parowozów osobowych w Europie. Zbudowano ich prawie 4000, a w Polsce jeździły setki.',
+      lead: 'Pruska P8, jeden z najbardziej udanych parowozów osobowych w Europie. Zbudowano ich ponad 3600, a w Polsce jeździły setki.',
       facts: [
-        'Po pierwszej wojnie światowej 192 trafiły do Polski w ramach reparacji, a 65 zamówiono jako nowe.',
+        'Po pierwszej wojnie światowej PKP otrzymały 255 sztuk.',
         'Po drugiej wojnie światowej PKP miały ich 429.',
         'W oznaczeniu serii O to parowóz osobowy, a k to układ osi 2-3-0.'
       ]
@@ -382,14 +382,14 @@
       where: 'Cała Polska',
       lead: 'Ciężki parowóz pospieszny Kazimierza Zembrzuskiego, stworzony do prowadzenia pociągów o masie do 650 ton.',
       facts: [
-        'Fablok zbudował 98 sztuk przed wojną i 12 kolejnych pod okupacją niemiecką.',
+        'Do 1939 roku Fablok zbudował 98 sztuk.',
         'Tender mieścił 32 m³ wody i 10 ton węgla.',
         'Ostatni, Pt31-49, zakończył służbę w lutym 1980 roku.'
       ]
     },
     lux: {
       years: 'w ruchu 1933–1954', where: 'Kraków – Zakopane',
-      lead: 'Opływowy wagon spalinowy, który jeździł z Krakowa do modnego Zakopanego. PKP kupiły jeden w Austrii, a Fablok zbudował pięć szybszych.',
+      lead: 'Opływowy wagon spalinowy, który jeździł z Krakowa do modnego Zakopanego. PKP kupiły jeden w Austrii, a Fablok zbudował pięć kolejnych.',
       facts: [
         'W 1936 roku jeden z nich pokonał trasę z Krakowa do Zakopanego w 2 godziny i 18 minut, w specjalnym przejeździe niedostępnym dla podróżnych.',
         'Koła miały opony z powietrzem między piastą a stalową obręczą.',
@@ -411,7 +411,7 @@
       lead: 'Warszawa zamówiła te wagony przed wojną, ale ich nie dostała. Do 1945 roku jeździły w Berlinie, stąd przydomek „berlinka”. Do Warszawy trafiły dopiero po wojnie.',
       facts: [
         'Pierwszy transport odzyskanych wagonów wyruszył z Berlina 22 września 1945 roku.',
-        'Były bardzo potrzebne: w 1944 roku zniszczono lub wywieziono 590 warszawskich tramwajów.',
+        'Były bardzo potrzebne: w 1944 roku zniszczono lub wywieziono prawie 600 warszawskich tramwajów.',
         'Wagon 403 ze zdjęcia zabrał pierwszych warszawskich pasażerów w październiku 1946 roku. Dziś należy do taboru historycznego.'
       ]
     },
@@ -420,7 +420,7 @@
       lead: 'Niemiecki parowóz wojenny, uproszczony na potrzeby masowej produkcji i dość lekki, by jeździć po kiepskich torach. Po 1945 roku ciągnął w Polsce pociągi towarowe.',
       facts: [
         'Po wojnie PKP przejęły 1206 sztuk.',
-        'W 1962 roku Polska dokupiła 220 od Związku Radzieckiego.',
+        'W latach 1962–1963 PKP dokupiły 200 od Związku Radzieckiego.',
         'Stał się najliczniejszą serią parowozów w kraju i pozostał nią do końca trakcji parowej.'
       ]
     },
@@ -452,7 +452,7 @@
     },
     en57: {
       where: 'Cała Polska',
-      lead: 'Codzienny pociąg Polaków. Produkowano go od 1961 do 1993 roku. Według PKP to najdłużej produkowany seryjnie pojazd szynowy na świecie.',
+      lead: 'Codzienny pociąg Polaków. Produkowano go od 1961 do 1993 roku. Według Urzędu Transportu Kolejowego to najdłużej produkowany seryjnie pojazd szynowy na świecie.',
       facts: [
         'Zaprojektowano go do obsługi zarówno niskich, jak i wysokich peronów.',
         'Miłośnicy kolei mówią na niego „kibel”, i to z czułością.',
@@ -472,7 +472,7 @@
       where: 'Kraków, Poznań, Wrocław, Łódź i inne',
       lead: 'Dwuczłonowy tramwaj przegubowy dla większych polskich miast, z zaokrągloną twarzą 13N.',
       facts: [
-        'Zbudowano około 600 sztuk, licząc z wersjami wąskotorowymi.',
+        'Zbudowano 645 sztuk typu 102Na.',
         'Przegub opiera się na środkowym wózku tocznym, bez napędu.'
       ]
     },
@@ -497,8 +497,8 @@
       where: 'Centralna Magistrala Kolejowa',
       lead: 'Elektrowóz ekspresowy na 160 km/h, zaprojektowany dla Centralnej Magistrali Kolejowej. Wszedł do służby w maju 1988 roku.',
       facts: [
-        'Drugi prototyp pomalowano na złoto na targi w Poznaniu.',
-        'PKP Intercity wycofuje tę serię od 2024 roku i chce zakończyć do 2031.'
+        'Pierwszy prototyp ukończono we wrześniu 1986 roku. Drugi pokazano rok później na targach w Poznaniu.',
+        'Produkcja seryjna ruszyła w 1990 roku.'
       ]
     },
     m81: {
@@ -507,7 +507,7 @@
       facts: [
         'Obiecano dziewięćdziesiąt darowanych wagonów. Zanim zmieniła się polityka, dotarło tylko dziesięć.',
         'Dziesięć starszych pociągów przekazano Kijowowi w 2023 roku.',
-        'Pozostałe zakończyły regularną służbę 28 listopada 2023 roku. Pociąg 02 zachowano jako skład historyczny.'
+        'Najdłużej jeździł pociąg 02, zwany Starą Moskwą. W listopadzie 2024 roku nadal woził pasażerów trzy dni w tygodniu.'
       ]
     },
     m98: {
@@ -522,7 +522,7 @@
       years: 'od 2010', where: 'Warszawa, Gdańsk, Szczecin i inne',
       lead: 'Tramwaj, który zakończył epokę 13N. W 2009 roku Warszawa zamówiła od razu 186 sztuk. Zamówienie nazwano kontraktem stulecia.',
       facts: [
-        'Pierwszy wyjechał z pasażerami 13 czerwca 2010 roku, a ostatni dostarczono w listopadzie 2013.',
+        'Pierwszy wyjechał z pasażerami 12 czerwca 2010 roku, a ostatni dostarczono w listopadzie 2013.',
         'Zamówienie kosztowało około 1,5 miliarda złotych.',
         'Próg drzwi znajduje się około 35 cm nad główką szyny.'
       ]
@@ -552,7 +552,7 @@
     },
     inspiro: {
       where: 'Warszawa, linie M1 i M2',
-      lead: 'Warszawa jako pierwsza na świecie wypuściła ten pociąg na trasę, 6 października 2013 roku. W 2015 roku otworzył linię M2.',
+      lead: 'Przechodni pociąg Siemensa wozi warszawskich pasażerów od października 2013 roku. W 2015 roku otworzył linię M2.',
       facts: [
         'Był pierwszym pociągiem metra w Warszawie, przez który dało się przejść od końca do końca.',
         'Kontrakt był wart 1,069 miliarda złotych.',
@@ -563,8 +563,8 @@
       where: 'Warszawa',
       lead: 'Krótki tramwaj z całkowicie płaską podłogą. Jego wózki nie mają osi, więc każde koło obraca się osobno.',
       facts: [
-        'Superkondensatory gromadzą energię z hamowania i pozwalają przejechać krótki odcinek bez sieci trakcyjnej.',
-        'Czujnik pilnuje odległości od przeszkód z przodu.'
+        'Ma własny zasobnik energii.',
+        'Motorniczego wspiera system antykolizyjny.'
       ]
     },
     ed250: {
@@ -630,7 +630,7 @@
       lead: '„Niebieski tramwaj” zaczął kursować w stronę wzgórza Tibidabo 29 października 1901 roku. Gdy w 1971 roku Barcelona zamknęła dawną sieć, została tylko ta linia.',
       facts: [
         'Linia ma 1276 m długości i pokonuje 93 m różnicy wysokości.',
-        'Zaczynała z czterema wagonami na 45 osób. Były zielone, niebieskie stały się później.',
+        'Pierwsze cztery wagony były zielone, niebieskie stały się później.',
         'Nie kursuje od 28 stycznia 2018 roku, kiedy stanęła na czas wymiany torów i sieci trakcyjnej.',
         '23 maja 2023 roku wagony wpisano na listę zabytków.'
       ]
@@ -648,8 +648,8 @@
       where: 'Madryt',
       lead: 'Opływowy tramwaj amerykański budowany na licencji. Według madryckiego zarządu transportu żadne miasto w Europie nie miało go wcześniej. Pierwsze osiem wagonów dostarczał od września 1944 roku Fiat.',
       facts: [
-        'Wagon 1010 nie dojechał na czas. Po drodze zarekwirowało go wojsko niemieckie, a pociąg, który go wiózł, wysadził francuski ruch oporu.',
-        'Późniejsze wagony zbudowały w Hiszpanii CAF i MMC.',
+        'Wagon 1010 zarekwirowało po drodze wojsko niemieckie. Pociąg z pozostałymi ośmioma zbombardował francuski ruch oporu, a wagony naprawiono w Madrycie.',
+        'Kolejne wagony dostarczył Fiat, a w Hiszpanii zbudowały je CAF i MMC.',
         'Ostatnie tramwaje dawnej sieci wyjechały na ulice Madrytu 1 czerwca 1972 roku.'
       ]
     },
@@ -697,7 +697,7 @@
       ]
     },
     cuatro: {
-      name: 'Cuatro Caminos', years: 'od 1919', where: 'Madryt',
+      name: 'Cuatro Caminos', years: 'w ruchu 1919–1989', where: 'Madryt',
       lead: 'Pierwszy pociąg madryckiego metra. W 1919 roku otworzył linię między Sol i Cuatro Caminos, a potem woził pasażerów przez około 70 lat.',
       facts: [
         'Pudło jest całe z metalu. Wnętrza niczym nie obudowano, więc szkielet pozostaje na widoku.',
@@ -762,7 +762,7 @@
     }
   },
   events: {
-    1798: {text: 'Rusza budowa królewskiej huty koło Chorzowa. Do 1802 roku z kopalniami węgla połączy ją kolej konna, jedna z pierwszych na dzisiejszych ziemiach polskich.'},
+    1800: {text: 'Mniej więcej w tym czasie kolej konna łączy kopalnię Król z królewską hutą koło Chorzowa. To jedna z pierwszych na dzisiejszych ziemiach polskich.'},
     1842: {text: '22 maja rusza pierwsza kolej parowa w dzisiejszych granicach Polski, z Wrocławia do Oławy.'},
     1845: {text: 'Droga Żelazna Warszawsko-Wiedeńska wiezie pierwszych pasażerów.', caption: 'Dworzec w Skierniewicach, 1872'},
     1848: {text: '28 października rusza pierwsza kolej w kontynentalnej Hiszpanii, z Barcelony do Mataró.', caption: 'Czynna replika pierwszego parowozu, 1956'},
@@ -775,7 +775,7 @@
     1936: {text: 'Ruszają pociągi elektryczne z Otwocka przez Warszawę do Pruszkowa. Jadą tunelem, z którego od 1933 roku korzystały parowozy.'},
     1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.'},
     1950: {text: '14 lipca z Madrytu do Irun wyrusza Talgo II, lekki pociąg na prowadzonych kołach.', caption: 'Wagony Talgo II w zakładach w Rivabellosa'},
-    1951: {text: 'Górnicy zaczynają drążyć głębokie metro pod Pragą. W 1957 roku budowę porzucono, a tunele później zalano.'},
+    1951: {text: 'Górnicy zaczynają drążyć głębokie metro od tunelu pod Wisłą. W 1953 roku budowę ograniczono do odcinka doświadczalnego, a w 1957 przerwano na dobre.'},
     1992: {text: '14 kwietnia rusza pierwsza hiszpańska linia dużych prędkości, z Madrytu do Sewilli.', caption: 'Zbudowany dla niej pociąg, tu na stacji Lyon Part-Dieu'},
     1995: {text: '7 kwietnia wreszcie rusza warszawskie metro, z jedenastoma stacjami.', caption: 'Plac Wilsona, stacja otwarta w 2005 roku'},
     2013: {text: 'Pendolino osiąga 293 km/h. To wciąż rekord Polski.', caption: 'Pociąg tej samej serii na stacji Warszawa Wschodnia, 2026'},

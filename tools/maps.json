@@ -75,6 +75,7 @@
       "Konin": [18.25, 52.23],
       "Gdynia": [18.53, 54.52],
       "Karsznice": [18.99, 51.57],
+      "Herby Nowe": [18.85, 50.75],
       "Zawiercie": [19.42, 50.49],
       "Włoszczowa": [19.95, 50.86],
       "Stargard": [15.03, 53.34],
@@ -134,7 +135,7 @@
       {"year": 1866, "id": "koluszki-lodz", "via": [["Koluszki", "Łódź"]]},
       {"year": 1877, "id": "warszawa-lublin", "via": [["Warszawa", "Dęblin", "Lublin"]]},
       {"year": 1921, "id": "kutno-konin", "via": [["Kutno", "Konin"]]},
-      {"year": 1933, "id": "coal-line", "via": [["Częstochowa", "Karsznice", "Inowrocław", "Bydgoszcz", "Gdynia"]]},
+      {"year": 1933, "id": "coal-line", "via": [["Herby Nowe", "Karsznice", "Inowrocław", "Bydgoszcz", "Gdynia"]]},
       {"year": 1934, "id": "radom-tunel", "via": [["Warszawa", "Radom"], ["Tunel", "Kraków"]]},
       {"year": 1977, "id": "cmk", "via": [["Grodzisk Maz.", "Włoszczowa", "Zawiercie"]]}
     ]

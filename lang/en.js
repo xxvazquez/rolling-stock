@@ -118,7 +118,7 @@
       wroclaw: {name: 'Wrocław Główny', text: 'A station that looks like a castle, built in 1855–1857 by Wilhelm Grapow in the manner of English Tudor Gothic. It was one of the largest in Europe in its century.', facts: ['Wartime shelters under the square made way for a car park before Euro 2012.', 'The actor Zbigniew Cybulski died here on 8 January 1967, trying to jump onto a moving train.']},
       skierniewice: {name: 'Skierniewice', text: 'A brick station about 160 m long on the Warsaw–Vienna Railway, designed by Jan Heurich the elder and finished in 1875.', facts: ['It burned in 1914 and was rebuilt in 1919–1921.', 'The ticket hall keeps wall pictures scratched into the plaster in 1954.', 'A full renovation ended in December 2025.']},
       przemysl: {name: 'Przemyśl Główny', text: 'The station near the Ukrainian border owes its neo-baroque look to a rebuilding in 1895.', facts: ['A renovation begun in 2010 cost 25 million zloty. The station reopened officially on 26 January 2012.']},
-      gdansk: {name: 'Gdańsk Główny', text: 'Four years of work ended with the opening on 30 October 1900. Alexander Rüdell, Paul Thoemer and Georg Cuny designed it in the style of the Gdańsk Renaissance.', facts: ['Polish State Railways counts Colmar in France among its twin stations.']},
+      gdansk: {name: 'Gdańsk Główny', text: 'Four years of work ended with the opening on 30 October 1900. Alexander Rüdell, Paul Thoemer and Georg Cuny designed it in the neo-Renaissance style of Gdańsk.', facts: ['Polish State Railways counts Colmar in France among its twin stations.']},
       lodz: {name: 'Łódź Fabryczna', text: 'An underground station with four platforms. The first train arrived at 5:40 on 11 December 2016, after more than five years of building.', facts: ['The platforms are 16 m below ground. Three are 400 m long and one is 300 m.', 'Daylight reaches them through a roof of glass and steel.']}
     }
   },
@@ -184,7 +184,7 @@
   dossier: {
     speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built', made: 'First built in {y}',
     photo: 'Photo', platform: {pl: 'A Warsaw metro platform', es: 'A platform on line 6 of the Madrid metro'},
-    wiki: 'The figures rest on Wikipedia and the works it cites.', sources: 'Sources and open questions', earlier: 'Earlier', close: 'Close', later: 'Later'
+    wiki: 'Some of these figures have no official source and rest on Wikipedia.', sources: 'Sources and open questions', earlier: 'Earlier', close: 'Close', later: 'Later'
   },
   films: {
     nav: 'Films', title: 'How it was, on film',
@@ -227,7 +227,7 @@
       'This is a history reference, not a travel guide. It gives no timetables, and the times in the journey game are not meant for planning a trip.'
     ],
     sourcesTitle: 'Sources',
-    sources: 'Facts and figures were checked in December 2026 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
+    sources: 'Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
     sourcesList: 'list of sources',
     pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed.',
     credits: 'Picture credits',
@@ -260,7 +260,7 @@
         'The overhead wire carries direct current. In Warsaw it is 600 V.',
         'The pantograph presses up against the wire and slides along it.',
         'The electronics sit under the floor of the middle section. They chop the current into pulses to control the motors.',
-        'Each end bogie has a single 217 kW motor that drives both its axles. The other one is at the end you cannot see here.',
+        'Each end bogie has a single 218 kW motor that drives both its axles. The other one is at the end you cannot see here.',
         'The middle bogies have no motors. They carry the joints between the sections.',
         'The rails carry the current back, so the wheels complete the circuit.'
       ]
@@ -275,14 +275,14 @@
         'The third rail runs beside the track and carries the current.',
         'A sliding shoe on the bogie picks the current up.',
         'The control equipment hangs in boxes under the floor.',
-        'Motors on most of the cars give quick starts between close stations.',
+        'Motors on every car give quick starts between close stations.',
         'The running rails take the current back.'
       ]
     },
     train: {
       label: 'Electric train',
       caption: 'Fig. 3. An ET22, a Polish freight locomotive built from 1969 to 1989, with a top speed of 125 km/h. It takes 3,000 V direct current, the standard on main lines in Poland and on older ones in Spain. The path of the current is schematic.',
-      on: 'Up to 3,000 kilowatts pass through the thin contact strip on top of the pantograph.',
+      on: 'About 3,000 kilowatts pass through the thin contact strip on top of the pantograph.',
       off: 'With the power off, a heavy train can roll for kilometres.',
       brake: 'Compressed air presses the brakes on. Newer locomotives brake with their motors first. A fast train can need about a kilometre to stop.',
       parts: [
@@ -344,9 +344,9 @@
     },
     ok1: {
       where: 'All Poland', maker: 'Henschel and others',
-      lead: 'The Prussian P8, one of the most successful passenger engines in Europe. Nearly 4,000 were built, and Poland ran hundreds of them.',
+      lead: 'The Prussian P8, one of the most successful passenger engines in Europe. More than 3,600 were built, and Poland ran hundreds of them.',
       facts: [
-        'After the First World War 192 came to Poland as reparations and 65 more were ordered new.',
+        'PKP received 255 of them after the First World War.',
         'After the Second World War PKP had 429.',
         'In the class code, O means passenger train and k means the 2-3-0 wheel arrangement.'
       ]
@@ -382,14 +382,14 @@
       where: 'All Poland',
       lead: 'Kazimierz Zembrzuski’s heavy express engine, made to haul trains of up to 650 tonnes.',
       facts: [
-        'Fablok built 98 before the war and 12 more under German occupation.',
+        'Fablok built 98 up to 1939.',
         'The tender carried 32 m³ of water and 10 tonnes of coal.',
         'The last one, Pt31-49, retired in February 1980.'
       ]
     },
     lux: {
       years: 'in service 1933–1954', where: 'Kraków – Zakopane',
-      lead: 'A streamlined railcar that ran from Kraków to the fashionable mountain resort of Zakopane. PKP bought one from Austria and Fablok built five faster ones.',
+      lead: 'A streamlined railcar that ran from Kraków to the fashionable mountain resort of Zakopane. PKP bought one from Austria and Fablok built five more.',
       facts: [
         'In 1936 one covered Kraków to Zakopane in 2 hours 18 minutes, on a special run that passengers could not book.',
         'The wheels had air-filled tyres between the hub and the steel rim.',
@@ -411,7 +411,7 @@
       lead: 'Warsaw ordered these cars before the war but never received them. They ran in Berlin until 1945, which is why they are nicknamed berlinka, and came to Warsaw once it was over.',
       facts: [
         'The first train of recovered cars left Berlin on 22 September 1945.',
-        'Warsaw needed them badly: 590 of its trams had been destroyed or taken away in 1944.',
+        'Warsaw needed them badly: almost 600 of its trams had been destroyed or taken away in 1944.',
         'Car 403, in the photograph, carried its first Warsaw passengers in October 1946 and belongs to the historic fleet.'
       ]
     },
@@ -420,7 +420,7 @@
       lead: 'The German war locomotive, simplified for mass production and light enough for badly laid track. After 1945 it hauled Poland’s freight.',
       facts: [
         'PKP took over 1,206 of them after the war.',
-        'Poland bought 220 more from the Soviet Union in 1962.',
+        'PKP bought 200 more from the Soviet Union in 1962 and 1963.',
         'It became the most numerous steam class in the country and stayed so to the end of steam.'
       ]
     },
@@ -452,7 +452,7 @@
     },
     en57: {
       where: 'All Poland',
-      lead: 'The everyday train of Poland. It was built from 1961 to 1993, and PKP calls it the longest-produced rail vehicle series in the world.',
+      lead: 'The everyday train of Poland. It was built from 1961 to 1993, and Poland’s rail regulator calls it the longest-produced rail vehicle series in the world.',
       facts: [
         'It was designed to serve both low and high platforms.',
         'Enthusiasts call it kibel, which is slang for a toilet, and with affection.',
@@ -472,7 +472,7 @@
       where: 'Kraków, Poznań, Wrocław, Łódź and others',
       lead: 'A two-part articulated tram for the larger Polish cities, with the rounded face of the 13N.',
       facts: [
-        'About 600 were built, counting the narrow-gauge versions.',
+        '645 of the 102Na were built.',
         'The joint rests on an unpowered middle bogie.'
       ]
     },
@@ -497,8 +497,8 @@
       where: 'Central Trunk Line',
       lead: 'A 160 km/h express locomotive designed for the Central Trunk Line. It entered service in May 1988.',
       facts: [
-        'The second prototype was painted gold for the Poznań trade fair.',
-        'PKP Intercity has been withdrawing the class since 2024 and plans to finish by 2031.'
+        'The first prototype was ready in September 1986. The second was shown at the Poznań trade fair a year later.',
+        'Series production began in 1990.'
       ]
     },
     m81: {
@@ -507,7 +507,7 @@
       facts: [
         'Ninety gift cars were promised. Only ten arrived before politics changed.',
         'Ten older trains were handed to Kyiv in 2023.',
-        'The rest left regular service on 28 November 2023. Train 02 has been kept as a historic set.'
+        'Train 02, nicknamed Old Moscow, was the last in use. In November 2024 it still carried passengers three days a week.'
       ]
     },
     m98: {
@@ -522,7 +522,7 @@
       years: 'since 2010', where: 'Warsaw, Gdańsk, Szczecin and others',
       lead: 'The tram that ended the 13N. Warsaw ordered 186 at once in 2009, an order nicknamed the contract of the century.',
       facts: [
-        'The first ran with passengers on 13 June 2010 and the last was delivered in November 2013.',
+        'The first ran with passengers on 12 June 2010 and the last was delivered in November 2013.',
         'The order cost about 1.5 billion złoty.',
         'The step at the door is about 35 cm above the rail.'
       ]
@@ -552,7 +552,7 @@
     },
     inspiro: {
       where: 'Warsaw, lines M1 and M2',
-      lead: 'Warsaw was the first city in the world to run this train, from 6 October 2013. It opened line M2 in 2015.',
+      lead: 'Siemens’ walk-through train has carried passengers in Warsaw since October 2013. It opened line M2 in 2015.',
       facts: [
         'It was the first metro train in Warsaw that you could walk through from end to end.',
         'The contract was worth 1.069 billion złoty.',
@@ -563,8 +563,8 @@
       where: 'Warsaw',
       lead: 'A short tram with a completely flat floor. Its bogies have no axles, so each wheel turns on its own.',
       facts: [
-        'Supercapacitors store braking energy and can move the tram a short way without the wire.',
-        'A sensor watches the distance to anything in front.'
+        'It carries its own energy store.',
+        'An anti-collision system helps the driver.'
       ]
     },
     ed250: {
@@ -630,7 +630,7 @@
       lead: 'The “blue tram” began climbing towards Tibidabo on 29 October 1901. When Barcelona closed its old network in 1971, this was the only line left.',
       facts: [
         'The line is 1,276 m long and rises 93 m.',
-        'It began with four cars for 45 people each. They were green; the blue came later.',
+        'Its first four cars were green; the blue came later.',
         'It has not run since 28 January 2018, when it stopped for the track and wires to be renewed.',
         'The cars were listed as heritage on 23 May 2023.'
       ]
@@ -648,8 +648,8 @@
       where: 'Madrid',
       lead: 'The streamlined American tram, built under licence. Madrid’s transport authority calls the city the first in Europe to run it. The first eight cars came from Fiat, starting in September 1944.',
       facts: [
-        'Car 1010 never arrived on time. The German army seized it on the way and the French resistance bombed its train.',
-        'CAF and MMC built the later cars in Spain.',
+        'The German army seized car 1010 on the way. The French resistance bombed the train with the other eight, which were repaired in Madrid.',
+        'Later cars came from Fiat, and from CAF and MMC in Spain.',
         'The last trams of Madrid’s old network ran on 1 June 1972.'
       ]
     },
@@ -697,7 +697,7 @@
       ]
     },
     cuatro: {
-      name: 'Cuatro Caminos', years: 'since 1919', where: 'Madrid',
+      name: 'Cuatro Caminos', years: 'in service 1919–1989', where: 'Madrid',
       lead: 'The first train of the Madrid metro. It opened the line between Sol and Cuatro Caminos in 1919 and went on carrying passengers for about 70 years.',
       facts: [
         'The body is all metal. Inside there is no lining, so the frame stays in plain sight.',
@@ -762,7 +762,7 @@
     }
   },
   events: {
-    1798: {text: 'Work starts on the royal ironworks near Chorzów. By 1802 a horse-drawn railway links it to the coal pits, one of the first on what is now Polish land.'},
+    1800: {text: 'Around this time a horse-drawn railway joins the Król coal mine to the royal ironworks near Chorzów. It is one of the first on what is now Polish land.'},
     1842: {text: 'The first steam railway within today’s borders opens on 22 May, from Wrocław to Oława.'},
     1845: {text: 'The Warsaw–Vienna Railway carries its first passengers.', caption: 'Skierniewice station, 1872'},
     1848: {text: 'The first railway in mainland Spain opens on 28 October, from Barcelona to Mataró.', caption: 'Working replica of the first engine, seen in 1956'},
@@ -775,7 +775,7 @@
     1936: {text: 'Electric trains start between Otwock, Warsaw and Pruszków, through a city tunnel that steam engines had used since 1933.'},
     1939: {text: 'Trams become barricades in the defence of Warsaw.'},
     1950: {text: 'The Talgo II, a light train on guided wheels, starts running from Madrid to Irún on 14 July.', caption: 'Talgo II cars at the works in Rivabellosa'},
-    1951: {text: 'Miners start a deep metro under Praga. It is abandoned in 1957 and later flooded.'},
+    1951: {text: 'Miners start a deep metro with a tunnel under the Vistula. In 1953 it is cut back to a test section, and in 1957 the work stops for good.'},
     1992: {text: 'Spain’s first high-speed line opens on 14 April, from Madrid to Seville.', caption: 'The train built for it, here at Lyon Part-Dieu'},
     1995: {text: 'The Warsaw metro opens at last on 7 April, with eleven stations.', caption: 'Plac Wilsona, added in 2005'},
     2013: {text: 'A Pendolino reaches 293 km/h, still the Polish record.', caption: 'The same class at Warsaw East, 2026'},

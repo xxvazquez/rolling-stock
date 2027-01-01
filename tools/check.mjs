@@ -72,7 +72,7 @@ for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREE
 }
 
 // Figures of a vehicle that cannot both be true, and the note on Wikipedia, which SOURCES.md must repeat.
-const [onWikipedia] = read('SOURCES.md').split(/^## /m).filter(part => part.startsWith('Resting on Wikipedia'));
+const [unofficial] = read('SOURCES.md').split(/^## /m).filter(part => part.startsWith('No official source yet'));
 for (const v of VEHICLES) {
   need(!v.seats || !v.total || v.seats <= v.total, `vehicle ${v.id}: more seats than passengers`);
   // Years in lang/ are years in service, and one year alone there has no end. Years in the data are years of building.
@@ -81,7 +81,7 @@ for (const v of VEHICLES) {
   need(!(service && v.years), `vehicle ${v.id}: years are both in the data and in lang/`);
   need(!first || (v.y >= first && v.y <= last), `vehicle ${v.id}: ${v.y} is outside ${years}`);
   need(!v.made || (v.made <= v.y && (service || !first || v.made === first)), `vehicle ${v.id}: built in ${v.made}, which does not fit ${v.y} or ${years}`);
-  need(!v.wiki || onWikipedia.includes((v.name ?? words.vehicles[v.id].name).replace('Konstal 1', '1')), `vehicle ${v.id}: wiki is set but SOURCES.md does not list it`);
+  need(!v.wiki || unofficial.includes((v.name ?? words.vehicles[v.id].name).replace('Konstal 1', '1')), `vehicle ${v.id}: wiki is set but SOURCES.md does not list it`);
 }
 
 // A tram that a text calls historic must be among the preserved cars of its series.

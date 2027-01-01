@@ -4,7 +4,7 @@ const STATIONS = [
   {id: 'wilson', region: 'warsaw', y: 2005, photo: 'x_wilson'},
   {id: 'nowyswiat', region: 'warsaw', y: 2015, photo: 's_nowyswiat'},
   {id: 'centralna', region: 'warsaw', y: 1975, photo: 's_centralna'},
-  {id: 'ochota', region: 'warsaw', y: 1962, photo: 's_ochota'},
+  {id: 'ochota', region: 'warsaw', y: 1963, photo: 's_ochota'},
   {id: 'krakow', region: 'poland', y: 1847, photo: 's_krakow'},
   {id: 'wroclaw', region: 'poland', y: 1857, photo: 's_wroclaw'},
   {id: 'skierniewice', region: 'poland', y: 1875, photo: 's_skierniewice'},
