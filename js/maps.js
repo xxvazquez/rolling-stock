@@ -52,7 +52,7 @@ const KINDS = {
         const together = lines.length === 1 && starts.every(o => o.opened === starts[0].opened);
         const many = () => together ? t('map.range', {first: names[0], last: names.at(-1)}) : `${names.length} (${lines.join(', ')})`;
         root.querySelector('.info').textContent = names.length ? t('map.opened', {n, names: names.length > 4 ? many() : names.join(', ')})
-          : !n ? words('before') : year === region.to ? words('latest') : t('map.quiet', {n});
+          : !n ? words('before') : year === region.to ? words('latest', {n}) : t('map.quiet', {n});
       },
       bind(root, go, stop) {
         const pick = i => {
@@ -100,7 +100,7 @@ for (const region of SITE.regions) {
   root.dataset.country = region.country;
   App.$('maps').append(root);
   let paths, kind, future, stops, year = region.to, timer = 0;
-  const words = key => t(`regions.${region.id}.${key}`);
+  const words = (key, vars) => t(`regions.${region.id}.${key}`, vars);
 
   App.view(region.id, () => {
     clearInterval(timer); timer = 0;
