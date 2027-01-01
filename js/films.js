@@ -14,7 +14,7 @@ function draw() {
     return `<li><button type="button" data-key="${f.id}" aria-pressed="${f === film}"><b>${when}</b><strong>${name}</strong><span>${about}</span></button></li>`;
   }).join('');
   $('film-source').innerHTML = `${t('films.source')}: ${link(watch(film), `${film.by}, YouTube`)}. ${t('films.notice')} ${link(LINKS.youtube, t('films.terms'))}, ${link(LINKS.google, t('films.privacy'))}.`;
-  $('newsreels').innerHTML = NEWSREELS.map(({y, node}) => `<li><b>${y}</b> ${link(`https://repozytorium.fn.org.pl/?q=pl/node/${node}`, t('films.newsreels')[y])}</li>`).join('');
+  $('newsreels').innerHTML = NEWSREELS.map(({y, node}) => `<li><b>${y}</b> ${link(ARCHIVE + node, t('films.newsreels')[y])}</li>`).join('');
 }
 App.onChoice($('reels'), id => {
   film = FILMS.find(f => f.id === id);

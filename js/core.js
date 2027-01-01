@@ -46,6 +46,7 @@ const App = (() => {
   const LINKS = {
     code: SITE.repo, mistake: `${SITE.repo}/issues`, sources: `${SITE.repo}/blob/main/SOURCES.md`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
     ...SITE.mapData, commons: 'https://commons.wikimedia.org/',
+    github: 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', uodo: 'https://uodo.gov.pl/',
     google: 'https://policies.google.com/privacy', youtube: 'https://www.youtube.com/t/terms'
   };
   const link = (href, text) => `<a href="${href}">${text}</a>`;

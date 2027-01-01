@@ -9,7 +9,8 @@ const FILMS = [
   {id: 'traffic', video: 'psUqHwc5RA8', by: 'British Pathé'},
   {id: 'talgo', country: 'es', video: 'rNd4ScMcgds', by: 'Talgo'}
 ];
-// NEWSREELS are only linked, because the archive forbids copying. node is the page number in its repository.
+// NEWSREELS are only linked, because the archive forbids copying. node is the page number in its repository, added to ARCHIVE.
+const ARCHIVE = 'https://repozytorium.fn.org.pl/?q=pl/node/';
 const NEWSREELS = [
   {y: 1927, node: 8147},
   {y: 1946, node: 4657},

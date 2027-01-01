@@ -7,11 +7,7 @@ const MENU = {maps: [...regions, 'nights', 'stations'], works: ['works'], regist
 const sections = [...Object.values(MENU).flat(), 'about'];
 const shown = ids => ids.filter(id => $(id) && !$(id).hidden);
 // Named in the privacy text in place of its {marks}.
-const PRIVACY = {
-  github: link('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', 'GitHub'),
-  google: link(LINKS.google, 'Google'),
-  uodo: link('https://uodo.gov.pl/', 'UODO')
-};
+const PRIVACY = {github: link(LINKS.github, 'GitHub'), google: link(LINKS.google, 'Google'), uodo: link(LINKS.uodo, 'UODO')};
 let current = '';
 // Marks the group being read in the menu and brings its link into view.
 function mark() {

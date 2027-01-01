@@ -12,7 +12,7 @@
 --block:light-dark(var(--brick),#7c1a1e);--onblock:#fdf3d7;--green:light-dark(#1f4a38,#8cc3a2);--blue:light-dark(#1d4b7a,#8db8e0);--leaf:light-dark(#0f5a32,#7fd3a0);--amber:light-dark(#985500,#f2b45a);--soft:light-dark(#5b5a45,#bdb592);--rail:light-dark(#b9b092,#4c5e52);
 /* Grounds: the menu and footer, the coloured sections, the top of a ticket, a field, a postcard, water, land abroad, and the cinema. */
 --night:light-dark(var(--dark),#121c17);--greenband:light-dark(#1f4a38,#17382b);--blueband:light-dark(#1d4b7a,#17344f);--greentop:light-dark(#1f4a38,#2f5c48);--bluetop:light-dark(#1d4b7a,#1f4467);--field:light-dark(var(--yellow),#2f4437);--postcard:light-dark(var(--cream),#2b2a22);
---water:light-dark(#9fc0c4,#34545d);--abroad:light-dark(#e3c25a,#16231c);--cinema:#101512;--oncinema:#f6ecd2;--cinematitle:#eccb62;--brickhover:#c5262d;--hot:#e2571f;--veil:#101a14cc;--lanes:#fdf3d733;
+--water:light-dark(#9fc0c4,#34545d);--abroad:light-dark(#e3c25a,#16231c);--cinema:#101512;--oncinema:#f6ecd2;--cinematitle:#eccb62;--brickhover:#c5262d;--hot:#e2571f;--veil:#101a14cc;--lanes:#fdf3d733;--punch:#0008;
 --l1:light-dark(#1f86bd,#58bdec);--l3:light-dark(#c79a00,#f5d948);--l4:light-dark(#84402f,#cf9082);--l5:light-dark(#6d9410,#b0d348);--l6:light-dark(#7d7d7a,#b9bab4);--l7:light-dark(#d85f0c,#ff9a55);--l8:light-dark(#d8559c,#f79acb);--l9:light-dark(#8a1563,#d77fbd);--l10:light-dark(#2b2a86,#9b9cf0);--l12:light-dark(#8b8425,#d3ca6b);
 --r:3px;--bar:48px;--edge:max(16px,3vw,50vw - 700px);--tap:36px;--plate:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;--text:"Poltawski Nowy","Iowan Old Style",Palatino,Georgia,serif}
 *{box-sizing:border-box;min-width:0}
@@ -250,7 +250,7 @@ background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 24px ce
 #punches{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border-bottom:2px dashed var(--rail);background:var(--field)}
 #punches li{position:relative;padding:8px 0 6px;text-align:center;font:22px/1.2 var(--plate);border-left:1px solid var(--rail)}#punches li:first-child{border:0}
 #punches .now{background:var(--ink);color:var(--white)}
-#punches .hit::after{content:"";position:absolute;inset:0;margin:auto;width:22px;height:22px;border-radius:50%;background:var(--blueband);box-shadow:inset 0 2px 3px #0008;animation:punch .25s}
+#punches .hit::after{content:"";position:absolute;inset:0;margin:auto;width:22px;height:22px;border-radius:50%;background:var(--blueband);box-shadow:inset 0 2px 3px var(--punch);animation:punch .25s}
 #punches .hit{background:var(--green);color:var(--white)}#punches .miss{background:var(--red);color:var(--white);text-decoration:line-through 2px}
 @keyframes punch{from{transform:scale(1.7);opacity:0}}
 #stage{padding:clamp(16px,2vw,24px)}#stage h3{font-size:clamp(28px,3vw,34px);margin-bottom:12px;outline:0}
