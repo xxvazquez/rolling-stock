@@ -30,7 +30,7 @@ const VEHICLES = [
   {id: 'talgo2', kind: 'train', country: 'es', name: 'Talgo II', y: 1950, made: 1949, maker: 'American Car and Foundry', speed: 120, from: ['us'], photos: ['talgo2']},
   {id: 'ol49', kind: 'train', name: 'Ol49', y: 1951, made: 1951, years: '1951–1954', maker: 'Fablok, Chrzanów', built: 116, speed: 100, len: 20.68, power: 949, from: ['pl'], photos: ['ol49']},
   {id: 'conf', kind: 'train', country: 'es', name: '242F Confederación', y: 1955, made: 1955, years: '1955–1957', maker: 'La Maquinista, Barcelona', built: 10, power: 1986, from: ['es'], photos: ['conf']},
-  {id: '13n', kind: 'tram', name: 'Konstal 13N', y: 1959, made: 1959, years: '1959–1969', maker: 'Konstal, Chorzów', built: 838, speed: 86, len: 13.4, power: 166, seats: 21, total: 115, from: ['pl'], photos: ['n13', 'i_13n'], wiki: true},
+  {id: '13n', kind: 'tram', name: 'Konstal 13N', y: 1959, made: 1959, years: '1959–1969', maker: 'Konstal, Chorzów', built: 838, speed: 68, len: 13.4, power: 166, seats: 21, total: 115, from: ['pl'], photos: ['n13', 'i_13n'], wiki: true},
   {id: 'en57', kind: 'train', name: 'EN57', y: 1961, made: 1961, years: '1961–1993', maker: 'Pafawag, Wrocław', built: 1452, speed: 110, len: 64.77, power: 608, seats: 212, from: ['pl'], photos: ['en57']},
   {id: 'eu07', kind: 'train', name: 'EU07', y: 1964, made: 1964, years: '1964–1992', maker: 'Pafawag, HCP', built: 483, speed: 125, len: 15.92, power: 2000, from: ['pl'], photos: ['eu07'], wiki: true},
   {id: '102na', kind: 'tram', name: 'Konstal 102Na', y: 1970, made: 1970, years: '1970–1973', maker: 'Konstal, Chorzów', speed: 55, len: 19.3, power: 166, seats: 32, total: 185, from: ['pl'], photos: ['k102'], wiki: true},
