@@ -69,7 +69,7 @@ fonts/              the two typefaces, with their licences
 img/engine.png      the engraving in the big ticket logo
 img/et22.png        drawing of the electric locomotive
 icon.svg            browser tab icon
-tools/              map builder and data check
+tools/              map builder, data check and browser tests
 docs/               pictures for this file
 ```
 
@@ -147,6 +147,14 @@ node tools/check.mjs
 - GitHub logs visitors' IP addresses as the host. The About section tells visitors all of this under `about.privacy` in `lang/`; change it there when the page starts to load or store anything else.
 
 ## Sources
+
+For a change to scripts or styles, also run the browser tests. They open, close and link records and sections in Google Chrome or Chromium, by mouse and by touch, and take about ten seconds.
+
+```bash
+node tools/browser.mjs
+```
+
+Both need [Node.js](https://nodejs.org/) 22 or newer and install nothing. The check also needs Python 3, to read the map builder.
 
 Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and museums. [SOURCES.md](SOURCES.md) lists what was checked where, what has no official source yet, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
 
