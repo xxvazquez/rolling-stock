@@ -45,7 +45,7 @@ Checked in December 2026. Operators, makers, the city and museums come first. Wh
 
 ## Platforms shown beside a vehicle's length
 
-- **Warsaw metro, 120 m:** technical data of the first line in [an article by Metro Warszawskie staff](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6e3df940-086f-41e2-988d-baf7995679f0/c/TMiR_11_2018_Lejk.pdf) (2018), seen as a search summary.
+- **Warsaw metro, 120 m:** [Polish Wikipedia](https://pl.wikipedia.org/wiki/Metro_w_Warszawie), for all platforms. An [article in a transport journal](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-6e3df940-086f-41e2-988d-baf7995679f0/c/TMiR_11_2018_Lejk.pdf) (2018) gives the same for the first line, seen only as a search summary.
 - **Line 6 of the Madrid metro, 115 m:** the [Comunidad de Madrid](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid) gives it for the first ten stations, opened in 1979, and [Spanish Wikipedia](https://es.wikipedia.org/wiki/L%C3%ADnea_6_(Metro_de_Madrid)) for all 28.
 
 ## Films
