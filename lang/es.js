@@ -174,7 +174,7 @@
   },
   numbers: {
     title: '¿Qué tranvía era ese?',
-    text: 'Todos los tranvías de Varsovia llevan un número pintado. Escríbelo y verás el modelo y todos los tranvías anteriores que llevaron ese mismo número.',
+    text: 'Todos los tranvías de Varsovia llevan un número pintado. Escríbelo y verás el modelo y todos los tranvías anteriores que llevaron ese mismo número. Es el número del coche, no el de la línea.',
     label: 'Número del tranvía', random: 'Sorpréndeme', hint: 'Escribe un número de hasta cuatro cifras.',
     now: 'En servicio desde {from}.', past: 'En servicio de {from} a {to}.', keptFrom: 'Coche conservado, construido en {y}.', kept: 'Coche conservado.',
     none: 'En esta lista no hay ningún tranvía motor con el número {n}.', check: 'Buscar el {n} en la base de datos de ZTM', more: 'Sobre este modelo', moreAbout: 'Sobre el modelo {name}',
@@ -207,6 +207,7 @@
   },
   dossier: {
     speed: 'Velocidad máx.', len: 'Longitud', power: 'Potencia', seats: 'Asientos', total: 'Viajeros', built: 'Construidos', made: 'Primera unidad de {y}', from: 'País de fabricación',
+    listen: 'Escuchar', stop: 'Parar', recording: 'Grabación',
     photo: 'Foto', platform: {pl: 'Un andén del metro de Varsovia', es: 'Un andén de la línea 6 del metro de Madrid'},
     wiki: 'Algunas de estas cifras no tienen fuente oficial y proceden de Wikipedia.', sources: 'Fuentes y dudas pendientes', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
   },
@@ -253,8 +254,8 @@
     sourcesTitle: 'Fuentes',
     sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 y enero de 2027 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
     sourcesList: 'lista de fuentes (en inglés)',
-    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados.',
-    credits: 'Créditos de las imágenes',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados. Las grabaciones de sonido también vienen de allí.',
+    credits: 'Créditos de imágenes y sonidos',
     ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
     ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917',
     privacyTitle: 'Privacidad',
@@ -373,7 +374,8 @@
         'Tras la Primera Guerra Mundial, PKP recibió 255.',
         'Después de la Segunda Guerra Mundial, PKP tenía 429.',
         'En el código de la serie, la O indica tren de viajeros y la k, el rodaje 2-3-0.'
-      ]
+      ],
+      heard: 'La locomotora 38 2267, de la misma serie, pasa por un andén de Alemania en 2014. Nunca circuló como Ok1 polaca.'
     },
     a: {
       name: 'Tipo A', where: 'Varsovia',
@@ -454,7 +456,8 @@
       facts: [
         'El conductor manejaba una manivela con 23 posiciones de marcha y 16 de freno.',
         'Entre 1945 y 1950 Varsovia estrechó sus vías de 1525 a 1435 mm, y así pudo recibir coches como este.'
-      ]
+      ],
+      heard: 'Dentro del coche 26, de 1949, en un viaje por Cracovia en 2014.'
     },
     ol49: {
       where: 'Toda Polonia',

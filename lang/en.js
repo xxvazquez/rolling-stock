@@ -174,7 +174,7 @@
   },
   numbers: {
     title: 'Which tram was that?',
-    text: 'Every Warsaw tram has a number painted on it. Type it in to see the model, and every older tram that wore the same number.',
+    text: 'Every Warsaw tram has a number painted on it. Type it in to see the model, and every older tram that wore the same number. This is the number of the car, not of the line.',
     label: 'Tram number', random: 'Surprise me', hint: 'Type a number of up to four digits.',
     now: 'In service since {from}.', past: 'In service from {from} to {to}.', keptFrom: 'Preserved car, built in {y}.', kept: 'Preserved car.',
     none: 'No motor tram numbered {n} is on this list.', check: 'Look up {n} in ZTM’s database', more: 'About this type', moreAbout: 'About the {name}',
@@ -207,6 +207,7 @@
   },
   dossier: {
     speed: 'Top speed', len: 'Length', power: 'Power', seats: 'Seats', total: 'Passengers', built: 'Built', made: 'First built in {y}', from: 'Made in',
+    listen: 'Listen', stop: 'Stop', recording: 'Recording',
     photo: 'Photo', platform: {pl: 'A Warsaw metro platform', es: 'A platform on line 6 of the Madrid metro'},
     wiki: 'Some of these figures have no official source and rest on Wikipedia.', sources: 'Sources and open questions', earlier: 'Earlier', close: 'Close', later: 'Later'
   },
@@ -253,8 +254,8 @@
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
     sourcesList: 'list of sources',
-    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed.',
-    credits: 'Picture credits',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed. The sound recordings come from there as well.',
+    credits: 'Picture and sound credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917',
     privacyTitle: 'Privacy',
@@ -373,7 +374,8 @@
         'PKP received 255 of them after the First World War.',
         'After the Second World War PKP had 429.',
         'In the class code, O means passenger train and k means the 2-3-0 wheel arrangement.'
-      ]
+      ],
+      heard: 'Engine 38 2267 of the same class passes a platform in Germany in 2014. It never ran as a Polish Ok1.'
     },
     a: {
       name: 'Type A', where: 'Warsaw',
@@ -454,7 +456,8 @@
       facts: [
         'The driver worked a hand crank with 23 positions for power and 16 for braking.',
         'Warsaw narrowed its tracks from 1525 to 1435 mm between 1945 and 1950, which let it take cars like this.'
-      ]
+      ],
+      heard: 'Inside car 26 of 1949, on a ride through Kraków in 2014.'
     },
     ol49: {
       where: 'All Poland',

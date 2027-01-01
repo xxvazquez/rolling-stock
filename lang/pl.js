@@ -174,7 +174,7 @@
   },
   numbers: {
     title: 'Co to za tramwaj?',
-    text: 'Każdy warszawski tramwaj ma wymalowany numer. Wpisz go, a zobaczysz model i wszystkie starsze tramwaje, które nosiły ten sam numer.',
+    text: 'Każdy warszawski tramwaj ma wymalowany numer. Wpisz go, a zobaczysz model i wszystkie starsze tramwaje, które nosiły ten sam numer. Chodzi o numer wagonu, a nie linii.',
     label: 'Numer tramwaju', random: 'Zaskocz mnie', hint: 'Wpisz numer, najwyżej cztery cyfry.',
     now: 'W ruchu od {from} roku.', past: 'W ruchu w latach {from}–{to}.', keptFrom: 'Zachowany wagon z {y} roku.', kept: 'Zachowany wagon.',
     none: 'Na tej liście nie ma wagonu silnikowego o numerze {n}.', check: 'Sprawdź {n} w bazie ZTM', more: 'O tym typie', moreAbout: 'O typie: {name}',
@@ -207,6 +207,7 @@
   },
   dossier: {
     speed: 'Prędkość maks.', len: 'Długość', power: 'Moc', seats: 'Miejsca siedzące', total: 'Pasażerowie', built: 'Zbudowano', made: 'Pierwszy zbudowany w {y} roku', from: 'Kraj produkcji',
+    listen: 'Posłuchaj', stop: 'Zatrzymaj', recording: 'Nagranie',
     photo: 'Zdjęcie', platform: {pl: 'Peron warszawskiego metra', es: 'Peron linii 6 metra w Madrycie'},
     wiki: 'Część tych danych nie ma oficjalnego źródła i pochodzi z Wikipedii.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
   },
@@ -253,8 +254,8 @@
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 i styczniu 2027 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
     sourcesList: 'Lista źródeł (po angielsku)',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione.',
-    credits: 'Autorzy zdjęć i rysunków',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione. Stamtąd są również nagrania dźwięku.',
+    credits: 'Autorzy zdjęć, rysunków i nagrań',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku',
     privacyTitle: 'Prywatność',
@@ -373,7 +374,8 @@
         'Po pierwszej wojnie światowej PKP otrzymały 255 sztuk.',
         'Po drugiej wojnie światowej PKP miały ich 429.',
         'W oznaczeniu serii O to parowóz osobowy, a k to układ osi 2-3-0.'
-      ]
+      ],
+      heard: 'Parowóz 38 2267 tej samej serii mija peron w Niemczech w 2014 roku. Nigdy nie jeździł jako polski Ok1.'
     },
     a: {
       name: 'Typ A', where: 'Warszawa',
@@ -454,7 +456,8 @@
       facts: [
         'Motorniczy kręcił korbą nastawnika, która miała 23 pozycje jazdy i 16 hamowania.',
         'W latach 1945–1950 Warszawa zwęziła tory z 1525 do 1435 mm i dzięki temu mogła przyjąć takie wagony.'
-      ]
+      ],
+      heard: 'We wnętrzu wagonu 26 z 1949 roku, podczas przejazdu przez Kraków w 2014 roku.'
     },
     ol49: {
       where: 'Cała Polska',
