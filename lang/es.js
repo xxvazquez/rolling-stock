@@ -143,6 +143,12 @@
     note: 'Una red simplificada, con distancias redondeadas. Los tiempos son estimaciones a partir de velocidades habituales, salvo algunos de 2026, tomados de horarios publicados. No se cuenta la espera de los enlaces. Según las reglas del juego, cambiar entre diligencia y tren cuesta {change}, y cruzar una frontera, {border}.'
   },
   duration: {hours: '{h} h {m} min', minutes: '{m} min'},
+  compare: {
+    nav: 'Lado a lado', title: 'Lado a lado',
+    intro: 'Pon dos vehículos uno junto al otro. En la lista no están los vehículos de longitud desconocida.',
+    first: 'Primero', second: 'Segundo', surprise: 'Sorpréndeme', unknown: 'Sin datos',
+    ratio: '{long} mide lo mismo que {n} × {short}.', same: 'Los dos miden más o menos lo mismo.'
+  },
   race: {
     nav: 'La carrera', title: 'La carrera',
     intro: '{km} kilómetros, todos a velocidad máxima desde el primer metro.',

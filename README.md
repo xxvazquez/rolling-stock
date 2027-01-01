@@ -21,6 +21,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
 | The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
 | Inside | Both | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
+| Side by side | Both | Compare any two vehicles: lengths to one scale, then speed, power, seats and the rest |
 | The race | Both | Send vehicles down 100 km at top speed |
 | The journey | Poland | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | The quiz | Both | Answer ten questions and get your ticket punched |

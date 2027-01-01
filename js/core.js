@@ -21,6 +21,10 @@ const App = (() => {
   };
   // Lower case without accents, so that a search for Lodz finds Łódź.
   const plain = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ł', 'l');
+  // The figures of a vehicle with their units, in the order shown.
+  const UNITS = {speed: 'km/h', len: 'm', power: 'kW', seats: '', total: '', built: ''};
+  // A figure drawn to scale; the pale line is the whole.
+  const bar = (part, whole) => `<i class="bar" style="--part:${part / whole * 100}%"></i>`;
   const date = iso => new Date(`${iso}T12:00`).toLocaleDateString(I18N[lang].locale, {day: 'numeric', month: 'long', year: 'numeric'});
 
   // Whether a thing belongs to the chosen country. Without a country it is Polish; 'both' shows everywhere.
@@ -109,6 +113,6 @@ const App = (() => {
     start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); follow('country', country); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
-    LINKS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
+    LINKS, UNITS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
   };
 })();

@@ -143,6 +143,12 @@
     note: 'A simplified network with rounded distances. Times are estimates from typical speeds, except some of those for 2026, which come from published timetables. Waiting for a connection is not counted. Changing between coach and train costs {change} and a border {border}, by the rules of the game.'
   },
   duration: {hours: '{h} h {m} min', minutes: '{m} min'},
+  compare: {
+    nav: 'Side by side', title: 'Side by side',
+    intro: 'Put two vehicles next to each other. Vehicles without a known length are not on the list.',
+    first: 'First', second: 'Second', surprise: 'Surprise me', unknown: 'Not known',
+    ratio: '{long} is as long as {n} × {short}.', same: 'Both are about the same length.'
+  },
   race: {
     nav: 'The race', title: 'The race',
     intro: '{km} kilometres, everyone at top speed from the first metre.',

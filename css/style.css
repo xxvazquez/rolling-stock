@@ -193,6 +193,11 @@ dl div{padding:12px 14px}dt{font-size:14px;white-space:nowrap}dd{margin:0;font:2
 .scale{padding:16px 14px 8px}.scale p{margin:0 0 4px;font-size:15px}.scale .bar{margin-bottom:10px}.basis{margin:0;padding:8px 14px 14px}
 .nav{display:flex;justify-content:space-between;gap:8px;padding:12px;position:sticky;bottom:0;background:var(--white);border-top:2px solid var(--ink)}
 
+/* side by side */
+.pair{margin-top:16px}.pair .scale{border-bottom:2px dashed var(--rail)}#pair-ratio{font:26px/1.15 var(--plate);margin-bottom:12px;text-align:start}#pair-scale .bar{height:10px}
+.pair table{width:100%;table-layout:fixed;border-collapse:collapse}.pair :is(th,td){padding:8px 14px;text-align:start;vertical-align:top;font-weight:400}.pair :is(th,td):first-child{width:24%}.pair tbody tr{border-top:1px solid var(--rail)}
+.pair img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}.pair .way-in{text-align:start}.pair thead span{display:block}.pair td b{font:26px/1.1 var(--plate)}
+
 /* journey */
 .trip{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.trip label{display:flex;align-items:center;gap:8px}.trip label span{font-size:15px}
 :is(.trip,.side) select:not(:focus-visible){border-color:var(--ink)}.side select{width:100%;min-height:var(--tap);margin:2px 0 12px}.side .act+label{margin-top:16px}:is(.trip,.side) select{background-color:var(--white);color:var(--ink)}
@@ -300,6 +305,7 @@ dl{display:block;padding:6px 14px}dl div{display:flex;flex-wrap:wrap;justify-con
 .menu{font-size:18px;gap:0 8px}.menu .home{font-size:25px}.menu .countries button{padding-inline:8px}.menu .languages{gap:8px}.menu nav{gap:12px;justify-content:space-between}
 .nav button{flex:1 1 auto;padding:4px 8px 2px;font-size:22px}#cut:not(.steam){--k:1.05}#cut.steam{--k:1.8}
 #cards{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}.card .pic{margin:0 6px}.top{padding-inline:8px;font-size:17px;margin-bottom:6px}.stub{padding:8px 8px 10px}.stub h3{font-size:21px}
+.pair :is(th,td){padding-inline:6px;overflow-wrap:break-word}
 .trip label{flex:1 1 40%;display:block}.trip select{width:100%}
 }
 /* Larger names where the map is big enough to keep them apart. */

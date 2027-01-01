@@ -1,9 +1,8 @@
 // The register of vehicles and the dossier that opens from each card.
 {
-const {$, t, number, measure, plain} = App;
+const {$, t, number, measure, bar, plain, UNITS} = App;
 const box = $('dossier');
 const longest = Math.max(...VEHICLES.map(v => v.len ?? 0));
-const bar = len => `<i class="bar" style="--part:${len / longest * 100}%"></i>`;
 let kind = 'all', shown = [], open = '';
 
 const squash = text => plain(text).replace(/[^\p{L}\p{N}]/gu, '');
@@ -26,10 +25,9 @@ function cards() {
   $('kinds').innerHTML = App.choices(t('kinds'), kind);
   $('count').textContent = shown.length ? t('register.count', {n: shown.length, all: all.length}) : t(`register.none.${App.country}`);
   $('cards').innerHTML = shown.map(v => `<button type="button" class="card ${v.kind}" data-dossier="${v.id}"><div class="front"><div class="top"><span>${t(`kind.${v.kind}`)}</span><span>${v.y}</span></div>
-    <div class="pic">${App.photo(v.photos[0])}</div></div><div class="stub"><h3>${v.name}</h3><span>${v.where}</span>${v.len ? `<span class="length">${t('dossier.len')}: ${measure(v.len, 'm')}${bar(v.len)}</span>` : ''}</div></button>`).join('');
+    <div class="pic">${App.photo(v.photos[0])}</div></div><div class="stub"><h3>${v.name}</h3><span>${v.where}</span>${v.len ? `<span class="length">${t('dossier.len')}: ${measure(v.len, 'm')}${bar(v.len, longest)}</span>` : ''}</div></button>`).join('');
 }
 
-const UNITS = {speed: 'km/h', len: 'm', power: 'kW', seats: '', total: '', built: ''};
 function figure(key, v) {
   if (!v[key]) return '';
   const note = key === 'built' && v.builtNote ? `<dd class="note">${v.builtNote}</dd>` : '';
@@ -45,7 +43,7 @@ function dossier(id) {
     <div class="dpics">${v.photos.map(key => picture(key, v.name)).join('')}</div>
     <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
     ${figures && `<dl>${figures}</dl>`}
-    ${v.len ? `<div class="scale"><p>${v.name}, ${measure(v.len, 'm')}</p>${bar(v.len)}<p>${t(`dossier.platform.${App.homeOf(v)}`)}, ${measure(platform, 'm')}</p>${bar(platform)}</div>` : ''}
+    ${v.len ? `<div class="scale"><p>${v.name}, ${measure(v.len, 'm')}</p>${bar(v.len, longest)}<p>${t(`dossier.platform.${App.homeOf(v)}`)}, ${measure(platform, 'm')}</p>${bar(platform, longest)}</div>` : ''}
     <p class="small basis">${v.wiki ? `${t('dossier.wiki')} ` : ''}${App.link(App.LINKS.sources, t('dossier.sources'))}. ${App.link(`${App.LINKS.mistake}/new?title=${encodeURIComponent(`${v.name}: `)}`, t('footer.mistake'))}.</p>
     <div class="nav"><button type="button" class="act" data-go="-1">${t('dossier.earlier')}</button><button type="button" class="act" data-go="0">${t('dossier.close')}</button><button type="button" class="act" data-go="1">${t('dossier.later')}</button></div>`;
   if (!box.open) box.showModal();

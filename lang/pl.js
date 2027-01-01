@@ -143,6 +143,12 @@
     note: 'Sieć jest uproszczona, a odległości zaokrąglone. Czasy oszacowano na podstawie typowych prędkości, poza częścią czasów z 2026 roku, które pochodzą z opublikowanych rozkładów. Oczekiwanie na połączenie nie jest liczone. Zgodnie z zasadami gry przesiadka między dyliżansem a pociągiem trwa {change}, a przekroczenie granicy {border}.'
   },
   duration: {hours: '{h} godz. {m} min', minutes: '{m} min'},
+  compare: {
+    nav: 'Obok siebie', title: 'Obok siebie',
+    intro: 'Zestaw ze sobą dwa pojazdy. Na liście nie ma pojazdów o nieznanej długości.',
+    first: 'Pierwszy', second: 'Drugi', surprise: 'Wylosuj parę', unknown: 'Brak danych',
+    ratio: '{long} ma taką długość jak {n} × {short}.', same: 'Oba mają mniej więcej tę samą długość.'
+  },
   race: {
     nav: 'Wyścig', title: 'Wyścig',
     intro: 'Dystans: {km} km. Wszyscy jadą z prędkością maksymalną od pierwszego metra.',

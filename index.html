@@ -89,6 +89,20 @@
   <ul id="rooms" class="gallery"></ul>
 </section>
 
+<section id="compare" class="band">
+  <h2 data-t="compare.title"></h2>
+  <p class="intro" data-t="compare.intro"></p>
+  <div class="trip">
+    <label><span data-t="compare.first"></span><select id="pair-first"></select></label>
+    <label><span data-t="compare.second"></span><select id="pair-second"></select></label>
+    <button type="button" class="act" id="pair-random" data-t="compare.surprise"></button>
+  </div>
+  <div class="slip pair">
+    <div class="scale"><p id="pair-ratio" aria-live="polite"></p><div id="pair-scale"></div></div>
+    <table id="pair-figures"></table>
+  </div>
+</section>
+
 <section id="race" class="band green">
   <h2 data-t="race.title"></h2>
   <p class="intro" id="race-intro"></p>
@@ -194,6 +208,7 @@
 <script src="js/maps.js"></script>
 <script src="js/journey.js"></script>
 <script src="js/stations.js"></script>
+<script src="js/compare.js"></script>
 <script src="js/race.js"></script>
 <script src="js/numbers.js"></script>
 <script src="js/register.js"></script>

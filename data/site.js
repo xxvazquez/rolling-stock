@@ -7,11 +7,11 @@ const SITE = {
   mapData: {osm: 'https://www.openstreetmap.org/copyright', earth: 'https://www.naturalearthdata.com/'},
   year: 2026,
   language: 'en',
-  // The countries of the switch in the menu; the first one opens by default. starters begin the race. at is the part of the cover photo kept in the crop.
+  // The countries of the switch in the menu; the first one opens by default. starters begin the race and pair opens the comparison. at is the part of the cover photo kept in the crop.
   // platform: metres, shown beside the length of the country's vehicles.
   countries: {
-    pl: {cover: {photo: 'pm36', at: '60% 40%'}, starters: ['n', 'ok22', 'pm36', 'inspiro', 'ed250'], platform: 120},
-    es: {cover: {photo: 'mataro', at: '60% 62%'}, starters: ['bilbao', 'talgo2', 'r440', 's100', 's103'], platform: 115}
+    pl: {cover: {photo: 'pm36', at: '60% 40%'}, starters: ['n', 'ok22', 'pm36', 'inspiro', 'ed250'], pair: ['n', 'ed250'], platform: 120},
+    es: {cover: {photo: 'mataro', at: '60% 62%'}, starters: ['bilbao', 'talgo2', 'r440', 's100', 's103'], pair: ['pcc', 's106'], platform: 115}
   },
   race: {km: 100, most: 7},
   // zoom is how closely the mystery photo is cropped. Skipped: a later diesel stands in for gkw, m81 is dated by its arrival in Warsaw, and the photo of conf is itself a close-up.
