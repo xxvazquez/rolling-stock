@@ -158,34 +158,56 @@ def city(name, cfg):
     points = lambda item: [project(p["lon"], p["lat"]) for p in item["geometry"]]
     members = lambda rel, role: join([points(m) for m in rel["members"] if m["type"] == "way" and (m.get("role") or "") == role])
 
+    def middle(item):
+        """The place of a station, which is a point or the outline of a building."""
+        box = item.get("bounds")
+        return project((box["minlon"] + box["maxlon"]) / 2, (box["minlat"] + box["maxlat"]) / 2) if box else project(item["lon"], item["lat"])
+
+    # Lines are numbers, such as 1 for M1, except those with a name of their own, such as R.
+    number = lambda line: int(line) if line.isdigit() else line
+    ref = lambda line: cfg.get("prefix", "M") + line if line.isdigit() else line
     border = next(e for e in data["river"] if e["type"] == "relation")
-    suburban = next(e for e in data["wkd"] if cfg["suburban"] in e["tags"]["name"])
-    where = {e["tags"]["name"].replace("-", " "): project(e["lon"], e["lat"]) for e in data["metro"] if e["type"] == "node"}
+    stations = sorted((e for e in data["metro"] if e["tags"]["railway"] == "station"), key=lambda e: e["type"] == "node")
+    tracks = [e for e in data["metro"] if e["type"] == "way" and e["tags"]["railway"] != "station"]
+    where = {stop: project(*at) for stop, at in cfg.get("places", {}).items()}
+    for clean in (lambda stop: stop.replace("-", " "), str):
+        where.update({clean(e["tags"]["name"]): middle(e) for e in stations})
     out = {
         "w": WIDTH, "h": height,
         "river": "".join(svg(w, 1.2) for w in join([points(e) for e in data["river"] if e["type"] == "way"])),
         "city": "".join(svg(w, 1.5, w[0] == w[-1]) for w in members(border, "outer")),
-        "tram": "".join(svg(w, 1, digits=1) for w in join([points(e) for e in data["tram"]])),
-        "wkd": "".join(svg(w, 1) for w in members(suburban, "")),
         "stations": [], "metro": [], **({"planned": {"stations": [], "metro": []}} if "planned" in cfg else {}),
     }
+    if "tram" in data:
+        out["tram"] = "".join(svg(w, 1, digits=1) for w in join([points(e) for e in data["tram"]]))
+    if "wkd" in data:
+        out["wkd"] = "".join(svg(w, 1) for w in members(next(e for e in data["wkd"] if cfg["suburban"] in e["tags"]["name"]), ""))
+    # A stretch can be older than its stations: it belonged to another line, or trains passed where a stop was added later.
+    earlier = cfg.get("earlier", [])
     for line, openings in cfg["metro"].items():
         stops = [(stop, date, tuple(round(v, 1) for v in where[stop])) for date, names in openings for stop in names]
-        out["stations"] += [[stop, int(line), date, *at] for stop, date, at in stops]
-        skip = set(cfg["skipRefs"]) | {f"M{other}" for other in cfg["metro"] if other != line}
-        graph = network([points(e) for e in data["metro"] if e["type"] == "way" and e["tags"].get("ref") not in skip], 3)
+        out["stations"] += [[stop, number(line), date, *at] for stop, date, at in stops]
+        skip = set(cfg["skipRefs"]) | {ref(other) for other in cfg["metro"] if other != line}
+        graph = network([points(e) for e in tracks if e["tags"].get("ref") not in skip], 3)
         bridge(graph)
-        for (_, date_a, a), (_, date_b, b) in zip(stops, stops[1:]):
-            out["metro"].append([int(line), max(date_a, date_b), svg([a, *route(graph, a, b, 2)[1:-1], b], .8, digits=1)])
+        ring = stops[:1] if line in cfg.get("loops", []) else []
+        for (stop_a, date_a, a), (stop_b, date_b, b) in zip(stops, stops[1:] + ring):
+            first = min([max(date_a, date_b), *(run["from"] for run in earlier if {stop_a, stop_b} in map(set, zip(run["track"], run["track"][1:])))])
+            out["metro"].append([number(line), first, svg([a, *route(graph, a, b, 2)[1:-1], b], .8, digits=1)])
+    if earlier:
+        out["earlier"] = [[stop, number(run["line"]), run["from"]] for run in earlier for stop in run.get("stops", [])]
+    if "closed" in cfg:
+        out["closed"] = cfg["closed"]
     # Planned lines have no dates. A stop that is already open keeps its place, so the lines meet in one dot.
     ahead = {e["tags"]["name"]: project(e["lon"], e["lat"]) for e in data.get("planned", []) if e["type"] == "node"}
     for line, names in cfg.get("planned", {}).items():
         stops = [tuple(round(v, 1) for v in (where.get(stop) or ahead[stop])) for stop in names]
-        out["planned"]["stations"] += [[cfg["rename"].get(stop, stop), int(line), *at] for stop, at in zip(names, stops)]
-        graph = network([points(e) for e in data["planned"] + data["metro"] if e["type"] == "way" and e["tags"].get("ref") == f"M{line}"], 3)
+        out["planned"]["stations"] += [[cfg["rename"].get(stop, stop), number(line), *at] for stop, at in zip(names, stops)]
+        own = [ref(line), *([None] if cfg.get("unnumbered") else [])]
+        graph = network([points(e) for e in [e for e in data["planned"] if e["type"] == "way"] + tracks if e["tags"].get("ref") in own], 3)
         bridge(graph)
         for a, b in zip(stops, stops[1:]):
-            out["planned"]["metro"].append([int(line), svg([a, *route(graph, a, b, 2)[1:-1], b], .8, digits=1)])
+            out["planned"]["metro"].append([number(line), svg([a, *route(graph, a, b, 2)[1:-1], b], .8, digits=1)])
     return out
 
 

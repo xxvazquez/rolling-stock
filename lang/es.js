@@ -32,6 +32,7 @@
     opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
     quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
     station: 'La línea {line} llegó aquí el {date}.',
+    earlier: 'Antes llegó aquí la línea {line}, el {date}.', closed: 'La estación se cerró el {date}.',
     data: 'Datos del mapa'
   },
   regions: {
@@ -81,6 +82,17 @@
         'warszawa-lublin': 'Varsovia – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Línea troncal del carbón',
         'radom-tunel': 'Varsovia – Radom, Tunel – Cracovia', 'cmk': 'Línea troncal central (CMK)'
       }
+    },
+    madrid: {
+      nav: 'Madrid', title: 'Madrid bajo tierra',
+      intro: 'Mueve el año para ver crecer el metro desde las ocho estaciones de 1919 o toca una estación. Al final del control están las dos líneas que se amplían.',
+      alt: 'Mapa de la red de metro de Madrid',
+      before: 'Todavía no hay metro. La primera línea se abre en 1919.',
+      latest: 'Doce líneas, la corta línea R y 242 estaciones, contando una sola vez las de transbordo. Las líneas llevan los colores de hoy, también donde un tramo perteneció antes a otra línea.',
+      future: 'Los tramos discontinuos están en obras: la línea L11 de Plaza Elíptica a Conde de Casal, con final de obra previsto en 2027, y la línea L5 hasta el aeropuerto, previsto en 2028. El trazado es aproximado. También decidida, pero sin dibujar: la L11 de Mar de Cristal a Valdebebas Norte.',
+      planned: {5: 'Futuro final de la línea L5. Las obras deben acabar en 2028.', 11: 'Futuro tramo de la línea L11. Las obras deben acabar en 2027.'},
+      river: 'Manzanares',
+      legend: {l1: 'Línea L1', l2: 'Línea L2', l3: 'Línea L3', l4: 'Línea L4', l5: 'Línea L5', l6: 'Línea L6', l7: 'Línea L7', l8: 'Línea L8', l9: 'Línea L9', l10: 'Línea L10', l11: 'Línea L11', l12: 'Línea L12', r: 'Línea R'}
     },
     spain: {
       nav: 'España', title: 'De Mataró a la alta velocidad',

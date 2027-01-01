@@ -9,37 +9,46 @@ const yearOf = iso => +iso.slice(0, 4);
 // Anything with data-year appears from that year on, and the view hides it before.
 const KINDS = {
   city(region, paths, words, future) {
+    // Lines are numbers, such as 1 for M1, except those with a name of their own, such as R.
+    const title = line => typeof line === 'number' ? region.prefix + line : line, key = line => title(line).toLowerCase();
     const stations = Object.values(paths.stations.reduce((all, [name, line, opened, x, y]) => {
       (all[name] ??= {name, x, y, openings: []}).openings.push({line, opened});
       return all;
     }, {}));
-    const planned = paths.planned ?? {stations: [], metro: []};
+    for (const [name, line, opened] of paths.earlier ?? []) stations.find(s => s.name === name).openings.push({line, opened, earlier: true});
+    for (const s of stations) s.openings.sort((a, b) => a.opened.localeCompare(b.opened));
+    for (const [name, day] of Object.entries(paths.closed ?? {})) stations.find(s => s.name === name).closed = day;
+    const planned = paths.planned ?? {stations: [], metro: []}, scale = region.scale ?? 1;
     for (const [name, line, x, y] of planned.stations) {
       let s = stations.find(s => s.name === name);
       if (!s) stations.push(s = {name, x, y, openings: []});
       (s.planned ??= []).push(line);
     }
     const first = s => s.openings.length ? Math.min(...s.openings.map(o => yearOf(o.opened))) : future;
-    const dot = (s, i) => `<g class="st" data-i="${i}" data-year="${first(s)}"><title>${s.name}</title>
-      <circle cx="${s.x}" cy="${s.y}" r="17" fill="transparent"/><circle class="dot" cx="${s.x}" cy="${s.y}" r="${s.openings.length > 1 ? 12 : 8}"/>
-      ${region.labels[s.name] ? label(s.name, s.x, s.y, region.labels[s.name], 18) : ''}</g>`;
+    const dot = (s, i) => `<g class="st" data-i="${i}" data-year="${first(s)}"${s.closed ? ` data-closed="${yearOf(s.closed)}"` : ''}><title>${s.name}</title>
+      <circle cx="${s.x}" cy="${s.y}" r="${17 * scale}" fill="transparent"/><circle class="dot" cx="${s.x}" cy="${s.y}" r="${(new Set(s.openings.filter(o => !o.earlier).map(o => o.line)).size > 1 ? 12 : 8) * scale}"/>
+      ${region.labels[s.name] ? label(s.name, s.x, s.y, region.labels[s.name], 18 * scale) : ''}</g>`;
     // The list does what a tap on a dot does. On a phone and for the keyboard it is the easier way.
-    const list = line => stations.map((s, i) => [s, i]).filter(([s]) => s.openings.some(o => o.line === line) || s.planned?.includes(line)).sort(([a], [b]) => a.name.localeCompare(b.name, 'pl')).map(([s, i]) => `<option value="${i}">${s.name}</option>`).join('');
-    const finder = () => `<label for="${region.id}-station">${t('map.find')}</label><select id="${region.id}-station"><option value="">${t('map.choose')}</option>${[...new Set([...paths.stations, ...planned.stations].map(s => s[1]))].sort().map(line => `<optgroup label="M${line}">${list(line)}</optgroup>`).join('')}</select>`;
+    const list = line => stations.map((s, i) => [s, i]).filter(([s]) => s.openings.some(o => o.line === line && !o.earlier) || s.planned?.includes(line)).sort(([a], [b]) => a.name.localeCompare(b.name, 'pl')).map(([s, i]) => `<option value="${i}">${s.name}</option>`).join('');
+    const finder = () => `<label for="${region.id}-station">${t('map.find')}</label><select id="${region.id}-station"><option value="">${t('map.choose')}</option>${[...new Set([...paths.stations, ...planned.stations].map(s => s[1]))].sort((a, b) => a - b || typeof b - typeof a || (typeof a === 'string') - (typeof b === 'string')).map(line => `<optgroup label="${title(line)}">${list(line)}</optgroup>`).join('')}</select>`;
     return {
       years: paths.stations.map(s => yearOf(s[2])),
-      svg: () => `<path class="river" stroke-width="${region.river.width}" d="${paths.river}"/><path class="city" d="${paths.city}"/><path class="tram" d="${paths.tram}"/><path class="wkd" d="${paths.wkd}"/>
-        ${paths.metro.map(([line, opened, d]) => `<path class="m${line}" data-year="${yearOf(opened)}" d="${d}"/>`).join('')}
-        ${planned.metro.map(([line, d]) => `<path class="m${line} planned" data-year="${future}" d="${d}"/>`).join('')}
+      svg: () => `<path class="river" stroke-width="${region.river.width}" d="${paths.river}"/><path class="city" d="${paths.city}"/>${['tram', 'wkd'].filter(layer => paths[layer]).map(layer => `<path class="${layer}" d="${paths[layer]}"/>`).join('')}
+        ${paths.metro.map(([line, opened, d]) => `<path class="metro ${key(line)}" data-year="${yearOf(opened)}" d="${d}"/>`).join('')}
+        ${planned.metro.map(([line, d]) => `<path class="metro ${key(line)} planned" data-year="${future}" d="${d}"/>`).join('')}
         ${stations.map(dot).join('')}<text class="rname past" x="${region.river.x}" y="${region.river.y}">${words('river')}</text>`,
-      panel: () => `${finder()}<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li${region.planned?.includes(key) ? ` data-year="${future}"` : ''}><i class="${key}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
+      panel: () => `${finder()}<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li${region.planned?.includes(key) ? ` data-year="${future}"` : ''}><i class="${/\d|^r$/.test(key) ? 'metro ' : ''}${key}${region.planned?.includes(key) ? ' planned' : ''}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
       show(root, year) {
         root.querySelector('.on')?.classList.remove('on');
         root.querySelector('select').value = '';
         if (year === future) return void (root.querySelector('.info').textContent = words('future'));
-        const n = stations.filter(s => first(s) <= year).length;
-        const names = stations.filter(s => s.openings.some(o => yearOf(o.opened) === year)).map(s => s.name);
-        root.querySelector('.info').textContent = names.length ? t('map.opened', {n, names: names.length > 4 ? t('map.range', {first: names[0], last: names.at(-1)}) : names.join(', ')})
+        const open = stations.filter(s => first(s) <= year && !(s.closed && yearOf(s.closed) <= year)), n = open.length;
+        const fresh = stations.filter(s => first(s) === year), names = fresh.map(s => s.name);
+        // Many stations are named by their ends if they opened together on one line, and counted by line if not.
+        const starts = fresh.map(s => s.openings[0]), lines = [...new Set(starts.map(o => o.line))].sort((a, b) => a - b).map(title);
+        const together = lines.length === 1 && starts.every(o => o.opened === starts[0].opened);
+        const many = () => together ? t('map.range', {first: names[0], last: names.at(-1)}) : `${names.length} (${lines.join(', ')})`;
+        root.querySelector('.info').textContent = names.length ? t('map.opened', {n, names: names.length > 4 ? many() : names.join(', ')})
           : !n ? words('before') : year === region.to ? words('latest') : t('map.quiet', {n});
       },
       bind(root, go, stop) {
@@ -49,7 +58,7 @@ const KINDS = {
           root.querySelector('.on')?.classList.remove('on');
           g.classList.add('on');
           root.querySelector('select').value = i;
-          root.querySelector('.info').textContent = `${s.name}. ${[...s.openings.map(o => t('map.station', {line: `M${o.line}`, date: date(o.opened)})), ...(s.planned ?? []).map(line => words(`planned.${line}`))].join(' ')}`;
+          root.querySelector('.info').textContent = `${s.name}. ${[...s.openings.map(o => t(o.earlier ? 'map.earlier' : 'map.station', {line: title(o.line), date: date(o.opened)})), ...(s.closed ? [t('map.closed', {date: date(s.closed)})] : []), ...(s.planned ?? []).map(line => words(`planned.${line}`))].join(' ')}`;
         };
         root.querySelector('.map').addEventListener('click', e => { const g = e.target.closest('.st'); if (g) pick(g.dataset.i); });
         root.querySelector('select').addEventListener('change', e => { if (e.target.value) pick(e.target.value); });
@@ -98,7 +107,7 @@ for (const region of SITE.regions) {
     kind ??= KINDS[region.kind](region, paths, words, future);
     stops ??= [...new Set([region.from, ...kind.years, region.to, future ?? region.to])].sort((a, b) => a - b);
     root.innerHTML = `<h2>${words('title')}</h2><p class="intro">${words('intro')}</p>
-      <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="img" aria-label="${words('alt')}">${kind.svg()}</svg>
+      <div class="mapwrap" style="--ratio:${paths.w / paths.h}"><svg class="map ${region.kind}" viewBox="0 0 ${paths.w} ${paths.h}" role="img" aria-label="${words('alt')}"${region.scale ? ` style="--scale:${region.scale}"` : ''}>${kind.svg()}</svg>
       <div class="side"><p class="year"></p><label for="${region.id}-year">${t('map.year')}</label>
       <input type="range" id="${region.id}-year" min="${region.from}" max="${future ?? region.to}" value="${year}">
       <button type="button" class="act">${t('map.play')}</button>${kind.panel()}<p class="small">${t('map.data')}: ${region.data.map(key => App.link(SITE.mapData[key], t(`footer.${key}`)) + (key === 'osm' ? ' (ODbL)' : '')).join(', ')}</p></div></div>`;
@@ -108,6 +117,7 @@ for (const region of SITE.regions) {
       slider.value = y;
       root.querySelector('.year').textContent = slider.ariaValueText = y === future ? t('map.planned') : y;
       for (const el of root.querySelectorAll('[data-year]')) el.classList.toggle('hide', +el.dataset.year > y);
+      for (const el of root.querySelectorAll('[data-closed]')) el.classList.toggle('shut', +el.dataset.closed <= y);
       root.querySelector('.map').classList.toggle('ahead', y === future);
       kind.show(root, y);
     };

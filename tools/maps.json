@@ -266,5 +266,162 @@
       {"year": 2022, "id": "ave-murcia", "fast": true, "via": [["Alicante", "Monforte del Cid", "Orihuela", "Murcia"]]},
       {"year": 2023, "id": "ave-asturias", "fast": true, "via": [["La Robla", "Pola de Lena"]]}
     ]
+  },
+  "madrid": {
+    "kind": "city",
+    "bbox": [-3.9, 40.262, -3.42, 40.58],
+    "middle": 40.42,
+    "prefix": "L",
+    "queries": {
+      "metro": "[out:json][timeout:150];(nw[\"railway\"=\"station\"][\"station\"=\"subway\"][\"name\"](40.24,-3.93,40.6,-3.39);way[\"railway\"=\"subway\"][\"service\"!~\".\"](40.24,-3.93,40.6,-3.39);way[\"railway\"=\"construction\"][\"construction\"=\"subway\"][\"ref\"=\"L10\"](40.24,-3.93,40.6,-3.39););out geom;",
+      "planned": "[out:json][timeout:150];(way[\"railway\"=\"construction\"][\"construction\"=\"subway\"][\"ref\"!=\"L10\"](40.24,-3.93,40.6,-3.39););out geom;",
+      "river": "[out:json][timeout:150];(way[\"waterway\"=\"river\"][\"name\"=\"Río Manzanares\"](40.24,-3.93,40.6,-3.39);rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"8\"][\"name\"=\"Madrid\"](40.24,-3.93,40.6,-3.39););out geom;"
+    },
+    "skipRefs": [],
+    "places": {"Chamberí": [-3.69773, 40.43226]},
+    "closed": {"Chamberí": "1966-05-22"},
+    "loops": ["6", "12"],
+    "metro": {
+      "1": [
+        ["2007-04-11", ["Pinar de Chamartín", "Bambú"]],
+        ["2007-03-30", ["Chamartín"]],
+        ["1961-02-06", ["Plaza de Castilla", "Valdeacederas"]],
+        ["1929-03-06", ["Tetuán", "Estrecho", "Alvarado"]],
+        ["1919-10-31", ["Cuatro Caminos"]],
+        ["1919-11-18", ["Ríos Rosas"]],
+        ["1919-11-14", ["Iglesia"]],
+        ["1919-11-18", ["Chamberí"]],
+        ["1919-11-14", ["Bilbao"]],
+        ["1919-11-18", ["Tribunal", "Gran Vía"]],
+        ["1919-10-31", ["Sol"]],
+        ["1921-12-26", ["Tirso de Molina", "Antón Martín", "Estación del Arte"]],
+        ["1988-07-27", ["Atocha"]],
+        ["1923-05-08", ["Menéndez Pelayo", "Pacífico", "Puente de Vallecas"]],
+        ["1962-07-03", ["Nueva Numancia", "Portazgo"]],
+        ["1994-04-07", ["Buenos Aires", "Alto del Arenal", "Miguel Hernández"]],
+        ["1999-03-03", ["Sierra de Guadalupe-Universidad", "Villa de Vallecas", "Congosto"]],
+        ["2007-05-16", ["La Gavia", "Las Suertes", "Valdecarros"]]
+      ],
+      "2": [
+        ["1929-09-10", ["Cuatro Caminos"]],
+        ["1998-10-16", ["Canal"]],
+        ["1925-10-21", ["Quevedo", "San Bernardo", "Noviciado", "Santo Domingo", "Ópera"]],
+        ["1924-06-14", ["Sol", "Sevilla", "Banco de España", "Retiro", "Príncipe de Vergara", "Goya", "Manuel Becerra", "Ventas"]],
+        ["2007-02-16", ["La Elipa"]],
+        ["2011-03-16", ["La Almudena", "Alsacia", "Avenida de Guadalajara", "Las Rosas"]]
+      ],
+      "3": [
+        ["1963-07-17", ["Moncloa"]],
+        ["1941-07-16", ["Argüelles", "Ventura Rodríguez", "Plaza de España", "Callao"]],
+        ["1936-08-08", ["Sol", "Lavapiés", "Embajadores"]],
+        ["1949-03-26", ["Palos de la Frontera", "Delicias"]],
+        ["1951-03-02", ["Legazpi"]],
+        ["2007-04-21", ["Almendrales", "Hospital 12 de Octubre", "San Fermín-Orcasur", "Ciudad de los Ángeles", "Villaverde Bajo - Cruce", "San Cristóbal", "Villaverde Alto"]],
+        ["2025-04-21", ["El Casar"]]
+      ],
+      "4": [
+        ["2007-04-11", ["Pinar de Chamartín", "Manoteras", "Hortaleza"]],
+        ["1998-12-15", ["Parque de Santa María", "San Lorenzo"]],
+        ["1998-04-27", ["Mar de Cristal", "Canillas"]],
+        ["1979-01-05", ["Esperanza", "Arturo Soria", "Avenida de la Paz"]],
+        ["1973-03-27", ["Alfonso XIII", "Prosperidad", "Avenida de América"]],
+        ["1958-10-02", ["Diego de León", "Lista"]],
+        ["1944-03-24", ["Goya", "Velázquez", "Serrano", "Colón", "Alonso Martínez", "Bilbao", "San Bernardo", "Argüelles"]]
+      ],
+      "5": [
+        ["2002-10-22", ["Casa de Campo", "Campamento", "Empalme"]],
+        ["1976-10-29", ["Aluche"]],
+        ["1999-10-27", ["Eugenia de Montijo"]],
+        ["1968-06-06", ["Carabanchel", "Vista Alegre", "Oporto", "Urgel", "Marqués de Vadillo", "Pirámides", "Acacias", "Puerta de Toledo", "La Latina", "Ópera", "Callao"]],
+        ["1970-03-02", ["Gran Vía", "Chueca", "Alonso Martínez", "Rubén Darío", "Núñez de Balboa", "Diego de León", "Ventas"]],
+        ["1970-07-20", ["El Carmen", "Quintana", "Pueblo Nuevo", "Ciudad Lineal"]],
+        ["1980-01-17", ["Suanzes", "Torre Arias", "Canillejas"]],
+        ["2006-11-24", ["El Capricho", "Alameda de Osuna"]]
+      ],
+      "6": [
+        ["1983-06-03", ["Laguna"]],
+        ["1995-05-10", ["Lucero", "Alto de Extremadura", "Puerta del Ángel", "Príncipe Pío", "Argüelles", "Moncloa"]],
+        ["1987-01-13", ["Ciudad Universitaria", "Vicente Aleixandre", "Guzmán el Bueno"]],
+        ["1979-10-11", ["Cuatro Caminos", "Nuevos Ministerios", "República Argentina", "Avenida de América", "Diego de León", "Manuel Becerra", "O'Donnell", "Sainz de Baranda", "Conde de Casal", "Pacífico"]],
+        ["1981-05-07", ["Méndez Álvaro"]],
+        ["2007-01-26", ["Arganzuela-Planetario"]],
+        ["1981-05-07", ["Legazpi", "Usera", "Plaza Elíptica", "Opañel", "Oporto"]],
+        ["1983-06-03", ["Carpetana"]]
+      ],
+      "7": [
+        ["1999-03-29", ["Pitis"]],
+        ["2019-03-23", ["Arroyofresno"]],
+        ["1999-03-29", ["Lacoma", "Avenida de la Ilustración", "Peñagrande", "Antonio Machado"]],
+        ["1999-02-12", ["Valdezarza", "Francos Rodríguez", "Guzmán el Bueno", "Islas Filipinas"]],
+        ["1998-10-16", ["Canal", "Alonso Cano"]],
+        ["1998-03-13", ["Gregorio Marañón"]],
+        ["1975-03-18", ["Avenida de América", "Cartagena", "Parque de las Avenidas", "Barrio de la Concepción"]],
+        ["1974-07-22", ["Pueblo Nuevo", "Ascao", "García Noblejas", "Simancas", "San Blas", "Las Musas"]],
+        ["2007-05-05", ["Estadio Metropolitano", "Barrio del Puerto", "Coslada Central", "La Rambla", "San Fernando", "Jarama", "Henares"]],
+        ["2008-02-07", ["Hospital del Henares"]]
+      ],
+      "8": [
+        ["2002-05-21", ["Nuevos Ministerios", "Colombia"]],
+        ["2007-01-15", ["Pinar del Rey"]],
+        ["1998-06-24", ["Mar de Cristal", "Feria de Madrid"]],
+        ["1999-06-14", ["Aeropuerto T1-T2-T3"]],
+        ["1999-09-07", ["Barajas"]],
+        ["2007-05-03", ["Aeropuerto T4"]]
+      ],
+      "9": [
+        ["2015-03-25", ["Paco de Lucía"]],
+        ["2011-03-28", ["Mirasierra"]],
+        ["1983-06-04", ["Herrera Oria", "Barrio del Pilar", "Ventilla", "Plaza de Castilla"]],
+        ["1983-12-30", ["Duque de Pastrana", "Pío XII", "Colombia", "Concha Espina", "Cruz del Rayo", "Avenida de América"]],
+        ["1986-02-25", ["Núñez de Balboa", "Príncipe de Vergara", "Ibiza"]],
+        ["1980-01-31", ["Sainz de Baranda", "Estrella", "Vinateros", "Artilleros", "Pavones"]],
+        ["1998-12-01", ["Valdebernardo", "Vicálvaro", "San Cipriano", "Puerta de Arganda"]],
+        ["1999-04-07", ["Rivas Urbanizaciones"]],
+        ["2008-07-11", ["Rivas Futura"]],
+        ["1999-04-07", ["Rivas Vaciamadrid", "La Poveda", "Arganda del Rey"]]
+      ],
+      "10": [
+        ["2007-04-26", ["Hospital Infanta Sofía", "Reyes Católicos", "Baunatal", "Manuel de Falla", "Marqués de la Valdavia", "La Moraleja", "La Granja", "Ronda de la Comunicación", "Las Tablas", "Montecarmelo", "Tres Olivos"]],
+        ["1998-01-23", ["Fuencarral", "Begoña", "Chamartín", "Plaza de Castilla", "Cuzco", "Santiago Bernabéu", "Nuevos Ministerios"]],
+        ["1998-01-22", ["Gregorio Marañón"]],
+        ["1981-12-18", ["Alonso Martínez", "Tribunal"]],
+        ["1961-02-06", ["Plaza de España"]],
+        ["1996-12-26", ["Príncipe Pío"]],
+        ["1961-02-06", ["Lago", "Batán"]],
+        ["2002-10-22", ["Casa de Campo", "Colonia Jardín"]],
+        ["2006-12-22", ["Aviación Española"]],
+        ["2003-04-11", ["Cuatro Vientos", "Joaquín Vilumbrales", "Puerta del Sur"]]
+      ],
+      "11": [
+        ["1998-11-16", ["Plaza Elíptica", "Abrantes", "Pan Bendito"]],
+        ["2006-12-18", ["San Francisco", "Carabanchel Alto", "La Peseta"]],
+        ["2010-10-05", ["La Fortuna"]]
+      ],
+      "12": [
+        ["2003-04-11", ["Puerta del Sur", "San Nicasio", "Leganés Central", "Hospital Severo Ochoa", "Casa del Reloj", "Julián Besteiro", "El Carrascal", "El Bercial", "Los Espartales-Coliseum", "El Casar", "Juan de la Cierva", "Getafe Central", "Alonso de Mendoza", "Conservatorio", "Arroyo Culebro", "Parque de los Estados", "Fuenlabrada Central", "Parque Europa", "Hospital de Fuenlabrada", "Loranca", "Manuela Malasaña", "Hospital de Móstoles", "Pradillo", "Móstoles Central", "Universidad Rey Juan Carlos", "Parque Oeste", "Alcorcón Central", "Parque Lisboa"]]
+      ],
+      "R": [
+        ["1925-12-26", ["Ópera", "Príncipe Pío"]]
+      ]
+    },
+    "earlier": [
+      {"line": "2", "from": "1932-09-17", "track": ["Goya", "Lista", "Diego de León"], "stops": ["Lista", "Diego de León"]},
+      {"line": "2", "from": "1964-05-25", "track": ["Ventas", "El Carmen", "Quintana", "Pueblo Nuevo", "Ciudad Lineal"], "stops": ["El Carmen", "Quintana", "Pueblo Nuevo", "Ciudad Lineal"]},
+      {"line": "Suburbano", "from": "1961-02-06", "track": ["Plaza de España", "Príncipe Pío", "Lago", "Batán", "Casa de Campo", "Campamento", "Empalme", "Aluche", "Eugenia de Montijo", "Carabanchel"], "stops": ["Campamento", "Empalme", "Aluche", "Carabanchel"]},
+      {"line": "8", "from": "1982-06-10", "track": ["Fuencarral", "Begoña", "Chamartín", "Plaza de Castilla", "Cuzco", "Santiago Bernabéu", "Nuevos Ministerios"], "stops": ["Fuencarral", "Begoña", "Chamartín", "Plaza de Castilla", "Cuzco", "Santiago Bernabéu", "Nuevos Ministerios"]},
+      {"line": "1", "from": "1923-05-08", "track": ["Estación del Arte", "Atocha", "Menéndez Pelayo"]},
+      {"line": "2", "from": "1929-09-10", "track": ["Quevedo", "Canal", "Cuatro Caminos"]},
+      {"line": "6", "from": "1981-05-07", "track": ["Legazpi", "Arganzuela-Planetario", "Méndez Álvaro"]},
+      {"line": "7", "from": "1999-03-29", "track": ["Pitis", "Arroyofresno", "Lacoma"]},
+      {"line": "8", "from": "2002-05-21", "track": ["Colombia", "Pinar del Rey", "Mar de Cristal"]},
+      {"line": "9", "from": "1999-04-07", "track": ["Rivas Urbanizaciones", "Rivas Futura", "Rivas Vaciamadrid"]},
+      {"line": "10", "from": "2003-04-11", "track": ["Colonia Jardín", "Aviación Española", "Cuatro Vientos"]}
+    ],
+    "planned": {
+      "5": ["Alameda de Osuna", "Aeropuerto T1-T2-T3"],
+      "11": ["Plaza Elíptica", "Palos de la Frontera", "Atocha", "Conde de Casal"]
+    },
+    "unnumbered": true,
+    "rename": {}
   }
 }

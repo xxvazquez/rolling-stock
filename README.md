@@ -16,6 +16,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | --- | --- | --- |
 | Map of Warsaw | Poland | Slide through the years and watch the metro grow, see the future lines at the end of the slider, or tap a station or pick it from a list |
 | Map of Poland | Poland | See the main railway lines appear between 1842 and 1977, and the future ones at the end of the slider |
+| Map of Madrid | Spain | Slide through the years from 1919 and watch twelve metro lines and the short line R grow, or look up when a station opened |
 | Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
 | Night trains | Poland | See which cities you can sleep your way to, abroad and within the country |
 | Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
@@ -141,12 +142,20 @@ A country map can show future railways: list them under `planned` with a `future
 
 A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 
-City maps expect the same layers as Warsaw: river, city border, trams, metro and one suburban line. Planned metro is optional.
+City maps need a river, the city border and the metro. Trams, one suburban line and planned metro are optional. A metro line is a number, shown after the `prefix` of the city, or a letter of its own. In `tools/maps.json` a city can also have:
+
+| Key | What it is for |
+|---|---|
+| `places` | The position of a station that OpenStreetMap does not show as one |
+| `loops` | Lines whose last station joins the first |
+| `earlier` | A stretch older than its stations: `track` in use since `from`, and the `stops` another `line` served first |
+| `closed` | Stations that have closed, with the day |
+| `unnumbered` | Use planned tracks in OpenStreetMap that carry no line number |
 
 **A planned metro line, or one that has opened**
 
 1. Planned stops are listed by line under `planned` in `tools/maps.json`, without dates. When a stretch opens, move its stops to `metro` with the date, and rebuild.
-2. A new line also needs its key in `legend` and `planned` in `data/site.js`, a colour in `css/style.css`, and its words under `regions` in each file in `lang/`.
+2. A new line also needs its key in `legend` and `planned` in `data/site.js`, a colour in `css/style.css` under its prefix and number, and its words under `regions` in each file in `lang/`.
 
 **Before you commit**, run the check. It finds scripts that do not parse, missing translations, photos, credits and map labels, and figures that differ from SOURCES.md.
 

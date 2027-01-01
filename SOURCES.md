@@ -266,6 +266,25 @@ The government's Integrated Rail Network (Zintegrowana Sieć Kolejowa) names abo
 | Kruszwica – Radziejów – Włocławek | [Kuyavia-Pomerania](https://zsk.gov.pl/kujawsko-pomorskie/) |
 | Kraków – Myślenice | [Lesser Poland](https://zsk.gov.pl/malopolskie/) |
 
+## Madrid metro
+
+Opening dates are those of each station on each line. Station places and tracks come from [OpenStreetMap](https://www.openstreetmap.org/copyright). Madrid's transport authority, CRTM, also counts 242 stations open today.
+
+| What | Source |
+|---|---|
+| Opening days up to 2019, stretches that changed line, old lines | [CRTM, historical plan of the network, 2019](https://crtm.es/media/heofhgdi/serie_i_historico_metro_2019_portada.pdf) |
+| Opening days, compared; stretches since 1995 | [Comunidad de Madrid, growth of the metro](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid) |
+| Chamberí, closed on 22 May 1966 | [Metro museums, Chamberí](https://museosmetromadrid.es/wp-content/uploads/2024/11/ficha-chamberi.pdf) |
+| El Casar on line L3, 21 April 2025 | [Comunidad de Madrid](https://www.comunidad.madrid/noticias/2025/04/21/comunidad-madrid-abre-ampliacion-linea-3-getafe-primera-red-metro-ultima-decada) |
+| L11 Plaza Elíptica - Conde de Casal | Under construction, work due to end in 2027 | [Comunidad de Madrid](https://www.comunidad.madrid/infraestructuras/ampliacion-linea-11) |
+| L5 Alameda de Osuna - Aeropuerto T1-T2-T3 | Under construction, work due to end in 2028 | [Comunidad de Madrid](https://www.comunidad.madrid/docs/assets/2025/05/19/ficha_web_-_l5.pdf) |
+| L11 Mar de Cristal - Valdebebas Norte | Works contract authorised in July 2026, not started; named on the page, not drawn | [Comunidad de Madrid](https://www.comunidad.madrid/noticias/2026/07/08/comunidad-madrid-acomete-mayor-ampliacion-metro-legislatura-inversion-880-millones-euros-linea-11) |
+
+- **Which day:** CRTM often gives the day of the ceremony, and service began a day or two later. The map uses the later day where two other official documents agree on it.
+- **Colours:** each line has one colour for all years, close to today's. Stretches that began on another line are drawn in the colour of the line they belong to now, and the station says which line came first.
+- **Not on the map:** the old line 8 between Nuevos Ministerios and Avenida de América, closed in 1996, the first site of Moncloa on line L3, and the light rail lines.
+- **Straight joins:** OpenStreetMap has gaps in the tracks near El Casar, Avenida de América and both extensions, so the map joins them with straight lines.
+
 ## Opening years on the map of Poland
 
 | Lines | Source |
@@ -397,6 +416,8 @@ The network is simplified and distances are rounded.
 
 ## Where sources disagree
 
+- **Madrid metro, opening days:** official lists differ by one to five days for many stations. The circle of line L6 is dated 5, 10 or 11 May 1995; the map uses 10 May.
+- **Madrid metro, larger differences:** for La Elipa the Comunidad de Madrid prints 16 March 2011, the date of the next stretch; the map uses 16 February 2007. For Colonia Jardín it says February 2002, and for Gregorio Marañón on line L7 February 1998, but its own brochures fit October 2002 and March 1998, which the map uses.
 - **TW 6000 tram:** each motor has 218 kW according to the [operator in Hanover](https://www.uestra.de/unternehmen/betrieb-und-technik/fahrzeuge/stadtbahn/), 217 kW elsewhere. The supply is given as 600 or 750 V, so the page gives none.
 - **EN57:** built 1961 to 1993, 1,452 in all according to UTK; from 1962, 1,429 according to Koleje Mazowieckie. The page follows UTK. Seats vary from 188 to 212 between versions; the page shows a train that was not rebuilt.
 - **Valencia to Tarragona:** the Cronología has it in service in 1867, other lists in 1868. The map uses 1867.

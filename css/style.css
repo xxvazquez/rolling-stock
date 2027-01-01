@@ -10,6 +10,7 @@
 --yellow:#f0d06a;--dark:#1d2a22;--brick:#a81c22;--cream:#fbf5e3;
 --paper:light-dark(var(--yellow),#1b2a22);--white:light-dark(var(--cream),#223329);--ink:light-dark(var(--dark),#f1e6c8);--red:light-dark(var(--brick),#f08a7c);
 --block:light-dark(var(--brick),#7c1a1e);--onblock:#fdf3d7;--green:light-dark(#1f4a38,#8cc3a2);--blue:light-dark(#1d4b7a,#8db8e0);--leaf:light-dark(#0f5a32,#7fd3a0);--amber:light-dark(#985500,#f2b45a);--soft:light-dark(#5b5a45,#bdb592);--rail:light-dark(#b9b092,#4c5e52);
+--l1:light-dark(#1f86bd,#58bdec);--l3:light-dark(#c79a00,#f5d948);--l4:light-dark(#84402f,#cf9082);--l5:light-dark(#6d9410,#b0d348);--l6:light-dark(#7d7d7a,#b9bab4);--l7:light-dark(#d85f0c,#ff9a55);--l8:light-dark(#d8559c,#f79acb);--l9:light-dark(#8a1563,#d77fbd);--l10:light-dark(#2b2a86,#9b9cf0);--l12:light-dark(#8b8425,#d3ca6b);
 --r:3px;--bar:48px;--edge:max(16px,3vw,50vw - 700px);--tap:36px;--plate:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;--text:"Poltawski Nowy","Iowan Old Style",Palatino,Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -107,16 +108,17 @@ button{font:inherit;color:inherit}
 input[type=range]{width:100%;height:var(--tap);accent-color:var(--red);margin:0 0 6px;display:block}
 .side .info{min-height:4.7em}
 .legend{padding-top:12px;border-top:2px solid var(--ink)}
-.legend li{display:flex;align-items:center;gap:12px;padding:3px 0;font-size:16px}
+.legend:has(>:nth-child(9)){display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.legend li{display:flex;align-items:center;gap:12px;padding:3px 0;font-size:16px}
 .legend i{width:38px;height:6px;flex:none}
 /* A metro line has one colour, in the map and in the legend. */
 .m1{--line:var(--blue)}.m2{--line:var(--red)}.m3{--line:var(--leaf)}.m4{--line:var(--amber)}
-.legend :is(.m1,.m2){background:var(--line)}.legend :is(.m3,.m4){background:repeating-linear-gradient(90deg,var(--line) 0 10px,transparent 10px 14px)}.legend .tram{background:var(--ink);height:2px}.legend .wkd{background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 13px);height:4px}
+.l1{--line:var(--l1)}.l2{--line:var(--red)}.l3{--line:var(--l3)}.l4{--line:var(--l4)}.l5{--line:var(--l5)}.l6{--line:var(--l6)}.l7{--line:var(--l7)}.l8{--line:var(--l8)}.l9{--line:var(--l9)}.l10{--line:var(--l10)}.l11{--line:var(--leaf)}.l12{--line:var(--l12)}.r{--line:var(--soft)}
+.legend .metro{background:var(--line)}.legend .planned{background:repeating-linear-gradient(90deg,var(--line) 0 10px,transparent 10px 14px)}.legend .tram{background:var(--ink);height:2px}.legend .wkd{background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 13px);height:4px}
 .map path{fill:none;stroke-linejoin:round;stroke-linecap:round}
 .map .river{stroke:light-dark(#9fc0c4,#34545d)}.map .city{stroke:var(--soft);stroke-width:2;stroke-dasharray:2 7}
 .map .tram{stroke:var(--ink);stroke-width:1.7}.map .wkd{stroke:var(--ink);stroke-width:3.5;stroke-dasharray:9 6;stroke-linecap:butt}
-.map :is(.m1,.m2,.m3,.m4){stroke:var(--line);stroke-width:9}.map .planned{stroke-dasharray:12 6;stroke-linecap:butt}
-.map .st{cursor:pointer}.map .st circle.dot{fill:var(--white);stroke:var(--ink);stroke-width:3}.map .st.on circle.dot{fill:var(--paper);stroke-width:5}
+.map .metro{stroke:var(--line);stroke-width:calc(9px*var(--scale,1))}.map .planned{stroke-dasharray:12 6;stroke-linecap:butt}
+.map .st{cursor:pointer}.map .st circle.dot{fill:var(--white);stroke:var(--ink);stroke-width:calc(3px*var(--scale,1))}.map .st.shut circle.dot{fill:var(--ink)}.map .st.on circle.dot{fill:var(--paper);stroke-width:5}
 .map text{fill:var(--ink);font-family:var(--text);font-weight:600;font-size:calc(var(--name)*var(--k,1));paint-order:stroke;stroke:var(--white);stroke-width:calc(5px*var(--k,1));stroke-linejoin:round;pointer-events:none}
 .map .rname{font-style:italic;font-weight:400}
 .mapwrap .hide,.ahead .past{display:none}

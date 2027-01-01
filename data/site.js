@@ -23,10 +23,11 @@ const SITE = {
 
   // country is where the map shows. kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
   // labels: side is where the name sits (left, right, above or below the dot), dx and dy nudge it, minor names are hidden on phones, past ones beside the planned lines.
+  // prefix: what stands before the number of a metro line. scale: how large its dots and lines are drawn, 1 if left out.
   // planned: the lines in the legend of a city that show only at the slider's last stop, after the year in to.
   regions: [
     {
-      id: 'warsaw', country: 'pl', kind: 'city', data: ['osm'], tone: '', from: 1994, to: 2026,
+      id: 'warsaw', country: 'pl', kind: 'city', data: ['osm'], tone: '', from: 1994, to: 2026, prefix: 'M',
       river: {width: 20, x: 625, y: 590},
       legend: ['m1', 'm2', 'm3', 'm4', 'tram', 'wkd'], planned: ['m3', 'm4'],
       labels: {
@@ -45,7 +46,17 @@ const SITE = {
       }
     },
     {
-      id: 'spain', country: 'es', kind: 'country', data: ['osm', 'earth'], tone: '', from: 1848, to: 2026,
+      id: 'madrid', country: 'es', kind: 'city', data: ['osm'], tone: '', from: 1918, to: 2026, prefix: 'L', scale: .6,
+      river: {width: 8, x: 120, y: 200},
+      legend: ['l1', 'l2', 'l3', 'l4', 'l5', 'l6', 'l7', 'l8', 'l9', 'l10', 'l11', 'l12', 'r'],
+      labels: {
+        Valdecarros: {side: 'right'}, 'Villaverde Alto': {side: 'right', dx: 8, minor: true}, 'Casa de Campo': {side: 'left', minor: true},
+        'Alameda de Osuna': {side: 'right', minor: true}, Pitis: {side: 'left'}, 'Hospital del Henares': {side: 'below'}, 'Aeropuerto T4': {side: 'above'}, 'Arganda del Rey': {side: 'left'},
+        'Hospital Infanta Sofía': {side: 'left'}, 'La Fortuna': {side: 'left', minor: true}, 'Hospital de Fuenlabrada': {side: 'below', minor: true}
+      }
+    },
+    {
+      id: 'spain', country: 'es', kind: 'country', data: ['osm', 'earth'], tone: 'white', from: 1848, to: 2026,
       river: {width: 5},
       labels: {
         Portbou: {side: 'left', minor: true}, Vigo: {side: 'above'}, Santiago: {minor: true}, Irún: {minor: true}, Gijón: {minor: true}, Zaragoza: {side: 'left'}, Cádiz: {side: 'left'}, Tarragona: {minor: true, dy: 16}, Albacete: {side: 'above', minor: true}, Ourense: {minor: true},

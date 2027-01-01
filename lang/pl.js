@@ -32,6 +32,7 @@
     opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
     quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
     station: 'Linia {line}: otwarcie {date}.',
+    earlier: 'Najpierw była tu linia {line}: otwarcie {date}.', closed: 'Stację zamknięto {date}.',
     data: 'Dane mapy'
   },
   regions: {
@@ -81,6 +82,17 @@
         'warszawa-lublin': 'Warszawa – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Magistrala Węglowa',
         'radom-tunel': 'Warszawa – Radom, Tunel – Kraków', 'cmk': 'Centralna Magistrala Kolejowa (CMK)'
       }
+    },
+    madrid: {
+      nav: 'Madryt', title: 'Madryt pod ziemią',
+      intro: 'Przesuwaj rok i patrz, jak metro rośnie od ośmiu stacji w 1919 roku, albo dotknij stacji. Na końcu suwaka są dwie linie w rozbudowie.',
+      alt: 'Mapa sieci metra w Madrycie',
+      before: 'Metra jeszcze nie ma. Pierwsza linia ruszy w 1919 roku.',
+      latest: 'Dwanaście linii, krótka linia R i 242 stacje, licząc każdą przesiadkową raz. Linie mają dzisiejsze kolory, także tam, gdzie odcinek należał najpierw do innej linii.',
+      future: 'Odcinki przerywane są w budowie: linia L11 z Plaza Elíptica do Conde de Casal, z końcem prac planowanym na 2027 rok, i linia L5 na lotnisko, planowana na 2028 rok. Przebieg jest przybliżony. Postanowiono też, lecz nie ma tego na mapie: L11 z Mar de Cristal do Valdebebas Norte.',
+      planned: {5: 'Przyszły koniec linii L5. Prace mają się skończyć w 2028 roku.', 11: 'Przyszły odcinek linii L11. Prace mają się skończyć w 2027 roku.'},
+      river: 'Manzanares',
+      legend: {l1: 'Linia L1', l2: 'Linia L2', l3: 'Linia L3', l4: 'Linia L4', l5: 'Linia L5', l6: 'Linia L6', l7: 'Linia L7', l8: 'Linia L8', l9: 'Linia L9', l10: 'Linia L10', l11: 'Linia L11', l12: 'Linia L12', r: 'Linia R'}
     },
     spain: {
       nav: 'Hiszpania', title: 'Od Mataró do dużych prędkości',

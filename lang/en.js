@@ -32,6 +32,7 @@
     opened: 'Opened this year: {names}. Stations so far: {n}.', range: '{first} to {last}',
     quiet: 'No new stations. Stations so far: {n}.',
     station: 'Line {line} opened here on {date}.',
+    earlier: 'Line {line} came here first, on {date}.', closed: 'The station closed on {date}.',
     data: 'Map data'
   },
   regions: {
@@ -81,6 +82,17 @@
         'warszawa-lublin': 'Warsaw – Lublin', 'kutno-konin': 'Kutno – Konin', 'coal-line': 'Coal Trunk Line',
         'radom-tunel': 'Warsaw – Radom, Tunel – Kraków', 'cmk': 'Central Trunk Line (CMK)'
       }
+    },
+    madrid: {
+      nav: 'Madrid', title: 'Madrid underground',
+      intro: 'Move the year to watch the metro grow from eight stations in 1919, or tap a station. The last stop on the slider shows two lines being extended.',
+      alt: 'Map of the Madrid metro network',
+      before: 'No metro yet. The first line opens in 1919.',
+      latest: 'Twelve lines, the short line R and 242 stations, counting each interchange once. Lines have today’s colours, also where a stretch first belonged to another line.',
+      future: 'Dashed stretches are being built: line L11 from Plaza Elíptica to Conde de Casal, with work due to end in 2027, and line L5 to the airport, due to end in 2028. Routes are approximate. Also decided, but not drawn: L11 from Mar de Cristal to Valdebebas Norte.',
+      planned: {5: 'Future end of line L5. Work on the extension is due to end in 2028.', 11: 'Future stretch of line L11. Work is due to end in 2027.'},
+      river: 'Manzanares',
+      legend: {l1: 'Line L1', l2: 'Line L2', l3: 'Line L3', l4: 'Line L4', l5: 'Line L5', l6: 'Line L6', l7: 'Line L7', l8: 'Line L8', l9: 'Line L9', l10: 'Line L10', l11: 'Line L11', l12: 'Line L12', r: 'Line R'}
     },
     spain: {
       nav: 'Spain', title: 'From Mataró to high speed',
