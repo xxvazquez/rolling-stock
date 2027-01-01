@@ -41,7 +41,7 @@
       alt: 'Mapa de la red de tranvía y metro de Varsovia',
       before: 'Todavía no hay metro. Hace once años que se excavan los túneles.',
       latest: 'Dos líneas y 38 estaciones, contando una sola vez la de transbordo. Otras tres, al oeste de Bemowo, ya están construidas y se abrirán previsiblemente a principios de 2027.',
-      future: 'Las líneas discontinuas aún no están abiertas. La M2 ya está construida hasta Karolin. La ciudad quiere empezar las obras de la M3 en 2028 y tener la M4 en 2050 como muy tarde. El trazado puede cambiar.',
+      future: 'Las líneas discontinuas aún no están abiertas. La M2 ya está construida hasta Karolin. La ciudad quiere empezar las obras de la M3 en 2028 y tener la M4 en 2050 como muy tarde. El trazado puede cambiar. También previstas, pero sin dibujar: la M2 hasta Ursus y de Bródno a Marymont, y la M3 de Gocław a Żwirki i Wigury.',
       planned: {2: 'Estación de la M2 ya construida; se abrirá previsiblemente a principios de 2027.', 3: 'Futura línea M3. La ciudad quiere empezar las obras en 2028.', 4: 'Futura línea M4, que la ciudad quiere tener en 2050 como muy tarde.'},
       river: 'Vístula',
       legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Futuro metro M3', m4: 'Futuro metro M4', tram: 'Tranvías hoy', wkd: 'Línea de cercanías WKD hoy'}

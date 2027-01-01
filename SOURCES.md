@@ -125,11 +125,13 @@ Checked on 1 January 2027. Routes and station places come from [OpenStreetMap](h
 | What was checked | Source |
 |---|---|
 | M3: station names, building from 2028 | [City of Warsaw](https://um.warszawa.pl/-/trzecia-linia-metra) |
+| M2 to Ursus, three stations, and Bródno to Marymont, four stations: early design work, route not final | Metro Warszawskie, [Ursus](https://metro.waw.pl/metro-warszawskie/linia-m2/odcinek-3-na-ursus/), [Marymont](https://metro.waw.pl/metro-warszawskie/linia-m2/odcinek-brodno-marymont/) |
+| M3 from Gocław to Żwirki i Wigury, second stage | [Metro Warszawskie, network plan of December 2026](https://metro.waw.pl/metro-warszawskie/linia-m3/przebieg-i-lokalizacja-stacji/) |
 | M4: 23 stations, Tarchomin to Wilanów, by 2050 | [City of Warsaw](https://um.warszawa.pl/-/rozpoczecie-prac-nad-m4) |
 | M4: names of the stations | [Metro Warszawskie](https://metro.waw.pl/metro-warszawskie/linia-m4/m4-przebieg-i-lokalizacja-stacji/), which calls them working names |
 | M2 to Karolin: built, opening due in early 2027 | [City of Warsaw, November 2026](https://um.warszawa.pl/-/budowa-bemowskiego-odcinka-linii-m2-zakonczona-teraz-odbiory-techniczne-nowej-trasy) |
 
-The city also plans a fifth line by 2050. OpenStreetMap has no route for it, so it is not on the map.
+The city also plans a fifth line by 2050. OpenStreetMap has no route for it, nor for the extensions of M2 and the second stage of M3, so they are not on the map. The page names the extensions beside it.
 
 ## Future railways in Poland
 

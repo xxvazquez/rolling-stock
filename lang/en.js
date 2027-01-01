@@ -41,7 +41,7 @@
       alt: 'Map of the Warsaw tram and metro network',
       before: 'No metro yet. Tunnelling has been under way for eleven years.',
       latest: 'Two lines and 38 stations, counting the interchange once. Three more, west of Bemowo, are built and due to open in early 2027.',
-      future: 'Dashed lines are not open yet. M2 is built as far as Karolin. The city wants to start building M3 in 2028 and to have M4 by 2050. Routes may change.',
+      future: 'Dashed lines are not open yet. M2 is built as far as Karolin. The city wants to start building M3 in 2028 and to have M4 by 2050. Routes may change. Also planned, but not drawn: M2 on to Ursus and from Bródno to Marymont, and M3 on from Gocław to Żwirki i Wigury.',
       planned: {2: 'Built, and due to open on line M2 in early 2027.', 3: 'Future line M3. The city wants to start building in 2028.', 4: 'Future line M4, which the city wants to have by 2050.'},
       river: 'Vistula',
       legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Metro M3, future', m4: 'Metro M4, future', tram: 'Trams today', wkd: 'WKD suburban line today'}

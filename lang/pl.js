@@ -41,7 +41,7 @@
       alt: 'Mapa sieci tramwajowej i metra w Warszawie',
       before: 'Metra jeszcze nie ma. Tunele drąży się od jedenastu lat.',
       latest: 'Dwie linie i 38 stacji, licząc przesiadkową raz. Trzy kolejne, na zachód od Bemowa, są już zbudowane i mają zostać otwarte na początku 2027 roku.',
-      future: 'Linie przerywane nie są jeszcze otwarte. M2 zbudowano już do Karolina. Budowę M3 miasto chce zacząć w 2028 roku, a M4 mieć do 2050 roku. Przebieg może się zmienić.',
+      future: 'Linie przerywane nie są jeszcze otwarte. M2 zbudowano już do Karolina. Budowę M3 miasto chce zacząć w 2028 roku, a M4 mieć do 2050 roku. Przebieg może się zmienić. W planach, lecz nie na mapie: M2 do Ursusa i z Bródna na Marymont oraz M3 z Gocławia do stacji Żwirki i Wigury.',
       planned: {2: 'Stacja linii M2 jest zbudowana i ma zostać otwarta na początku 2027 roku.', 3: 'Przyszła linia M3. Miasto chce zacząć budowę w 2028 roku.', 4: 'Przyszła linia M4. Miasto chce ją mieć do 2050 roku.'},
       river: 'Wisła',
       legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Przyszłe metro M3', m4: 'Przyszłe metro M4', tram: 'Tramwaje dziś', wkd: 'Podmiejska linia WKD dziś'}
