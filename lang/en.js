@@ -3,6 +3,7 @@
   label: 'English',
   locale: 'en-GB',
   title: 'Wagonarium',
+  pageTitle: 'Wagonarium: trams, metros and trains of Poland and Spain',
   skip: 'Skip to the content',
   trouble: 'This part did not load. Reload the page to try again.',
   subtitle: 'An illustrated register of the trams, metros and trains of Poland and Spain',

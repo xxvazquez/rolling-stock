@@ -24,7 +24,7 @@ function mark() {
 }
 
 App.view(null, () => {
-  document.title = t('title');
+  document.title = t('pageTitle');
   // data-t fills the text of an element; data-t-placeholder, data-t-alt, data-t-title and data-t-aria-label fill an attribute.
   for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
   for (const name of ['placeholder', 'alt', 'title', 'aria-label'])

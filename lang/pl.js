@@ -3,6 +3,7 @@
   label: 'Polski',
   locale: 'pl-PL',
   title: 'Wagonarium',
+  pageTitle: 'Wagonarium: tramwaje, metro i pociągi Polski i Hiszpanii',
   skip: 'Przejdź do treści',
   trouble: 'Ta część się nie wczytała. Odśwież stronę, aby spróbować ponownie.',
   subtitle: 'Ilustrowany rejestr tramwajów, metra i pociągów Polski i Hiszpanii',

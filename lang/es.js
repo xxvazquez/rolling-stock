@@ -3,6 +3,7 @@
   label: 'Español',
   locale: 'es-ES',
   title: 'Wagonarium',
+  pageTitle: 'Wagonarium: tranvías, metros y trenes de Polonia y España',
   skip: 'Ir al contenido',
   trouble: 'Esta parte no se ha cargado. Vuelve a cargar la página para intentarlo de nuevo.',
   subtitle: 'Registro ilustrado de los tranvías, metros y trenes de Polonia y España',
