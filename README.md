@@ -148,14 +148,6 @@ City maps expect the same layers as Warsaw: river, city border, trams, metro and
 node tools/check.mjs
 ```
 
-## Privacy
-
-- The page loads nothing from other servers until someone presses Play on a film. Then YouTube's player loads from `youtube-nocookie.com`. The data check fails if `index.html` or the stylesheet asks another server for a file.
-- It sets no cookies. The browser keeps the chosen language and country and the best quiz score in local storage.
-- GitHub logs visitors' IP addresses as the host. The About section tells visitors all of this under `about.privacy` in `lang/`; change it there when the page starts to load or store anything else.
-
-## Sources
-
 For a change to scripts or styles, also run the browser tests. They open, close and link records and sections in Google Chrome or Chromium, by mouse and by touch, and take about ten seconds.
 
 ```bash
@@ -163,6 +155,14 @@ node tools/browser.mjs
 ```
 
 Both need [Node.js](https://nodejs.org/) 22 or newer and install nothing. The check also needs Python 3, to read the map builder.
+
+## Privacy
+
+- The page loads nothing from other servers until someone presses Play on a film. Then YouTube's player loads from `youtube-nocookie.com`. The data check fails if `index.html` or the stylesheet asks another server for a file.
+- It sets no cookies. The browser keeps the chosen language and country and the best quiz score in local storage.
+- GitHub logs visitors' IP addresses as the host. The About section tells visitors all of this under `about.privacy` in `lang/`; change it there when the page starts to load or store anything else.
+
+## Sources
 
 Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and museums. [SOURCES.md](SOURCES.md) lists what was checked where, what has no official source yet, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
 
