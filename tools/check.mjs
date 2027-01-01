@@ -1,5 +1,6 @@
-// Checks the data before a commit: node tools/check.mjs
-// Languages must have the same keys and placeholders, and every photo, credit, vehicle, event and map line must match up.
+// Checks the scripts and the data before a commit: node tools/check.mjs
+// Every script must parse. Languages must have the same keys and placeholders, and every photo, credit, vehicle, event and map line must match up.
+import {spawnSync} from 'node:child_process';
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
@@ -7,14 +8,32 @@ import vm from 'node:vm';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = path => readFileSync(root + path, 'utf8');
 const page = read('index.html');
-const files = [...page.matchAll(/<script src="((?:lang|data)\/[^"]+)"/g)].map(m => m[1]);
+const problems = [];
+const need = (ok, text) => { if (!ok) problems.push(text); };
+
+// The page loads every script of these folders, and a script that does not parse stops the check here.
+const loaded = [...page.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
+for (const folder of ['lang', 'data', 'js']) for (const file of readdirSync(root + folder)) need(loaded.includes(`${folder}/${file}`), `${folder}/${file} is not loaded by index.html`);
+for (const file of loaded) need(existsSync(root + file), `index.html loads ${file}, which does not exist`);
+const parses = (code, file) => { try { new vm.Script(code, {filename: file}); } catch (error) { need(false, `${error.stack.split('\n')[0]}: ${error.message}`); } };
+for (const file of loaded.filter(file => existsSync(root + file))) parses(read(file), file);
+for (const [, code] of page.matchAll(/<script>([^]*?)<\/script>/g)) parses(code, 'index.html, script in the page');
+for (const file of readdirSync(root + 'tools')) {
+  const command = file.endsWith('.mjs') ? [process.execPath, '--check', root + 'tools/' + file] : file.endsWith('.py') ? ['python3', '-c', 'import ast, sys; ast.parse(open(sys.argv[1], encoding="utf-8").read(), sys.argv[1])', root + 'tools/' + file] : null;
+  if (!command) continue;
+  const {status, stderr, error} = spawnSync(command[0], command.slice(1), {encoding: 'utf8'});
+  need(status === 0, `tools/${file} does not parse:\n${error?.message ?? stderr.trim()}`);
+}
+if (problems.length) {
+  console.log(problems.join('\n'));
+  process.exit(1);
+}
+
+const files = loaded.filter(file => /^(?:lang|data)\//.test(file));
 const box = vm.createContext({});
 vm.runInContext('globalThis.window = globalThis', box);
 files.forEach(file => vm.runInContext(read(file), box, {filename: file}));
 const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, TRAMS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, TRAMS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS})', box);
-
-const problems = [];
-const need = (ok, text) => { if (!ok) problems.push(text); };
 
 // Flattens a language into "path: placeholders". City names are optional translations, so they are left out.
 function shape(node, path = '', out = new Map()) {
@@ -23,7 +42,6 @@ function shape(node, path = '', out = new Map()) {
   return out;
 }
 const base = shape(I18N[SITE.language]);
-for (const file of readdirSync(root + 'lang')) need(files.includes(`lang/${file}`), `lang/${file} is not loaded by index.html`);
 for (const code of Object.keys(I18N)) {
   const words = shape(I18N[code]);
   for (const [path, marks] of base) need(words.get(path) === marks, `${code}${path}: ${words.has(path) ? 'placeholders differ' : 'missing'}`);

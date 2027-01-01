@@ -134,7 +134,7 @@ City maps expect the same layers as Warsaw: river, city border, trams, metro and
 1. Planned stops are listed by line under `planned` in `tools/maps.json`, without dates. When a stretch opens, move its stops to `metro` with the date, and rebuild.
 2. A new line also needs its key in `legend` and `planned` in `data/site.js`, a colour in `css/style.css`, and its words under `regions` in each file in `lang/`.
 
-**Before you commit**, run the data check. It finds missing translations, photos, credits and map labels.
+**Before you commit**, run the check. It finds scripts that do not parse, missing translations, photos, credits and map labels.
 
 ```bash
 node tools/check.mjs
