@@ -70,7 +70,7 @@
         centre: ['Magistrala Północ-Południe', 'Kutno – Łódź – Bełchatów – Radomsko – Częstochowa.'],
         short: ['Krótsze linie', 'Kraków – Myślenice, Kruszwica – Włocławek, Trzebiatów – Kamień Pomorski, Tomaszów – Piotrków i Wieluń – Bełchatów.']
       },
-      cities: {},
+      cities: {München: 'Monachium', Wien: 'Wiedeń', Praha: 'Praga', Budapest: 'Budapeszt'},
       lines: {
         'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
         'warszawa-grodzisk': 'Warszawa – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
@@ -104,6 +104,12 @@
         'ave-burgos': 'Valladolid – Burgos, duże prędkości', 'ave-murcia': 'Alicante – Murcia, duże prędkości', 'ave-asturias': 'La Robla – Pola de Lena, duże prędkości'
       }
     }
+  },
+  nights: {
+    nav: 'Nocne pociągi', title: 'Polska nocą',
+    intro: 'Wsiadasz wieczorem, a budzisz się nad morzem, w górach albo w innym kraju. Wagon sypialny ma przedziały dla jednej, dwóch lub trzech osób, kuszetka dla czterech lub sześciu. Konduktor budzi przed stacją docelową.',
+    abroad: 'Za granicę', home: 'Przez Polskę', stops: 'Po drodze: {cities}.',
+    source: 'Wybrane trasy, obsługiwane w obie strony. Sprawdzono {date} na stronach {operator}. Trasy i terminy się zmieniają, więc przed podróżą zajrzyj tam ponownie.'
   },
   stations: {
     nav: 'Dworce i stacje', title: 'Stacje warte postoju',

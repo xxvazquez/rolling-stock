@@ -17,6 +17,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | Map of Warsaw | Poland | Slide through the years and watch the metro grow, see the future lines at the end of the slider, or tap a station or pick it from a list |
 | Map of Poland | Poland | See the main railway lines appear between 1842 and 1977, and the future ones at the end of the slider |
 | Map of Spain | Spain | Follow mainland lines from Barcelona to Mataró in 1848 to the Pajares tunnels in 2023 |
+| Night trains | Poland | See which cities you can sleep your way to, abroad and within the country |
 | Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
 | The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
@@ -54,6 +55,7 @@ css/style.css       all styling, light and dark
 lang/               every word on the page, one file per language
 data/site.js        settings: countries, maps, race, links, default language
 data/vehicles.js    figures for each vehicle, and the dates of the chronicle
+data/nights.js      night trains: routes, names and the day they were checked
 data/stations.js    the stations section: order, years and photos
 data/trams.js       Warsaw tram numbers by series, from the first electric cars to today
 data/interiors.js   the interiors gallery: photos and the vehicles they belong to
@@ -99,6 +101,12 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Add the photo and its credit as for a vehicle.
 2. Add a line to `data/stations.js`.
 3. Add the name, text and facts under `stations.items` in each file in `lang/`.
+
+**A night train**
+
+1. Take the route from PKP Intercity and add a line to `data/nights.js`. List what was read where in SOURCES.md.
+2. Check the other routes there too, and change `read` to that day.
+3. If a new city has another name in a language, add it under `regions.poland.cities` in that file in `lang/`.
 
 **A film**
 

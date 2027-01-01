@@ -3,7 +3,7 @@
 const {$, t, link, LINKS} = App;
 const regions = SITE.regions.map(r => r.id);
 // The menu names groups of neighbouring sections; the footer lists every section.
-const MENU = {maps: [...regions, 'stations'], works: ['works'], register: ['register', 'inside', 'compare'], games: ['race', 'journey', 'quiz'], history: ['films', 'chronicle']};
+const MENU = {maps: [...regions, 'nights', 'stations'], works: ['works'], register: ['register', 'inside', 'compare'], games: ['race', 'journey', 'quiz'], history: ['films', 'chronicle']};
 const sections = [...Object.values(MENU).flat(), 'about'];
 const shown = ids => ids.filter(id => $(id) && !$(id).hidden);
 // Named in the privacy text in place of its {marks}.

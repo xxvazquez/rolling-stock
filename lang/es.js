@@ -70,7 +70,7 @@
         centre: ['Línea troncal norte–sur', 'Kutno – Łódź – Bełchatów – Radomsko – Częstochowa.'],
         short: ['Líneas más cortas', 'Cracovia – Myślenice, Kruszwica – Włocławek, Trzebiatów – Kamień Pomorski, Tomaszów – Piotrków y Wieluń – Bełchatów.']
       },
-      cities: {Warszawa: 'Varsovia', Kraków: 'Cracovia', Wrocław: 'Breslavia'},
+      cities: {Warszawa: 'Varsovia', Kraków: 'Cracovia', Wrocław: 'Breslavia', München: 'Múnich', Wien: 'Viena', Praha: 'Praga', Salzburg: 'Salzburgo'},
       lines: {
         'wroclaw-olawa': 'Breslavia – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
         'warszawa-grodzisk': 'Varsovia – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
@@ -104,6 +104,12 @@
         'ave-burgos': 'Valladolid – Burgos, alta velocidad', 'ave-murcia': 'Alicante – Murcia, alta velocidad', 'ave-asturias': 'La Robla – Pola de Lena, alta velocidad'
       }
     }
+  },
+  nights: {
+    nav: 'Trenes nocturnos', title: 'Polonia de noche',
+    intro: 'Subes por la tarde y despiertas junto al mar, en la montaña o en otro país. El coche cama tiene compartimentos para una, dos o tres personas; el de literas, para cuatro o seis. El encargado del coche te despierta antes de tu parada.',
+    abroad: 'Al extranjero', home: 'Por Polonia', stops: 'De camino: {cities}.',
+    source: 'Una selección de rutas, en ambos sentidos. Consultado el {date} en {operator}. Las rutas y las fechas cambian: compruébalas allí antes de viajar.'
   },
   stations: {
     nav: 'Estaciones', title: 'Estaciones con parada obligada',

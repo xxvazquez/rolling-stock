@@ -70,7 +70,7 @@
         centre: ['North–South Trunk Line', 'Kutno – Łódź – Bełchatów – Radomsko – Częstochowa.'],
         short: ['Shorter lines', 'Kraków – Myślenice, Kruszwica – Włocławek, Trzebiatów – Kamień Pomorski, Tomaszów – Piotrków and Wieluń – Bełchatów.']
       },
-      cities: {Warszawa: 'Warsaw'},
+      cities: {Warszawa: 'Warsaw', München: 'Munich', Wien: 'Vienna', Praha: 'Prague'},
       lines: {
         'wroclaw-olawa': 'Wrocław – Oława', 'olawa-brzeg': 'Oława – Brzeg', 'brzeg-opole': 'Brzeg – Opole',
         'warszawa-grodzisk': 'Warsaw – Grodzisk', 'grodzisk-lowicz': 'Grodzisk – Skierniewice – Łowicz',
@@ -104,6 +104,12 @@
         'ave-burgos': 'Valladolid – Burgos, high speed', 'ave-murcia': 'Alicante – Murcia, high speed', 'ave-asturias': 'La Robla – Pola de Lena, high speed'
       }
     }
+  },
+  nights: {
+    nav: 'Night trains', title: 'Poland by night',
+    intro: 'Board in the evening, wake up by the sea, in the mountains or in another country. A sleeping car has compartments for one to three people, a couchette car for four or six. The attendant wakes you before your stop.',
+    abroad: 'Across the border', home: 'Across Poland', stops: 'On the way: {cities}.',
+    source: 'A selection of routes, which run both ways. Read on {date} at {operator}. Routes and dates change, so check there before you travel.'
   },
   stations: {
     nav: 'Stations', title: 'Stations worth the stop',

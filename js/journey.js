@@ -9,7 +9,7 @@ const NOW = Math.max(...Object.keys(years));
 let {year, from, to} = JOURNEY.start;
 let trip = []; // legs taken so far
 
-const name = city => t('regions.poland.cities')[city] ?? city;
+const name = App.city;
 const zone = (city, y) => Object.keys(years[y].zones).find(key => years[y].zones[key].includes(city));
 
 const rough = hours => Math.round(hours * 12) * 5; // an estimate, so to the nearest five minutes

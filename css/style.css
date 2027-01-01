@@ -17,7 +17,7 @@ html{scroll-behavior:smooth;scroll-padding-top:var(--bar)}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--text);overflow-x:clip}
 img,svg{max-width:100%;display:block}
 /* Lists that are laid out as rows, cards or links carry no marks. */
-:where(.legend,.lines,.gallery,.ages,#keys,#lanes,#punches,#events,#reels,#newsreels,#tram-found ul,.foot ul){list-style:none;margin:0;padding:0}
+:where(.legend,.lines,.gallery,.ages,#keys,#lanes,#punches,#events,#reels,#newsreels,#tram-found ul,#night-routes ul,.foot ul){list-style:none;margin:0;padding:0}
 img,.pic,.map,.card,dialog{border-radius:var(--r)}
 h1,h2,h3{font-family:var(--plate);font-weight:400;line-height:1;margin:0}
 h2{font-size:clamp(36px,4vw,46px)}
@@ -32,7 +32,7 @@ a{color:inherit}
 /* Wide running text is straight on both edges. Long words break by the rules of the page's language. */
 p,li,figcaption,dd.note{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:5 2 2}
 /* In a narrow column that would leave wide gaps, so the right edge is free there. */
-:is(.side,.gallery,.lab,.dgrid,.playlist,#events,#numbers,.foot) :is(p,li,figcaption){text-align:start;hyphens:manual;-webkit-hyphens:manual}
+:is(.side,.gallery,.lab,.dgrid,.playlist,#events,#numbers,#night-routes,.foot) :is(p,li,figcaption){text-align:start;hyphens:manual;-webkit-hyphens:manual}
 h1,h2,h3,h4,b,button,label,dt{text-align:start;hyphens:manual;-webkit-hyphens:manual}button{text-align:center}
 
 /* The first stop for the keyboard; out of sight until it has focus. */
@@ -158,6 +158,12 @@ input[type=range]{width:100%;height:var(--tap);accent-color:var(--red);margin:0 
 .length .bar{margin-top:4px}
 /* A length or a time drawn to scale: the pale line is the longest one. */
 .bar{display:block;height:4px;background:linear-gradient(var(--ink),var(--ink)) 0 0/var(--part) 100% no-repeat var(--rail)}
+
+/* night trains */
+#night-routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(16px,2vw,24px)}
+#night-routes .slip{padding:clamp(16px,2vw,24px)}#night-routes h3{font-size:28px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+#night-routes li{padding:8px 0;border-bottom:1px solid var(--rail);line-height:1.35}#night-routes li:last-child{border:0;padding-bottom:0}
+#night-routes b{display:block;font:24px/1.1 var(--plate)}#night-source{margin:16px 0 0}
 
 /* stations and interiors */
 .gallery{margin-top:16px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 24px}

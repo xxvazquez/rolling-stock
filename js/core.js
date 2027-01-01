@@ -27,6 +27,8 @@ const App = (() => {
   const bar = (part, whole) => `<i class="bar" style="--part:${part / whole * 100}%"></i>`;
   const date = iso => new Date(`${iso}T12:00`).toLocaleDateString(I18N[lang].locale, {day: 'numeric', month: 'long', year: 'numeric'});
 
+  // The name of a city on a route from Poland in the current language.
+  const city = name => t('regions.poland.cities')[name] ?? name;
   // Whether a thing belongs to the chosen country. Without a country it is Polish; 'both' shows everywhere.
   const local = ({country: home = 'pl'}) => home === country || home === 'both';
   // Figures from data/vehicles.js joined with the words of the current language.
@@ -113,6 +115,6 @@ const App = (() => {
     start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); follow('country', country); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
-    LINKS, UNITS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
+    LINKS, UNITS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, city, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
   };
 })();

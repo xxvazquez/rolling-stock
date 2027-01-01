@@ -33,7 +33,7 @@ const files = loaded.filter(file => /^(?:lang|data)\//.test(file));
 const box = vm.createContext({});
 vm.runInContext('globalThis.window = globalThis', box);
 files.forEach(file => vm.runInContext(read(file), box, {filename: file}));
-const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, TRAMS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, TRAMS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS})', box);
+const {I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, TRAMS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS, NIGHTS} = vm.runInContext('({I18N, SITE, VEHICLES, CHRONICLE, CREDITS, INTERIORS, STATIONS, TRAMS, FILMS, NEWSREELS, MAPS, JOURNEY, DRAWINGS, NIGHTS})', box);
 
 // Flattens a language into "path: placeholders". City names are optional translations, so they are left out.
 function shape(node, path = '', out = new Map()) {
@@ -150,6 +150,10 @@ for (const {id, kind, labels, from, to} of SITE.regions) {
   if (kind === 'city') for (const [, line] of MAPS[id].planned?.stations ?? []) need(words.regions[id].planned?.[line], `map ${id}: future line M${line} has no text`);
   if (kind === 'country') for (const [, line] of MAPS[id].lines) need(words.regions[id].lines[line], `map ${id}: line ${line} has no name`);
 }
+
+const nights = NIGHTS.routes.map(r => r.ends.join(' - '));
+need(new Set(nights).size === nights.length, 'night trains: a route is listed twice');
+for (const {train, ends, stops} of NIGHTS.routes) need(train && ends.length === 2 && new Set([...ends, ...stops]).size === stops.length + 2, `night train ${train}: it needs a name, two ends and no city twice`);
 
 const towns = Object.keys(JOURNEY.cities);
 for (const town of towns) need(MAPS.poland.cities.some(c => c[0] === town), `journey: ${town} is not on the map of Poland`);
