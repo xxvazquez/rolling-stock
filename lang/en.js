@@ -374,7 +374,7 @@
       facts: [
         'PKP received 255 of them after the First World War.',
         'After the Second World War PKP had 429.',
-        'In the class code, O means passenger train and k means the 2-3-0 wheel arrangement.'
+        'In the class code, O means passenger train and k means the 4-6-0 wheel arrangement.'
       ],
       heard: 'Engine 38 2267 of the same class passes a platform in Germany in 2014. It never ran as a Polish Ok1.'
     },

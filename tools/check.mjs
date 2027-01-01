@@ -50,11 +50,13 @@ for (const code of Object.keys(I18N)) {
 
 // A translation gives the same figures. Spanish counts billions in thousands of millions, so 1.5 billion is read as 1500.
 const figures = text => (text.replace(/(\d)[.,](\d) (?:billion|miliard)/g, (_, a, b) => `${a}${b}00 `).replace(/(\d)[\s.,](?=\d{3}(?!\d))/g, '$1').match(/\d+(?:[.,:]\d+)?/g) ?? []).map(n => n.replace(',', '.')).sort().join(' ');
+// English counts the wheels of a steam engine and the other languages its axles, so 4-6-0 is read as 2-3-0.
+const axles = text => text.replace(/\b\d-\d\d?-\d\b/g, wheels => wheels.split('-').map(n => n / 2).join('-'));
 function sameFigures(node, other, path) {
-  if (typeof node === 'string') need(figures(node) === figures(other ?? ''), `${path}: the figures differ from ${SITE.language}`);
+  if (typeof node === 'string') need(figures(axles(node)) === figures(other ?? ''), `${path}: the figures differ from ${SITE.language}`);
   else for (const key of Object.keys(node)) sameFigures(node[key], other?.[key], `${path}/${key}`);
 }
-for (const code of Object.keys(I18N)) for (const part of ['vehicles', 'events', 'stations']) sameFigures(I18N[SITE.language][part], I18N[code][part], `${code}/${part}`);
+for (const code of Object.keys(I18N).filter(code => code !== SITE.language)) for (const part of ['vehicles', 'events', 'stations']) sameFigures(I18N[SITE.language][part], I18N[code][part], `${code}/${part}`);
 
 const words = I18N[SITE.language];
 const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.id ?? e.y));
