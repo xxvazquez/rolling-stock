@@ -125,11 +125,16 @@ async function open({send, listeners}, path, touch) {
   const tapTwice = async (point, gap) => {
     const start = performance.now();
     await press(point);
-    await wait(gap - (performance.now() - start));
+    await wait(Math.max(0, gap - (performance.now() - start)));
     await press(point, 2);
   };
-  // Nobody presses Back and Forward faster than this.
-  const history = async step => { await ask(`history.go(${step})`); await wait(150); };
+  // Nobody presses Back and Forward before the address has changed, or faster than this.
+  const history = async step => {
+    const from = await ask('location.href');
+    await ask(`history.go(${step})`);
+    await until(`location.href !== ${JSON.stringify(from)}`, `${step < 0 ? 'Back' : 'Forward'} did not change the address`);
+    await wait(150);
+  };
   const isOpen = (id, what) => until(`document.getElementById('dossier').open && location.hash === '#vehicle-${id}'`, what);
   const isShut = what => until(`!document.getElementById('dossier').open && !location.hash.startsWith('#vehicle-')`, what);
   await go(path);
@@ -170,6 +175,7 @@ async function cardUnderClose(tab) {
 // Each journey runs in a fresh browser, once by mouse and once by touch.
 const JOURNEYS = {
   'Close returns to the same place': async tab => {
+    await tab.go('#register');
     await tab.into(`${CARD}:nth-of-type(5)`);
     const id = await tab.ask(`document.querySelector('${CARD}:nth-of-type(5)').dataset.dossier`), place = await tab.ask('Math.round(scrollY)');
     await tab.tap(`#cards [data-dossier="${id}"]`);
@@ -200,6 +206,14 @@ const JOURNEYS = {
     await tab.until(`location.hash.startsWith('#vehicle-') && location.hash !== '#vehicle-${id}'`, 'Later did not move to the next record');
     await tab.history(-1);
     await tab.isShut('Back after Later did not close the record');
+    await wait(600);
+    await tab.tap(CARD);
+    await tab.isOpen(id, 'The record did not open again');
+    await tab.tap(CLOSE);
+    await tab.isShut('Close did not close the record');
+    await wait(150);
+    await tab.history(1);
+    await tab.isOpen(id, 'Forward after Close did not open the record');
   },
   'Links open a section or a record': async tab => {
     for (const id of ['register', 'quiz', 'warsaw', 'journey']) {
@@ -208,6 +222,9 @@ const JOURNEYS = {
     }
     await tab.go('?country=es#journey');
     await tab.until(`App.country === 'pl' && !document.getElementById('journey').hidden`, 'A link to a Polish section did not open Poland');
+    await tab.go('?country=es');
+    await tab.ask(`location.hash = '#journey'`);
+    await tab.until(`App.country === 'pl' && Math.abs(document.getElementById('journey').getBoundingClientRect().top) < 120`, 'A link followed on the Spanish page did not open the Polish section');
     await tab.go('?country=pl#vehicle-s103');
     await tab.isOpen('s103', 'A link to a record did not open it');
     same(await tab.ask('App.country'), 'es', 'Country of a linked Spanish record');
