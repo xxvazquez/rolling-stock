@@ -59,6 +59,8 @@ function sameFigures(node, other, path) {
 for (const code of Object.keys(I18N).filter(code => code !== SITE.language)) for (const part of ['vehicles', 'events', 'stations']) sameFigures(I18N[SITE.language][part], I18N[code][part], `${code}/${part}`);
 
 const words = I18N[SITE.language];
+// The page's own title and the one shown for shared links stand in index.html, because they are read before any script runs.
+for (const tag of [`<title>${words.pageTitle}</title>`, `<meta property="og:title" content="${words.pageTitle}">`]) need(page.includes(tag), `index.html: the title differs from pageTitle in lang/${SITE.language}.js`);
 const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.id ?? e.y));
 need(new Set(ids).size === ids.length, 'two vehicles share an id');
 for (const id of ids) need(words.vehicles[id], `vehicle ${id}: no text`);
