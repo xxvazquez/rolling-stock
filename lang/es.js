@@ -255,7 +255,7 @@
     sourcesTitle: 'Fuentes',
     sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 y enero de 2027 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
     sourcesList: 'lista de fuentes (en inglés)',
-    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados. Las grabaciones de sonido también vienen de allí.',
+    pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados. Las grabaciones de sonido proceden de Wikimedia Commons y Freesound, y algunas están acortadas.',
     credits: 'Créditos de imágenes y sonidos',
     ticketAlt: 'Abono impreso de los tranvías de Varsovia con los datos del titular, 1917',
     ticket: 'Abono de primera clase de los tranvías de Varsovia, válido hasta finales de junio de 1917',
@@ -476,7 +476,8 @@
         'En invierno, el calor de los motores y las resistencias calentaba a los viajeros.',
         'Su último día de servicio regular fue el 31 de diciembre de 2012.',
         'La fotografía muestra uno en la línea turística 36 en 2019.'
-      ]
+      ],
+      heard: 'Un tranvía llega a una parada de Varsovia y arranca con el autor de la grabación a bordo.'
     },
     en57: {
       where: 'Toda Polonia',
@@ -485,7 +486,8 @@
         'Se diseñó para dar servicio tanto a andenes bajos como altos.',
         'Los aficionados lo llaman kibel, «retrete» en jerga, y lo dicen con cariño.',
         'Muchos se han reformado con motores nuevos que suben la velocidad máxima a 120 km/h.'
-      ]
+      ],
+      heard: 'Un tren avanza despacio hacia la nave de reparaciones.'
     },
     eu07: {
       where: 'Toda Polonia',
@@ -670,7 +672,8 @@
         'Los coches 1 a 3 son los originales. Los coches 20 a 24 vinieron de Lisboa; en la foto aparece el número 21.',
         'El ancho de vía es de 914 mm, es decir, tres pies ingleses.',
         'En su día no solo llevó personas: también pescado, carbón, e incluso minas y torpedos.'
-      ]
+      ],
+      heard: 'En la plataforma entre dos coches, de camino del puerto a Sóller.'
     },
     pcc: {
       where: 'Madrid',
@@ -706,7 +709,8 @@
       facts: [
         'La velocidad máxima es de 140 o 160 km/h, según la versión.',
         'Se fabricó durante doce años y se construyeron 265.'
-      ]
+      ],
+      heard: 'La bocina de una locomotora al pasar por el apeadero de Universidad, en Valladolid.'
     },
     r440: {
       where: 'Cercanías y regionales de toda España',

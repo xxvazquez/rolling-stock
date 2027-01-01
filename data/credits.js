@@ -1,4 +1,4 @@
-// Picture and sound credits, one per file in photos/ and sounds/, plus the engraving in the logo (img/engine.png) and the drawings in data/drawings.js (d_*). All come from Wikimedia Commons.
+// Picture and sound credits, one per file in photos/ and sounds/, plus the engraving in the logo (img/engine.png) and the drawings in data/drawings.js (d_*). All come from Wikimedia Commons, and some sounds from Freesound.
 const CREDITS = {
  "engine": {
   "title": "Early steam locomotive pulling open passenger carriages (Kolej zelazna), ca. 1840-1850 engraving (Polona G.5578-I).jpg",
@@ -796,5 +796,33 @@ const CREDITS = {
   "lic": "CC BY 4.0",
   "licurl": "https://creativecommons.org/licenses/by/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:WWS_Ntram8211carinterior.ogg"
+ },
+ "t13n": {
+  "title": "Tram Konstal 13N Warsaw",
+  "by": "MaciekKubera",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://freesound.org/people/MaciekKubera/sounds/790967/"
+ },
+ "en57": {
+  "title": "Vintage polish train, type EN57 - slow pass",
+  "by": "alexdarek",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://freesound.org/people/alexdarek/sounds/697983/"
+ },
+ "soller": {
+  "title": "Tram Port-de-Soller - Soller",
+  "by": "SKrafft",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://freesound.org/people/SKrafft/sounds/681373/"
+ },
+ "r269": {
+  "title": "renfe269_horn.ogg",
+  "by": "Fercraft64",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://freesound.org/people/Fercraft64/sounds/684651/"
  }
 };

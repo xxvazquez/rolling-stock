@@ -21,7 +21,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | Night trains | Poland | See which cities you can sleep your way to, abroad and within the country |
 | Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
-| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, listen to two of them, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
+| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, listen to six of them, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
 | Inside | Both | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
 | Side by side | Both | Compare any two vehicles: lengths to one scale, then speed, power, seats and the rest |
 | The race | Both | Send vehicles down 100 km at top speed |
@@ -186,7 +186,7 @@ Both need [Node.js](https://nodejs.org/) 22 or newer and install nothing. The ch
 
 ## Sources
 
-Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and museums. [SOURCES.md](SOURCES.md) lists what was checked where, what has no official source yet, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs and sounds come from [Wikimedia Commons](https://commons.wikimedia.org/).
+Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and museums. [SOURCES.md](SOURCES.md) lists what was checked where, what has no official source yet, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/), sounds from there and from [Freesound](https://freesound.org/).
 
 ## Licence
 

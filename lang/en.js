@@ -255,7 +255,7 @@
     sourcesTitle: 'Sources',
     sources: 'Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
     sourcesList: 'list of sources',
-    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed. The sound recordings come from there as well.',
+    pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed. The sound recordings come from Wikimedia Commons and Freesound, and some were shortened.',
     credits: 'Picture and sound credits',
     ticketAlt: 'Printed season ticket for Warsaw trams with the holder’s details, 1917',
     ticket: 'First-class season ticket for the Warsaw trams, valid to the end of June 1917',
@@ -476,7 +476,8 @@
         'In winter, heat from the motors and resistors warmed the passengers.',
         'The last day in regular service was 31 December 2012.',
         'The photograph shows one on tourist line 36 in 2019.'
-      ]
+      ],
+      heard: 'A tram pulls in at a stop in Warsaw, then sets off with the recordist on board.'
     },
     en57: {
       where: 'All Poland',
@@ -485,7 +486,8 @@
         'It was designed to serve both low and high platforms.',
         'Enthusiasts call it kibel, which is slang for a toilet, and with affection.',
         'Many have been rebuilt with new motors that lift the top speed to 120 km/h.'
-      ]
+      ],
+      heard: 'A train rolls slowly to the repair hall.'
     },
     eu07: {
       where: 'All Poland',
@@ -670,7 +672,8 @@
         'Cars 1 to 3 are the originals. Cars 20 to 24 came from Lisbon; the photograph shows number 21.',
         'The gauge is 914 mm, or three English feet.',
         'It once carried more than people: fish, coal, and mines and torpedoes too.'
-      ]
+      ],
+      heard: 'On the platform between two cars, on the way from the harbour to Sóller.'
     },
     pcc: {
       where: 'Madrid',
@@ -706,7 +709,8 @@
       facts: [
         'The top speed is 140 or 160 km/h, depending on the version.',
         'It stayed in production for twelve years, and 265 were built.'
-      ]
+      ],
+      heard: 'The horn of an engine passing through the Universidad halt in Valladolid.'
     },
     r440: {
       where: 'Suburban and regional lines across Spain',

@@ -255,7 +255,7 @@
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 i styczniu 2027 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
     sourcesList: 'Lista źródeł (po angielsku)',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione. Stamtąd są również nagrania dźwięku.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione. Nagrania dźwięku pochodzą z Wikimedia Commons i Freesound, a niektóre skrócono.',
     credits: 'Autorzy zdjęć, rysunków i nagrań',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku',
@@ -476,7 +476,8 @@
         'Zimą pasażerów ogrzewało ciepło z silników i oporników.',
         'Ostatni dzień w ruchu liniowym to 31 grudnia 2012 roku.',
         'Na zdjęciu wagon na linii turystycznej 36 w 2019 roku.'
-      ]
+      ],
+      heard: 'Tramwaj podjeżdża na przystanek w Warszawie, a potem rusza z autorem nagrania na pokładzie.'
     },
     en57: {
       where: 'Cała Polska',
@@ -485,7 +486,8 @@
         'Zaprojektowano go do obsługi zarówno niskich, jak i wysokich peronów.',
         'Miłośnicy kolei mówią na niego „kibel”, i to z czułością.',
         'Wiele sztuk zmodernizowano. Nowe silniki podniosły prędkość maksymalną do 120 km/h.'
-      ]
+      ],
+      heard: 'Pociąg powoli toczy się do hali napraw.'
     },
     eu07: {
       where: 'Cała Polska',
@@ -670,7 +672,8 @@
         'Wagony od 1 do 3 są oryginalne. Wagony od 20 do 24 przyjechały z Lizbony; na zdjęciu jest wóz numer 21.',
         'Rozstaw szyn wynosi 914 mm, czyli trzy stopy angielskie.',
         'Woził nie tylko ludzi, ale też ryby, węgiel, a nawet miny i torpedy.'
-      ]
+      ],
+      heard: 'Na pomoście między wagonami, w drodze z portu do Sóller.'
     },
     pcc: {
       where: 'Madryt',
@@ -706,7 +709,8 @@
       facts: [
         'Prędkość maksymalna to 140 albo 160 km/h, zależnie od wersji.',
         'Budowano ją przez dwanaście lat i powstało 265 sztuk.'
-      ]
+      ],
+      heard: 'Sygnał lokomotywy mijającej przystanek Universidad w Valladolid.'
     },
     r440: {
       where: 'Linie podmiejskie i regionalne w całej Hiszpanii',
