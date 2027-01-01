@@ -26,7 +26,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | The journey | Poland | Cross Poland leg by leg in 1840, 1870, 1935 or 2026 and try to match the fastest route |
 | The quiz | Both | Answer ten questions and get your ticket punched |
 | Films | Both | Watch old films, two from Warsaw and four from Spain. For Poland, find newsreels at the Polish film archive |
-| Chronicle | Both | Browse dated events from 1798 to 2026 |
+| Chronicle | Both | Browse dated events from 1800 to 2026 |
 
 ## Open it
 
