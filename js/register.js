@@ -34,14 +34,29 @@ function figure(key, v) {
   return `<div><dt>${t(`dossier.${key}`)}</dt><dd>${number(v[key])}${UNITS[key] && ` <small>${UNITS[key]}</small>`}</dd>${note}</div>`;
 }
 const picture = (key, name) => `<figure>${App.photo(key, name, false)}<figcaption>${App.credit(key)}</figcaption></figure>`;
+let audio = null; // the recording being played
+function hush() {
+  audio?.pause(); audio = null;
+  const button = box.querySelector('[data-sound]');
+  if (button) button.textContent = t('dossier.listen');
+}
+function listen(button) {
+  if (audio) return hush();
+  const sound = audio = new Audio(`sounds/${button.dataset.sound}.mp3`);
+  button.textContent = t('dossier.stop');
+  sound.addEventListener('ended', hush);
+  sound.addEventListener('error', () => { if (audio === sound) { hush(); button.nextElementSibling.textContent = t('trouble'); } });
+  sound.play().catch(() => { if (audio === sound) hush(); });
+}
 function dossier(id) {
+  hush();
   const v = App.vehicle(id), {platform} = SITE.countries[App.homeOf(v)], figures = Object.keys(UNITS).map(key => figure(key, v)).join('');
   // The year of building is added where the years beside it do not show it, because they are years in service.
   const made = v.made && !v.years?.includes(v.made) && t('dossier.made', {y: v.made}), years = [made, v.years].filter(Boolean).join(', ');
   open = id;
   $('dbody').innerHTML = `<div class="dgrid"><div class="dhead"><h2 id="dname" tabindex="-1" autofocus>${v.name}</h2><p class="kind">${[years, v.maker, v.where].filter(Boolean).join('. ')}</p>${v.from ? `<p class="kind">${t('dossier.from')}: ${madeIn(v)}</p>` : ''}</div>
     <div class="dpics">${v.photos.map(key => picture(key, v.name)).join('')}</div>
-    <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
+    <div class="dtext"><p>${v.lead}</p><ul>${v.facts.map(f => `<li>${f}</li>`).join('')}</ul>${v.sound ? `<button type="button" class="act" data-sound="${v.sound}">${t('dossier.listen')}</button><p class="small" aria-live="polite">${v.heard} ${App.credit(v.sound, 'dossier.recording')}</p>` : ''}</div></div>
     ${figures && `<dl>${figures}</dl>`}
     ${v.len ? `<div class="scale"><p>${v.name}, ${measure(v.len, 'm')}</p>${bar(v.len, longest)}<p>${t(`dossier.platform.${App.homeOf(v)}`)}, ${measure(platform, 'm')}</p>${bar(platform, longest)}</div>` : ''}
     <p class="small basis">${v.wiki ? `${t('dossier.wiki')} ` : ''}${App.link(App.LINKS.sources, t('dossier.sources'))}. ${App.link(`${App.LINKS.mistake}/new?title=${encodeURIComponent(`${v.name}: `)}`, t('footer.mistake'))}.</p>
@@ -67,6 +82,7 @@ function follow() {
   dossier(v.id);
 }
 box.addEventListener('close', () => {
+  hush();
   shut = performance.now();
   if (!App.linked()) return;
   if (history.state?.dossier) history.back();
@@ -94,6 +110,8 @@ $('find').addEventListener('input', cards);
 // Any button with data-dossier opens a dossier, here, in the gallery or in the quiz.
 document.addEventListener('click', e => { const b = e.target.closest('[data-dossier]'); if (b) visit(b.dataset.dossier); });
 box.addEventListener('click', e => {
+  const sound = e.target.closest('[data-sound]');
+  if (sound) return listen(sound);
   const step = e.target.closest('[data-go]')?.dataset.go;
   // The second click of a double click on a ticket can land beside the dossier it opened.
   if ((e.target === box && e.detail < 2) || step === '0') box.close();

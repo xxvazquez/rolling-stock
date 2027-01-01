@@ -151,6 +151,14 @@ for (const key of used) {
 }
 for (const file of readdirSync(root + 'photos').filter(f => f.endsWith('.jpg'))) need(used.has(file.slice(0, -4)), `photos/${file} is not used`);
 
+// A recording has a file, a credit and words, and only a vehicle with one has words for it.
+const sounds = VEHICLES.map(v => v.sound).filter(Boolean);
+for (const {id, sound} of VEHICLES) {
+  need(!sound || (CREDITS[sound] && existsSync(`${root}sounds/${sound}.mp3`)), `vehicle ${id}: sound ${sound} has no file or no credit`);
+  need(!sound === !words.vehicles[id].heard, `vehicle ${id}: a sound needs the words heard, and the words a sound`);
+}
+for (const file of readdirSync(root + 'sounds')) need(sounds.includes(file.replace('.mp3', '')), `sounds/${file} is not used`);
+
 // Every credit on the page is also in CREDITS.md, with the same author and licence.
 const listed = read('CREDITS.md').split('\n').map(line => line.replace(/[*[\]]/g, ''));
 for (const [key, {by, lic, page: source}] of Object.entries(CREDITS)) {

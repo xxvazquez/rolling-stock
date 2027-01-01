@@ -6,6 +6,7 @@
 // made: the year the first one was built. Set it only from a source; the quiz compares ages by it and leaves out a vehicle without it.
 // from: the countries where it was built, as two-letter codes of today's countries. Set it only from an official source, listed in SOURCES.md.
 // years: the years of building. Years in service are words, so they are in lang/ ("since 1992").
+// sound: a recording of the same type in sounds/, credited in data/credits.js; its words in lang/ are under heard.
 // A missing field means no figure was found.
 const VEHICLES = [
   {id: 'mataro', kind: 'train', country: 'es', y: 1848, from: ['gb'], photos: ['mataro']},
@@ -13,7 +14,7 @@ const VEHICLES = [
   {id: 'gkw', kind: 'train', y: 1853, photos: ['gkw']},
   {id: 'horse', kind: 'tram', y: 1866, total: 30, photos: ['horse1'], wiki: true},
   {id: 'blau', kind: 'tram', country: 'es', name: 'Tramvia Blau', y: 1901, maker: 'Can Girona, Barcelona', from: ['es'], photos: ['blau', 'i_blau']},
-  {id: 'ok1', kind: 'train', name: 'Ok1', y: 1906, made: 1906, years: '1906–1923', speed: 100, len: 18.59, power: 662, from: ['de'], photos: ['ok1']},
+  {id: 'ok1', kind: 'train', name: 'Ok1', y: 1906, made: 1906, years: '1906–1923', speed: 100, len: 18.59, power: 662, from: ['de'], photos: ['ok1'], sound: 'p8'},
   {id: 'a', kind: 'tram', y: 1906, years: '1906–1912', maker: 'Falkenried / MAN', len: 9.1, from: ['de'], photos: ['a']},
   {id: 'soller', kind: 'tram', country: 'es', y: 1913, maker: 'Carde y Escoriaza, Zaragoza', from: ['es'], photos: ['soller', 'i_sollercab']},
   {id: 'cuatro', kind: 'metro', country: 'es', y: 1919, from: ['es'], photos: ['cuatro']},
@@ -25,7 +26,7 @@ const VEHICLES = [
   {id: 'k', kind: 'tram', y: 1940, made: 1940, years: '1940', len: 11.1, from: ['pl'], photos: ['k', 'i_k']},
   {id: 'ty2', kind: 'train', name: 'Ty2', y: 1942, made: 1942, years: '1942–1945', speed: 80, len: 22.98, power: 787, from: ['de', 'pl'], photos: ['ty2']},
   {id: 'pcc', kind: 'tram', country: 'es', name: 'Madrid PCC', y: 1944, maker: 'Fiat, CAF, MMC', len: 13.35, seats: 26, total: 100, from: ['es', 'it'], photos: ['pcc']},
-  {id: 'n', kind: 'tram', name: 'Konstal N', y: 1948, made: 1948, years: '1948–1956', built: 516, speed: 55, len: 10.4, power: 120, seats: 16, total: 96, from: ['pl'], photos: ['n'], wiki: true},
+  {id: 'n', kind: 'tram', name: 'Konstal N', y: 1948, made: 1948, years: '1948–1956', built: 516, speed: 55, len: 10.4, power: 120, seats: 16, total: 96, from: ['pl'], photos: ['n'], sound: 'n26', wiki: true},
   {id: 'talgo2', kind: 'train', country: 'es', name: 'Talgo II', y: 1950, made: 1949, maker: 'American Car and Foundry', speed: 120, from: ['us'], photos: ['talgo2']},
   {id: 'ol49', kind: 'train', name: 'Ol49', y: 1951, made: 1951, years: '1951–1954', maker: 'Fablok, Chrzanów', built: 116, speed: 100, len: 20.68, power: 949, from: ['pl'], photos: ['ol49']},
   {id: 'conf', kind: 'train', country: 'es', name: '242F Confederación', y: 1955, made: 1955, years: '1955–1957', maker: 'La Maquinista, Barcelona', built: 10, power: 1986, from: ['es'], photos: ['conf']},

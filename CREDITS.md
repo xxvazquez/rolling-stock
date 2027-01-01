@@ -1,4 +1,4 @@
-# Picture, map and typeface credits
+# Picture, sound, map and typeface credits
 
 The notice in [LICENSE](LICENSE) does not cover anything on this page. Every photo keeps its own licence, listed below, and so does its changed copy here. All photos were scaled down. Those that were also cropped say so. The page shows most of them tinted, and trims some to fit their frames.
 
@@ -88,6 +88,15 @@ The notice in [LICENSE](LICENSE) does not cover anything on this page. Every pho
 | `photos/s_gdansk.jpg` (cropped) | [2024-08-23 Gdańsk Główny - 1 - orig.jpg](<https://commons.wikimedia.org/wiki/File:2024-08-23_Gda%C5%84sk_G%C5%82%C3%B3wny_-_1_-_orig.jpg>) | Paju~commonswiki | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `photos/s_lodz.jpg` | [New Łódź Fabryczna station, main entrance, oct 2016.jpg](<https://commons.wikimedia.org/wiki/File:New_%C5%81%C3%B3d%C5%BA_Fabryczna_station,_main_entrance,_oct_2016.jpg>) | Adam Rędzikowski | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 
+## Sounds
+
+Both are the MP3 copies that Wikimedia Commons makes of the originals, otherwise unchanged.
+
+| File | Original | Author | Licence |
+|---|---|---|---|
+| `sounds/p8.mp3` | [WWS PrussianpassengersteamlocomotiveP-8.ogg](https://commons.wikimedia.org/wiki/File:WWS_PrussianpassengersteamlocomotiveP-8.ogg) | Work With Sounds / Konrad Gutkowski | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `sounds/n26.mp3` | [WWS Ntram8211carinterior.ogg](https://commons.wikimedia.org/wiki/File:WWS_Ntram8211carinterior.ogg) | Work With Sounds / Museum of Municipal Engineering | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+
 ## Drawings
 
 The drawings are in `data/drawings.js`, and the one of the locomotive in `img/et22.png`. All were given numbers, movement and marks. The tram and the steam engine were cropped and freed of their own labels and measurements, the metro car was cut to its side view and recoloured, and the locomotive was scaled down. The changed versions stay under the licence of the original.
@@ -102,6 +111,7 @@ The drawings are in `data/drawings.js`, and the one of the locomotive in `img/et
 ## Maps
 
 - Warsaw tram, metro with its planned lines, WKD, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The simplified paths in `data/map-paths.js` are available under the same licence.
+- Madrid metro with its extensions, river and city boundary: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0, as above.
 - Future railways in Poland: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0, as above.
 - Spanish high-speed tracks: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0, as above.
 - Outlines, rivers and other railways of Poland and Spain: [Natural Earth](https://www.naturalearthdata.com/), public domain.

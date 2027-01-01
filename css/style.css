@@ -195,7 +195,7 @@ dialog::backdrop{background:#101a14cc}
 .dgrid figure{margin:14px 0 0 14px}.dgrid figure img{width:100%;height:auto}
 .dgrid figcaption{font-size:13px;padding:6px 0;color:var(--soft)}
 .dhead{padding:14px 14px 0 26px}#dname:focus{outline:0}.dhead .kind{margin:4px 0 14px;font-style:italic}.dhead .kind:has(+.kind){margin-bottom:0}.dtext{padding:0 14px 22px 26px}.dtext p{margin-top:0}
-.dtext ul{padding-left:20px;margin:14px 0}.dtext li{margin:6px 0}
+.dtext ul{padding-left:20px;margin:14px 0}.dtext li{margin:6px 0}.dtext .small{margin:8px 0 0}
 dl{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin:0;border-top:2px solid var(--ink);background:var(--paper)}
 dl div{padding:12px 14px}dt{font-size:14px;white-space:nowrap}dd{margin:0;font:26px/1.05 var(--plate)}dd small{font-size:18px}
 .scale{padding:16px 14px 8px}.scale p{margin:0 0 4px;font-size:15px}.scale .bar{margin-bottom:10px}.basis{margin:0;padding:8px 14px 14px}

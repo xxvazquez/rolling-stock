@@ -21,7 +21,7 @@ A switch in the menu chooses Poland or Spain, and the whole page follows it: cov
 | Night trains | Poland | See which cities you can sleep your way to, abroad and within the country |
 | Stations | Poland | Read about ten stations in Warsaw and the rest of Poland |
 | How they work | Both | Drive a cutaway tram, metro, electric train or steam engine |
-| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
+| The register | Both | Open 35 vehicles from Poland or 17 from Spain with photos, figures and facts, listen to two of them, filter them by kind and search names, places and descriptions. For Poland, type a Warsaw tram number to see every tram that has worn it |
 | Inside | Both | Look at wooden seats, a sleeping car, a kitchen, a driver’s cab and other interiors in colour |
 | Side by side | Both | Compare any two vehicles: lengths to one scale, then speed, power, seats and the rest |
 | The race | Both | Send vehicles down 100 km at top speed |
@@ -69,6 +69,7 @@ data/drawings.js    drawings of the four machines
 js/core.js          shared helpers: language, country, text, photos
 js/*.js             one file per section; main.js runs last
 photos/             one JPG per photo
+sounds/             one MP3 per recording
 fonts/              the two typefaces, with their licences
 img/engine.png      the engraving in the big ticket logo
 img/et22.png        drawing of the electric locomotive
@@ -91,6 +92,12 @@ The scripts are plain files, not modules, so the page also works when opened str
 2. Add a line with the figures to `data/vehicles.js`. `made` is the year the first one was built; without a source for it, leave it out and the quiz will not ask about the vehicle's age. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish. `from` lists the countries where it was built, such as `['pl', 'de']`; take it from an official source, and leave it out if there is none. Add `wiki: true` if any figure other than a year rests on Wikipedia.
 3. In SOURCES.md, repeat every figure beside its source under "Figures of each vehicle", and add the country, or the reason why there is none, under "Country of manufacture". The check compares both with the data.
 4. Add the words under the same id in each file in `lang/`.
+
+**A sound**
+
+1. Use only a recording of the same type as the vehicle, under a licence that allows it. Put it in `sounds/` as MP3 and credit it as for a photo.
+2. Add its name as `sound` to the vehicle in `data/vehicles.js`.
+3. Say what is heard, where and when under `heard` in the vehicle's words in each file in `lang/`.
 
 **A series of Warsaw trams**
 
@@ -179,14 +186,14 @@ Both need [Node.js](https://nodejs.org/) 22 or newer and install nothing. The ch
 
 ## Sources
 
-Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and museums. [SOURCES.md](SOURCES.md) lists what was checked where, what has no official source yet, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs come from [Wikimedia Commons](https://commons.wikimedia.org/).
+Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and museums. [SOURCES.md](SOURCES.md) lists what was checked where, what has no official source yet, and where sources disagree. Maps are drawn from [OpenStreetMap](https://www.openstreetmap.org/copyright) and [Natural Earth](https://www.naturalearthdata.com/). Photographs and sounds come from [Wikimedia Commons](https://commons.wikimedia.org/).
 
 ## Licence
 
 | Part | Terms |
 | --- | --- |
 | Code, texts, translations, page design | © 2026 Laura, all rights reserved. Please ask before reuse. See [LICENSE](LICENSE) |
-| Photographs, logo engraving | The licence of each picture, or public domain. See [CREDITS.md](CREDITS.md) |
+| Photographs, sounds, logo engraving | The licence of each picture, or public domain. See [CREDITS.md](CREDITS.md) |
 | Drawings of the tram, the electric train and the steam engine | CC BY-SA 3.0 and CC BY-SA 4.0, changed versions included |
 | Drawing of the metro car | CC0 |
 | Warsaw tram numbers in `data/trams.js` | Partly from Polish Wikipedia, which is under CC BY-SA 4.0 |

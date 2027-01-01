@@ -1,4 +1,4 @@
-// Picture credits, one per file in photos/, plus the engraving in the logo (img/engine.png) and the drawings in data/drawings.js (d_*). All images come from Wikimedia Commons.
+// Picture and sound credits, one per file in photos/ and sounds/, plus the engraving in the logo (img/engine.png) and the drawings in data/drawings.js (d_*). All come from Wikimedia Commons.
 const CREDITS = {
  "engine": {
   "title": "Early steam locomotive pulling open passenger carriages (Kolej zelazna), ca. 1840-1850 engraving (Polona G.5578-I).jpg",
@@ -782,5 +782,19 @@ const CREDITS = {
   "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive.svg",
   "w": 512,
   "h": 362
+ },
+ "p8": {
+  "title": "WWS PrussianpassengersteamlocomotiveP-8.ogg",
+  "by": "Work With Sounds / Konrad Gutkowski",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WWS_PrussianpassengersteamlocomotiveP-8.ogg"
+ },
+ "n26": {
+  "title": "WWS Ntram8211carinterior.ogg",
+  "by": "Work With Sounds / Museum of Municipal Engineering",
+  "lic": "CC BY 4.0",
+  "licurl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WWS_Ntram8211carinterior.ogg"
  }
 };
