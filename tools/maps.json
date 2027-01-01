@@ -251,7 +251,7 @@
       {"year": 1866, "id": "palencia-santander", "via": [["Palencia", "Santander"]]},
       {"year": 1866, "id": "alcazar-cordoba", "via": [["Alcázar", "Manzanares", "Linares", "Córdoba"]]},
       {"year": 1866, "id": "manzanares-badajoz", "via": [["Manzanares", "Ciudad Real", "Puertollano", "Mérida", "Badajoz"]]},
-      {"year": 1867, "id": "valencia-tarragona", "via": [["Valencia", "Tortosa", "Tarragona"]]},
+      {"year": 1868, "id": "valencia-tarragona", "via": [["Valencia", "Tortosa", "Tarragona"]]},
       {"year": 1874, "id": "bobadilla-granada", "via": [["Bobadilla", "Antequera", "Archidona", "Loja", "Granada"]]},
       {"year": 1878, "id": "barcelona-portbou", "via": [["Barcelona", "Granollers", "Girona", "Portbou"]]},
       {"year": 1881, "id": "ourense-vigo", "via": [["Ourense", "Guillarei", "Redondela", "Vigo"]]},
