@@ -54,8 +54,10 @@ function dossier(id) {
 // An open dossier has its own address, so it can be shared and the Back button closes it.
 const hash = id => `#vehicle-${id}`;
 let opener = null, place = 0; // the button that opened the dossier, and how far down the page it was
+let shut = -Infinity; // when the last dossier closed
 function visit(id) {
-  if (!box.open && App.linked()) return; // the last dossier is still closing, as after a double tap on Close
+  // The second tap of a double tap on Close lands on whatever lies under the dossier.
+  if (!box.open && (App.linked() || performance.now() - shut < 500)) return;
   opener = document.activeElement; place = scrollY;
   dossier(id);
   App.address(hash(id), 'pushState', {dossier: true});
@@ -67,6 +69,7 @@ function follow() {
   dossier(v.id);
 }
 box.addEventListener('close', () => {
+  shut = performance.now();
   if (!App.linked()) return;
   if (history.state?.dossier) history.back();
   else App.address(location.pathname + location.search);
