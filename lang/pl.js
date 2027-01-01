@@ -22,14 +22,14 @@
   works: {
     nav: 'Jak to działa',
     title: 'Jak to działa',
-    intro: 'Stalowe koła toczą się po stalowych szynach prawie bez oporu, ale mają też słabą przyczepność i długą drogę hamowania. Maszyny różni przede wszystkim to, skąd biorą energię. Chwyć nastawnik i sprawdź.',
+    intro: 'Stalowe koła toczą się po stalowych szynach prawie bez oporu, ale mają słabą przyczepność, więc droga hamowania jest długa. Maszyny różni przede wszystkim to, skąd biorą energię. Chwyć nastawnik i sprawdź.',
     choose: 'Wybierz maszynę', handle: 'Nastawnik jazdy', speed: 'Prędkość',
     drawing: 'Rysunek', changed: 'Zmieniony: dodano oznaczenia i ruch.',
     acts: {on: 'Przyspiesz', off: 'Z rozpędu', brake: 'Hamuj'}
   },
   map: {
     find: 'Znajdź stację', choose: 'Wybierz stację', lines: 'Główne linie, od najnowszej', last: 'Najnowszą linię na tej mapie otwarto w {y} roku.',
-    year: 'Rok', planned: 'Przyszłość', play: 'Odtwórz lata', stop: 'Zatrzymaj',
+    year: 'Rok', planned: 'Przyszłość', play: 'Pokaż rok po roku', stop: 'Zatrzymaj',
     opened: 'Otwarte w tym roku: {names}. Liczba stacji: {n}.', range: '{first} – {last}',
     quiet: 'Bez nowych stacji. Liczba stacji: {n}.',
     station: 'Linia {line}: otwarcie {date}.',
@@ -43,24 +43,24 @@
       alt: 'Mapa sieci tramwajowej i metra w Warszawie',
       before: 'Metra jeszcze nie ma. Tunele drąży się od jedenastu lat.',
       latest: 'Dwie linie i {n} stacji, licząc przesiadkową raz. Trzy kolejne, na zachód od Bemowa, są już zbudowane i mają zostać otwarte na początku 2027 roku.',
-      future: 'Linie przerywane nie są jeszcze otwarte. M2 zbudowano już do Karolina. Budowę M3 miasto chce zacząć w 2028 roku, a M4 mieć do 2050 roku. Przebieg może się zmienić. W planach, lecz nie na mapie: M2 do Ursusa i z Bródna na Marymont oraz M3 z Gocławia do stacji Żwirki i Wigury.',
-      planned: {2: 'Stacja linii M2 jest zbudowana i ma zostać otwarta na początku 2027 roku.', 3: 'Przyszła linia M3. Miasto chce zacząć budowę w 2028 roku.', 4: 'Przyszła linia M4. Miasto chce ją mieć do 2050 roku.'},
+      future: 'Linie przerywane nie są jeszcze otwarte. M2 zbudowano już do Karolina. Budowę M3 miasto chce zacząć w 2028 roku, a M4 ukończyć do 2050 roku. Przebieg może się zmienić. W planach, lecz nie na mapie: M2 do Ursusa i z Bródna na Marymont oraz M3 z Gocławia do stacji Żwirki i Wigury.',
+      planned: {2: 'Stacja linii M2 jest zbudowana i ma zostać otwarta na początku 2027 roku.', 3: 'Przyszła linia M3. Miasto chce zacząć budowę w 2028 roku.', 4: 'Przyszła linia M4. Miasto chce ją ukończyć do 2050 roku.'},
       river: 'Wisła',
       legend: {m1: 'Metro M1', m2: 'Metro M2', m3: 'Przyszłe metro M3', m4: 'Przyszłe metro M4', tram: 'Tramwaje dziś', wkd: 'Podmiejska linia WKD dziś'}
     },
     poland: {
       nav: 'Polska', title: 'Linie, z których powstała sieć',
-      intro: 'Prusy, Rosja i Austria budowały tu koleje każde po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza. Przesuwaj rok i patrz, jak otwierano główne linie. W {y} roku mapa pokazuje dzisiejszą sieć, w uproszczeniu.',
+      intro: 'Prusy, Rosja i Austria budowały tu koleje po swojemu, gdy Polski nie było na mapie. Szwy widać do dziś: na zachodzie sieć jest gęstsza. Przesuwaj rok i patrz, jak otwierano główne linie. W {y} roku mapa pokazuje dzisiejszą sieć, w uproszczeniu.',
       alt: 'Mapa otwarć historycznych linii kolejowych w Polsce',
       legend: {new: 'Najnowsza główna linia', key: 'Główne linie już otwarte', rail: 'Dzisiejsze linie kolejowe'},
-      note: 'Główne linie to wybór, narysowany po prawdziwych torach. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Przebieg linii kreskowanych jest przybliżony. Kropkowane łączą miasta z rządowego planu, który nie wyznacza dokładnych tras.',
+      note: 'Mapa pokazuje wybrane główne linie, poprowadzone wzdłuż prawdziwych torów. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Przebieg linii przerywanych jest przybliżony. Kropkowane łączą miasta z rządowego planu, który nie wyznacza dokładnych tras.',
       stages: {soon: 'Przyszłość, w przygotowaniu', later: 'Przyszłość, plany po 2035 roku'},
       planned: {
-        'y-lodz': ['Kolej Dużych Prędkości: Warszawa – nowe lotnisko – Łódź', 'Trwa wybór wykonawców. Cel to 2032 rok.'],
-        'y-west': ['Kolej Dużych Prędkości: Łódź – Wrocław i Poznań', 'Cel to 2035 rok.'],
-        'podleze': ['Podłęże – Tymbark i Mszana Dolna', 'Linia w budowie, krótsza droga z Krakowa do Nowego Sącza i Zakopanego. Cel to przełom 2030 i 2031 roku.'],
+        'y-lodz': ['Kolej Dużych Prędkości: Warszawa – nowe lotnisko – Łódź', 'Trwa wybór wykonawców. Planowany termin to 2032 rok.'],
+        'y-west': ['Kolej Dużych Prędkości: Łódź – Wrocław i Poznań', 'Planowany termin to 2035 rok.'],
+        'podleze': ['Podłęże – Tymbark i Mszana Dolna', 'Linia w budowie, krótsza droga z Krakowa do Nowego Sącza i Zakopanego. Planowany termin to przełom 2030 i 2031 roku.'],
         'baltica': ['Rail Baltica: Białystok – Ełk – Litwa', 'Umowę na przebudowę linii do Ełku podpisano w 2026 roku. Reszta jest projektowana.'],
-        ostrava: ['Kolej Dużych Prędkości: Katowice – Ostrawa', 'W projektowaniu, do 250 km/h. Wariant trasy jest wybrany. Cel to 2035 rok.'],
+        ostrava: ['Kolej Dużych Prędkości: Katowice – Ostrawa', 'W projektowaniu, do 250 km/h. Wariant trasy jest wybrany. Planowany termin to 2035 rok.'],
         north: ['Centralna Magistrala Kolejowa – Północ', 'Nowe lotnisko – Płock – Toruń – Grudziądz – Gdańsk.'],
         warmia: ['Magistrala Warmińska', 'Mława – Nidzica – Olsztyn oraz Elbląg – Gdańsk.'],
         northeast: ['Magistrala Północno-Wschodnia', 'Łomża – Grajewo oraz Pisz – Giżycko.'],
@@ -70,7 +70,7 @@
         kielce: ['Linie przez Kielce', 'Końskie – Kielce – Busko-Zdrój – Kraków lub Tarnów oraz Kielce – Skarżysko-Kamienna.'],
         kujawy: ['Magistrala Bałtyk – Czechy', 'Gniezno – Żnin – Bydgoszcz – Świecie – Grudziądz.'],
         prague: ['W stronę Pragi', 'Wrocław – Świdnica – Wałbrzych.'],
-        centre: ['Magistrala Północ-Południe', 'Kutno – Łódź – Bełchatów – Radomsko – Częstochowa.'],
+        centre: ['Magistrala Północ – Południe', 'Kutno – Łódź – Bełchatów – Radomsko – Częstochowa.'],
         short: ['Krótsze linie', 'Kraków – Myślenice, Kruszwica – Włocławek, Trzebiatów – Kamień Pomorski, Tomaszów – Piotrków i Wieluń – Bełchatów.']
       },
       cities: {München: 'Monachium', Wien: 'Wiedeń', Praha: 'Praga', Budapest: 'Budapeszt'},
@@ -94,8 +94,8 @@
       alt: 'Mapa sieci metra w Madrycie',
       before: 'Metra jeszcze nie ma. Pierwsza linia ruszy w 1919 roku.',
       latest: 'Dwanaście linii, krótka linia R i {n} stacje, licząc każdą przesiadkową raz. Linie mają dzisiejsze kolory, także tam, gdzie odcinek należał najpierw do innej linii.',
-      future: 'Odcinki przerywane są w budowie: linia L11 z Plaza Elíptica do Conde de Casal, z końcem prac planowanym na 2027 rok, i linia L5 na lotnisko, planowana na 2028 rok. Przebieg jest przybliżony. Postanowiono też, lecz nie ma tego na mapie: L11 z Mar de Cristal do Valdebebas Norte.',
-      planned: {5: 'Przyszły koniec linii L5. Prace mają się skończyć w 2028 roku.', 11: 'Przyszły odcinek linii L11. Prace mają się skończyć w 2027 roku.'},
+      future: 'Odcinki zaznaczone linią przerywaną są w budowie: linia L11 z Plaza Elíptica do Conde de Casal (koniec prac planowany na 2027 rok) i linia L5 na lotnisko (plan na 2028 rok). Przebieg jest przybliżony. Zdecydowano też o odcinku, którego nie ma na mapie: L11 z Mar de Cristal do Valdebebas Norte.',
+      planned: {5: 'Przyszła stacja końcowa linii L5. Prace mają się skończyć w 2028 roku.', 11: 'Przyszły odcinek linii L11. Prace mają się skończyć w 2027 roku.'},
       river: 'Manzanares',
       legend: {l1: 'Linia L1', l2: 'Linia L2', l3: 'Linia L3', l4: 'Linia L4', l5: 'Linia L5', l6: 'Linia L6', l7: 'Linia L7', l8: 'Linia L8', l9: 'Linia L9', l10: 'Linia L10', l11: 'Linia L11', l12: 'Linia L12', r: 'Linia R'}
     },
@@ -104,7 +104,7 @@
       intro: 'Pierwsza kolej w kontynentalnej Hiszpanii biegła z Barcelony wzdłuż wybrzeża. W 1992 roku otwarto pierwszą linię drugiej sieci, dla pociągów dużych prędkości. Przesuwaj rok i patrz, jak otwierano główne linie. W {y} roku mapa pokazuje dzisiejszą sieć, w uproszczeniu.',
       alt: 'Mapa otwarć historycznych linii kolejowych w kontynentalnej Hiszpanii',
       legend: {new: 'Najnowsza główna linia', key: 'Główne linie już otwarte', fast: 'Linie dużych prędkości', rail: 'Dzisiejsze linie kolejowe'},
-      note: 'Główne linie to wybór, narysowany po prawdziwych torach. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Każda pojawia się z otwarciem ostatniego odcinka; części bywają starsze.',
+      note: 'Mapa pokazuje wybrane główne linie, poprowadzone wzdłuż prawdziwych torów. Tam, gdzie się nie stykają, mapa nie podaje roku otwarcia odcinka między nimi. Każda pojawia się w roku otwarcia ostatniego odcinka; inne odcinki mogą być starsze.',
       cities: {Sevilla: 'Sewilla', Córdoba: 'Kordoba', Valencia: 'Walencja', Madrid: 'Madryt', Zaragoza: 'Saragossa', Cádiz: 'Kadyks', Málaga: 'Malaga', Cartagena: 'Kartagena', Granada: 'Grenada'},
       lines: {
         'barcelona-tarragona': 'Barcelona – Vilafranca – Tarragona', 'medina-zamora': 'Medina del Campo – Zamora', 'bobadilla-granada': 'Bobadilla – Grenada',
@@ -139,23 +139,23 @@
     },
     filter: 'Filtruj według miejsca', regions: {all: 'Wszystkie', warsaw: 'Warszawa', poland: 'Reszta Polski', madrid: 'Madryt', spain: 'Reszta Hiszpanii'},
     items: {
-      wilson: {name: 'Plac Wilsona', text: 'Stacja metra z płaską, eliptyczną kopułą nad schodami na peron. Jej architekt, Andrzej Chołdzyński, nazwał ją nieboskłonem.', facts: ['Otwarto ją 8 kwietnia 2005 roku bez uroczystości i wcześniej, niż planowano, aby ludzie mogli dojechać na uroczystości żałobne po śmierci Jana Pawła II.']},
+      wilson: {name: 'Plac Wilsona', text: 'Stacja metra z płaską, eliptyczną kopułą nad schodami na peron. Jej architekt, Andrzej Chołdzyński, nazwał ją nieboskłonem.', facts: ['Otwarto ją 8 kwietnia 2005 roku bez ceremonii i wcześniej, niż planowano, aby ludzie mogli dojechać na uroczystości żałobne po śmierci Jana Pawła II.']},
       nowyswiat: {name: 'Nowy Świat-Uniwersytet', text: 'Najmniejsza i najgłębsza stacja centralnego odcinka linii M2. Peron leży 23 m pod ulicą.', facts: ['Ściany za torami zaprojektował malarz Wojciech Fangor.', 'Stację otwarto razem z linią 8 marca 2015 roku.']},
       centralna: {name: 'Warszawa Centralna', text: 'Główny dworzec dalekobieżny Warszawy otwarto 5 grudnia 1975 roku po trzech latach budowy. Zaprojektowali go Arseniusz Romanowicz i Piotr Szymaniak.', facts: ['Od 2019 roku jest w rejestrze zabytków jako przykład późnego modernizmu.', 'Korzysta z niego ponad 20 milionów pasażerów rocznie.']},
-      ochota: {name: 'Warszawa Ochota', text: 'Mały przystanek podmiejski architektów Dworca Centralnego. Przeszklony pawilon kasowy nakrywa cienka betonowa łupina wygięta jak siodło.', facts: ['Matematycy nazywają ten kształt paraboloidą hiperboliczną.', 'Oryginalne neony się nie zachowały.']},
+      ochota: {name: 'Warszawa Ochota', text: 'Mały przystanek podmiejski, dzieło architektów Dworca Centralnego. Przeszklony pawilon kasowy nakrywa cienka betonowa łupina wygięta jak siodło.', facts: ['Matematycy nazywają ten kształt paraboloidą hiperboliczną.', 'Oryginalne neony się nie zachowały.']},
       krakow: {name: 'Kraków Główny', text: 'Budynek starego dworca powstał w latach 1844–1847 według projektu Piotra Rosenbauma. Pierwszy pociąg odjechał do Mysłowic 13 października 1847 roku.', facts: ['Przebudowa z 1910 roku gruntownie zmieniła jego pierwotny wygląd.', 'Budynek jest wpisany do rejestru zabytków.']},
       wroclaw: {name: 'Wrocław Główny', text: 'Dworzec jak zamek, zbudowany w latach 1855–1857 według projektu Wilhelma Grapowa, w duchu angielskiego gotyku Tudorów. W XIX wieku należał do największych w Europie.', facts: ['Wojenne schrony pod placem ustąpiły miejsca parkingowi przed Euro 2012.', 'Tu 8 stycznia 1967 roku zginął aktor Zbigniew Cybulski, próbując wskoczyć do jadącego pociągu.']},
-      skierniewice: {name: 'Skierniewice', text: 'Ceglany dworzec Kolei Warszawsko-Wiedeńskiej, długi na około 160 m. Zaprojektował go Jan Heurich ojciec, a budowę ukończono w 1875 roku.', facts: ['Spłonął w 1914 roku, odbudowano go w latach 1919–1921.', 'W hali kasowej zachowały się sgraffita z 1954 roku.', 'Gruntowny remont zakończył się w grudniu 2025 roku.']},
-      przemysl: {name: 'Przemyśl Główny', text: 'Dworzec blisko granicy z Ukrainą zawdzięcza neobarokowy wygląd przebudowie z 1895 roku.', facts: ['Remont rozpoczęty w 2010 roku kosztował 25 milionów złotych. Dworzec oficjalnie otwarto 26 stycznia 2012 roku.']},
-      gdansk: {name: 'Gdańsk Główny', text: 'Po czterech latach budowy dworzec otwarto 30 października 1900 roku. Zaprojektowali go Alexander Rüdell, Paul Thoemer i Georg Cuny w stylu gdańskiego neorenesansu.', facts: ['PKP zalicza do jego bliźniaczych dworców ten w Colmar we Francji.']},
+      skierniewice: {name: 'Skierniewice', text: 'Ceglany dworzec Kolei Warszawsko-Wiedeńskiej, długi na około 160 m. Zaprojektował go Jan Heurich starszy, a budowę ukończono w 1875 roku.', facts: ['Spłonął w 1914 roku, odbudowano go w latach 1919–1921.', 'W hali kasowej zachowały się sgraffita z 1954 roku.', 'Gruntowny remont zakończył się w grudniu 2025 roku.']},
+      przemysl: {name: 'Przemyśl Główny', text: 'Dworzec blisko granicy z Ukrainą zawdzięcza neobarokowy wygląd przebudowie z 1895 roku.', facts: ['Remont rozpoczęty w 2010 roku kosztował 25 milionów złotych. Dworzec oficjalnie otwarto ponownie 26 stycznia 2012 roku.']},
+      gdansk: {name: 'Gdańsk Główny', text: 'Po czterech latach budowy dworzec otwarto 30 października 1900 roku. Zaprojektowali go Alexander Rüdell, Paul Thoemer i Georg Cuny w stylu gdańskiego neorenesansu.', facts: ['PKP zaliczają do jego bliźniaczych dworców ten w Colmar we Francji.']},
       lodz: {name: 'Łódź Fabryczna', text: 'Podziemna stacja kolejowa z czterema peronami. Pierwszy pociąg wjechał 11 grudnia 2016 roku o 5:40, po ponad pięciu latach budowy.', facts: ['Perony leżą 16 m pod ziemią. Trzy mają po 400 m długości, a jeden 300 m.', 'Światło dzienne wpada przez dach ze szkła i stali.']},
-      atocha: {name: 'Madrid Atocha', text: 'Wielka hala z żelaza i szkła z 1892 roku ma około 153 m długości, 49 m szerokości i 27 m wysokości. Dworzec zaprojektował Alberto de Palacio, a dach obliczył inżynier Saint James.', facts: ['Od rozbudowy według projektu Rafaela Moneo z lat 1985–1992 pociągi zatrzymują się obok, a w starej hali urządzono ogród tropikalny.', 'Około 300 żółwi, porzuconych przez właścicieli w tutejszym stawie, przeniesiono w 2018 roku do ośrodka dla zwierząt.']},
-      chamberi: {name: 'Chamberí', text: 'Jedna z ośmiu pierwszych stacji madryckiego metra, otwarta w 1919 roku i zaprojektowana przez Antonia Palaciosa. Zamknięto ją 22 maja 1966 roku, bo peronów nie dało się wydłużyć dla dłuższych pociągów.', facts: ['Od 2008 roku można ją zwiedzać jako muzeum.', 'Na ścianach zachowały się ceramiczne reklamy z lat dwudziestych.']},
+      atocha: {name: 'Madrid Atocha', text: 'Wielka hala z żelaza i szkła z 1892 roku ma około 153 m długości, 49 m szerokości i 27 m wysokości. Dworzec zaprojektował Alberto de Palacio, a dach obliczył inżynier Saint James.', facts: ['Od rozbudowy według projektu Rafaela Moneo z lat 1985–1992 pociągi zatrzymują się obok, a w starej hali urządzono ogród tropikalny.', 'Około 300 żółwi, porzuconych przez właścicieli w tutejszym stawie, przeniesiono w 2018 roku do ośrodka dla dzikich zwierząt.']},
+      chamberi: {name: 'Chamberí', text: 'Jedna z ośmiu pierwszych stacji madryckiego metra, otwarta w 1919 roku i zaprojektowana przez Antonia Palaciosa. Zamknięto ją 22 maja 1966 roku, bo peronów nie dało się przedłużyć na potrzeby dłuższych pociągów.', facts: ['Od 2008 roku można ją zwiedzać jako muzeum.', 'Na ścianach zachowały się ceramiczne reklamy z lat dwudziestych.']},
       delicias: {name: 'Madrid Delicias', text: 'Pierwszy monumentalny dworzec Madrytu otwarto 30 marca 1880 roku na linii do Ciudad Real i granicy z Portugalią. Zaprojektował go francuski inżynier Émile Cachelièvre.', facts: ['Hala peronowa ma 170 m długości i 35 m szerokości, bez podpór pośrodku.', 'Ostatni pociąg pasażerski odjechał 30 czerwca 1969 roku. Od 1984 roku mieści się tu Muzeum Kolejnictwa.']},
       canfranc: {name: 'Canfranc', text: 'Stacja graniczna w Pirenejach, niegdyś największa w Hiszpanii. Otworzyli ją 18 lipca 1928 roku król Alfons XIII i prezydent Francji Gaston Doumergue.', facts: ['Obok kas mieściły się w niej urząd celny, poczta i hotel.', 'W 1970 roku linię przerwało zawalenie się mostu po francuskiej stronie.', 'Od 2021 roku pociągi z Hiszpanii korzystają z nowej stacji obok.']},
       franca: {name: 'Barcelona Estació de França', text: 'Dworzec otwarto w 1929 roku na Wystawę Międzynarodową. To dzieło inżyniera Andreu Muntanera i architekta Pedra Muguruzy. Dwa metalowe dachy nakrywają dwanaście torów.', facts: ['Na dachy zużyto 2500 ton żelaza i stali.', 'Do 1988 roku nosił nazwę Barcelona-Término, a po gruntownym remoncie otwarto go ponownie w 1992 roku.']},
       valencia: {name: 'València Nord', text: 'Demetrio Ribes zaprojektował dworzec w 1906 roku pod wpływem secesji wiedeńskiej, a otwarto go w sierpniu 1917 roku. Fasadę zdobią ceramiczne kwiaty i godła kolei Norte.', facts: ['Dach nad torami ma 196 m długości i 45 m szerokości.', 'Od 1983 roku budynek jest chronionym zabytkiem.']},
-      toledo: {name: 'Toledo', text: 'Dworzec w stylu neomudejar, z ceglanymi wzorami, podkowiastymi łukami i wysoką wieżą. Zaprojektował go Narciso Clavería, a otwarto go w 1919 roku.', facts: ['Wieża przypomina wieże mudejar z Teruelu.', 'Sztukaterie, lampy i kraty wykonali rzemieślnicy z Toledo.']},
+      toledo: {name: 'Toledo', text: 'Dworzec w stylu neomudejar, z ceglanymi wzorami, podkowiastymi łukami i wysoką wieżą. Zaprojektował go Narciso Clavería, a otwarto go w 1919 roku.', facts: ['Wieża przypomina wieże w stylu mudejar w Teruelu.', 'Sztukaterie, lampy i kraty wykonali rzemieślnicy z Toledo.']},
       concordia: {name: 'Bilbao La Concordia', text: 'Końcowy dworzec kolei z Santanderu otwarto w 1902 roku. Zaprojektowali go inżynier Valentín Gorbeña i architekt Severino Achúcarro. Tory biegną nad holem, po metalowym wiadukcie.', facts: ['Na fasadzie, nad ścianą z metalu i szkła, wciąż widnieje nazwa dawnej spółki.', 'Z galerii z kolumnami widać stare miasto po drugiej stronie rzeki.']},
       almeria: {name: 'Almería', text: 'Stary dworzec zbudowała w latach 1893–1895 francuska firma Fives-Lille według projektu Laurenta Farge’a. Hala z żelaza i szkła stoi między dwoma ceglanymi skrzydłami.', facts: ['Zaplanowano go jako stację przelotową, bo linia miała biec dalej do portu.', 'Reżyser Sergio Leone kręcił tu sceny filmowe.']},
       zaragoza: {name: 'Zaragoza-Delicias', text: 'Dworzec ze szkła i betonu dla pociągów i autobusów, otwarty w maju 2003 roku. Zaprojektowali go Carlos Ferrater, José María Valero i Félix Arranz.', facts: ['Nad dachem wznoszą się wielkie ukośne łuki, a w strefie peronów nie ma ani jednego filara.', 'Strop sięga tam 30 m.']}
@@ -179,7 +179,7 @@
       1935: 'Polska wróciła na mapę, a nowe linie łączą jej części. Wrocław, Opole, Szczecin i Krzyż leżą w Niemczech.',
       2026: 'Żadnych granic po drodze i szybkie pociągi na głównych liniach.'
     },
-    note: 'Sieć jest uproszczona, a odległości zaokrąglone. Czasy dla 2026 roku to czasy najszybszych pociągów w rozkładzie jazdy {timetable}. Czasy dla 1870 roku pochodzą z niemieckiego rozkładu z czerwca 1865 roku. Drogi i linie, których w nim nie ma, są oznaczone jako szacunek. Wszystkie czasy dla lat 1840 i 1935 oszacowano na podstawie typowych prędkości. Oczekiwanie na połączenie nie jest liczone. Zgodnie z zasadami gry przesiadka między dyliżansem a pociągiem trwa {change}. Przekroczenie granicy trwa {border}, chyba że czas pochodzi z rozkładu, który już uwzględnia postój na granicy.'
+    note: 'Sieć jest uproszczona, a odległości zaokrąglone. Czasy dla 2026 roku to czasy najszybszych pociągów w rozkładzie jazdy {timetable}. Czasy dla 1870 roku pochodzą z niemieckiego rozkładu z czerwca 1865 roku. Drogi i linie, których w nim nie ma, są oznaczone jako szacunek. Wszystkie czasy dla lat 1840 i 1935 oszacowano na podstawie typowych prędkości. Czasu oczekiwania na połączenie nie wliczono. Zgodnie z zasadami gry przesiadka między dyliżansem a pociągiem trwa {change}. Przekroczenie granicy trwa {border}, chyba że czas pochodzi z rozkładu, który już uwzględnia postój na granicy.'
   },
   duration: {hours: '{h} godz. {m} min', minutes: '{m} min'},
   compare: {
@@ -203,7 +203,7 @@
   },
   register: {
     nav: 'Rejestr', title: 'Rejestr',
-    intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Linia u dołu biletu pokazuje długość pojazdu, wszystkie w jednej skali.',
+    intro: 'Wybierz bilet, aby otworzyć kartę pojazdu. Kreska u dołu biletu pokazuje długość pojazdu, w jednej skali dla wszystkich.',
     filter: 'Filtruj według rodzaju', find: 'Szukaj', placeholder: 'Nazwa, miasto lub słowo',
     count: 'Pokazano {n} z {all} pojazdów', none: {pl: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Kraków albo Pesa.', es: 'Brak wyników. Spróbuj wpisać miasto lub producenta, na przykład Madryt albo CAF.'}
   },
@@ -220,7 +220,7 @@
       i_wars: {title: 'Łóżko na noc', text: 'Łóżko w polskim wagonie sypialnym firmy WARS.'},
       i_blau: {title: 'Ławki Niebieskiego Tramwaju', text: 'Wagon nr 7 linii Tramvia Blau w Barcelonie, z ławkami z listew i drewnianym sufitem.'},
       i_sollercab: {title: 'Miejsce motorniczego', text: 'Pulpit tramwaju w Sóller na Majorce.'},
-      i_k: {title: 'Skórzane uchwyty', text: 'Warszawski tramwaj typu K z drewnianą boazerią i paskami do trzymania.'},
+      i_k: {title: 'Skórzane uchwyty', text: 'Warszawski tramwaj typu K z drewnianą boazerią i paskami zwisającymi z drążka.'},
       i_13n: {title: 'Rzędy pojedynczych siedzeń', text: 'Konstal 13N nr 357 w Warszawie w kwietniu 2012 roku, ostatnim roku regularnej służby tego typu.'},
       i_7000: {title: 'Metro bez drzwi między wagonami', text: 'Pociąg serii 7000 madryckiego metra. Można przejść z jednego wagonu do drugiego.'},
       i_varsovia: {title: 'Warszawskie metro', text: 'Wnętrze pociągu Škoda Varsovia, który jeździ w warszawskim metrze od 2022 roku.'}
@@ -233,8 +233,8 @@
     wiki: 'Część tych danych nie ma oficjalnego źródła i pochodzi z Wikipedii.', sources: 'Źródła i sprawy otwarte', earlier: 'Wcześniejszy', close: 'Zamknij', later: 'Późniejszy'
   },
   films: {
-    nav: 'Filmy', title: 'Tak było, na filmie',
-    intro: 'Tramwaje, dworce i pociągi sfilmowane w swoich czasach.',
+    nav: 'Filmy', title: 'Dawne czasy na filmie',
+    intro: 'Tramwaje, dworce i pociągi na filmach z epoki.',
     play: 'Odtwórz', source: 'Film', notice: 'Przeglądarka łączy się z YouTube dopiero po naciśnięciu przycisku. YouTube otrzymuje wtedy adres IP, może zapisać dane na urządzeniu i wyświetlić reklamy.', terms: 'Warunki', privacy: 'prywatność',
     items: {
       barcelona: {when: '1909', name: 'Barcelona z tramwaju', about: 'Barcelona, 1,5 minuty', text: 'Kamera jedzie z przodu tramwaju, wśród wozów, rowerów i machających do niej ludzi. Film nakręcił Ricardo de Baños.'},
@@ -242,7 +242,7 @@
       renfe: {when: 'Lata 40.', name: 'Renfe w latach 40.', about: 'Hiszpania, 3,5 minuty, niemy', text: 'Od starych wagonów i parowozów po srebrny opływowy pociąg.'},
       ruins: {when: '1947', name: 'Rozbiórka zniszczonego dworca', about: 'Warszawa, 1 minuta', text: 'Robotnicy z kilofami, spawacze i dźwigi usuwają szczątki warszawskiego dworca, dwa lata po wojnie.'},
       traffic: {when: 'Lata 70.', name: 'Ruch uliczny w Warszawie', about: 'Warszawa, 4 minuty, w kolorze', text: 'Czerwono-kremowe tramwaje, tłumy i milicjantka w bieli kierująca ruchem.'},
-      talgo: {when: 'Bez daty', name: 'Talgo, hiszpański pociąg', about: 'Hiszpania, 13 minut, w kolorze', text: 'Pierwsza z dwóch części filmu samego producenta, od budowy Talgo I po Talgo III.'}
+      talgo: {when: 'Bez daty', name: 'Talgo, hiszpański pociąg', about: 'Hiszpania, 13 minut, w kolorze', text: 'Pierwsza z dwóch części filmu nakręconego przez producenta, od budowy Talgo I po Talgo III.'}
     },
     more: 'Kroniki w Filmotece Narodowej', moreText: 'Filmoteka Narodowa udostępnia te krótkie filmy na swojej stronie.',
     newsreels: {
@@ -268,15 +268,15 @@
   about: {
     nav: 'O projekcie', title: 'O projekcie',
     text: [
-      'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Obejmuje Polskę i Hiszpanię, ze szczególnym miejscem dla Warszawy, a z czasem mogą dojść inne kraje.',
-      'Rejestr jest wyborem, a nie pełną listą. Nie ma granicy lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
-      'Projekt jest prywatny i edukacyjny i nie przynosi dochodu. Nie prowadzi go, nie zatwierdza ani nie sponsoruje żadna kolej, przewoźnik tramwajowy, producent, muzeum ani archiwum. Nazwy firm i pojazdów należą do ich właścicieli i służą tylko do wskazania, co jest pokazane.',
+      'Wagonarium to niezależny projekt o maszynach, które wożą ludzi po szynach: jak działają, jak wyglądają i kiedy się pojawiły. Obejmuje Polskę i Hiszpanię, ze szczególnym miejscem dla Warszawy, a z czasem mogą dojść inne miejsca.',
+      'Rejestr jest wyborem, a nie pełną listą. Nie ogranicza się do wybranych lat, więc tramwaje konne stoją obok najnowszych pociągów metra. Jeśli jakiejś liczby nie udało się ustalić, została pominięta.',
+      'Projekt jest prywatny, ma charakter edukacyjny i nie przynosi dochodu. Nie prowadzi go, nie zatwierdza ani nie sponsoruje żaden przewoźnik kolejowy ani tramwajowy, producent, muzeum ani archiwum. Nazwy firm i pojazdów należą do ich właścicieli i służą tylko do opisania tego, co pokazano.',
       'To źródło wiedzy o historii, a nie przewodnik dla podróżnych. Nie ma tu rozkładów jazdy, a czasy w grze o podróży nie służą do planowania przejazdu.'
     ],
     sourcesTitle: 'Źródła',
     sources: 'Fakty i liczby sprawdzono w grudniu 2026 i styczniu 2027 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
     sourcesList: 'Lista źródeł (po angielsku)',
-    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Stamtąd pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione. Nagrania dźwięku pochodzą z Wikimedia Commons i Freesound, a niektóre skrócono.',
+    pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Z Wikimedia Commons pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione. Nagrania dźwięku pochodzą z Wikimedia Commons i Freesound, a niektóre skrócono.',
     credits: 'Autorzy zdjęć, rysunków i nagrań',
     ticketAlt: 'Drukowany bilet okresowy na warszawskie tramwaje z danymi posiadacza, 1917',
     ticket: 'Bilet okresowy pierwszej klasy na warszawskie tramwaje, ważny do końca czerwca 1917 roku',
@@ -284,9 +284,9 @@
     privacy: {
       none: 'Wagonarium nie ma kont, reklam, statystyk ani własnych plików cookie, a jego właściciel nie otrzymuje danych o tym, kto odwiedza stronę.',
       hosting: 'Strona jest umieszczona w serwisie GitHub Pages. {github}, w Stanach Zjednoczonych, zapisuje ze względów bezpieczeństwa adres IP każdego odwiedzającego. Sam decyduje, jak długo go przechowuje, a projekt nie ma do niego dostępu. Projekt powołuje się tu na prawnie uzasadniony interes, czyli wyświetlenie strony i jej bezpieczeństwo, art. 6 ust. 1 lit. f RODO.',
-      films: 'Filmy są odtwarzane z YouTube i nic nie jest tam wysyłane przed naciśnięciem przycisku „Odtwórz”. Należy go nacisnąć tylko w razie zgody: {google} otrzymuje wtedy adres IP, dane o przeglądarce i adres tej strony oraz może zapisać dane na urządzeniu. Aby to przerwać, wystarczy odświeżyć stronę. Aby usunąć zapisane dane, trzeba wyczyścić w przeglądarce dane YouTube.',
+      films: 'Filmy są odtwarzane z YouTube i nic nie jest tam wysyłane przed naciśnięciem przycisku „Odtwórz”. Naciśnij go tylko, jeśli się na to zgadzasz: {google} otrzymuje wtedy adres IP, dane o przeglądarce i adres tej strony oraz może zapisać dane na urządzeniu. Aby to przerwać, odśwież stronę. Aby usunąć zapisane dane, wyczyść w przeglądarce dane YouTube.',
       browser: 'Wybrany język i kraj oraz najlepszy wynik quizu są zapisywane w przeglądarce, żeby strona je pamiętała. Nie mają daty ważności, nie są nikomu wysyłane i znikają po wyczyszczeniu danych tej strony.',
-      contact: 'Projekt prowadzi {owner}, osoba prywatna. Pytania można zadać tutaj: {issues}. Potrzebne jest do tego konto GitHub, a wpis jest publiczny razem z nazwą konta, więc nie należy podawać tam prywatnych informacji. Sam projekt nie przechowuje danych o odwiedzających. To, co zapisują GitHub i Google, opisują ich strony, do których prowadzą linki powyżej. Można żądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, wnieść sprzeciw, wycofać zgodę oraz złożyć skargę do organu ochrony danych, w Polsce {uodo}.'
+      contact: 'Projekt prowadzi {owner}, osoba prywatna. Pytania można zadać tutaj: {issues}. Potrzebne jest do tego konto GitHub, a wpis jest publiczny razem z nazwą konta, więc nie podawaj tam prywatnych informacji. Sam projekt nie przechowuje danych o odwiedzających. To, co zapisują GitHub i Google, opisują ich strony, do których prowadzą linki powyżej. Możesz żądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, wnieść sprzeciw, wycofać zgodę oraz złożyć skargę do organu ochrony danych, w Polsce {uodo}.'
     }
   },
   footer: {
@@ -294,7 +294,7 @@
     code: 'Kod źródłowy', mistake: 'Zgłoś błąd', licence: 'Zasady korzystania', credits: 'Licencje zdjęć i map',
     stored: 'Wybór jest zapisywany w tej przeglądarce.',
     osm: '© autorzy OpenStreetMap', earth: 'Natural Earth', commons: 'Wikimedia Commons',
-    rights: '© {year} {owner}. Wszelkie prawa zastrzeżone. Zdjęcia i mapy zachowują własne licencje.', top: 'Do góry'
+    rights: '© {year} {owner}. Wszelkie prawa zastrzeżone. Zdjęcia i mapy są objęte własnymi licencjami.', top: 'Do góry'
   },
   machines: {
     tram: {
@@ -316,26 +316,26 @@
       label: 'Metro',
       caption: 'Rys. 2. Wagon czołowy 81-717, z rodziny pierwszych pociągów warszawskiego metra. Nad torem nie ma przewodu. Prąd stały o napięciu 750 V dostarcza trzecia szyna ułożona obok toru. Droga prądu jest schematyczna.',
       on: 'Odbierak zbiera prąd z trzeciej szyny i wszystkie wagony silnikowe ruszają naraz.',
-      off: 'Między stacjami pociąg jedzie głównie z wybiegu, a to oszczędza energię.',
+      off: 'Między stacjami pociąg jedzie głównie wybiegiem, a to oszczędza energię.',
       brake: 'Silniki stają się prądnicami i spowalniają pociąg. Nowsze pociągi oddają ten prąd do trzeciej szyny. Może z niego skorzystać pociąg, który właśnie rusza w pobliżu.',
       parts: [
         'Trzecia szyna biegnie obok toru i doprowadza prąd.',
         'Prąd zbiera ślizgowy odbierak na wózku.',
         'Aparatura sterująca wisi w skrzyniach pod podłogą.',
-        'Silniki we wszystkich wagonach zapewniają szybki rozruch między bliskimi stacjami.',
+        'Silniki we wszystkich wagonach zapewniają szybki rozruch na krótkich odcinkach między stacjami.',
         'Szyny jezdne odprowadzają prąd.'
       ]
     },
     train: {
       label: 'Pociąg elektryczny',
       caption: 'Rys. 3. ET22, polska lokomotywa towarowa budowana w latach 1969–1989, o prędkości do 125 km/h. Pobiera prąd stały o napięciu 3000 V, standardowym na głównych liniach w Polsce i na starszych w Hiszpanii. Droga prądu jest schematyczna.',
-      on: 'Przez cienką nakładkę na szczycie pantografu przechodzi około 3000 kilowatów.',
+      on: 'Przez cienką nakładkę ślizgową na szczycie pantografu przechodzi około 3000 kilowatów.',
       off: 'Po wyłączeniu napędu ciężki pociąg może toczyć się kilometrami.',
       brake: 'Hamulce dociska sprężone powietrze. Nowsze lokomotywy hamują najpierw silnikami. Szybki pociąg może potrzebować na zatrzymanie około kilometra.',
       parts: [
         'Przewód wisi na słupach. Wyższe napięcie oznacza mniejsze straty na długich odcinkach.',
         'Pantograf dociska się do przewodu od dołu i ślizga się po nim.',
-        'W przedziale wysokiego napięcia pośrodku mieści się wyłącznik główny i oporniki, które wpuszczają prąd stopniowo.',
+        'W przedziale wysokiego napięcia pośrodku mieszczą się wyłącznik szybki i oporniki rozruchowe, dzięki którym prąd rośnie stopniowo.',
         'Każda z sześciu osi ma własny silnik trakcyjny.',
         'Szyny odprowadzają prąd do podstacji.'
       ]
@@ -364,7 +364,7 @@
       lead: 'Parowóz Borsiga z Drogi Żelaznej Warszawsko-Wiedeńskiej, pierwszej kolei w Królestwie Polskim. Jej pierwszy odcinek, z Warszawy do Grodziska, ruszył w czerwcu 1845 roku.',
       facts: [
         'W 1848 roku linia dotarła do granicy austriackiej na stacji Granica, dziś w Sosnowcu.',
-        'Zbudowano ją na rozstaw 1435 mm, a późniejsze linie na wschód od Warszawy miały szerszy rozstaw rosyjski.',
+        'Zbudowano ją o rozstawie 1435 mm, a późniejsze linie na wschód od Warszawy miały szerszy rozstaw rosyjski.',
         'Projektanci najpierw rozważali, czy wybrać parę, czy wagony ciągnięte przez konie.',
         'Pierwsze pięć parowozów dostarczyły zakłady Johna Cockerilla w Seraing w Belgii.'
       ]
@@ -404,8 +404,8 @@
       lead: 'Wagon, który zastąpił konie. Pierwszy tramwaj elektryczny odjechał z placu Krasińskich 26 marca 1908 roku o 9:35 i po 25 minutach dotarł na plac Unii Lubelskiej.',
       facts: [
         'Liczba pasażerów wzrosła z 42 milionów w 1908 roku do 76 milionów w 1911.',
-        'Jeździł po torach o rosyjskim rozstawie 1525 mm, który utrzymał się w Warszawie do czasów po drugiej wojnie światowej.',
-        'Wagon 43 odrestaurowano i nadal wyjeżdża na specjalne przejazdy.'
+        'Jeździł po torach o rosyjskim rozstawie 1525 mm, który utrzymał się w Warszawie jeszcze po drugiej wojnie światowej.',
+        'Odrestaurowany wagon 43 nadal wyjeżdża na specjalne przejazdy.'
       ]
     },
     ok22: {
@@ -422,7 +422,7 @@
       facts: [
         'Zamówienie objęło 20 wagonów silnikowych i 20 doczepnych z drewnianymi pudłami.',
         'Wzdłuż linii wyrosły miasta ogrody, wśród nich Podkowa Leśna.',
-        'Służyły 45 lat. Wagon 16 zachował się w Grodzisku.',
+        'Wagony służyły 45 lat. Wagon 16 zachował się w Grodzisku.',
         'Kolej działa do dziś jako WKD.'
       ]
     },
@@ -441,7 +441,7 @@
       facts: [
         'W 1936 roku jeden z nich pokonał trasę z Krakowa do Zakopanego w 2 godziny i 18 minut, w specjalnym przejeździe niedostępnym dla podróżnych.',
         'Koła miały opony z powietrzem między piastą a stalową obręczą.',
-        'Miał kabinę na każdym końcu, więc nie potrzebował obrotnicy.'
+        'Miał kabiny na obu końcach, więc nie potrzebował obrotnicy.'
       ]
     },
     pm36: {
@@ -514,14 +514,14 @@
       where: 'Cała Polska',
       lead: 'Angielska konstrukcja z polskim życiorysem. Budowano ją na licencji English Electric. Prowadzi pociągi pasażerskie i towarowe.',
       facts: [
-        'Pafawag zbudował 240 sztuk do 1974 roku. HCP w Poznaniu dołożyło 243 od 1983 roku.',
+        'Pafawag zbudował 240 sztuk do 1974 roku. Od 1983 roku w poznańskim HCP zbudowano kolejne 243.',
         'Jest prawie taka sama jak brytyjska EU06, tylko cale zaokrąglono do miar metrycznych.',
         'Kolejarze mówią na nią „siódemka”.'
       ]
     },
     '102na': {
       where: 'Kraków, Poznań, Wrocław, Łódź i inne',
-      lead: 'Dwuczłonowy tramwaj przegubowy dla większych polskich miast, z zaokrągloną twarzą 13N.',
+      lead: 'Dwuczłonowy tramwaj przegubowy dla większych polskich miast, z zaokrąglonym czołem 13N.',
       facts: [
         'Zbudowano 645 sztuk typu 102Na.',
         'Przegub opiera się na środkowym wózku tocznym, bez napędu.'
@@ -529,10 +529,10 @@
     },
     ep08: {
       where: 'Linie ekspresowe',
-      lead: 'EU07 o dłuższych nogach. Zmiana przełożenia podniosła prędkość maksymalną do 140 km/h, z myślą o ekspresach.',
+      lead: 'EU07 w szybszym wydaniu. Zmiana przełożenia podniosła prędkość maksymalną do 140 km/h, z myślą o ekspresach.',
       facts: [
         'Planowano 100 sztuk. Skończyło się na 15, bo zabrakło dewiz na importowane łożyska.',
-        'Fabrykę opuszczała w jaskrawym pomarańczowym malowaniu.'
+        'Fabrykę opuszczała w jaskrawopomarańczowym malowaniu.'
       ]
     },
     '105na': {
@@ -556,7 +556,7 @@
       name: 'Seria 81', years: 'w Warszawie od 1990', where: 'Warszawa, linia M1',
       lead: 'Radziecki pociąg, który otworzył warszawskie metro. Pierwsze dziesięć wagonów przyjechało w darze w 1990 roku, pięć lat przed otwarciem linii, po której mogły jeździć.',
       facts: [
-        'Obiecano dziewięćdziesiąt darowanych wagonów. Zanim zmieniła się polityka, dotarło tylko dziesięć.',
+        'Obiecano dziewięćdziesiąt darowanych wagonów. Zanim zmieniła się sytuacja polityczna, dotarło tylko dziesięć.',
         'Dziesięć starszych pociągów przekazano Kijowowi w 2023 roku.',
         'Najdłużej jeździł pociąg 02, zwany Starą Moskwą. W listopadzie 2024 roku nadal woził pasażerów trzy dni w tygodniu.'
       ]
@@ -595,7 +595,7 @@
     },
     griffin: {
       years: 'od 2012', where: 'Linie dalekobieżne',
-      lead: 'Lokomotywa, która przejmuje dziś pracę po EU07 i EP09. EU160 jeździ do 160 km/h, a EU200 do 200 km/h.',
+      lead: 'Lokomotywa, która przejmuje dziś pracę po EU07 i EP09. EU160 rozwija do 160 km/h, a EU200 do 200 km/h.',
       facts: [
         'W październiku 2023 roku Griffin osiągnął w próbach na Centralnej Magistrali Kolejowej 240 km/h.',
         'Może ciągnąć pociągi towarowe o masie do 3200 ton.'
@@ -603,7 +603,7 @@
     },
     inspiro: {
       where: 'Warszawa, linie M1 i M2',
-      lead: 'Przechodni pociąg Siemensa wozi warszawskich pasażerów od października 2013 roku. W 2015 roku otworzył linię M2.',
+      lead: 'Jednoprzestrzenny pociąg Siemensa wozi warszawskich pasażerów od października 2013 roku. W 2015 roku otworzył linię M2.',
       facts: [
         'Był pierwszym pociągiem metra w Warszawie, przez który dało się przejść od końca do końca.',
         'Kontrakt był wart 1,069 miliarda złotych.',
@@ -639,7 +639,7 @@
       where: 'Linie dalekobieżne z Warszawy',
       lead: 'Polski pociąg dalekobieżny rodzimej konstrukcji, seria ED161, w ruchu od 29 grudnia 2015 roku.',
       facts: [
-        'Narysował go Bartosz Piotrowski, który nadał kształt także tramwajom Swing i Jazz.',
+        'Zaprojektował go Bartosz Piotrowski, który nadał kształt także tramwajom Swing i Jazz.',
         'Skład ma osiem członów, a projekt zdobył nagrodę iF Design Award.'
       ]
     },
@@ -656,7 +656,7 @@
       lead: 'Najnowszy warszawski tramwaj przyjechał z Korei Południowej. Mieszkańcy głosowali nad wyglądem jego przodu i wybrali ten, który się uśmiecha.',
       facts: [
         '14 grudnia 2021 roku wszedł do ruchu na linii 17.',
-        'Ma kabinę na każdym końcu. Wymaga tego otwarta w 2024 roku trasa do Wilanowa, która kończy się bez pętli.'
+        'Ma kabiny na obu końcach. Wymaga tego otwarta w 2024 roku trasa do Wilanowa, która kończy się bez pętli.'
       ]
     },
     varsovia: {
@@ -698,30 +698,30 @@
     },
     pcc: {
       where: 'Madryt',
-      lead: 'Opływowy tramwaj amerykański budowany na licencji. Według madryckiego zarządu transportu żadne miasto w Europie nie miało go wcześniej. Pierwsze osiem wagonów dostarczał od września 1944 roku Fiat.',
+      lead: 'Opływowy tramwaj amerykański budowany na licencji. Według madryckiego zarządu transportu żadne miasto w Europie nie miało go wcześniej. Pierwsze osiem wagonów Fiat dostarczał od września 1944 roku.',
       facts: [
         'Wagon 1010 zarekwirowało po drodze wojsko niemieckie. Pociąg z pozostałymi ośmioma zbombardował francuski ruch oporu, a wagony naprawiono w Madrycie.',
-        'Kolejne wagony dostarczył Fiat, a w Hiszpanii zbudowały je CAF i MMC.',
+        'Kolejne wagony dostarczyły Fiat oraz hiszpańskie CAF i MMC.',
         'Ostatnie tramwaje dawnej sieci wyjechały na ulice Madrytu 1 czerwca 1972 roku.'
       ]
     },
     talgo2: {
-      years: 'w ruchu 1950–1972', where: 'Madryt – Irun',
-      lead: 'Niski, lekki pociąg z aluminium na prowadzonych kołach, zaprojektowany w Hiszpanii i zbudowany w 1949 roku w Stanach Zjednoczonych. Pierwszych pasażerów powiózł z Madrytu do Irun 14 lipca 1950 roku.',
+      years: 'w ruchu 1950–1972', where: 'Madryt – Irún',
+      lead: 'Niski, lekki pociąg aluminiowy na prowadzonych kołach, zaprojektowany w Hiszpanii i zbudowany w 1949 roku w Stanach Zjednoczonych. Pierwszych pasażerów powiózł z Madrytu do Irún 14 lipca 1950 roku.',
       facts: [
-        'Miał klimatyzację i rozkładane fotele, a posiłki podawano na miejsce.',
+        'Miał klimatyzację i rozkładane fotele, a posiłki podawano pasażerom na ich miejscach.',
         'Ostatni kurs odbył 15 stycznia 1972 roku, z Madrytu do Palencii.',
         'Na zdjęciu jego wagony w zakładach Talgo w Rivabellosa.'
       ]
     },
     conf: {
       where: 'Ávila – Alsasua',
-      lead: 'Szczyt hiszpańskiej pary. Na próbach przekroczył 140 km/h, co jest hiszpańskim rekordem parowozu.',
+      lead: 'Szczytowe osiągnięcie hiszpańskich parowozów. Na próbach przekroczył 140 km/h, co jest hiszpańskim rekordem wśród parowozów.',
       facts: [
         'Zamiast węgla spalał olej.',
         'Zielony kolor dał mu przydomek „lagarto”, czyli jaszczurka.',
         'Między Ávilą a Alsasuą ciągnął do 18 wagonów, czyli 810 ton.',
-        'Zachował się jeden: 2009, wycofany w 1975 roku, dziś w madryckim Muzeum Kolejnictwa.'
+        'Zachował się jeden: numer 2009, wycofany w 1975 roku, dziś w madryckim Muzeum Kolejnictwa.'
       ]
     },
     r269: {
@@ -751,7 +751,7 @@
     },
     cuatro: {
       name: 'Cuatro Caminos', years: 'w ruchu 1919–1989', where: 'Madryt',
-      lead: 'Pierwszy pociąg madryckiego metra. W 1919 roku otworzył linię między Sol i Cuatro Caminos, a potem woził pasażerów przez około 70 lat.',
+      lead: 'Pierwszy pociąg madryckiego metra. W 1919 roku otworzył linię między Sol a Cuatro Caminos, a potem woził pasażerów przez około 70 lat.',
       facts: [
         'Pudło jest całe z metalu. Wnętrza niczym nie obudowano, więc szkielet pozostaje na widoku.',
         'Zachowały się cztery wagony. Zdjęcie przedstawia M-6 na wystawie historycznych pociągów na stacji Chamartín.',
@@ -760,7 +760,7 @@
     },
     bilbao: {
       years: 'od 1995', where: 'Bilbao',
-      lead: 'Pociąg, który w 1995 roku otworzył metro w Bilbao. Jeździ po torach o rozstawie metra, węższych niż w większości metr na świecie.',
+      lead: 'Pociąg, który w 1995 roku otworzył metro w Bilbao. Jeździ po torach o rozstawie jednego metra, węższych niż w większości sieci metra na świecie.',
       facts: [
         'Dane dotyczą składu z czterech wagonów, przy czterech osobach stojących na metr kwadratowy.',
         'W 2011 roku trzynaście pociągów dostało piąty wagon.'
@@ -768,7 +768,7 @@
     },
     m7000: {
       where: 'Madryt, głównie linia 10',
-      lead: 'Pierwszy pociąg madryckiego metra z Włoch. Wszystkie sześć wagonów jest połączonych, więc można przejść z końca na koniec.',
+      lead: 'Pierwszy pociąg madryckiego metra z Włoch. Wszystkie sześć wagonów jest połączonych, więc można przejść od końca do końca.',
       facts: [
         'Kształt nadało mu studio Pininfarina, znane ze sportowych samochodów. Pracowało też nad wnętrzem.',
         'Część sufitu wykończono na wzór drewna, żeby w pociągu było przytulniej.'
@@ -794,12 +794,12 @@
       lead: 'Najszybszy pociąg w tym rejestrze. Zaprojektowano go na 350 km/h, a pasażerów wozi od 22 czerwca 2007 roku.',
       facts: [
         'Na próbach jeden z nich osiągnął 404 km/h.',
-        'Na drugim zdjęciu wagon z kafeterią.'
+        'Na drugim zdjęciu wagon barowy.'
       ]
     },
     zaragoza: {
       years: 'od 2011', where: 'Saragossa',
-      lead: 'Tramwaj, który na części trasy obywa się bez przewodu nad torami. Przejeżdża tak około 2 km, na energii z superkondensatorów.',
+      lead: 'Tramwaj, który na części trasy obywa się bez przewodu nad torami. Przejeżdża tak około 2 km, korzystając z energii z superkondensatorów.',
       facts: [
         'Linię otwarto 19 kwietnia 2011 roku.',
         'Siedzenia są z drewna.'
@@ -810,7 +810,7 @@
       lead: 'Pociąg dużych prędkości firmy Talgo dla Renfe, w ruchu od 21 maja 2024 roku. Może jechać 330 km/h, ale na hiszpańskich liniach obowiązuje limit 300.',
       facts: [
         'Podana liczba miejsc dotyczy wersji AVE. Tańszy Avlo mieści 581.',
-        'Połowa z 30 pociągów może zmieniać rozstaw kół, więc zjeżdża z sieci dużych prędkości na starsze linie.'
+        'Połowa z 30 pociągów może zmieniać rozstaw kół, więc może zjeżdżać z sieci dużych prędkości na starsze linie.'
       ]
     }
   },
@@ -827,8 +827,8 @@
     1925: {text: 'Warszawa postanawia zbudować metro. Poczeka na nie siedemdziesiąt lat.'},
     1936: {text: 'Ruszają pociągi elektryczne z Otwocka przez Warszawę do Pruszkowa. Jadą tunelem, z którego od 1933 roku korzystały parowozy.'},
     1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.'},
-    1950: {text: '14 lipca z Madrytu do Irun wyrusza Talgo II, lekki pociąg na prowadzonych kołach.', caption: 'Wagony Talgo II w zakładach w Rivabellosa'},
-    1951: {text: 'Górnicy zaczynają drążyć głębokie metro od tunelu pod Wisłą. W 1953 roku budowę ograniczono do odcinka doświadczalnego, a w 1957 przerwano na dobre.'},
+    1950: {text: '14 lipca z Madrytu do Irún wyrusza Talgo II, lekki pociąg na prowadzonych kołach.', caption: 'Wagony Talgo II w zakładach w Rivabellosa'},
+    1951: {text: 'Górnicy zaczynają drążyć głębokie metro od tunelu pod Wisłą. W 1953 roku budowa zostaje ograniczona do odcinka doświadczalnego, a w 1957 wstrzymana na dobre.'},
     1992: {text: '14 kwietnia rusza pierwsza hiszpańska linia dużych prędkości, z Madrytu do Sewilli.', caption: 'Zbudowany dla niej pociąg, tu na stacji Lyon Part-Dieu'},
     1995: {text: '7 kwietnia wreszcie rusza warszawskie metro, z jedenastoma stacjami.', caption: 'Plac Wilsona, stacja otwarta w 2005 roku'},
     2013: {text: 'Pendolino osiąga 293 km/h. To wciąż rekord Polski.', caption: 'Pociąg tej samej serii na stacji Warszawa Wschodnia, 2026'},
