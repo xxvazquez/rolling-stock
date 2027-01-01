@@ -3,6 +3,9 @@
 const {t, date, label} = App;
 const scaler = new ResizeObserver(entries => entries.forEach(e => { if (e.contentRect.width) e.target.style.setProperty('--k', 1000 / e.contentRect.width); }));
 const yearOf = iso => +iso.slice(0, 4);
+const OTHER = ['tram', 'wkd']; // the lines of a city map that are not metro
+// Numbered lines in order, then those with a name.
+const byLine = (a, b) => (typeof a === 'string') - (typeof b === 'string') || a - b;
 
 // Each kind gives: svg (the drawing), panel (what sits under the slider), years (stops for the play button), show and bind.
 // words reads the texts of the region. future is the slider's stop after the last year, for lines that are planned and have no dates; a map without any has none.
@@ -29,15 +32,15 @@ const KINDS = {
       <circle cx="${s.x}" cy="${s.y}" r="${17 * scale}" fill="transparent"/><circle class="dot" cx="${s.x}" cy="${s.y}" r="${(new Set(s.openings.filter(o => !o.earlier).map(o => o.line)).size > 1 ? 12 : 8) * scale}"/>
       ${region.labels[s.name] ? label(s.name, s.x, s.y, region.labels[s.name], 18 * scale) : ''}</g>`;
     // The list does what a tap on a dot does. On a phone and for the keyboard it is the easier way.
-    const list = line => stations.map((s, i) => [s, i]).filter(([s]) => s.openings.some(o => o.line === line && !o.earlier) || s.planned?.includes(line)).sort(([a], [b]) => a.name.localeCompare(b.name, 'pl')).map(([s, i]) => `<option value="${i}">${s.name}</option>`).join('');
-    const finder = () => `<label for="${region.id}-station">${t('map.find')}</label><select id="${region.id}-station"><option value="">${t('map.choose')}</option>${[...new Set([...paths.stations, ...planned.stations].map(s => s[1]))].sort((a, b) => a - b || typeof b - typeof a || (typeof a === 'string') - (typeof b === 'string')).map(line => `<optgroup label="${title(line)}">${list(line)}</optgroup>`).join('')}</select>`;
+    const list = line => stations.map((s, i) => [s, i]).filter(([s]) => s.openings.some(o => o.line === line && !o.earlier) || s.planned?.includes(line)).sort(([a], [b]) => a.name.localeCompare(b.name, region.country)).map(([s, i]) => `<option value="${i}">${s.name}</option>`).join('');
+    const finder = () => `<label for="${region.id}-station">${t('map.find')}</label><select id="${region.id}-station"><option value="">${t('map.choose')}</option>${[...new Set([...paths.stations, ...planned.stations].map(s => s[1]))].sort(byLine).map(line => `<optgroup label="${title(line)}">${list(line)}</optgroup>`).join('')}</select>`;
     return {
       years: paths.stations.map(s => yearOf(s[2])),
-      svg: () => `<path class="river" stroke-width="${region.river.width}" d="${paths.river}"/><path class="city" d="${paths.city}"/>${['tram', 'wkd'].filter(layer => paths[layer]).map(layer => `<path class="${layer}" d="${paths[layer]}"/>`).join('')}
+      svg: () => `<path class="river" stroke-width="${region.river.width}" d="${paths.river}"/><path class="city" d="${paths.city}"/>${OTHER.filter(layer => paths[layer]).map(layer => `<path class="${layer}" d="${paths[layer]}"/>`).join('')}
         ${paths.metro.map(([line, opened, d]) => `<path class="metro ${key(line)}" data-year="${yearOf(opened)}" d="${d}"/>`).join('')}
         ${planned.metro.map(([line, d]) => `<path class="metro ${key(line)} planned" data-year="${future}" d="${d}"/>`).join('')}
         ${stations.map(dot).join('')}<text class="rname past" x="${region.river.x}" y="${region.river.y}">${words('river')}</text>`,
-      panel: () => `${finder()}<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li${region.planned?.includes(key) ? ` data-year="${future}"` : ''}><i class="${/\d|^r$/.test(key) ? 'metro ' : ''}${key}${region.planned?.includes(key) ? ' planned' : ''}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
+      panel: () => `${finder()}<p class="info" aria-live="polite"></p><ul class="legend">${region.legend.map(key => `<li${region.planned?.includes(key) ? ` data-year="${future}"` : ''}><i class="${OTHER.includes(key) ? '' : 'metro '}${key}${region.planned?.includes(key) ? ' planned' : ''}"></i>${words(`legend.${key}`)}</li>`).join('')}</ul>`,
       show(root, year) {
         root.querySelector('.on')?.classList.remove('on');
         root.querySelector('select').value = '';
@@ -45,7 +48,7 @@ const KINDS = {
         const open = stations.filter(s => first(s) <= year && !(s.closed && yearOf(s.closed) <= year)), n = open.length;
         const fresh = stations.filter(s => first(s) === year), names = fresh.map(s => s.name);
         // Many stations are named by their ends if they opened together on one line, and counted by line if not.
-        const starts = fresh.map(s => s.openings[0]), lines = [...new Set(starts.map(o => o.line))].sort((a, b) => a - b).map(title);
+        const starts = fresh.map(s => s.openings[0]), lines = [...new Set(starts.map(o => o.line))].sort(byLine).map(title);
         const together = lines.length === 1 && starts.every(o => o.opened === starts[0].opened);
         const many = () => together ? t('map.range', {first: names[0], last: names.at(-1)}) : `${names.length} (${lines.join(', ')})`;
         root.querySelector('.info').textContent = names.length ? t('map.opened', {n, names: names.length > 4 ? many() : names.join(', ')})
