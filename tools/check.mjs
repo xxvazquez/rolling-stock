@@ -77,9 +77,9 @@ for (const [code, {starters}] of Object.entries(SITE.countries)) for (const id o
 }
 
 const stops = words.stations.items;
-const places = {warsaw: 'pl', poland: 'pl', madrid: 'es', spain: 'es'};
+const homes = {};
 for (const {id, region, country = 'pl'} of STATIONS) {
-  need(places[region] === country, `station ${id}: region ${region} is not in country ${country}`);
+  need((homes[region] ??= country) === country, `station ${id}: region ${region} has stations in ${homes[region]} and ${country}`);
   need(stops[id], `station ${id}: no text`);
   need(words.stations.regions[region], `station ${id}: region ${region} has no name`);
 }
@@ -162,6 +162,10 @@ for (const {id, sound} of VEHICLES) {
   need(!sound === !words.vehicles[id].heard, `vehicle ${id}: a sound needs the words heard, and the words a sound`);
 }
 for (const file of readdirSync(root + 'sounds')) need(sounds.includes(file.replace('.mp3', '')), `sounds/${file} is not used`);
+
+// Photos and sounds share the keys of the credits, and a repeated key would silently replace the first.
+const creditKeys = [...read('data/credits.js').matchAll(/^ "(\w+)": \{/gm)].map(m => m[1]);
+need(creditKeys.length === Object.keys(CREDITS).length, `data/credits.js gives twice: ${creditKeys.filter((key, i) => creditKeys.indexOf(key) !== i).join(', ')}`);
 
 // Every credit on the page is also in CREDITS.md, with the same author and licence.
 const listed = read('CREDITS.md').split('\n').map(line => line.replace(/[*[\]]/g, ''));

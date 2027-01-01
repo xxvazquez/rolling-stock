@@ -107,8 +107,8 @@ These are the MP3 copies that Wikimedia Commons and Freesound make of the origin
 | `sounds/p8.mp3` | [WWS PrussianpassengersteamlocomotiveP-8.ogg](https://commons.wikimedia.org/wiki/File:WWS_PrussianpassengersteamlocomotiveP-8.ogg) | Work With Sounds / Konrad Gutkowski | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | `sounds/n26.mp3` | [WWS Ntram8211carinterior.ogg](https://commons.wikimedia.org/wiki/File:WWS_Ntram8211carinterior.ogg) | Work With Sounds / Museum of Municipal Engineering | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | `sounds/t13n.mp3` (shortened) | [Tram Konstal 13N Warsaw](https://freesound.org/people/MaciekKubera/sounds/790967/) | MaciekKubera | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| `sounds/en57.mp3` | [Vintage polish train, type EN57 - slow pass](https://freesound.org/people/alexdarek/sounds/697983/) | alexdarek | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| `sounds/soller.mp3` (shortened) | [Tram Port-de-Soller - Soller](https://freesound.org/people/SKrafft/sounds/681373/) | SKrafft | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `sounds/en57slow.mp3` | [Vintage polish train, type EN57 - slow pass](https://freesound.org/people/alexdarek/sounds/697983/) | alexdarek | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `sounds/sollerride.mp3` (shortened) | [Tram Port-de-Soller - Soller](https://freesound.org/people/SKrafft/sounds/681373/) | SKrafft | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `sounds/r269.mp3` | [renfe269_horn.ogg](https://freesound.org/people/Fercraft64/sounds/684651/) | Fercraft64 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 ## Drawings

@@ -894,14 +894,14 @@ const CREDITS = {
   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://freesound.org/people/MaciekKubera/sounds/790967/"
  },
- "en57": {
+ "en57slow": {
   "title": "Vintage polish train, type EN57 - slow pass",
   "by": "alexdarek",
   "lic": "CC0",
   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://freesound.org/people/alexdarek/sounds/697983/"
  },
- "soller": {
+ "sollerride": {
   "title": "Tram Port-de-Soller - Soller",
   "by": "SKrafft",
   "lic": "CC0",

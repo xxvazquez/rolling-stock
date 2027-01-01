@@ -95,7 +95,7 @@ The scripts are plain files, not modules, so the page also works when opened str
 
 **A sound**
 
-1. Use only a recording of the same type as the vehicle, under a licence that allows it. Put it in `sounds/` as MP3 and credit it as for a photo.
+1. Use only a recording of the same type as the vehicle, under a licence that allows it. Put it in `sounds/` as MP3, under a name that no photo has, and credit it as for a photo.
 2. Add its name as `sound` to the vehicle in `data/vehicles.js`.
 3. Say what is heard, where and when under `heard` in the vehicle's words in each file in `lang/`.
 
