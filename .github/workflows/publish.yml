@@ -1,0 +1,52 @@
+# Checks every push to main and publishes it on GitHub Pages only if all checks pass.
+name: Check and publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time, and a publication that has started is allowed to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Scripts, data and sources
+        run: node tools/check.mjs
+      # Runs after a failed check too, so that one push shows everything that is wrong.
+      - name: Journeys in the browser
+        if: ${{ !cancelled() }}
+        run: node tools/browser.mjs
+      # Reached only when every step above has passed, with the files that were checked.
+      - name: Pack the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+  publish:
+    name: Publish
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

@@ -41,11 +41,12 @@ If a script fails to load, only its section is replaced by a short notice; the r
 
 ## Put it online with GitHub Pages
 
-1. Push the `main` branch.
-2. On GitHub, open **Settings → Pages**.
-3. Under **Source**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
+1. On GitHub, open **Settings → Pages** and under **Source** choose **GitHub Actions**. This is needed once. With **Deploy from a branch**, GitHub publishes every push without checking it.
+2. Push the `main` branch.
 
-The site appears at `https://<user>.github.io/<repository name>/`. It sits beside any other Pages site on the same account. Every later push to `main` updates it.
+`.github/workflows/publish.yml` then runs the check and the browser tests on the pushed commit and publishes that commit only if both pass. If one fails, the site stays as it was, and the **Actions** tab on GitHub shows the failed step with its message.
+
+The site appears at `https://<user>.github.io/<repository name>/`. It sits beside any other Pages site on the same account.
 
 ## How it is organised
 
@@ -72,6 +73,7 @@ img/engine.png      the engraving in the big ticket logo
 img/et22.png        drawing of the electric locomotive
 icon.svg            browser tab icon
 tools/              map builder, data check and browser tests
+.github/workflows/  checks and publishes every push to main
 docs/               pictures for this file
 ```
 
