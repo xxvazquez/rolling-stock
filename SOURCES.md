@@ -435,17 +435,34 @@ The quiz asks which of two vehicles was built first, and compares only the years
 
 The network is simplified and distances are rounded.
 
-- **2026, published by PKP Intercity or PKP PLK:**
-  - Warsaw to Gdańsk 2:18 ([2026/2027](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/regularnie-czesciej-i-w-nowe-miejsca-pkp-intercity-prezentuje-rozklad-jazdy-2026-2027.html)).
-  - Warsaw to Łódź 1:07 and to Białystok 1:30 ([2024/2025](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/pkp-intercity-przedstawia-roczny-rozklad-jazdy-na-sezon-2024-2025.html)).
-  - Warsaw to Poznań 2:16, to Bydgoszcz 2:34 and to Kraków 2:15, and Poznań to Szczecin 1:44 ([Wielkopolskie 2026/2027](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/rozklad-jazdy-2026/2027-dla-wojewodztwa-wielkopolskiego.html), [2025/2026](https://www.intercity.pl/obrazy/do%20news%C3%B3w/Prezentacja_nowy%20rozk%C5%82ad%20jazdy%202025_2026.pdf), [PLK 2026/2027](https://www.plk-sa.pl/o-nas/dla-mediow/informacja-prasowa/nowy-rozklad-jazdy-2026-2027-wiecej-polaczen-krotsze-podroze-i-powroty-pociagow-na-kolejne-linie/)). The split at Krzyż is an estimate.
-- **2026, estimated:** every other leg.
-- **1840, 1870 and 1935:** all times are estimates, from average speeds of 8 km/h by coach and 32 and 65 km/h by train. No timetable of the period was checked.
+- **2026:** the fastest direct train in either direction among those running in December 2026, from departure to arrival. Read on 1 January 2027 from the departure posters of each city, valid from 13 December 2026 to 13 March 2027 ([PKP PLK, station posters](https://portalpasazera.pl/Plakaty)).
+  - In Łódź and Częstochowa the faster of their main stations counts: Łódź Widzew, Kaliska or Fabryczna, and Częstochowa or Częstochowa Stradom. In Warsaw it is always Warszawa Centralna.
+  - Krzyż to Bydgoszcz has no direct train. Its time adds the two rides by way of Piła, 0:48 and 1:01.
+  - PKP PLK allows use of its timetable with a direct link to rozklad.plk-sa.pl and not for profit. The link is in the note under the game.
+- **1870:** the fastest train in either direction in [Hendschel’s Telegraph, June 1865](https://books.google.pl/books?id=Wthnfh-1CgsC). Stops at a border are included.
+
+  | Way | Time | Page |
+  |---|---|---|
+  | Warsaw to Częstochowa | 5:56 | 177 |
+  | Częstochowa to Kraków | 5:26 | 177, 22 |
+  | Bydgoszcz to Warsaw | 9:17 | 177 |
+  | Opole to Kraków | 6:29 | 18, 22 |
+  | Wrocław to Opole | 1:46 | 18 |
+  | Poznań to Wrocław | 4:25 | 16 |
+  | Poznań to Krzyż | 1:57 | 17 |
+  | Krzyż to Szczecin | 3:10 | 17 |
+  | Bydgoszcz to Krzyż | 2:36 | 11 |
+  | Bydgoszcz to Gdańsk | 3:36 | 10 |
+  | Poznań to Bydgoszcz by post coach, 5:40 to Gniezno and 11:45 from there | 17:25 | 245, 219 |
+
+- **1870, estimated:** every other way, from average speeds of 8 km/h by coach and 32 km/h by train. The lines to Łódź and from Szczecin to Gdańsk opened after June 1865. The book gives Łapy but not Białystok, and no coaches from Warsaw, Radom or Lublin.
+- **1840 and 1935:** all times are estimates, from average speeds of 8 km/h by coach and 65 km/h by train. No timetable of the period was checked.
 - **Opening years:** those on the map of Poland, plus Bydgoszcz in 1862 and towards Gdańsk in 1877 ([Stacja Muzeum](https://stacjamuzeum.pl/wystawy-czasowe/pierwsze-koleje-180-lat-drogi-zelaznej-warszawsko-wiedenskiej/)), Poznań to Bydgoszcz in 1872 ([Zabytek.pl](https://zabytek.pl/en/obiekty/g-258107)), Słupsk to Gdańsk in 1870 ([PKP](https://pkp.pl/pl/historia-gdansk-glowny)), Kalisz to the west in 1906 ([City of Kalisz](https://www.kalisz.pl/dla-mieszkanca/aktualnosci/sto-dwadziescia-lat-kolei-warszawsko-kaliskiej,53749)), Dęblin to Radom in 1885 ([Stacja Muzeum](https://stacjamuzeum.pl/projekty/140-lecie-kolei-iwangrodzko-dabrowskiej/)) and Częstochowa towards Opole in 1905 ([Encyclopedia of Częstochowa](https://encyklopedia.czestochowa.pl/hasla/kolej-herbska-herby-czestochowa)). Radom to Kraków in 1934 follows the map.
-- **Rules of the game:** an hour to change between coach and train and an hour at each border.
+- **Rules of the game:** an hour to change between coach and train and an hour at each border where the time is an estimate.
 
 ## Where sources disagree
 
+- **Warsaw to Gdańsk by train:** 2:18 according to [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/regularnie-czesciej-i-w-nowe-miejsca-pkp-intercity-prezentuje-rozklad-jazdy-2026-2027.html) for the timetable of 2026/2027. The posters have 2:27 at best until 13 March 2027. The game uses 2:27.
 - **Madrid metro, opening days:** official lists differ by one to five days for many stations. The circle of line L6 is dated 5, 10 or 11 May 1995; the map uses 10 May.
 - **Madrid metro, larger differences:** for La Elipa the Comunidad de Madrid prints 16 March 2011, the date of the next stretch; the map uses 16 February 2007. For Colonia Jardín it says February 2002, and for Gregorio Marañón on line L7 February 1998, but its own brochures fit October 2002 and March 1998, which the map uses.
 - **TW 6000 tram:** each motor has 218 kW according to the [operator in Hanover](https://www.uestra.de/unternehmen/betrieb-und-technik/fahrzeuge/stadtbahn/), 217 kW elsewhere. The supply is given as 600 or 750 V, so the page gives none.

@@ -168,7 +168,7 @@
     alt: 'Map of the ways between Polish cities in the chosen year. The same choices are listed beside it.',
     modes: {train: 'Train', coach: 'Stagecoach'}, legendBest: 'Fastest route, shown when you arrive',
     begin: 'Leaving {city} for {goal}. Where first?', at: 'You are in {city}. Where next?', arrived: 'You made it to {city}',
-    changing: 'change included', crossing: 'border, into {zone}',
+    estimate: 'estimate', changing: 'change included', crossing: 'border, into {zone}',
     zones: {kingdom: 'the Kingdom of Poland', russia: 'the Russian Empire', freeKrakow: 'the Free City of Kraków', prussia: 'Prussia', austria: 'Austria-Hungary', poland: 'Poland', germany: 'Germany'},
     ranks: {first: 'The fastest route there was. The stationmaster takes off his hat.', close: 'Very close. The fastest route saves {time}.', long: 'The scenic route. The fastest one saves {time}.'},
     best: 'Fastest: {route}, {time}.', compare: 'The same trip at its fastest',
@@ -179,7 +179,7 @@
       1935: 'Poland is back on the map and new lines join its parts. Wrocław, Opole, Szczecin and Krzyż are in Germany.',
       2026: 'No borders to cross and fast trains on the main lines.'
     },
-    note: 'A simplified network with rounded distances. Times are estimates from typical speeds, except some of those for 2026, which come from published timetables. Waiting for a connection is not counted. Changing between coach and train costs {change} and a border {border}, by the rules of the game.'
+    note: 'A simplified network with rounded distances. Times for 2026 are those of the fastest trains in the timetable of {timetable}. Times for 1870 come from a German timetable of June 1865. The roads and lines it leaves out are marked as estimates. Times for 1840 and 1935 are all estimates from typical speeds. Waiting for a connection is not counted. By the rules of the game, changing between coach and train costs {change}. A border costs {border}, unless the time comes from a timetable, which already counts the stop there.'
   },
   duration: {hours: '{h} h {m} min', minutes: '{m} min'},
   compare: {

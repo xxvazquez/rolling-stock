@@ -1,11 +1,10 @@
 // The route game: cross Poland leg by leg in a chosen year and try to match the fastest way.
 {
 const {$, t, measure, bar, duration: time, still} = App;
-const {change, border, years, cities, ways} = JOURNEY;
+const {change, border, timetable, years, cities, ways} = JOURNEY;
 const {w, h, land, rivers, cities: places} = MAPS.poland;
 const at = Object.fromEntries(places.map(([name, x, y]) => [name, {x, y}]));
 const ends = Object.keys(cities).filter(name => !cities[name].stop);
-const NOW = Math.max(...Object.keys(years));
 let {year, from, to} = JOURNEY.start;
 let trip = []; // legs taken so far
 let moved = -Infinity; // when the last one was taken or undone
@@ -17,12 +16,10 @@ const rough = hours => Math.round(hours * 12) * 5; // an estimate, so to the nea
 
 // The one way to travel a road or line in a year, or nothing if there was none.
 function link(way, y) {
-  const {coach, train} = years[y];
-  if (way.rail && y >= way.from) {
-    const km = way.km?.[y] ?? way.rail;
-    return {mode: 'train', km, ride: y === NOW ? way.now : rough(km / train)};
-  }
-  if (coach && way.coach && y < (way.until ?? way.from)) return {mode: 'coach', km: way.coach, ride: rough(way.coach / coach)};
+  const mode = way.rail && y >= way.from ? 'train' : 'coach', speed = years[y][mode], printed = way.times?.[y];
+  const km = mode === 'train' ? way.km?.[y] ?? way.rail : way.coach;
+  if (mode === 'coach' && !(speed && km && y < (way.until ?? way.from))) return;
+  return {mode, km, printed: Boolean(printed), ride: printed ?? rough(km / speed)};
 }
 // Legs out of a city, with the minutes each adds after arriving by the given mode.
 function legs(city, y, arrived) {
@@ -31,7 +28,7 @@ function legs(city, y, arrived) {
     if (!found) return [];
     const next = way.ends.find(end => end !== city);
     const crossing = zone(city, y) !== zone(next, y), changing = Boolean(arrived) && arrived !== found.mode;
-    return [{...found, from: city, to: next, crossing, changing, minutes: found.ride + (crossing ? border : 0) + (changing ? change : 0)}];
+    return [{...found, from: city, to: next, crossing, changing, minutes: found.ride + (crossing && !found.printed ? border : 0) + (changing ? change : 0)}];
   });
 }
 // The fastest route. How you arrive matters, because changing between coach and train takes time.
@@ -72,7 +69,8 @@ function map(options, best) {
 }
 
 function option(leg, i) {
-  const extras = [leg.changing && t('journey.changing'), leg.crossing && t('journey.crossing', {zone: t(`journey.zones.${zone(leg.to, year)}`)})].filter(Boolean);
+  const partly = ways.some(way => way.times?.[year]); // where every time is an estimate, the note says so once
+  const extras = [partly && !leg.printed && t('journey.estimate'), leg.changing && t('journey.changing'), leg.crossing && t('journey.crossing', {zone: t(`journey.zones.${zone(leg.to, year)}`)})].filter(Boolean);
   return `<button type="button" class="${leg.to === to ? 'goal' : ''}" data-leg="${i}"><b>${name(leg.to)}</b><span>${time(leg.minutes)}</span><small>${[t(`journey.modes.${leg.mode}`), measure(leg.km, 'km'), ...extras].join(' · ')}</small></button>`;
 }
 function result(best) {
@@ -136,7 +134,7 @@ App.onChoice($('journey-years'), key => begin({year: +key}));
 App.view('journey', () => {
   $('journey-map').setAttribute('viewBox', `0 0 ${w} ${h}`);
   $('journey-map').closest('.mapwrap').style.setProperty('--ratio', w / h);
-  $('journey-note').textContent = t('journey.note', {change: time(change), border: time(border)});
+  $('journey-note').innerHTML = t('journey.note', {change: time(change), border: time(border), timetable: App.link(timetable, 'PKP PLK')});
   draw();
 });
 }

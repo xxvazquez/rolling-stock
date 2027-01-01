@@ -168,7 +168,7 @@
     alt: 'Mapa de las conexiones entre ciudades polacas en el año elegido. Las mismas opciones aparecen en la lista de al lado.',
     modes: {train: 'Tren', coach: 'Diligencia'}, legendBest: 'La ruta más rápida, visible al llegar',
     begin: 'Sales de {city} con destino a {goal}. ¿Adónde vas primero?', at: 'Estás en {city}. ¿Y ahora, adónde?', arrived: 'Has llegado a {city}',
-    changing: 'transbordo incluido', crossing: 'frontera, entrada en {zone}',
+    estimate: 'estimación', changing: 'transbordo incluido', crossing: 'frontera, entrada en {zone}',
     zones: {kingdom: 'el Reino de Polonia', russia: 'el Imperio ruso', freeKrakow: 'la Ciudad Libre de Cracovia', prussia: 'Prusia', austria: 'Austria-Hungría', poland: 'Polonia', germany: 'Alemania'},
     ranks: {first: 'No había ruta más rápida. El jefe de estación se quita la gorra.', close: 'Muy cerca. La ruta más rápida ahorra {time}.', long: 'La ruta panorámica. La más rápida ahorra {time}.'},
     best: 'La más rápida: {route}, {time}.', compare: 'El mismo viaje por la ruta más rápida',
@@ -179,7 +179,7 @@
       1935: 'Polonia ha vuelto al mapa y nuevas líneas unen sus partes. Breslavia, Opole, Szczecin y Krzyż están en Alemania.',
       2026: 'Ninguna frontera que cruzar y trenes rápidos en las líneas principales.'
     },
-    note: 'Una red simplificada, con distancias redondeadas. Los tiempos son estimaciones a partir de velocidades habituales, salvo algunos de 2026, tomados de horarios publicados. No se cuenta la espera de los enlaces. Según las reglas del juego, cambiar entre diligencia y tren cuesta {change}, y cruzar una frontera, {border}.'
+    note: 'Una red simplificada, con distancias redondeadas. Los tiempos de 2026 son los de los trenes más rápidos en el horario de {timetable}. Los de 1870 proceden de un horario alemán de junio de 1865. Las carreteras y líneas que no figuran en él se marcan como estimación. Los de 1840 y 1935 son todos estimaciones a partir de velocidades habituales. No se cuenta la espera de los enlaces. Según las reglas del juego, cambiar entre diligencia y tren cuesta {change}. Cruzar una frontera cuesta {border}, salvo si el tiempo procede de un horario, que ya incluye la parada en ella.'
   },
   duration: {hours: '{h} h {m} min', minutes: '{m} min'},
   compare: {

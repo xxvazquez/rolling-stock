@@ -217,9 +217,11 @@ for (const {train, ends, stops, short} of NIGHTS.routes) {
 
 const towns = Object.keys(JOURNEY.cities);
 for (const town of towns) need(MAPS.poland.cities.some(c => c[0] === town), `journey: ${town} is not on the map of Poland`);
-for (const {ends, rail, from, now, coach, until} of JOURNEY.ways) {
+for (const {ends, rail, from, times, coach, until} of JOURNEY.ways) {
   for (const end of ends) need(towns.includes(end), `journey: ${end} is not in cities`);
-  need(rail ? from && now : coach && until, `journey: ${ends.join(' - ')} lacks a year or a time`);
+  need(rail ? from : coach && until, `journey: ${ends.join(' - ')} lacks a year`);
+  for (const [year, {train}] of Object.entries(JOURNEY.years)) need(!rail || year < from || train || times?.[year], `journey: ${ends.join(' - ')} has no time for ${year}`);
+  for (const year of Object.keys(times ?? {})) need(JOURNEY.years[year], `journey: ${ends.join(' - ')} has a time for ${year}, which is not in the game`);
 }
 for (const [year, {zones, engine}] of Object.entries(JOURNEY.years)) {
   need(words.journey.eras[year], `journey ${year}: no text`);
