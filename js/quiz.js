@@ -53,11 +53,9 @@ function start() {
 const right = i => game.picked[i] === game.questions[i].answer;
 const score = () => game.picked.filter((_, i) => right(i)).length;
 function best(value) {
-  try {
-    const before = +localStorage.getItem(BEST) || 0;
-    if (value > before) localStorage.setItem(BEST, value);
-    return Math.max(value, before);
-  } catch { return value; }
+  const before = +App.saved(BEST) || 0;
+  if (value > before) App.keep(BEST, value);
+  return Math.max(value, before);
 }
 
 function ticket() {

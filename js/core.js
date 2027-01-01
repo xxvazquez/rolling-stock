@@ -30,7 +30,8 @@ const App = (() => {
   // The name of a city on a route from Poland in the current language.
   const city = name => t('regions.poland.cities')[name] ?? name;
   // Whether a thing belongs to the chosen country. Without a country it is Polish; 'both' shows everywhere.
-  const local = ({country: home = 'pl'}) => home === country || home === 'both';
+  const homeOf = ({country: home = 'pl'}) => home;
+  const local = thing => [country, 'both'].includes(homeOf(thing));
   // Figures from data/vehicles.js joined with the words of the current language.
   const everyVehicle = () => merged[lang] ??= VEHICLES.map(v => ({...v, ...find(SITE.language, 'vehicles')?.[v.id], ...I18N[lang].vehicles[v.id]})).sort((a, b) => a.y - b.y);
   const vehicles = () => everyVehicle().filter(local);
@@ -44,7 +45,8 @@ const App = (() => {
   }
   const LINKS = {
     code: SITE.repo, mistake: `${SITE.repo}/issues`, sources: `${SITE.repo}/blob/main/SOURCES.md`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
-    ...SITE.mapData, commons: 'https://commons.wikimedia.org/'
+    ...SITE.mapData, commons: 'https://commons.wikimedia.org/',
+    google: 'https://policies.google.com/privacy', youtube: 'https://www.youtube.com/t/terms'
   };
   const link = (href, text) => `<a href="${href}">${text}</a>`;
   // The author of a photo, linked to its page, and the licence, linked to its text.
@@ -71,7 +73,6 @@ const App = (() => {
   }
   // The vehicle that the address points to, as in #vehicle-ed250.
   const linked = () => typeof VEHICLES === 'undefined' ? undefined : VEHICLES.find(v => location.hash === `#vehicle-${v.id}`);
-  const homeOf = v => v.country ?? 'pl';
   // A link to a vehicle or a section of one country opens that country.
   function firstCountry() {
     const wanted = [linked() && homeOf(linked()), document.getElementById(location.hash.slice(1))?.dataset.country, new URLSearchParams(location.search).get('country'), saved(PLACE)];
@@ -115,6 +116,6 @@ const App = (() => {
     start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); follow('country', country); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
-    LINKS, UNITS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, city, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
+    LINKS, UNITS, saved, keep, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, bar, duration, plain, date, city, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
   };
 })();

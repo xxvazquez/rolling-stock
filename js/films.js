@@ -1,6 +1,6 @@
 // Old films in YouTube's player, which loads only when Play is pressed, and links to newsreels in the Polish film archive.
 {
-const {$, t} = App;
+const {$, t, link, LINKS} = App;
 let film;
 const watch = f => `https://www.youtube.com/watch?v=${f.video}`;
 const words = f => t('films.items')[f.id];
@@ -13,8 +13,8 @@ function draw() {
     const {when, name, about} = words(f);
     return `<li><button type="button" data-key="${f.id}" aria-pressed="${f === film}"><b>${when}</b><strong>${name}</strong><span>${about}</span></button></li>`;
   }).join('');
-  $('film-source').innerHTML = `${t('films.source')}: <a href="${watch(film)}">${film.by}, YouTube</a>. ${t('films.notice')} <a href="https://www.youtube.com/t/terms">${t('films.terms')}</a>, <a href="https://policies.google.com/privacy">${t('films.privacy')}</a>.`;
-  $('newsreels').innerHTML = NEWSREELS.map(({y, node}) => `<li><b>${y}</b> <a href="https://repozytorium.fn.org.pl/?q=pl/node/${node}">${t('films.newsreels')[y]}</a></li>`).join('');
+  $('film-source').innerHTML = `${t('films.source')}: ${link(watch(film), `${film.by}, YouTube`)}. ${t('films.notice')} ${link(LINKS.youtube, t('films.terms'))}, ${link(LINKS.google, t('films.privacy'))}.`;
+  $('newsreels').innerHTML = NEWSREELS.map(({y, node}) => `<li><b>${y}</b> ${link(`https://repozytorium.fn.org.pl/?q=pl/node/${node}`, t('films.newsreels')[y])}</li>`).join('');
 }
 App.onChoice($('reels'), id => {
   film = FILMS.find(f => f.id === id);

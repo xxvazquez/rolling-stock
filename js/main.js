@@ -9,7 +9,7 @@ const shown = ids => ids.filter(id => $(id) && !$(id).hidden);
 // Named in the privacy text in place of its {marks}.
 const PRIVACY = {
   github: link('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', 'GitHub'),
-  google: link('https://policies.google.com/privacy', 'Google'),
+  google: link(LINKS.google, 'Google'),
   uodo: link('https://uodo.gov.pl/', 'UODO')
 };
 let current = '';

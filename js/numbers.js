@@ -18,7 +18,7 @@ function draw() {
   const found = series.filter(s => has(s, n) || (s.kept && n in s.kept)).sort((a, b) => alive(b, n) - alive(a, n));
   $('tram-found').innerHTML = found.length ? `<ul>${found.map(s => entry(s, n)).join('')}</ul>` : `<p>${t(n ? 'numbers.none' : 'numbers.hint', {n})}</p>`;
   const full = found.find(s => s.tag?.[n])?.tag[n] ?? n;
-  $('tram-check').innerHTML = n ? `<a href="${look}${full}">${t('numbers.check', {n: full})}</a>` : '';
+  $('tram-check').innerHTML = n ? App.link(`${look}${full}`, t('numbers.check', {n: full})) : '';
 }
 const alive = (s, n) => !s.to || Boolean(s.kept && n in s.kept);
 

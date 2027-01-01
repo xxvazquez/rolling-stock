@@ -1,6 +1,6 @@
 // The route game: cross Poland leg by leg in a chosen year and try to match the fastest way.
 {
-const {$, t, measure, duration: time, still} = App;
+const {$, t, measure, bar, duration: time, still} = App;
 const {change, border, years, cities, ways} = JOURNEY;
 const {w, h, land, rivers, cities: places} = MAPS.poland;
 const at = Object.fromEntries(places.map(([name, x, y]) => [name, {x, y}]));
@@ -80,7 +80,7 @@ function result(best) {
   return `<p>${t(`journey.ranks.${rank}`, {time: time(total - best.total)})}</p>
     ${rank === 'first' ? '' : `<p>${t('journey.best', {route: route(best.path), time: time(best.total)})}</p>`}
     <h4>${t('journey.compare')}</h4>
-    <ol class="ages">${all.map(([y, minutes]) => `<li class="${y === year ? 'new' : ''}"><b>${y}</b><span>${time(minutes)}</span><i class="bar" style="--part:${minutes / most * 100}%"></i></li>`).join('')}</ol>`;
+    <ol class="ages">${all.map(([y, minutes]) => `<li class="${y === year ? 'new' : ''}"><b>${y}</b><span>${time(minutes)}</span>${bar(minutes, most)}</li>`).join('')}</ol>`;
 }
 function draw(focus) {
   const done = here() === to, best = done ? fastest(from, to, year) : null;

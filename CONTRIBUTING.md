@@ -27,6 +27,7 @@ Rules for anyone who changes this project. Read them before the first change. Th
 | Number, unit, time, date | `App.number`, `App.measure`, `App.UNITS`, `App.duration`, `App.date` |
 | Name of a city | `App.city` |
 | Search text | `App.plain` |
+| Something kept in the browser | `App.saved`, `App.keep` |
 | Link, address | `App.link`, `App.LINKS`, `App.address` |
 
 ## Countries and languages
