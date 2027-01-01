@@ -93,7 +93,7 @@ sections.filter($).forEach(id => reading.observe($(id)));
 // The map sections are drawn by script, so a link straight to a section has to be followed again.
 function follow() {
   const target = document.getElementById(location.hash.slice(1));
-  if (target?.hidden) App.setCountry(target.dataset.country, false);
+  if (target?.hidden && target.dataset.country) App.setCountry(target.dataset.country, false);
   target?.scrollIntoView({behavior: 'instant'});
 }
 if (location.hash) follow();

@@ -69,6 +69,8 @@ for (const {id, y, photo, country} of [...VEHICLES, ...CHRONICLE, ...INTERIORS, 
 for (const code of Object.keys(SITE.countries)) need(words.countries[code] && words.cover[code] && words.register.none[code], `country ${code}: no name, cover text or empty-search text`);
 for (const id of events) need(words.events[id], `event ${id}: no text`);
 for (const id of [...SITE.quiz.skip, ...SITE.quiz.telltale, ...Object.values(SITE.quiz.looks).flat()]) need(ids.includes(id), `quiz: ${id} is not a vehicle`);
+for (const id of Object.values(SITE.quiz.stations).flat()) need(STATIONS.some(s => s.id === id), `quiz: ${id} is not a station`);
+for (const y of SITE.quiz.events.skip) need(CHRONICLE.some(e => e.y === y), `quiz: ${y} is not in the chronicle`);
 for (const [code, {pair}] of Object.entries(SITE.countries)) for (const id of pair) {
   const v = VEHICLES.find(v => v.id === id);
   need(v?.len && (v.country ?? 'pl') === code, `comparison ${code}: ${id} has no length or is from another country`);

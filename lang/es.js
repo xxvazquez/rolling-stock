@@ -248,11 +248,12 @@
   },
   quiz: {
     nav: 'El examen', title: 'Billetes, por favor',
-    intro: 'Diez preguntas sobre el registro. El revisor te pica el billete por cada acierto.',
+    intro: 'Diez preguntas sobre vehículos, estaciones, líneas de tren y fechas. El revisor te pica el billete por cada acierto.',
     ticket: 'Tu billete', start: 'Empezar', next: 'Siguiente pregunta', finish: 'Ver el resultado', again: 'Jugar otra vez', more: 'Abrir la ficha',
-    ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál se construyó primero?', faster: '¿Cuál tiene la mayor velocidad máxima?', longer: '¿Cuál es el más largo?', stronger: '¿Cuál es el más potente?'},
+    ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál se construyó primero?', faster: '¿Cuál tiene la mayor velocidad máxima?', longer: '¿Cuál es el más largo?', stronger: '¿Cuál es el más potente?',
+      station: '¿Qué estación es esta?', opened: '¿Cuál es la estación más antigua?', metro: '¿Qué estación de metro abrió primero?', line: '¿Qué línea de tren se terminó primero?', event: '¿En qué año fue?'},
     correct: 'Respuesta correcta', yours: 'Tu respuesta',
-    hidden: 'Primer plano de un vehículo', hit: 'Correcto.', miss: 'Esta vez no.',
+    hidden: {photo: 'Primer plano de un vehículo', station: 'Una estación'}, hit: 'Correcto.', miss: 'Esta vez no.',
     score: '{n} de {all}', best: 'Tu mejor resultado hasta ahora: {n} de {all}, guardado en este navegador.',
     ranks: {first: 'Primera clase. El revisor te saluda con la mano en la gorra.', second: 'Segunda clase. Tienes asiento de ventanilla.', third: 'Tercera clase. Banco de madera y buena compañía.', none: 'Sin billete válido. Haz el favor de bajar en la próxima parada.'}
   },

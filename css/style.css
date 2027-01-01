@@ -253,6 +253,7 @@ background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 24px ce
 .shot{display:block;overflow:hidden;border-radius:var(--r);background:var(--yellow);isolation:isolate}
 .shot img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:0;transition:transform .6s,filter .4s}
 .shot.big{align-self:start}.shot.big img{transform:scale(var(--zoom));transform-origin:var(--x) var(--y)}
+.clue{max-width:44em;margin:0 0 16px;font-size:21px}
 .spot{display:grid;grid-template-columns:min(60%,calc((100dvh - 290px)*1.5)) minmax(0,1fr);gap:18px}.spot .options{display:grid;gap:10px}
 .four .options{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .options button{display:block;text-align:left;padding:10px 14px;border:2px solid var(--ink);border-radius:var(--r);background:none;cursor:pointer}

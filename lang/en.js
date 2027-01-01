@@ -248,11 +248,12 @@
   },
   quiz: {
     nav: 'The quiz', title: 'Tickets, please',
-    intro: 'Ten questions from the register. The conductor punches your ticket for each right answer.',
+    intro: 'Ten questions about vehicles, stations, railway lines and dates. The conductor punches your ticket for each right answer.',
     ticket: 'Your ticket', start: 'Start the quiz', next: 'Next question', finish: 'See the result', again: 'Play again', more: 'Open the dossier',
-    ask: {photo: 'Which vehicle is this?', older: 'Which was built first?', faster: 'Which has the highest top speed?', longer: 'Which is the longest?', stronger: 'Which is the most powerful?'},
+    ask: {photo: 'Which vehicle is this?', older: 'Which was built first?', faster: 'Which has the highest top speed?', longer: 'Which is the longest?', stronger: 'Which is the most powerful?',
+      station: 'Which station is this?', opened: 'Which station is the oldest?', metro: 'Which metro station opened first?', line: 'Which railway line was finished first?', event: 'In which year was this?'},
     correct: 'Right answer', yours: 'Your answer',
-    hidden: 'Close-up of a vehicle', hit: 'Right.', miss: 'Not this time.',
+    hidden: {photo: 'Close-up of a vehicle', station: 'A station'}, hit: 'Right.', miss: 'Not this time.',
     score: '{n} out of {all}', best: 'Your best so far: {n} out of {all}, kept in this browser.',
     ranks: {first: 'First class. The conductor salutes you.', second: 'Second class. A window seat is yours.', third: 'Third class. Wooden bench, good company.', none: 'No valid ticket. Please leave at the next stop.'}
   },

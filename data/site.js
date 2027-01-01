@@ -19,7 +19,11 @@ const SITE = {
     // Never the subject of a photo question: the type can be read on the photo, or nothing else on the page looks like it.
     telltale: ['ekd', 'ep08', 'ep09', 'en97', 'griffin', 'r269', 'swing', 'blau', 'horse', 'mataro', 'cuatro', 'zaragoza', 'lux'],
     // Trains that look alike; the wrong names under a photo come from the same group. Trams and metros are groups of their own.
-    looks: {steam: ['mataro', 'borsig', 'ok1', 'ok22', 'pt31', 'pm36', 'ty2', 'ol49', 'conf'], engine: ['eu07', 'ep08', 'ep09', 'r269', 'griffin']}},
+    looks: {steam: ['mataro', 'borsig', 'ok1', 'ok22', 'pt31', 'pm36', 'ty2', 'ol49', 'conf'], engine: ['eu07', 'ep08', 'ep09', 'r269', 'griffin']},
+    // telltale: the photo shows the name. rebuilt: the year on the card is not that of the opening, so the age is not asked.
+    stations: {telltale: ['krakow', 'wroclaw', 'gdansk', 'zaragoza', 'franca', 'concordia'], rebuilt: ['skierniewice', 'przemysl']},
+    // Events whose words give the year away, or that have no exact year or are not over.
+    events: {skip: [1800, 1893, 1925, 1936, 1951, 2026]}},
 
   // country is where the map shows. kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
   // labels: side is where the name sits (left, right, above or below the dot), dx and dy nudge it, minor names are hidden on phones, past ones beside the planned lines.
