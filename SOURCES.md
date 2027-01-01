@@ -1,6 +1,6 @@
 # Sources
 
-Checked in December 2026 and January 2027. Only operators, makers, public authorities, museums and archives count as sources. What has none is listed under [No official source yet](#no-official-source-yet).
+Checked in December 2026 and January 2027. Only operators, makers, public authorities, museums and archives count as sources. What has none is marked under [Figures of each vehicle](#figures-of-each-vehicle) or listed under [No official source yet](#no-official-source-yet).
 
 ## Checked against an official source
 
@@ -10,64 +10,146 @@ Checked in December 2026 and January 2027. Only operators, makers, public author
 | Type K | Ordered before the war, recovered from Berlin in 1945 | [Tramwaje Warszawskie, history](https://tw.waw.pl/historia/), [Festiwal Tramwajów](http://noc-muzeow.tw.waw.pl/program/), [KMKM](https://kmkm.waw.pl/k-403/3/) |
 | 13N, Swing, Jazz, Hyundai | Contracts, first and last days, Wilanów line | [Tramwaje Warszawskie, history](https://tw.waw.pl/historia/) |
 | Swing | Entry height | [Pesa](https://pesa.pl/en/produkty/tramwaje/swing/) |
-| Swing | First day, last delivery, cost, seats, capacity | [City of Warsaw, 2013](https://um.warszawa.pl/-/186-swing-juz-w-warszawie-) |
-| Swing, Jazz, Hyundai | Length, speed, years of building, number in the fleet; seats and capacity of Jazz and Hyundai | [Tramwaje Warszawskie, report 2024](https://2024.raport-roczny.tw.waw.pl/tabor-w-eksploatacji/) |
+| Swing | First day, last delivery, cost | [City of Warsaw, 2013](https://um.warszawa.pl/-/186-swing-juz-w-warszawie-) |
 | Jazz | Energy store, anti-collision system, bogies | [City of Warsaw](https://um.warszawa.pl/-/czas-na-jazz-nowe-tramwaje-dla-stolicy) |
-| 13N | Number built | [Tramwaje Warszawskie, 2018](https://blog.tw.waw.pl/krolowe-miasta/) |
-| Types A and K, 13N | Length, years | [Tramwaje Warszawskie, parade of 2021](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
-| Konstal N | Length, power, seats, capacity | [MPK Kraków](https://mpk.krakow.pl/artykul/2993/n) |
-| 102Na | Length, power, seats, capacity | [MPK Kraków](https://mpk.krakow.pl/artykul/70/102na) |
 | 102Na | Number built | [Tramwaje Śląskie](https://www.tram-silesia.pl/katowice-w-krakowie-tramwaj-laczy-miasta/) |
-| 105Na | Length, seats, power | [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-liniowe/) |
-| 105Na | Speed, capacity | [Gdańsk trams](https://gait.pl/o-nas/pojazdy/wycofane-z-eksploatacji/konstal-105n-na/) |
-| Series 81, Metropolis, Inspiro, Varsovia | Length, capacity | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
-| Series 81, Metropolis, Inspiro, Varsovia | Seats, speed, power | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
 | Series 81 | Last train in use | [Metro Warszawskie, November 2024](https://metro.waw.pl/aktualnosci/ostatni-taki-pociag-metra/) |
 | Inspiro | First days in service | [City of Warsaw, October 2013](https://um.warszawa.pl/-/inspiro-juz-jezdzi) |
-| Metropolis | 18 trains | [Alstom](https://www.alstom.com/press-releases-news/2005/7/ALSTOM-completes-the-delivery-of-18-trains-to-Warsaw-metro-20050704) |
 | Series 81 | Trains given to Kyiv | [City of Warsaw](https://um.warszawa.pl/-/pociagi-metra-w-darze-dla-kijowa) |
-| EKD, EN97 | Opening, cars, 70 km/h, change to 3,000 V | [WKD, history](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd), [WKD since 2007](https://wkd.com.pl/o-wkd/historia-ekd-wkd/od-2007-spolka-samorzadowa) |
+| EKD, EN97 | Opening, cars, change to 3,000 V | [WKD, history](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd), [WKD since 2007](https://wkd.com.pl/o-wkd/historia-ekd-wkd/od-2007-spolka-samorzadowa) |
 | Upper Silesian narrow gauge | Start, length, longest-running claim | [Railway operator](https://sgkw.eu/en/strona-glowna-english/), [Silesian Industrial Monuments Route](https://zabytkitechniki.pl/poi/1685/gornoslaskie-koleje-waskotorowe) |
-| Ok1, Ok22, Pt31, Luxtorpeda, Pm36, Ty2 | Years, number built, speed, origin | [Stacja Muzeum, catalogue of models](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| Ok1, Ok22, Pm36, Ty2, Ol49 | Length, power | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
+| Ok1, Ok22, Pt31, Luxtorpeda, Pm36, Ty2 | Origin | [Stacja Muzeum, catalogue of models](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
 | Ty2 | Purchase from the Soviet Union | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ty2-572/) |
 | Ok22, Pm36 | First Polish passenger engine, preserved engines | [Wolsztyn depot](https://parowozowniawolsztyn.pl/?page_id=2233) |
-| Ol49 | Years, maker, speed | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
-| EN57 | Years, number built, longest-produced claim | [UTK, the rail regulator](https://utk.gov.pl/download/1/61082/Taborkolejowy2019.pdf) |
-| EN57 | Length, power, seats, speed | [Koleje Mazowieckie](https://www.mazowieckie.com.pl/sites/default/files/Tabor%20Kolei%20Mazowieckich.pdf) |
-| EU07 | Makers, years, numbers, power, speed | [Polregio training centre](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
-| EP08 | Maker, years, number | [Polregio training centre](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
-| EP09 | Prototypes, first service, speed | [Polregio training centre](https://cs.polregio.pl/ep09-104e-1986/) |
+| Ol49 | Maker | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
+| EN57 | Longest-produced claim | [UTK, the rail regulator](https://utk.gov.pl/download/1/61082/Taborkolejowy2019.pdf) |
+| EU07 | Makers | [Polregio training centre](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
+| EP08 | Maker | [Polregio training centre](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
+| EP09 | Prototypes, first service | [Polregio training centre](https://cs.polregio.pl/ep09-104e-1986/) |
 | EN57, Pm36 medal, first lines, coal line, CMK, 1936 electrification | Years | [PKP timeline](https://100.pkp.pl/en/kalendarium/) |
-| ED250 | Seats, length, power, speed | [PKP Intercity](https://www.intercity.pl/en/site/for-passengers/trains/express-intercity-premium-eip/specyfikacja-i-uslugi-en.html) |
 | ED250 | 293 km/h on 24 November 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/11/alstom-train-pendolino-broke-the-platforms-world-speed-record) |
 | ED250 | First train ready in June 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
-| Dart | Length, seats, speed, power, award | [Pesa](https://pesa.pl/en/produkty/elektryczne-zespoly-trakcyjne/pesadart/) |
+| Dart | Award | [Pesa](https://pesa.pl/en/produkty/elektryczne-zespoly-trakcyjne/pesadart/) |
 | Impuls | 225 km/h | [Koleje Mazowieckie](https://www.mazowieckie.com.pl/pl/strefa-mediow/impuls-kolei-mazowieckich-pojechal-225-kmh) |
-| Griffin | Loads, speed, 240 km/h | [Newag](https://www.newag.pl/oferta/griffin/), [Newag, record](https://www.newag.pl/griffin-e4msua-001-z-nowym-rekordem-predkosci-240-km-h/) |
-| Krakowiak | Number, length, seats, power | [MPK Kraków](https://mpk.krakow.pl/artykul/43/wagon-pesa-2014n-krakowiak) |
-| Gamma | Length, capacity | [City of Poznań](https://www.poznan.pl/mim/info/news/32-metry-i-1-cm-innowacji-w-transporcie-nowy-moderus-gamma-bedzie-wozil-poznaniakow,100057.html) |
+| Griffin | Loads, 240 km/h | [Newag](https://www.newag.pl/oferta/griffin/), [Newag, record](https://www.newag.pl/griffin-e4msua-001-z-nowym-rekordem-predkosci-240-km-h/) |
 | Mataró engine, chronicle 1848 | Opening, type, 1877 display, 1948 replica | [Spanish Railways Foundation, milestones](https://www.ffe.es/175Ferrocarril/12hitos.asp), [Railway Museum of Catalonia](https://audioguia.museudelferrocarril.org/cas/11/Tren-del-centenario.asp) |
-| Talgo II, chronicle 1950; Confederación | Dates, speed, comfort, power, loads, test record | [Madrid Railway Museum](https://www.museodelferrocarril.org/): diesel hall, steam hall, leaflet of October 2013 |
-| Renfe 269 | Years, number, length, power, speeds | Vía Libre, [243](https://www.vialibre-ffe.com/ficha_mate.asp?cod=243), [244](https://www.vialibre-ffe.com/ficha_mate.asp?cod=244), [245](https://www.vialibre-ffe.com/ficha_mate.asp?cod=245) |
-| Renfe 440 | Years, number, power, seats, distance covered | [Vía Libre, April 2005](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
-| S-100, S-103, S-106, Civia | Speed, length, power, seats, first services | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/), Vía Libre news 232 and 234 for the S-103 |
+| Talgo II, chronicle 1950; Confederación | Dates, comfort, loads, test record | [Madrid Railway Museum](https://www.museodelferrocarril.org/): diesel hall, steam hall, leaflet of October 2013 |
+| Renfe 440 | Distance covered | [Vía Libre, April 2005](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
+| S-100, S-103, S-106, Civia | First services | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/), Vía Libre news 232 and 234 for the S-103 |
 | Chronicle 1992 | Line opened 14 April, service from 21 April | Adif |
 | Madrid PCC | Car 1010 and the other first cars | [CRTM, exhibition book](https://crtm.es/media/iovn3r5k/destinomadrid_deltranvia_al_metroligero.pdf) |
 | Cuatro Caminos | Years in service | [Vía Libre](https://vialibre-ffe.com/pdf/5829_HISTORIA_TRENES.pdf) |
-| Madrid 7000 | Years of building | [Vía Libre](https://vialibre-ffe.com/pdf/11702_pdf_11.pdf) |
 | Tramvia Blau | Heritage listing | [Official State Gazette](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13941) |
 | Madrid PCC, chronicle 1871 and 1919 | First and last days, car 1010, first metro line | [Madrid transport authority, CRTM](https://www.crtm.es/) |
 | Cuatro Caminos | First trains, years in service, metal body, cars kept | Comunidad de Madrid, [2018](https://www.comunidad.madrid/node/50450), [2019](https://www.comunidad.madrid/node/53467) and [2026](https://www.comunidad.madrid/node/118966) |
-| Bilbao 500 | All figures | [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) |
-| Madrid 7000 | Speed of 110 km/h, years | [CRTM](https://www.crtm.es/) |
 | Madrid 7000 | Pininfarina, ceiling finish, open gangways | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
-| Barcelona 9000 | Length, seats, capacity, driverless lines | TMB, dossier on line 9 |
+| Barcelona 9000 | Driverless lines | TMB, dossier on line 9 |
 | Tramvia Blau | Length, climb, last day of service in 2018 | [TMB, January 2018](https://noticies.tmb.cat/sala-de-premsa/tramvia-blau-suspendra-servei-mes-vinent-modernitzacio-de-infraestructura) |
 | Tramvia Blau | Still out of service | [TMB, line page](https://tmb.cat/en/barcelona/other-transport-tmb/tramvia-blau-tibidabo) |
 | Tramvia Blau | First cars, colours | [TMB Foundation](https://fundacio.tmb.cat/en/heritage/vehicle-collection/tramvia-blau) |
 | Sóller tram | Opening, cars, gauge, freight | [Tren de Sóller](https://trendesoller.com/) |
-| Zaragoza tram | Opening, length, capacity, stretch without a wire | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/), the city council |
+| Zaragoza tram | Opening, stretch without a wire | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/), the city council |
+
+## Figures of each vehicle
+
+One line per source, with the figures that `data/vehicles.js` takes from it: speed in km/h, length in metres, power in kW, capacity as seated and standing passengers together, `built` as the number made, `years` as the years of building and `first` as the year of the first one. `node tools/check.mjs` compares the two files, so a figure is changed in both. A vehicle that is not here has no figures.
+
+Where a figure other than a year has no official source, the vehicle carries `wiki: true` and its dossier says so.
+
+| Vehicle | Figures | Source |
+|---|---|---|
+| `horse` Horse tram | capacity 30 | No official source: Wikipedia |
+| `ok1` Ok1 | years 1906–1923, speed 100 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `ok1` Ok1 | length 18.59, power 662 | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
+| `a` Type A | length 9.1 | [Tramwaje Warszawskie, parade of 2021](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| `a` Type A | years 1906–1912 | No official source: Wikipedia |
+| `ok22` Ok22 | built 190, speed 100 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `ok22` Ok22 | length 18.64, power 721 | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
+| `ok22` Ok22 | years 1923–1934. The museum dates only the Polish ones, 1928–1934 | No official source: Wikipedia |
+| `ekd` EKD EN80 | built 20, speed 70 | [WKD, history](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd) |
+| `ekd` EKD EN80 | first 1927, length 13.4, power 144, seats 38, capacity 68 | No official source: Wikipedia |
+| `pt31` Pt31 | years 1932–1939, built 98, speed 110, power 1470 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `pt31` Pt31 | length 23.96 | No official source: Wikipedia |
+| `lux` Luxtorpeda | speed 115, power 184 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `lux` Luxtorpeda | built 6, one in Austria and five in Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf), [Dzieje.pl, Polish Press Agency](https://dzieje.pl/wiadomosci/historia-jednej-fotografii-z-bazy-zdjec-pap-luxtorpeda-pociag-duzych-predkosci-naszych) |
+| `lux` Luxtorpeda | first 1933, length 22.5, seats 56 | No official source: Wikipedia |
+| `pm36` Pm36 | years 1937, built 2, speed 140 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `pm36` Pm36 | length 23.64, power 1323 | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
+| `k` Type K | years 1940, length 11.1 | [Tramwaje Warszawskie, parade of 2021](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| `ty2` Ty2 | years 1942–1945, speed 80, power 787 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `ty2` Ty2 | length 22.98 | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
+| `pcc` Madrid PCC | length 13.35, seats 26, capacity 100, for car 1134 | [EMT Madrid, October 2026](https://blog.emtmadrid.es/2026/10/28/el-tranvia-1134-en-el-museo-emt-54-anos-despues/) |
+| `n` Konstal N | length 10.4, power 120, seats 16, capacity 96 | [MPK Kraków](https://mpk.krakow.pl/artykul/2993/n) |
+| `n` Konstal N | years 1948–1956, built 516, speed 55 | No official source: Wikipedia |
+| `talgo2` Talgo II | first 1949 | [Madrid Railway Museum, 2026](https://museodelferrocarril.org/pdf/PiezasMuseo/2026_2_trim_Destacamos_Talgo%20II.pdf) |
+| `talgo2` Talgo II | speed 120 | [Madrid Railway Museum, diesel hall](https://www.museodelferrocarril.org/) |
+| `ol49` Ol49 | years 1951–1954, built 116, speed 100 | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
+| `ol49` Ol49 | length 20.68, power 949 | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
+| `conf` Confederación | years 1955–1957, built 10 | [Madrid Railway Museum, 2013](https://www.museodelferrocarril.org/pdf/PiezasMuseo/2013_10_DestacamosColecciones_Confederacion.pdf) |
+| `conf` Confederación | power 1986 | [Madrid Railway Museum, steam hall](https://www.museodelferrocarril.org/) |
+| `13n` 13N | years 1959–1969 | [Tramwaje Warszawskie, history](https://tw.waw.pl/historia/) |
+| `13n` 13N | built 838 | [Tramwaje Warszawskie, 2018](https://blog.tw.waw.pl/krolowe-miasta/) |
+| `13n` 13N | length 13.4 | [Tramwaje Warszawskie, parade of 2021](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| `13n` 13N | speed 68, power 166, seats 21, capacity 115 | No official source: Wikipedia |
+| `en57` EN57 | years 1961–1993, built 1452 | [UTK, the rail regulator](https://utk.gov.pl/download/1/61082/Taborkolejowy2019.pdf) |
+| `en57` EN57 | length 64.77, power 608, seats 212, speed 110 | [Koleje Mazowieckie](https://www.mazowieckie.com.pl/sites/default/files/Tabor%20Kolei%20Mazowieckich.pdf) |
+| `eu07` EU07 | years 1964–1992, built 483, speed 125, power 2000 | [Polregio training centre](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
+| `eu07` EU07 | length 15.92 | No official source: Wikipedia |
+| `102na` 102Na | length 19.3, power 166, seats 32, capacity 185 | [MPK Kraków](https://mpk.krakow.pl/artykul/70/102na) |
+| `102na` 102Na | years 1970–1973, speed 55 | No official source: Wikipedia |
+| `ep08` EP08 | years 1972–1976, built 15 | [Polregio training centre](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
+| `ep08` EP08 | speed 140, power 2000, length 15.94. See [Where sources disagree](#where-sources-disagree) | No official source: Wikipedia |
+| `r269` Renfe 269 | years 1973–1985, built 265, speed 160, length 17.27, power 3100 | Vía Libre, [243](https://www.vialibre-ffe.com/ficha_mate.asp?cod=243), [244](https://www.vialibre-ffe.com/ficha_mate.asp?cod=244), [245](https://www.vialibre-ffe.com/ficha_mate.asp?cod=245) |
+| `r440` Renfe 440 | years 1974–1985, built 255, speed 140, power 1160, seats 260 | [Vía Libre, April 2005](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
+| `105na` 105Na | length 13.5, seats 20, power 166 | [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-liniowe/) |
+| `105na` 105Na | speed 70, capacity 125 | [Gdańsk trams](https://gait.pl/o-nas/pojazdy/wycofane-z-eksploatacji/konstal-105n-na/) |
+| `105na` 105Na | years 1979–1992, built 2134 | No official source: Wikipedia |
+| `ep09` EP09 | years 1986–1997, built 47, speed 160 | [Polregio training centre](https://cs.polregio.pl/ep09-104e-1986/) |
+| `ep09` EP09 | length 16.74, power 2920 | No official source: Wikipedia |
+| `m81` Series 81 | length 115.26, as six cars of 19.21 m; capacity 1200 | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
+| `m81` Series 81 | speed 90, power 2640, seats 256 | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
+| `s100` S-100 | speed 300, length 200.15, power 8800 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
+| `s100` S-100 | first 1991. Trains 15 to 24; it does not say that they were the first | [Vía Libre](https://vialibre-ffe.com/pdf/10215_VL_570.pdf) |
+| `bilbao` Bilbao 500 | speed 80, length 72.12, power 2880, seats 112, capacity 600 | [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) |
+| `bilbao` Bilbao 500 | first 1995 | No official source: [nycsubway.org](https://nycsubway.org/wiki/Bilbao,_Spain) |
+| `m98` Metropolis | years 2000–2005, built 18 | [Alstom](https://www.alstom.com/press-releases-news/2005/7/ALSTOM-completes-the-delivery-of-18-trains-to-Warsaw-metro-20050704) |
+| `m98` Metropolis | speed 90, seats 264, power 2880 | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
+| `m98` Metropolis | capacity 1454 | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
+| `m98` Metropolis | length 116.74 | No official source: Wikipedia |
+| `m7000` Madrid 7000 | years 2001–2004 | [Vía Libre](https://vialibre-ffe.com/pdf/11702_pdf_11.pdf) |
+| `m7000` Madrid 7000 | speed 110 | [CRTM](https://www.crtm.es/) |
+| `m7000` Madrid 7000 | length 108.06 | [Comunidad de Madrid](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid) |
+| `civia` Civia 465 | speed 120, length 98.05, power 2200, seats 277 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
+| `b9000` Barcelona 9000 | length 85.86, seats 112, capacity 959 | TMB, dossier on line 9 |
+| `s103` S-103 | built 26, speed 350, length 200, power 8800, seats 404 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
+| `swing` Swing | first 2010, length 30.12, speed 70 | [Tramwaje Warszawskie, report 2024](https://2024.raport-roczny.tw.waw.pl/tabor-w-eksploatacji/) |
+| `swing` Swing | seats 40, capacity 201 | [City of Warsaw, 2013](https://um.warszawa.pl/-/186-swing-juz-w-warszawie-) |
+| `swing` Swing | power 420 | No official source: Wikipedia |
+| `zaragoza` Zaragoza tram | length 32 | Zaragoza city council |
+| `zaragoza` Zaragoza tram | seats 52, capacity 200 | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/nuestro-tranvia/) |
+| `en97` EN97 | years 2011–2012, built 14, speed 80, length 60, power 1440, seats 124, capacity 500 | [WKD, fleet](https://wkd.com.pl/archiwum/1549-park-taborowy), [company page](https://wkd.com.pl/o-wkd/o-firmie) |
+| `impuls` Impuls | speed 160 | [Koleje Mazowieckie](https://www.mazowieckie.com.pl/sites/default/files/Tabor%20Kolei%20Mazowieckich.pdf) |
+| `impuls` Impuls | first 2012 | No official source: Wikipedia |
+| `griffin` Griffin | speed 200, length 19.9 | [Newag](https://www.newag.pl/oferta/griffin/) |
+| `griffin` Griffin | first 2012 | No official source: Wikipedia |
+| `inspiro` Inspiro | built 35 | [Siemens](https://assets.new.siemens.com/siemens/assets/api/uuid:68efc7133287d03bf86a2acc6a3637d9b540ffad/metro-warsaw-en.pdf) |
+| `inspiro` Inspiro | length 117.77 | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
+| `inspiro` Inspiro | speed 90, power 2240, seats 232, capacity 1500 | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
+| `inspiro` Inspiro | years 2013–2015. Siemens says that all were delivered in 2014 | No official source: Wikipedia |
+| `ed250` ED250 | built 20, speed 250, length 187.4, power 5500, seats 402 | [PKP Intercity](https://www.intercity.pl/en/site/for-passengers/trains/express-intercity-premium-eip/specyfikacja-i-uslugi-en.html) |
+| `ed250` ED250 | years 2013–2014. Alstom gives the first, June 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
+| `jazz` Jazz | years 2015, built 30, speed 70, length 19.3, seats 27, capacity 132 | [Tramwaje Warszawskie, report 2024](https://2024.raport-roczny.tw.waw.pl/tabor-w-eksploatacji/) |
+| `krakowiak` Krakowiak | years 2015, built 36, length 42.83, power 630, seats 93 | [MPK Kraków](https://mpk.krakow.pl/artykul/43/wagon-pesa-2014n-krakowiak) |
+| `krakowiak` Krakowiak | speed 80 | No official source: Wikipedia |
+| `dart` Dart | years 2015, built 20 | [PKP Intercity, fleet list](https://www.intercity.pl/dokumenty/przetargi/rok%202017/%C5%9Awiadczenie%20us%C5%82ug%20ubezpieczeniowych%20w%20zakresie%20ubezpieczenia%20taboru%20kolejowego%20PKP%20Intercity/PKP-IC-SIWZ-Za%C5%82-9-sk%C5%82ady-2018.pdf) |
+| `dart` Dart | speed 160, length 150.23, power 2400, seats 354 | [Pesa](https://pesa.pl/en/produkty/elektryczne-zespoly-trakcyjne/pesadart/) |
+| `gamma` Gamma | length 32.01, seats 66, capacity 244 | [City of Poznań](https://www.poznan.pl/mim/info/news/32-metry-i-1-cm-innowacji-w-transporcie-nowy-moderus-gamma-bedzie-wozil-poznaniakow,100057.html) |
+| `gamma` Gamma | first 2016 | No official source: Wikipedia |
+| `hyundai` Hyundai Rotem 140N | first 2021, built 123 with the 141N and 142N, speed 70, length 32.9, seats 31, capacity 240 | [Tramwaje Warszawskie, report 2024](https://2024.raport-roczny.tw.waw.pl/tabor-w-eksploatacji/) |
+| `varsovia` Varsovia | length 119.01 | [Škoda](https://admin.skodagroup.com/wp-content/uploads/2024/09/METRO-VARSOVIA_Produktovy-list_Skoda_A4_EN_PREVIEW.pdf) |
+| `varsovia` Varsovia | built 37, speed 90, power 2400, seats 230 | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
+| `varsovia` Varsovia | capacity 1440 | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
+| `s106` S-106 | built 30, speed 330, length 202, power 8000, seats 507 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
 
 ## Platforms shown beside a vehicle's length
 
@@ -217,96 +299,87 @@ These rest on Wikipedia or on a hobby or trade source, and wait for an official 
 |---|---|
 | Borsig engine | Date of about 1850, the five Cockerill engines, the plan for horses |
 | Narrow gauge | Steam from 1855, 30 Prussian inches, a million tonnes by 1870 |
-| Horse tram, type A | 30 people to a car, line colours, passenger numbers, years of building type A |
-| Ok22, Pt31 | Poorer coal; length, 650 t, tender and last run of the Pt31 |
-| EKD EN80 | Length, power, seats and capacity |
-| Luxtorpeda | Length, seats, end of service, air-filled tyres, closed special run |
+| Horse tram, type A | Line colours, passenger numbers |
+| Ok22, Pt31 | Poorer coal; 650 t, tender and last run of the Pt31 |
+| Luxtorpeda | End of service, air-filled tyres, closed special run |
 | Pm36 | 2.7 t of extra weight, wind tunnel, 128 km/h in 2003 |
 | Ty2 | 1,206 taken over after the war |
-| Konstal N | Number built, speed, hand crank positions, first tram after the war |
+| Konstal N | Hand crank positions, first tram after the war |
 | 13N | Dead-man's pedal, heating from motors and resistors |
-| 102Na, 105Na | Speed and middle bogie of the 102Na; number built, trains of four and Gorzów for the 105Na |
-| EN57, EU07, EP08, EP09 | Nickname of the EN57; lengths of the locomotives, power and speed of the EP08, plan for 100 and orange paint, power of the EP09 |
-| Metropolis | Length, Barcelona, the split of 4 and 14, towing and tests |
-| Krakowiak, Gamma, Dart | Speed of the Krakowiak; history of the Gamma; first day and designer of the Dart |
-| Impuls, Griffin | First built in 2012 |
+| 102Na, 105Na | Middle bogie of the 102Na; trains of four and Gorzów for the 105Na |
+| EN57, EP08, EP09 | Nickname of the EN57; plan for 100 and orange paint |
+| Metropolis | Barcelona, the split of 4 and 14, towing and tests |
+| Gamma, Dart | History of the Gamma; first day and designer of the Dart |
 | Chronicle 1936 | Steam engines in the tunnel from 1933 |
 | Machines | The [ET22](https://pl.wikipedia.org/wiki/Pafawag_201E), the place of the electronics in the [TW 6000](https://villamosok.hu/tipus/tw6000_a.html), and the names of the steam engine's parts, from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png) |
 | Tram numbers | Number ranges and years, see [Warsaw tram numbers](#warsaw-tram-numbers) |
 | Map of Spain | Most opening years, see [Opening years on the map of Spain](#opening-years-on-the-map-of-spain) |
-| Madrid PCC | Length, seats and capacity, from the magazine Motorpasión |
 
 ## Country of manufacture
 
-Countries are today's. Where there are two, the first built more, or the larger part.
+Countries are today's, in the order of `from` in `data/vehicles.js`, which `node tools/check.mjs` compares with this table. Where there are two, the first built more, or the larger part.
 
 | Vehicle | Country | Source |
 |---|---|---|
-| Mataró engine | United Kingdom | [Railway Museum of Catalonia](https://audioguia.museudelferrocarril.org/cas/11/Tren-del-centenario.asp) |
-| Borsig engine | Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| Tramvia Blau, first cars | Spain | [TMB Foundation](https://fundacio.tmb.cat/en/heritage/vehicle-collection/tramvia-blau) |
-| Ok1 | Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| Type A | Germany | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
-| Sóller tram, cars 1 to 3. The others came from Lisbon | Spain | [Tren de Sóller](https://trendesoller.com/eng/company/history-train-de-soller) |
-| Cuatro Caminos | Spain | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=616) |
-| Ok22, 185 and 5 | Poland, Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| EKD EN80 | United Kingdom | [WKD](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd) |
-| Pt31 | Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| Pm36 | Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| Luxtorpeda, 5 and 1 | Poland, Austria | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf), [Dzieje.pl, Polish Press Agency](https://dzieje.pl/wiadomosci/historia-jednej-fotografii-z-bazy-zdjec-pap-luxtorpeda-pociag-duzych-predkosci-naszych) |
-| Type K, from Gdańsk and Katowice, both under German rule in 1940 | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
-| Ty2, in Poland under occupation. Works in other occupied countries were not checked | Germany, Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
-| Madrid PCC, 110 and 50 | Spain, Italy | [EMT Madrid](https://blog.emtmadrid.es/2024/01/25/tranvias-fiat-pcc/) |
-| Konstal N | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/), [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-historyczne/) |
-| Talgo II | United States | [Madrid Railway Museum](https://museodelferrocarril.org/pdf/PiezasMuseo/2026_2_trim_Destacamos_Talgo%20II.pdf) |
-| Ol49 | Poland | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
-| Confederación | Spain | [Madrid Railway Museum](https://www.museodelferrocarril.org/pdf/PiezasMuseo/2013_10_DestacamosColecciones_Confederacion.pdf) |
-| 13N | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
-| EN57 | Poland | [PKP](https://100.pkp.pl/en/wystawa-100-lat-pkp/) |
-| EU07 | Poland | [Polregio](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
-| 102Na | Poland | [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-historyczne/) |
-| EP08 | Poland | [Polregio](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
-| Renfe 269, assembled there. Japanese-built parts were not checked | Spain | [Vía Libre](https://vialibre-ffe.com/pdf/10415_podf_06.pdf) |
-| Renfe 440 | Spain | [Vía Libre](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
-| 105Na | Poland | [MPK Kraków](https://mpk.krakow.pl/en/artykul/2534/wagony-105n-kursuja-w-krakowie-od-50-lat) |
-| EP09 | Poland | [Polregio](https://cs.polregio.pl/ep09-104e-1986/) |
-| Series 81, Soviet Union until 1991 | Russia | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/), [first trains](https://metro.waw.pl/aktualnosci/ostatni-taki-pociag-metra/) |
-| Metropolis, the first trains in Spain | Poland, Spain | [Alstom](https://www.alstom.com/press-releases-news/2005/7/ALSTOM-completes-the-delivery-of-18-trains-to-Warsaw-metro-20050704) |
-| Madrid 7000. Some final assembly was planned in Spain | Italy | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
-| Barcelona 9000 | Spain | [Alstom](https://www.alstom.com/press-releases-news/2006/8/new-series-9000-trains-presented-in-barcelona) |
-| S-103, cars of each train from both | Germany, Spain | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=491) |
-| Swing | Poland | [Pesa](https://pesa.pl/en/history/) |
-| Zaragoza tram | Spain | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/nuestro-tranvia/) |
-| EN97. The page names the maker, Pesa in Bydgoszcz | Poland | [WKD](https://wkd.com.pl/o-wkd/historia-ekd-wkd/od-2007-spolka-samorzadowa) |
-| Impuls | Poland | [Newag](https://newag.pl/en/?p=2541) |
-| Griffin | Poland | [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/pkp-intercity-odebralo-kolejne-lokomotywy-wyprodukowane-w-nowym-saczu.html) |
-| Inspiro, 25 assembled in Poland and 10 built in Austria | Poland, Austria | [Siemens](https://assets.new.siemens.com/siemens/assets/api/uuid:68efc7133287d03bf86a2acc6a3637d9b540ffad/metro-warsaw-en.pdf) |
-| ED250 | Italy | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
-| Jazz | Poland | [Pesa](https://pesa.pl/en/history/) |
-| Krakowiak | Poland | [MPK Kraków](https://mpk.krakow.pl/artykul/767/czwarty-krakowiak-przyjechal-z-bydgoszczy-do-mpk) |
-| Dart | Poland | [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/darty-dla-pkp-intercity.html) |
-| Gamma. The page lists the maker’s works, all in Poland | Poland | [Modertrans](https://www.modertrans.pl/o-firmie/) |
-| Hyundai Rotem 140N | South Korea | [City of Warsaw](https://en.um.warszawa.pl/-/new-trams-have-arrived-in-the-capital) |
-| Varsovia | Czechia | [Škoda](https://www.skodagroup.com/reference/metro-varsovia) |
-| S-106. The page speaks of Talgo’s trains for Renfe | Spain | [Ministry of Transport](https://www.transportes.gob.es/ministerio/comunicacion/sala-prensa/vie-09072021-1355) |
+| `mataro` Mataró engine | United Kingdom | [Railway Museum of Catalonia](https://audioguia.museudelferrocarril.org/cas/11/Tren-del-centenario.asp) |
+| `borsig` Borsig engine | Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `blau` Tramvia Blau, first cars | Spain | [TMB Foundation](https://fundacio.tmb.cat/en/heritage/vehicle-collection/tramvia-blau) |
+| `ok1` Ok1 | Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `a` Type A | Germany | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| `soller` Sóller tram, cars 1 to 3. The others came from Lisbon | Spain | [Tren de Sóller](https://trendesoller.com/eng/company/history-train-de-soller) |
+| `cuatro` Cuatro Caminos | Spain | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=616) |
+| `ok22` Ok22, 185 and 5 | Poland, Germany | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `ekd` EKD EN80 | United Kingdom | [WKD](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd) |
+| `pt31` Pt31 | Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `pm36` Pm36 | Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `lux` Luxtorpeda, 5 and 1 | Poland, Austria | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf), [Dzieje.pl, Polish Press Agency](https://dzieje.pl/wiadomosci/historia-jednej-fotografii-z-bazy-zdjec-pap-luxtorpeda-pociag-duzych-predkosci-naszych) |
+| `k` Type K, from Gdańsk and Katowice, both under German rule in 1940 | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| `ty2` Ty2, in Poland under occupation. Works in other occupied countries were not checked | Germany, Poland | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| `pcc` Madrid PCC, 110 and 50 | Spain, Italy | [EMT Madrid](https://blog.emtmadrid.es/2024/01/25/tranvias-fiat-pcc/) |
+| `n` Konstal N | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/), [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-historyczne/) |
+| `talgo2` Talgo II | United States | [Madrid Railway Museum](https://museodelferrocarril.org/pdf/PiezasMuseo/2026_2_trim_Destacamos_Talgo%20II.pdf) |
+| `ol49` Ol49 | Poland | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
+| `conf` Confederación | Spain | [Madrid Railway Museum](https://www.museodelferrocarril.org/pdf/PiezasMuseo/2013_10_DestacamosColecciones_Confederacion.pdf) |
+| `13n` 13N | Poland | [Tramwaje Warszawskie](http://dtp2021.tw.waw.pl/typy-tramwajow/) |
+| `en57` EN57 | Poland | [PKP](https://100.pkp.pl/en/wystawa-100-lat-pkp/) |
+| `eu07` EU07 | Poland | [Polregio](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
+| `102na` 102Na | Poland | [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-historyczne/) |
+| `ep08` EP08 | Poland | [Polregio](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
+| `r269` Renfe 269, assembled there. Japanese-built parts were not checked | Spain | [Vía Libre](https://vialibre-ffe.com/pdf/10415_podf_06.pdf) |
+| `r440` Renfe 440 | Spain | [Vía Libre](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
+| `105na` 105Na | Poland | [MPK Kraków](https://mpk.krakow.pl/en/artykul/2534/wagony-105n-kursuja-w-krakowie-od-50-lat) |
+| `ep09` EP09 | Poland | [Polregio](https://cs.polregio.pl/ep09-104e-1986/) |
+| `m81` Series 81, Soviet Union until 1991 | Russia | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/), [first trains](https://metro.waw.pl/aktualnosci/ostatni-taki-pociag-metra/) |
+| `m98` Metropolis, the first trains in Spain | Poland, Spain | [Alstom](https://www.alstom.com/press-releases-news/2005/7/ALSTOM-completes-the-delivery-of-18-trains-to-Warsaw-metro-20050704) |
+| `m7000` Madrid 7000. Some final assembly was planned in Spain | Italy | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
+| `b9000` Barcelona 9000 | Spain | [Alstom](https://www.alstom.com/press-releases-news/2006/8/new-series-9000-trains-presented-in-barcelona) |
+| `s103` S-103, cars of each train from both | Germany, Spain | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=491) |
+| `swing` Swing | Poland | [Pesa](https://pesa.pl/en/history/) |
+| `zaragoza` Zaragoza tram | Spain | [Tranvías de Zaragoza](https://www.tranviasdezaragoza.es/nuestro-tranvia/) |
+| `en97` EN97. The page names the maker, Pesa in Bydgoszcz | Poland | [WKD](https://wkd.com.pl/o-wkd/historia-ekd-wkd/od-2007-spolka-samorzadowa) |
+| `impuls` Impuls | Poland | [Newag](https://newag.pl/en/?p=2541) |
+| `griffin` Griffin | Poland | [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/pkp-intercity-odebralo-kolejne-lokomotywy-wyprodukowane-w-nowym-saczu.html) |
+| `inspiro` Inspiro, 25 assembled in Poland and 10 built in Austria | Poland, Austria | [Siemens](https://assets.new.siemens.com/siemens/assets/api/uuid:68efc7133287d03bf86a2acc6a3637d9b540ffad/metro-warsaw-en.pdf) |
+| `ed250` ED250 | Italy | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
+| `jazz` Jazz | Poland | [Pesa](https://pesa.pl/en/history/) |
+| `krakowiak` Krakowiak | Poland | [MPK Kraków](https://mpk.krakow.pl/artykul/767/czwarty-krakowiak-przyjechal-z-bydgoszczy-do-mpk) |
+| `dart` Dart | Poland | [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/darty-dla-pkp-intercity.html) |
+| `gamma` Gamma. The page lists the maker’s works, all in Poland | Poland | [Modertrans](https://www.modertrans.pl/o-firmie/) |
+| `hyundai` Hyundai Rotem 140N | South Korea | [City of Warsaw](https://en.um.warszawa.pl/-/new-trams-have-arrived-in-the-capital) |
+| `varsovia` Varsovia | Czechia | [Škoda](https://www.skodagroup.com/reference/metro-varsovia) |
+| `s106` S-106. The page speaks of Talgo’s trains for Renfe | Spain | [Ministry of Transport](https://www.transportes.gob.es/ministerio/comunicacion/sala-prensa/vie-09072021-1355) |
 
 **No country shown, because no official source settles it:**
 
-- **Upper Silesian narrow gauge:** a whole network, with vehicles from several countries.
-- **Horse tram:** sources disagree on where the first cars of 1866 came from.
-- **Bilbao 500 and Civia:** the makers have works in Spain, but no source says where these trains were built.
-- **S-100:** part of the trains came from Alstom's works in Catalonia. Sources disagree on how many were built in France.
+- `gkw` **Upper Silesian narrow gauge:** a whole network, with vehicles from several countries.
+- `horse` **Horse tram:** sources disagree on where the first cars of 1866 came from.
+- `bilbao` `civia` **Bilbao 500 and Civia:** the makers have works in Spain, but no source says where these trains were built.
+- `s100` **S-100:** part of the trains came from Alstom's works in Catalonia. Sources disagree on how many were built in France.
 
 ## Years of building
 
-The quiz asks which of two vehicles was built first, and compares only the years in `made`. Years in service are kept apart, in the words of each vehicle.
+The quiz asks which of two vehicles was built first, and compares only the years in `made`. Their sources are under [Figures of each vehicle](#figures-of-each-vehicle). Years in service are kept apart, in the words of each vehicle.
 
-- **Official:** Ok1, Pt31, Pm36, Ty2 and Ol49 (Stacja Muzeum), type K (ZTM, car 403), 13N, Swing and Hyundai (Tramwaje Warszawskie), EN57 (UTK), EU07, EP08 and EP09 (Polregio), EN97 (WKD), ED250 (Alstom), Dart ([PKP Intercity, fleet list](https://www.intercity.pl/dokumenty/przetargi/rok%202017/%C5%9Awiadczenie%20us%C5%82ug%20ubezpieczeniowych%20w%20zakresie%20ubezpieczenia%20taboru%20kolejowego%20PKP%20Intercity/PKP-IC-SIWZ-Za%C5%82-9-sk%C5%82ady-2018.pdf)).
-- **Wikipedia only:** the other Polish and Warsaw vehicles.
-- **Talgo II, 1949, and Confederación, 1955:** Madrid Railway Museum. **Renfe 269 and 440:** Vía Libre.
-- **S-100, 1991:** [Vía Libre](https://vialibre-ffe.com/pdf/10215_VL_570.pdf), for trains 15 to 24. It does not say that they were the first.
-- **Madrid 7000, 2001:** Vía Libre.
-- **Bilbao 500, 1995:** [nycsubway.org](https://nycsubway.org/wiki/Bilbao,_Spain).
 - **Left out, because no source for the year of building was found or sources disagree:** the Mataró and Borsig engines, the Upper Silesian narrow gauge, the horse tram, type A, Tramvia Blau, Sóller, Cuatro Caminos, Madrid PCC, series 81, S-103, S-106, Civia, Barcelona 9000, Zaragoza, Inspiro, Jazz, Krakowiak and Varsovia.
 
 ## The journey game
@@ -327,7 +400,7 @@ The network is simplified and distances are rounded.
 - **TW 6000 tram:** each motor has 218 kW according to the [operator in Hanover](https://www.uestra.de/unternehmen/betrieb-und-technik/fahrzeuge/stadtbahn/), 217 kW elsewhere. The supply is given as 600 or 750 V, so the page gives none.
 - **EN57:** built 1961 to 1993, 1,452 in all according to UTK; from 1962, 1,429 according to Koleje Mazowieckie. The page follows UTK. Seats vary from 188 to 212 between versions; the page shows a train that was not rebuilt.
 - **Valencia to Tarragona:** the Cronología has it in service in 1867, other lists in 1868. The map uses 1867.
-- **EP08:** Polregio writes of 160 km/h and about 3,500 kW. The page keeps 140 km/h, for which PKP PLK lists it, and 2,000 kW.
+- **EP08:** Polregio writes of 160 km/h and about 3,500 kW. The page keeps 140 km/h and 2,000 kW, both from Wikipedia. A page of PKP PLK with 140 km/h was seen only in search results, never opened, so it does not count as a source.
 - **Ty2:** power is quoted as anything from 787 to 1,200 kW. The page follows the museum and the depot, which both give 787.
 - **Pm36:** 140 km/h according to the museum, 130 km/h in the papers of the Wolsztyn depot. The museum prints lengths of 24,843 and 14,843 mm, so the page follows the depot's 23.64 m.
 - **Ok1:** 255 came to Poland according to the museum, 257 elsewhere.
@@ -336,6 +409,12 @@ The network is simplified and distances are rounded.
 - **Swing:** 201 people according to the city, 205 according to Tramwaje Warszawskie.
 - **Dart:** PKP Intercity dates all trains to 2015 but took over 14 of them in early 2016.
 - **Impuls:** the record is 225 km/h according to Koleje Mazowieckie and 226 according to Newag.
+- **Varsovia:** 119.01 m over couplers according to Škoda, 118.2 m according to the [City of Warsaw](https://um.warszawa.pl/-/skoda-varsovia-testy-nowego-pociagu-metra-dla-warszawy).
+- **Luxtorpeda:** the museum counts the five built in Poland, without the first one from Austria.
+- **Ol49:** 116 built according to one page of the museum, 115 according to its catalogue. The page uses 116.
+- **Madrid PCC:** 100 people according to EMT Madrid in 2026, 70 according to its [article of 2024](https://blog.emtmadrid.es/2024/01/25/tranvias-fiat-pcc/).
+- **Dart:** 354 seats according to Pesa, 352 in the operator's [announcement of 2014](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/darty-dla-pkp-intercity.html).
+- **Inspiro:** Siemens gives 234 seats and 1,502 people, the metro 232 and 1,500. The page follows the metro.
 - **Capacity of metro trains:** the metro's fleet page and its report for 2024 differ: 1,200 or 1,276 for series 81, 1,454 or 1,470 for the Metropolis, 1,440 or 1,500 for the Varsovia. The page follows the fleet page.
 - **Civia:** Renfe dates the first trip with passengers to 1 July 2003, Vía Libre the start of service to 20 January 2004. The page follows Renfe.
 - **S-100:** 329 seats, or 332 after refurbishment, according to Renfe. The page gives none.

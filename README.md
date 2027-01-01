@@ -82,8 +82,9 @@ The scripts are plain files, not modules, so the page also works when opened str
 **A vehicle**
 
 1. Put the photo in `photos/` and its author and licence in `data/credits.js` and `CREDITS.md`.
-2. Add a line with the figures to `data/vehicles.js`. `made` is the year the first one was built; without a source for it, leave it out and the quiz will not ask about the vehicle's age. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish. `from` lists the countries where it was built, such as `['pl', 'de']`; take it from an official source, list that in SOURCES.md, and leave it out if there is none. Add `wiki: true` if any of the figures rest on Wikipedia, and list the vehicle under "No official source yet" in SOURCES.md.
-3. Add the words under the same id in each file in `lang/`.
+2. Add a line with the figures to `data/vehicles.js`. `made` is the year the first one was built; without a source for it, leave it out and the quiz will not ask about the vehicle's age. Vehicles from Spain have `country: 'es'`; without it a vehicle counts as Polish. `from` lists the countries where it was built, such as `['pl', 'de']`; take it from an official source, and leave it out if there is none. Add `wiki: true` if any figure other than a year rests on Wikipedia.
+3. In SOURCES.md, repeat every figure beside its source under "Figures of each vehicle", and add the country, or the reason why there is none, under "Country of manufacture". The check compares both with the data.
+4. Add the words under the same id in each file in `lang/`.
 
 **A series of Warsaw trams**
 
@@ -142,7 +143,7 @@ City maps expect the same layers as Warsaw: river, city border, trams, metro and
 1. Planned stops are listed by line under `planned` in `tools/maps.json`, without dates. When a stretch opens, move its stops to `metro` with the date, and rebuild.
 2. A new line also needs its key in `legend` and `planned` in `data/site.js`, a colour in `css/style.css`, and its words under `regions` in each file in `lang/`.
 
-**Before you commit**, run the check. It finds scripts that do not parse, missing translations, photos, credits and map labels.
+**Before you commit**, run the check. It finds scripts that do not parse, missing translations, photos, credits and map labels, and figures that differ from SOURCES.md.
 
 ```bash
 node tools/check.mjs

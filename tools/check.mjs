@@ -93,8 +93,20 @@ for (const [list, texts] of [[FILMS.map(f => f.id), words.films.items], [NEWSREE
   for (const id of Object.keys(texts)) need(list.includes(id), `film ${id}: text but no entry`);
 }
 
-// Figures of a vehicle that cannot both be true, and the note on Wikipedia, which SOURCES.md must repeat.
-const [unofficial] = read('SOURCES.md').split(/^## /m).filter(part => part.startsWith('No official source yet'));
+// SOURCES.md repeats each figure and country of a vehicle beside its source, in tables whose first cell starts with the vehicle's id.
+const sources = title => {
+  const part = read('SOURCES.md').split(/^## /m).find(part => part.startsWith(`${title}\n`)) ?? '';
+  need(part, `SOURCES.md has no section called ${title}`);
+  return part;
+};
+const rows = title => sources(title).split('\n').map(line => line.match(/^\| `(\w+)` (.+?) \| (.+?) \| (.+) \|$/)?.slice(1)).filter(Boolean);
+const FIGURES = {speed: 'speed', length: 'len', power: 'power', seats: 'seats', capacity: 'total', built: 'built', years: 'years', first: 'made'};
+const unofficial = sources('No official source yet'), figureRows = rows('Figures of each vehicle'), countryRows = rows('Country of manufacture');
+const noCountry = [...sources('Country of manufacture').matchAll(/^- ((?:`\w+` )+)/gm)].flatMap(([, list]) => list.match(/\w+/g));
+const countryName = new Intl.DisplayNames(['en'], {type: 'region', fallback: 'none'});
+for (const [id] of [...figureRows, ...countryRows, ...noCountry.map(id => [id])]) need(ids.includes(id), `SOURCES.md: ${id} is not a vehicle`);
+
+// Figures of a vehicle that cannot both be true, or that differ from SOURCES.md.
 for (const v of VEHICLES) {
   need(!v.seats || !v.total || v.seats <= v.total, `vehicle ${v.id}: more seats than passengers`);
   // Years in lang/ are years in service, and one year alone there has no end. Years in the data are years of building.
@@ -103,8 +115,25 @@ for (const v of VEHICLES) {
   need(!(service && v.years), `vehicle ${v.id}: years are both in the data and in lang/`);
   need(!first || (v.y >= first && v.y <= last), `vehicle ${v.id}: ${v.y} is outside ${years}`);
   need(!v.made || (v.made <= v.y && (service || !first || v.made === first)), `vehicle ${v.id}: built in ${v.made}, which does not fit ${v.y} or ${years}`);
-  need((v.from ?? []).every(code => /^[a-z]{2}$/.test(code)), `vehicle ${v.id}: from must hold two-letter country codes`);
-  need(!v.wiki || unofficial.includes((v.name ?? words.vehicles[v.id].name).replace('Konstal 1', '1')), `vehicle ${v.id}: wiki is set but SOURCES.md does not list it`);
+
+  const built = (v.from ?? []).map(code => (/^[a-z]{2}$/.test(code) && countryName.of(code.toUpperCase())) || `unknown code ${code}`).join(', ');
+  const countries = countryRows.filter(([id]) => id === v.id);
+  if (v.from) need(countries.length === 1 && countries[0][2] === built, `vehicle ${v.id}: built in ${built || 'no country'}, but SOURCES.md says ${countries.map(row => row[2]).join(' and ') || 'nothing'}`);
+  else need(!countries.length && noCountry.includes(v.id), `vehicle ${v.id}: no country in the data, but SOURCES.md ${countries.length ? `says ${countries[0][2]}` : 'does not say why'}`);
+
+  const given = new Map(), weak = [];
+  for (const [, , figures, source] of figureRows.filter(([id]) => id === v.id)) for (const [, word, value] of figures.matchAll(/\b(speed|length|power|seats|capacity|built|years|first) (\d{4}–\d{4}|\d+(?:\.\d+)?)/g)) {
+    need(!given.has(word), `vehicle ${v.id}: SOURCES.md gives ${word} twice`);
+    given.set(word, value);
+    if (source.startsWith('No official source') && word !== 'years' && word !== 'first') weak.push(word);
+  }
+  for (const [word, field] of Object.entries(FIGURES)) {
+    // The first year of building is the start of years, where there are any.
+    if (word === 'first' && v.years) need(!given.has('first'), `vehicle ${v.id}: SOURCES.md gives years and first`);
+    else need(given.get(word) === v[field]?.toString(), `vehicle ${v.id}: ${word} is ${v[field] ?? 'missing'} in the data and ${given.get(word) ?? 'missing'} in SOURCES.md`);
+  }
+  need(v.wiki || !weak.length, `vehicle ${v.id}: wiki is not set, but SOURCES.md has no official source for its ${weak.join(', ')}`);
+  need(!v.wiki || weak.length || unofficial.includes(v.name ?? words.vehicles[v.id].name), `vehicle ${v.id}: wiki is set, but SOURCES.md names no figure without an official source`);
 }
 
 // A tram that a text calls historic must be among the preserved cars of its series.
