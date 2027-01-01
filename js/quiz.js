@@ -13,7 +13,7 @@ const SUBJECTS = {
   metro: () => maps('city').flatMap(({id}) => Object.entries([...MAPS[id].stations, ...MAPS[id].earlier ?? []].reduce((all, [name, , day]) => ({...all, [name]: Math.min(all[name] ?? Infinity, day.slice(0, 4))}), {})).map(([name, opened]) => ({key: name, name, opened}))),
   lines: () => maps('country').flatMap(({id}) => MAPS[id].lines.map(([opened, line]) => ({key: line, name: t(`regions.${id}.lines`)[line], opened}))),
   // The wrong years come from the chronicle of both countries.
-  events: () => CHRONICLE.map(e => ({key: String(e.id ?? e.y), name: e.y, y: e.y, text: t('events')[e.id ?? e.y].text, open: !App.local(e) || events.skip.includes(e.y)}))
+  events: () => CHRONICLE.map(e => ({key: String(e.y), name: e.y, y: e.y, text: t('events')[e.y].text, open: !App.local(e) || events.skip.includes(e.y)}))
 };
 // of: the subjects. A question about a figure has the field it compares, how far the answer must be ahead of the others, whether the least or the most wins, and the unit.
 // The others ask for a name or a year; what gives them away is marked open.

@@ -63,7 +63,7 @@ const VEHICLES = [
   {id: 's106', kind: 'train', country: 'es', name: 'Renfe S-106', y: 2024, maker: 'Talgo', built: 30, speed: 330, len: 202, power: 8000, seats: 507, from: ['es'], photos: ['s106']}
 ];
 
-// Dated events. country works as above. Text and captions live in lang/ under the year, or under id when two events share a year.
+// Dated events. country works as above. Text and captions live in lang/ under the year, so each year has one event.
 const CHRONICLE = [
   {y: 1800},
   {y: 1842},

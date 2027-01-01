@@ -10,8 +10,8 @@ strip.addEventListener('keydown', e => {
   if (way && App.plainKey(e)) { e.preventDefault(); slide(way); }
 });
 App.view('chronicle', () => {
-  strip.innerHTML = CHRONICLE.filter(App.local).map(({id, y, photo}) => {
-    const {text, caption} = t('events')[id ?? y];
+  strip.innerHTML = CHRONICLE.filter(App.local).map(({y, photo}) => {
+    const {text, caption} = t('events')[y];
     return `<li>${photo ? `<div class="pic">${App.photo(photo, caption)}</div>` : ''}<b>${y}</b><p>${text}</p>${photo ? `<small>${caption}</small>` : ''}</li>`;
   }).join('');
 });

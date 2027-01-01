@@ -61,8 +61,9 @@ for (const code of Object.keys(I18N).filter(code => code !== SITE.language)) for
 const words = I18N[SITE.language];
 // The page's own title and the one shown for shared links stand in index.html, because they are read before any script runs.
 for (const tag of [`<title>${words.pageTitle}</title>`, `<meta property="og:title" content="${words.pageTitle}">`]) need(page.includes(tag), `index.html: the title differs from pageTitle in lang/${SITE.language}.js`);
-const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.id ?? e.y));
+const ids = VEHICLES.map(v => v.id), events = CHRONICLE.map(e => String(e.y));
 need(new Set(ids).size === ids.length, 'two vehicles share an id');
+need(new Set(events).size === events.length, 'two events share a year');
 for (const id of ids) need(words.vehicles[id], `vehicle ${id}: no text`);
 for (const id of Object.keys(words.vehicles)) need(ids.includes(id), `vehicle ${id}: text but no figures`);
 for (const {id, y, photo, country} of [...VEHICLES, ...CHRONICLE, ...INTERIORS, ...FILMS, ...SITE.regions]) need(!country || SITE.countries[country] || country === 'both', `${id ?? photo ?? y}: country ${country} is not in SITE.countries`);
