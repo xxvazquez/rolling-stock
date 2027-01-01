@@ -757,7 +757,7 @@
       years: 'since 2003', where: 'Suburban lines across Spain',
       lead: 'The modern Spanish commuter train. The 465 is the version with five cars.',
       facts: [
-        'Renfe dates the first trip with passengers to 1 July 2003, in Madrid.',
+        'Renfe dates the first trip of a Civia with passengers to 1 July 2003, in Madrid. The first trains had two or four cars.',
         'The family also has shorter trains: the 462, 463 and 464.'
       ]
     },

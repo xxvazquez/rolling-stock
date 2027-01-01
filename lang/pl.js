@@ -757,7 +757,7 @@
       years: 'od 2003', where: 'Linie podmiejskie w całej Hiszpanii',
       lead: 'Nowoczesny hiszpański pociąg podmiejski. Seria 465 to wersja z pięcioma wagonami.',
       facts: [
-        'Według Renfe pierwszy kurs z pasażerami odbył się 1 lipca 2003 roku w Madrycie.',
+        'Według Renfe pierwszy kurs pociągu Civia z pasażerami odbył się 1 lipca 2003 roku w Madrycie. Pierwsze pociągi miały dwa lub cztery wagony.',
         'W rodzinie są też krótsze pociągi: 462, 463 i 464.'
       ]
     },

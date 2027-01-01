@@ -35,7 +35,7 @@ Checked in December 2026 and January 2027. Only operators, makers, public author
 | Mataró engine, chronicle 1848 | Opening, type, 1877 display, 1948 replica | [Spanish Railways Foundation, milestones](https://www.ffe.es/175Ferrocarril/12hitos.asp), [Railway Museum of Catalonia](https://audioguia.museudelferrocarril.org/cas/11/Tren-del-centenario.asp) |
 | Talgo II, chronicle 1950; Confederación | Dates, comfort, loads, test record | [Madrid Railway Museum](https://www.museodelferrocarril.org/): diesel hall, steam hall, leaflet of October 2013 |
 | Renfe 440 | Distance covered | [Vía Libre, April 2005](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
-| S-100, S-103, S-106, Civia | First services | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/), Vía Libre news 232 and 234 for the S-103 |
+| S-100, S-103, S-106, Civia | First services | Renfe, [S-100](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/s-100), [S-103](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/s-103), [S-106](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/s-106), [Civia](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), Vía Libre news 232 and 234 for the S-103 |
 | Chronicle 1992 | Line opened 14 April, service from 21 April | Adif |
 | Madrid PCC | Car 1010 and the other first cars | [CRTM, exhibition book](https://crtm.es/media/iovn3r5k/destinomadrid_deltranvia_al_metroligero.pdf) |
 | Cuatro Caminos | Years in service | [Vía Libre](https://vialibre-ffe.com/pdf/5829_HISTORIA_TRENES.pdf) |
@@ -43,7 +43,7 @@ Checked in December 2026 and January 2027. Only operators, makers, public author
 | Madrid PCC, chronicle 1871 and 1919 | First and last days, car 1010, first metro line | [Madrid transport authority, CRTM](https://www.crtm.es/) |
 | Cuatro Caminos | First trains, years in service, metal body, cars kept | Comunidad de Madrid, [2018](https://www.comunidad.madrid/node/50450), [2019](https://www.comunidad.madrid/node/53467) and [2026](https://www.comunidad.madrid/node/118966) |
 | Madrid 7000 | Pininfarina, ceiling finish, open gangways | [Vía Libre](https://vialibre-ffe.com/noticias.asp?not=501) |
-| Barcelona 9000 | Driverless lines | TMB, dossier on line 9 |
+| Barcelona 9000 | Driverless lines | [TMB, dossier on line 9](https://www.tmb.cat/documents/20182/111197/Dossier+metro+autom%C3%A0tic+L9+castell%C3%A0.pdf/fb67a308-c9c6-4ef5-ad9f-4f6f30aa8e72) |
 | Tramvia Blau | Length, climb, last day of service in 2018 | [TMB, January 2018](https://noticies.tmb.cat/sala-de-premsa/tramvia-blau-suspendra-servei-mes-vinent-modernitzacio-de-infraestructura) |
 | Tramvia Blau | Still out of service | [TMB, line page](https://tmb.cat/en/barcelona/other-transport-tmb/tramvia-blau-tibidabo) |
 | Tramvia Blau | First cars, colours | [TMB Foundation](https://fundacio.tmb.cat/en/heritage/vehicle-collection/tramvia-blau) |
@@ -108,7 +108,7 @@ Where a figure other than a year has no official source, the vehicle carries `wi
 | `ep09` EP09 | length 16.74, power 2920 | No official source: Wikipedia |
 | `m81` Series 81 | length 115.26, as six cars of 19.21 m; capacity 1200 | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
 | `m81` Series 81 | speed 90, power 2640, seats 256 | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
-| `s100` S-100 | speed 300, length 200.15, power 8800 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
+| `s100` S-100 | speed 300, length 200.15, power 8800 | [Renfe, S-100](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/s-100) |
 | `s100` S-100 | first 1991. Trains 15 to 24; it does not say that they were the first | [Vía Libre](https://vialibre-ffe.com/pdf/10215_VL_570.pdf) |
 | `bilbao` Bilbao 500 | speed 80, length 72.12, power 2880, seats 112, capacity 600 | [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) |
 | `bilbao` Bilbao 500 | first 1995 | No official source: [nycsubway.org](https://nycsubway.org/wiki/Bilbao,_Spain) |
@@ -119,9 +119,9 @@ Where a figure other than a year has no official source, the vehicle carries `wi
 | `m7000` Madrid 7000 | years 2001–2004 | [Vía Libre](https://vialibre-ffe.com/pdf/11702_pdf_11.pdf) |
 | `m7000` Madrid 7000 | speed 110 | [CRTM](https://www.crtm.es/) |
 | `m7000` Madrid 7000 | length 108.06 | [Comunidad de Madrid](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid) |
-| `civia` Civia 465 | speed 120, length 98.05, power 2200, seats 277 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
-| `b9000` Barcelona 9000 | length 85.86, seats 112, capacity 959 | TMB, dossier on line 9 |
-| `s103` S-103 | built 26, speed 350, length 200, power 8800, seats 404 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
+| `civia` Civia 465 | speed 120, length 98.05, power 2200, seats 277 | [Renfe, Civia](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/dataset/fichas-nuestros-trenes) |
+| `b9000` Barcelona 9000 | length 85.86, seats 112, capacity 959 | [TMB, dossier on line 9](https://www.tmb.cat/documents/20182/111197/Dossier+metro+autom%C3%A0tic+L9+castell%C3%A0.pdf/fb67a308-c9c6-4ef5-ad9f-4f6f30aa8e72) |
+| `s103` S-103 | built 26, speed 350, length 200, power 8800, seats 404 | [Renfe, S-103](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/s-103) |
 | `swing` Swing | first 2010, length 30.12, speed 70 | [Tramwaje Warszawskie, report 2024](https://2024.raport-roczny.tw.waw.pl/tabor-w-eksploatacji/) |
 | `swing` Swing | seats 40, capacity 201 | [City of Warsaw, 2013](https://um.warszawa.pl/-/186-swing-juz-w-warszawie-) |
 | `swing` Swing | power 420 | No official source: Wikipedia |
@@ -149,7 +149,7 @@ Where a figure other than a year has no official source, the vehicle carries `wi
 | `varsovia` Varsovia | length 119.01 | [Škoda](https://admin.skodagroup.com/wp-content/uploads/2024/09/METRO-VARSOVIA_Produktovy-list_Skoda_A4_EN_PREVIEW.pdf) |
 | `varsovia` Varsovia | built 37, speed 90, power 2400, seats 230 | [Metro Warszawskie, report 2024](https://metro.waw.pl/wp-content/uploads/2025/09/RR2024.pdf.pdf) |
 | `varsovia` Varsovia | capacity 1440 | [Metro Warszawskie, fleet](https://metro.waw.pl/metro-warszawskie/informacje-o-taborze/) |
-| `s106` S-106 | built 30, speed 330, length 202, power 8000, seats 507 | [Renfe, fleet](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/civia), [Renfe data](https://data.renfe.com/) |
+| `s106` S-106 | built 30, speed 330, length 202, power 8000, seats 507 | [Renfe, S-106](https://grupo.renfe.com/es/es/conoce-renfe/nuestros-trenes/s-106) |
 
 ## Platforms shown beside a vehicle's length
 
@@ -438,7 +438,8 @@ The network is simplified and distances are rounded.
 - **Inspiro:** Siemens gives 234 seats and 1,502 people, the metro 232 and 1,500. The page follows the metro.
 - **Capacity of metro trains:** the metro's fleet page and its report for 2024 differ: 1,200 or 1,276 for series 81, 1,454 or 1,470 for the Metropolis, 1,440 or 1,500 for the Varsovia. The page follows the fleet page.
 - **Civia:** Renfe dates the first trip with passengers to 1 July 2003, Vía Libre the start of service to 20 January 2004. The page follows Renfe.
-- **S-100:** 329 seats, or 332 after refurbishment, according to Renfe. The page gives none.
+- **S-100:** 329 seats, or 332 after refurbishment, on Renfe’s page, and 347 in [Renfe data](https://data.renfe.com/dataset/fichas-nuestros-trenes). The page gives none.
+- **Civia, makers:** Renfe names Bombardier only for the first 14 trains, of two and four cars. The page shows the five-car 465 and leaves it out.
 - **Barcelona 9000:** 959 people in one TMB source, over 1,300 in another. The page uses 959.
 - **Bilbao 500:** 600 people at four to a square metre, 712 at six. The page uses 600.
 - **Madrid 7000:** 108.06 m according to the [Comunidad de Madrid](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid). Others give 107 or 108.3 m.

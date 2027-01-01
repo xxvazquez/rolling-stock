@@ -757,7 +757,7 @@
       years: 'desde 2003', where: 'Cercanías de toda España',
       lead: 'El tren de cercanías español moderno. El 465 es la versión de cinco coches.',
       facts: [
-        'Renfe fecha el primer viaje con viajeros el 1 de julio de 2003, en Madrid.',
+        'Renfe fecha el primer viaje de un Civia con viajeros el 1 de julio de 2003, en Madrid. Los primeros trenes tenían dos o cuatro coches.',
         'La familia tiene también trenes más cortos: los 462, 463 y 464.'
       ]
     },

@@ -44,7 +44,7 @@ const VEHICLES = [
   {id: 'bilbao', kind: 'metro', country: 'es', name: 'Bilbao 500', y: 1995, made: 1995, maker: 'CAF', speed: 80, len: 72.12, power: 2880, seats: 112, total: 600, photos: ['bil1']},
   {id: 'm98', kind: 'metro', name: 'Alstom Metropolis 98B', y: 2000, made: 2000, years: '2000–2005', built: 18, speed: 90, len: 116.74, seats: 264, total: 1454, power: 2880, from: ['pl', 'es'], photos: ['m98'], wiki: true},
   {id: 'm7000', kind: 'metro', country: 'es', name: 'Madrid 7000', y: 2002, made: 2001, years: '2001–2004', maker: 'AnsaldoBreda', speed: 110, len: 108.06, from: ['it'], photos: ['m7000', 'i_7000']},
-  {id: 'civia', kind: 'train', country: 'es', name: 'Civia 465', y: 2003, maker: 'CAF, Siemens, Alstom, Bombardier', speed: 120, len: 98.05, power: 2200, seats: 277, photos: ['civia']},
+  {id: 'civia', kind: 'train', country: 'es', name: 'Civia 465', y: 2003, maker: 'CAF, Siemens, Alstom', speed: 120, len: 98.05, power: 2200, seats: 277, photos: ['civia']},
   {id: 'b9000', kind: 'metro', country: 'es', name: 'Barcelona 9000', y: 2006, maker: 'Alstom', len: 85.86, seats: 112, total: 959, from: ['es'], photos: ['b9000']},
   {id: 's103', kind: 'train', country: 'es', name: 'Renfe S-103', y: 2007, maker: 'Siemens', built: 26, speed: 350, len: 200, power: 8800, seats: 404, from: ['de', 'es'], photos: ['s103', 'i_s103']},
   {id: 'swing', kind: 'tram', name: 'Pesa Swing', y: 2010, made: 2010, maker: 'Pesa, Bydgoszcz', speed: 70, len: 30.12, power: 420, seats: 40, total: 201, from: ['pl'], photos: ['swing'], wiki: true},
