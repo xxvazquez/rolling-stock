@@ -22,7 +22,7 @@
   works: {
     nav: 'Cómo funcionan',
     title: 'Cómo funcionan',
-    intro: 'Las ruedas de acero ruedan sobre raíles de acero casi sin esfuerzo, pero también se agarran mal y tardan mucho en detenerse. Lo que distingue a unas máquinas de otras es cómo les llega la energía. Toma el mando y compruébalo.',
+    intro: 'Las ruedas de acero avanzan sobre raíles de acero casi sin esfuerzo, pero también se agarran mal y tardan mucho en detenerse. Lo que distingue a unas máquinas de otras es cómo les llega la energía. Coge el mando y compruébalo.',
     choose: 'Elige una máquina', handle: 'Mando de conducción', speed: 'Velocidad',
     drawing: 'Dibujo', changed: 'Adaptado, con marcas y movimiento añadidos.',
     acts: {on: 'Acelerar', off: 'Dejar rodar', brake: 'Frenar'}
@@ -32,14 +32,14 @@
     year: 'Año', planned: 'Futuro', play: 'Ver pasar los años', stop: 'Parar',
     opened: 'Abiertas este año: {names}. Estaciones hasta ahora: {n}.', range: 'de {first} a {last}',
     quiet: 'Sin estaciones nuevas. Estaciones hasta ahora: {n}.',
-    station: 'La línea {line} llegó aquí el {date}.',
-    earlier: 'Antes llegó aquí la línea {line}, el {date}.', closed: 'La estación se cerró el {date}.',
+    station: 'La {line} llegó aquí el {date}.',
+    earlier: 'Antes llegó aquí la {line}, el {date}.', closed: 'La estación se cerró el {date}.',
     data: 'Datos del mapa'
   },
   regions: {
     warsaw: {
       nav: 'Varsovia', title: 'Varsovia sobre raíles',
-      intro: 'Mueve el año para ver crecer el metro o toca una estación. Al final del control están las líneas que aún no existen.',
+      intro: 'Mueve el año para ver crecer el metro o toca una estación. Al final de la barra están las líneas que están por llegar.',
       alt: 'Mapa de la red de tranvía y metro de Varsovia',
       before: 'Todavía no hay metro. Hace once años que se excavan los túneles.',
       latest: 'Dos líneas y {n} estaciones, contando una sola vez la de transbordo. Otras tres, al oeste de Bemowo, ya están construidas y se abrirán previsiblemente a principios de 2027.',
@@ -56,9 +56,9 @@
       note: 'Las líneas clave son una selección, dibujada sobre vías reales. Donde no llegan a unirse, el mapa no da el año del tramo intermedio. El trazado de las líneas de trazos es aproximado. Las de puntos unen las ciudades que nombra el plan del Gobierno, que no fija trazados exactos.',
       stages: {soon: 'Futuro, en preparación', later: 'Futuro, previsto para después de 2035'},
       planned: {
-        'y-lodz': ['Alta velocidad: Varsovia – nuevo aeropuerto – Łódź', 'Se está eligiendo a los constructores. El objetivo es 2032.'],
+        'y-lodz': ['Alta velocidad: Varsovia – nuevo aeropuerto – Łódź', 'Se están eligiendo las constructoras. El objetivo es 2032.'],
         'y-west': ['Alta velocidad: Łódź – Breslavia y Poznań', 'El objetivo es 2035.'],
-        'podleze': ['Podłęże – Tymbark y Mszana Dolna', 'En construcción, un camino más corto de Cracovia a Nowy Sącz y Zakopane. El objetivo es el paso de 2030 a 2031.'],
+        'podleze': ['Podłęże – Tymbark y Mszana Dolna', 'En construcción, un camino más corto de Cracovia a Nowy Sącz y Zakopane. El objetivo es finales de 2030 o principios de 2031.'],
         'baltica': ['Rail Baltica: Białystok – Ełk – Lituania', 'El contrato para reconstruir la línea hasta Ełk se firmó en 2026. El resto está en proyecto.'],
         ostrava: ['Alta velocidad: Katowice – Ostrava', 'En proyecto, hasta 250 km/h. El trazado está elegido. El objetivo es 2035.'],
         north: ['Línea troncal central, norte', 'Nuevo aeropuerto – Płock – Toruń – Grudziądz – Gdańsk.'],
@@ -68,7 +68,7 @@
         south: ['Línea troncal del sur', 'Breslavia – Opole – Gliwice – Katowice – Cracovia.'],
         west: ['Línea troncal de la Gran Polonia', 'Breslavia – Poznań, nueva o reconstruida, y Poznań – Gorzów – Szczecin.'],
         kielce: ['Líneas por Kielce', 'Końskie – Kielce – Busko-Zdrój – Cracovia o Tarnów, y Kielce – Skarżysko-Kamienna.'],
-        kujawy: ['Línea troncal Báltico – Chequia', 'Gniezno – Żnin – Bydgoszcz – Świecie – Grudziądz.'],
+        kujawy: ['Línea troncal Báltico–Chequia', 'Gniezno – Żnin – Bydgoszcz – Świecie – Grudziądz.'],
         prague: ['Hacia Praga', 'Breslavia – Świdnica – Wałbrzych.'],
         centre: ['Línea troncal norte–sur', 'Kutno – Łódź – Bełchatów – Radomsko – Częstochowa.'],
         short: ['Líneas más cortas', 'Cracovia – Myślenice, Kruszwica – Włocławek, Trzebiatów – Kamień Pomorski, Tomaszów – Piotrków y Wieluń – Bełchatów.']
@@ -90,35 +90,35 @@
     },
     madrid: {
       nav: 'Madrid', title: 'Madrid bajo tierra',
-      intro: 'Mueve el año para ver crecer el metro desde las ocho estaciones de 1919 o toca una estación. Al final del control están las dos líneas que se amplían.',
+      intro: 'Mueve el año para ver crecer el metro desde las ocho estaciones de 1919, o toca una estación. Al final de la barra están las dos líneas en ampliación.',
       alt: 'Mapa de la red de metro de Madrid',
       before: 'Todavía no hay metro. La primera línea se abre en 1919.',
-      latest: 'Doce líneas, la corta línea R y {n} estaciones, contando una sola vez las de transbordo. Las líneas llevan los colores de hoy, también donde un tramo perteneció antes a otra línea.',
-      future: 'Los tramos discontinuos están en obras: la línea L11 de Plaza Elíptica a Conde de Casal, con final de obra previsto en 2027, y la línea L5 hasta el aeropuerto, previsto en 2028. El trazado es aproximado. También decidida, pero sin dibujar: la L11 de Mar de Cristal a Valdebebas Norte.',
-      planned: {5: 'Futuro final de la línea L5. Las obras deben acabar en 2028.', 11: 'Futuro tramo de la línea L11. Las obras deben acabar en 2027.'},
+      latest: 'Doce líneas, la corta línea R y {n} estaciones, contando una sola vez las de transbordo. Las líneas llevan los colores de hoy, incluso en los tramos que antes eran de otra línea.',
+      future: 'Los tramos discontinuos están en obras: la línea 11 de Plaza Elíptica a Conde de Casal, con final de obra previsto en 2027, y la línea 5 hasta el aeropuerto, previsto en 2028. El trazado es aproximado. También decidida, pero sin dibujar: la L11 de Mar de Cristal a Valdebebas Norte.',
+      planned: {5: 'Futuro final de la línea 5. Las obras acabarán previsiblemente en 2028.', 11: 'Futuro tramo de la línea 11. Las obras acabarán previsiblemente en 2027.'},
       river: 'Manzanares',
-      legend: {l1: 'Línea L1', l2: 'Línea L2', l3: 'Línea L3', l4: 'Línea L4', l5: 'Línea L5', l6: 'Línea L6', l7: 'Línea L7', l8: 'Línea L8', l9: 'Línea L9', l10: 'Línea L10', l11: 'Línea L11', l12: 'Línea L12', r: 'Línea R'}
+      legend: {l1: 'Línea 1', l2: 'Línea 2', l3: 'Línea 3', l4: 'Línea 4', l5: 'Línea 5', l6: 'Línea 6', l7: 'Línea 7', l8: 'Línea 8', l9: 'Línea 9', l10: 'Línea 10', l11: 'Línea 11', l12: 'Línea 12', r: 'Línea R'}
     },
     spain: {
       nav: 'España', title: 'De Mataró a la alta velocidad',
       intro: 'El primer ferrocarril de la España peninsular salía de Barcelona y seguía la costa. En 1992 se abrió la primera línea de una segunda red, la de alta velocidad. Mueve el año para ver cómo se abren las líneas clave. En {y} el mapa muestra la red actual, simplificada.',
       alt: 'Mapa de las aperturas históricas de líneas de ferrocarril en la España peninsular',
       legend: {new: 'Línea clave más reciente', key: 'Líneas clave ya abiertas', fast: 'Líneas de alta velocidad', rail: 'Ferrocarriles de hoy'},
-      note: 'Las líneas clave son una selección, dibujada sobre vías reales. Donde no llegan a unirse, el mapa no da el año del tramo intermedio. Cada una aparece al abrirse su último tramo; hay partes más antiguas.',
+      note: 'Las líneas clave son una selección, dibujada sobre vías reales. Donde no llegan a unirse, el mapa no da el año del tramo intermedio. Cada una aparece al abrirse su último tramo; puede haber partes más antiguas.',
       cities: {},
       lines: {
         'barcelona-tarragona': 'Barcelona – Vilafranca – Tarragona', 'medina-zamora': 'Medina del Campo – Zamora', 'bobadilla-granada': 'Bobadilla – Granada',
         'ourense-vigo': 'Ourense – Vigo', 'monforte-ourense': 'Monforte – Ourense', 'santiago-coruna': 'Santiago – A Coruña',
         'barcelona-mataro': 'Barcelona – Mataró', 'madrid-aranjuez': 'Madrid – Aranjuez', 'jerez-puerto': 'Jerez – El Puerto',
-        'valencia-jativa': 'Valencia – Játiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Córdoba – Sevilla',
-        'jativa-almansa': 'Játiva – Almansa', 'sevilla-cadiz': 'Sevilla – Cádiz', 'zaragoza-barcelona': 'Zaragoza – Lérida – Barcelona',
+        'valencia-jativa': 'Valencia – Xàtiva', 'aranjuez-alicante': 'Aranjuez – Albacete – Alicante', 'cordoba-sevilla': 'Córdoba – Sevilla',
+        'jativa-almansa': 'Xàtiva – Almansa', 'sevilla-cadiz': 'Sevilla – Cádiz', 'zaragoza-barcelona': 'Zaragoza – Lleida – Barcelona',
         'madrid-zaragoza': 'Madrid – Zaragoza', 'madrid-irun': 'Madrid – Burgos – Irún', 'albacete-cartagena': 'Albacete – Murcia – Cartagena',
         'cordoba-malaga': 'Córdoba – Málaga', 'palencia-santander': 'Palencia – Santander', 'alcazar-cordoba': 'Alcázar – Córdoba',
         'manzanares-badajoz': 'Manzanares – Badajoz', 'valencia-tarragona': 'Valencia – Tarragona', 'barcelona-portbou': 'Barcelona – Girona – Portbou',
         'palencia-coruna': 'Palencia – León – A Coruña', 'leon-gijon': 'León – Gijón', 'zamora-santiago': 'Zamora – Ourense – Santiago',
         'madrid-burgos': 'Madrid – Aranda – Burgos', 'ave-sevilla': 'Madrid – Sevilla, alta velocidad', 'ave-valladolid': 'Madrid – Segovia – Valladolid, alta velocidad', 'ave-malaga': 'Córdoba – Málaga, alta velocidad',
         'ave-barcelona': 'Madrid – Barcelona, alta velocidad', 'ave-valencia': 'Madrid – Cuenca – Valencia, alta velocidad', 'ave-albacete': 'Cuenca – Albacete, alta velocidad',
-        'ave-coruna': 'Ourense – Santiago – A Coruña, alta velocidad', 'ave-figueres': 'Barcelona – Figueras, alta velocidad', 'ave-alicante': 'Albacete – Alicante, alta velocidad',
+        'ave-coruna': 'Ourense – Santiago – A Coruña, alta velocidad', 'ave-figueres': 'Barcelona – Figueres, alta velocidad', 'ave-alicante': 'Albacete – Alicante, alta velocidad',
         'ave-vigo': 'Santiago – Vigo, alta velocidad', 'ave-leon': 'Valladolid – León, alta velocidad', 'ave-zamora': 'Olmedo – Zamora, alta velocidad',
         'ave-granada': 'Antequera – Granada, alta velocidad', 'ave-ourense': 'Zamora – Ourense, alta velocidad', 'ave-badajoz': 'Plasencia – Badajoz, alta velocidad',
         'ave-burgos': 'Valladolid – Burgos, alta velocidad', 'ave-murcia': 'Alicante – Murcia, alta velocidad', 'ave-asturias': 'La Robla – Pola de Lena, alta velocidad'
@@ -149,12 +149,12 @@
       przemysl: {name: 'Przemyśl Główny', text: 'Esta estación, próxima a la frontera con Ucrania, debe su aire neobarroco a una reforma de 1895.', facts: ['La restauración que empezó en 2010 costó 25 millones de eslotis. La estación se reabrió oficialmente el 26 de enero de 2012.']},
       gdansk: {name: 'Gdańsk Główny', text: 'Tras cuatro años de obras, abrió el 30 de octubre de 1900. La proyectaron Alexander Rüdell, Paul Thoemer y Georg Cuny en el estilo neorrenacentista de Gdańsk.', facts: ['Los ferrocarriles polacos cuentan entre sus estaciones gemelas la de Colmar, en Francia.']},
       lodz: {name: 'Łódź Fabryczna', text: 'Una estación subterránea con cuatro andenes. El primer tren llegó a las 5:40 del 11 de diciembre de 2016, tras más de cinco años de obras.', facts: ['Los andenes están a 16 m bajo tierra. Tres miden 400 m y uno, 300 m.', 'La luz del día les llega a través de una cubierta de vidrio y acero.']},
-      atocha: {name: 'Madrid Atocha', text: 'La gran nave de hierro y cristal de 1892 mide unos 153 m de largo, 49 m de ancho y 27 m de alto. Alberto de Palacio proyectó la estación y el ingeniero Saint James calculó la cubierta.', facts: ['Desde la ampliación de Rafael Moneo, de 1985–1992, los trenes paran al lado y la antigua nave pasó a ser un jardín tropical.', 'Unas 300 tortugas, abandonadas por sus dueños en el estanque, se mudaron a un centro de fauna en 2018.']},
+      atocha: {name: 'Madrid Atocha', text: 'La gran nave de hierro y cristal de 1892 mide unos 153 m de largo, 49 m de ancho y 27 m de alto. Alberto de Palacio proyectó la estación y el ingeniero Saint James calculó la cubierta.', facts: ['Desde la ampliación de Rafael Moneo, de 1985–1992, los trenes paran al lado y la antigua nave pasó a ser un jardín tropical.', 'Unas 300 tortugas, abandonadas por sus dueños en el estanque, se trasladaron a un centro de fauna en 2018.']},
       chamberi: {name: 'Chamberí', text: 'Una de las ocho primeras estaciones del metro de Madrid, abierta en 1919 y diseñada por Antonio Palacios. Cerró el 22 de mayo de 1966, porque sus andenes no se podían alargar para trenes más largos.', facts: ['Desde 2008 se visita como museo.', 'Las paredes conservan los anuncios de cerámica de los años veinte.']},
       delicias: {name: 'Madrid Delicias', text: 'La primera estación monumental de Madrid abrió el 30 de marzo de 1880, en la línea de Ciudad Real y la frontera portuguesa. La proyectó el ingeniero francés Émile Cachelièvre.', facts: ['La nave de andenes mide 170 m de largo y 35 m de ancho, sin apoyos en el centro.', 'El último tren de viajeros salió el 30 de junio de 1969. El Museo del Ferrocarril está aquí desde 1984.']},
       canfranc: {name: 'Canfranc', text: 'Una estación fronteriza en los Pirineos que llegó a ser la mayor de España. La inauguraron el 18 de julio de 1928 Alfonso XIII y el presidente francés, Gaston Doumergue.', facts: ['El edificio reunía las taquillas, la aduana, una oficina de correos y un hotel.', 'El hundimiento de un puente en el lado francés cortó la línea en 1970.', 'Los trenes de España usan desde 2021 una estación nueva, junto a la antigua.']},
       franca: {name: 'Barcelona Estació de França', text: 'La estación se inauguró en 1929 con motivo de la Exposición Internacional. Es obra del ingeniero Andreu Muntaner y del arquitecto Pedro Muguruza. Dos marquesinas metálicas cubren sus doce vías.', facts: ['En las marquesinas se emplearon 2500 toneladas de hierro y acero.', 'Se llamó Barcelona-Término hasta 1988 y reabrió en 1992, tras una profunda reforma.']},
-      valencia: {name: 'València Nord', text: 'Demetrio Ribes proyectó la estación en 1906, con la influencia de la Secesión vienesa, y se inauguró en agosto de 1917. Flores de cerámica y emblemas de la compañía del Norte adornan la fachada.', facts: ['La cubierta de las vías mide 196 m de largo y 45 m de ancho.', 'El edificio es monumento protegido desde 1983.']},
+      valencia: {name: 'València Nord', text: 'Demetrio Ribes proyectó la estación en 1906, bajo la influencia de la Secesión vienesa, y se inauguró en agosto de 1917. Flores de cerámica y emblemas de la compañía del Norte adornan la fachada.', facts: ['La cubierta de las vías mide 196 m de largo y 45 m de ancho.', 'El edificio es monumento protegido desde 1983.']},
       toledo: {name: 'Toledo', text: 'Una estación neomudéjar, con dibujos de ladrillo, arcos de herradura y una torre esbelta. La proyectó Narciso Clavería y se inauguró en 1919.', facts: ['La torre recuerda a las torres mudéjares de Teruel.', 'Artesanos de Toledo hicieron las yeserías, las lámparas y las rejas.']},
       concordia: {name: 'Bilbao La Concordia', text: 'La terminal del ferrocarril de Santander se inauguró en 1902, según el proyecto del ingeniero Valentín Gorbeña y el arquitecto Severino Achúcarro. Las vías pasan por encima del vestíbulo, sobre un viaducto metálico.', facts: ['La fachada conserva el nombre de la antigua compañía, sobre una pared de metal y vidrio.', 'Una galería de columnas mira al casco viejo, al otro lado de la ría.']},
       almeria: {name: 'Almería', text: 'La antigua estación la construyó entre 1893 y 1895 la empresa francesa Fives-Lille, según el proyecto de Laurent Farge. Un vestíbulo de hierro y cristal se alza entre dos alas de ladrillo.', facts: ['Se planteó como estación de paso, porque la línea debía seguir hasta el puerto.', 'El director de cine Sergio Leone rodó escenas aquí.']},
@@ -179,11 +179,11 @@
       1935: 'Polonia ha vuelto al mapa y nuevas líneas unen sus partes. Breslavia, Opole, Szczecin y Krzyż están en Alemania.',
       2026: 'Ninguna frontera que cruzar y trenes rápidos en las líneas principales.'
     },
-    note: 'Una red simplificada, con distancias redondeadas. Los tiempos de 2026 son los de los trenes más rápidos en el horario de {timetable}. Los de 1870 proceden de un horario alemán de junio de 1865. Las carreteras y líneas que no figuran en él se marcan como estimación. Los de 1840 y 1935 son todos estimaciones a partir de velocidades habituales. No se cuenta la espera de los enlaces. Según las reglas del juego, cambiar entre diligencia y tren cuesta {change}. Cruzar una frontera cuesta {border}, salvo si el tiempo procede de un horario, que ya incluye la parada en ella.'
+    note: 'Una red simplificada, con distancias redondeadas. Los tiempos de 2026 son los de los trenes más rápidos en el horario de {timetable}. Los de 1870 proceden de un horario alemán de junio de 1865. Las carreteras y líneas que no figuran en él se marcan como estimación. Los de 1840 y 1935 son todos estimaciones a partir de velocidades habituales. No se cuenta la espera de los enlaces. Según las reglas del juego, el transbordo entre diligencia y tren cuesta {change}. Cruzar una frontera cuesta {border}, salvo si el tiempo procede de un horario, que ya incluye la parada en ella.'
   },
   duration: {hours: '{h} h {m} min', minutes: '{m} min'},
   compare: {
-    nav: 'Lado a lado', title: 'Lado a lado',
+    nav: 'Cara a cara', title: 'Cara a cara',
     intro: 'Pon dos vehículos uno junto al otro. En la lista no están los vehículos de longitud desconocida.',
     first: 'Primero', second: 'Segundo', surprise: 'Sorpréndeme', unknown: 'Sin datos',
     ratio: '{long} mide lo mismo que {n} × {short}.', same: 'Los dos miden más o menos lo mismo.'
@@ -198,7 +198,7 @@
     text: 'Todos los tranvías de Varsovia llevan un número pintado. Escríbelo y verás el modelo y todos los tranvías anteriores que llevaron ese mismo número. Es el número del coche, no el de la línea.',
     label: 'Número del tranvía', random: 'Sorpréndeme', hint: 'Escribe un número de hasta cuatro cifras.',
     now: 'En servicio desde {from}.', past: 'En servicio de {from} a {to}.', keptFrom: 'Coche conservado, construido en {y}.', kept: 'Coche conservado.',
-    none: 'En esta lista no hay ningún tranvía motor con el número {n}.', check: 'Buscar el {n} en la base de datos de ZTM', more: 'Sobre este modelo', moreAbout: 'Sobre el modelo {name}',
+    none: 'En esta lista no hay ningún coche motor con el número {n}.', check: 'Buscar el {n} en la base de datos de ZTM', more: 'Sobre este modelo', moreAbout: 'Sobre el modelo {name}',
     source: 'Fuentes: base de datos de vehículos de Zarząd Transportu Miejskiego w Warszawie y Wikipedia en polaco, consultadas el {date} y agrupadas aquí en series. No incluye los remolques.'
   },
   register: {
@@ -233,7 +233,7 @@
     wiki: 'Algunas de estas cifras no tienen fuente oficial y proceden de Wikipedia.', sources: 'Fuentes y dudas pendientes', earlier: 'Anterior', close: 'Cerrar', later: 'Siguiente'
   },
   films: {
-    nav: 'Películas', title: 'Así era, en película',
+    nav: 'Películas', title: 'Así era, en imágenes',
     intro: 'Tranvías, estaciones y trenes filmados en su época.',
     play: 'Reproducir', source: 'Película', notice: 'Tu navegador se conecta a YouTube solo cuando pulsas el botón. YouTube recibe entonces tu dirección IP, puede guardar datos en tu dispositivo y mostrar anuncios.', terms: 'Condiciones', privacy: 'privacidad',
     items: {
@@ -254,7 +254,7 @@
     }
   },
   quiz: {
-    nav: 'El examen', title: 'Billetes, por favor',
+    nav: 'El test', title: 'Billetes, por favor',
     intro: 'Diez preguntas sobre vehículos, estaciones, líneas de tren y fechas. El revisor te pica el billete por cada acierto.',
     ticket: 'Tu billete', start: 'Empezar', next: 'Siguiente pregunta', finish: 'Ver el resultado', again: 'Jugar otra vez', more: 'Abrir la ficha',
     ask: {photo: '¿Qué vehículo es este?', older: '¿Cuál se construyó primero?', faster: '¿Cuál tiene la mayor velocidad máxima?', longer: '¿Cuál es el más largo?', stronger: '¿Cuál es el más potente?',
@@ -262,7 +262,7 @@
     correct: 'Respuesta correcta', yours: 'Tu respuesta',
     hidden: {photo: 'Primer plano de un vehículo', station: 'Una estación'}, hit: 'Correcto.', miss: 'Esta vez no.',
     score: '{n} de {all}', best: 'Tu mejor resultado hasta ahora: {n} de {all}, guardado en este navegador.',
-    ranks: {first: 'Primera clase. El revisor te saluda con la mano en la gorra.', second: 'Segunda clase. Tienes asiento de ventanilla.', third: 'Tercera clase. Banco de madera y buena compañía.', none: 'Sin billete válido. Haz el favor de bajar en la próxima parada.'}
+    ranks: {first: 'Primera clase. El revisor te saluda llevándose la mano a la gorra.', second: 'Segunda clase. Tienes asiento de ventanilla.', third: 'Tercera clase. Banco de madera y buena compañía.', none: 'Sin billete válido. Haz el favor de bajar en la próxima parada.'}
   },
   chronicle: {nav: 'Crónica', title: 'Crónica', events: 'Acontecimientos por orden', earlier: 'Acontecimientos anteriores', later: 'Acontecimientos posteriores'},
   about: {
@@ -274,7 +274,7 @@
       'Es una referencia histórica, no una guía de viaje. No ofrece horarios, y los tiempos del juego del viaje no sirven para planear un trayecto.'
     ],
     sourcesTitle: 'Fuentes',
-    sources: 'Los datos y las cifras se comprobaron en diciembre de 2026 y enero de 2027 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
+    sources: 'Los datos y las cifras se contrastaron en diciembre de 2026 y enero de 2027 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
     sourcesList: 'lista de fuentes (en inglés)',
     pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados. Las grabaciones de sonido proceden de Wikimedia Commons y Freesound, y algunas están acortadas.',
     credits: 'Créditos de imágenes y sonidos',
@@ -283,9 +283,9 @@
     privacyTitle: 'Privacidad',
     privacy: {
       none: 'Wagonarium no tiene cuentas, anuncios, estadísticas ni cookies propias, y su responsable no recibe datos sobre quién lo visita.',
-      hosting: 'La página está alojada en GitHub Pages. {github}, en Estados Unidos, registra por seguridad la dirección IP de cada visitante. Decide cuánto tiempo la conserva y el proyecto no puede verla. El proyecto se apoya aquí en su interés legítimo en mostrar la página y mantenerla segura, artículo 6.1.f del RGPD.',
-      films: 'Las películas se reproducen desde YouTube y no se envía nada hasta que pulsas «Reproducir». Púlsalo solo si estás de acuerdo: {google} recibe entonces tu dirección IP, datos de tu navegador y la dirección de este sitio, y puede guardar datos en tu dispositivo. Para pararlo, recarga la página. Para quitar lo guardado, borra los datos de YouTube en tu navegador.',
-      browser: 'El idioma y el país elegidos y tu mejor resultado del examen se guardan en tu navegador para que la página los recuerde. No caducan, no se envían a nadie y desaparecen al borrar los datos de este sitio.',
+      hosting: 'La página está alojada en GitHub Pages. {github}, en Estados Unidos, registra por seguridad la dirección IP de cada visitante. Decide cuánto tiempo la conserva y el proyecto no puede verla. El proyecto se basa aquí en su interés legítimo en mostrar la página y mantenerla segura, artículo 6.1.f) del RGPD.',
+      films: 'Las películas se reproducen desde YouTube y no se envía nada hasta que pulsas «Reproducir». Púlsalo solo si estás de acuerdo: {google} recibe entonces tu dirección IP, datos de tu navegador y la dirección de este sitio, y puede guardar datos en tu dispositivo. Para detener la película, recarga la página. Para quitar lo guardado, borra los datos de YouTube en tu navegador.',
+      browser: 'El idioma y el país elegidos y tu mejor resultado del test se guardan en tu navegador para que la página los recuerde. No caducan, no se envían a nadie y desaparecen al borrar los datos de este sitio.',
       contact: 'El proyecto lo lleva {owner}, a título particular. Para cualquier pregunta: {issues}. Hace falta una cuenta de GitHub y lo que escribas será público junto con el nombre de tu cuenta, así que no incluyas datos privados. El proyecto no guarda datos de los visitantes. Lo que almacenan GitHub y Google se explica en sus páginas, enlazadas más arriba. Puedes pedir acceso a tus datos, su rectificación, supresión, limitación o portabilidad, oponerte a su uso, retirar el consentimiento y reclamar ante una autoridad de protección de datos, en Polonia {uodo}.'
     }
   },
@@ -305,7 +305,7 @@
       brake: 'Los motores se convierten en generadores. Frenan el tranvía y devuelven corriente al hilo para que la usen otros.',
       parts: [
         'El hilo de contacto lleva corriente continua. En Varsovia es de 600 V.',
-        'El pantógrafo aprieta el hilo desde abajo y se desliza por él.',
+        'El pantógrafo presiona el hilo desde abajo y se desliza por él.',
         'La electrónica va bajo el piso del módulo central. Corta la corriente en impulsos para regular los motores.',
         'Cada bogie extremo tiene un solo motor de 218 kW, que mueve sus dos ejes. El otro está en la punta que aquí no se ve.',
         'Los bogies centrales no llevan motor. Sostienen las articulaciones entre los módulos.',
@@ -334,8 +334,8 @@
       brake: 'El aire comprimido aprieta los frenos. Las locomotoras más nuevas frenan primero con los motores. Un tren rápido puede necesitar alrededor de un kilómetro para detenerse.',
       parts: [
         'El hilo cuelga de postes. Con más tensión se pierde menos energía en las largas distancias.',
-        'El pantógrafo se aprieta contra el hilo y se desliza por él.',
-        'La sala de alta tensión, en el centro, aloja el interruptor principal y las resistencias que dejan entrar la corriente poco a poco.',
+        'El pantógrafo presiona el hilo desde abajo y se desliza por él.',
+        'La cámara de alta tensión, en el centro, aloja el interruptor principal y las resistencias que dejan entrar la corriente poco a poco.',
         'Cada uno de los seis ejes tiene su propio motor.',
         'Los raíles devuelven la corriente a la subestación.'
       ]
@@ -376,7 +376,7 @@
         'El ancho equivale a 30 pulgadas prusianas, redondeadas al milímetro.',
         'En 1870 ya movía más de un millón de toneladas al año.',
         'Según su operador, es el ferrocarril de vía estrecha más antiguo del mundo que ha funcionado sin interrupción.',
-        'Un tramo de 21 km entre Bytom y Miasteczko Śląskie sobrevive como línea turística. La fotografía muestra una de sus diésel posteriores.'
+        'Un tramo de 21 km entre Bytom y Miasteczko Śląskie sobrevive como línea turística. La fotografía muestra una de sus locomotoras diésel posteriores.'
       ]
     },
     horse: {
@@ -493,7 +493,7 @@
       where: 'Varsovia',
       lead: 'El primer tranvía rápido de Polonia y la cara de Varsovia durante medio siglo. Desciende del PCC estadounidense a través del Tatra T1 checoslovaco.',
       facts: [
-        'El conductor lo maneja con tres pedales: marcha, freno y hombre muerto.',
+        'Se conduce con tres pedales: marcha, freno y hombre muerto.',
         'En invierno, el calor de los motores y las resistencias calentaba a los viajeros.',
         'Su último día de servicio regular fue el 31 de diciembre de 2012.',
         'La fotografía muestra uno en la línea turística 36 en 2019.'
@@ -529,7 +529,7 @@
     },
     ep08: {
       where: 'Líneas de expresos',
-      lead: 'Una EU07 de zancada más larga. Un cambio de engranajes elevó su velocidad máxima a 140 km/h para los trenes expresos.',
+      lead: 'Una EU07 de zancada más larga. Otra relación de engranajes elevó su velocidad máxima a 140 km/h para los trenes expresos.',
       facts: [
         'El plan era hacer 100. La producción se detuvo en 15 porque no había divisas para rodamientos importados.',
         'Salió de fábrica pintada de naranja vivo.'
@@ -537,7 +537,7 @@
     },
     '105na': {
       where: 'Casi todas las ciudades polacas con tranvía',
-      lead: 'El tranvía cuadrado en el que ha montado casi todo polaco. Lo tuvieron todas las ciudades del país con tranvía, menos Olsztyn.',
+      lead: 'El tranvía cuadrado en el que han montado casi todos los polacos. Lo tuvieron todas las ciudades del país con tranvía, menos Olsztyn.',
       facts: [
         'Se construyeron 1443 de ancho normal y 691 de vía estrecha.',
         'Suelen circular en parejas. Poznań probó composiciones de cuatro.',
@@ -556,9 +556,9 @@
       name: 'Serie 81', years: 'en Varsovia desde 1990', where: 'Varsovia, línea M1',
       lead: 'El tren soviético que inauguró el metro de Varsovia. Los diez primeros coches llegaron como regalo en 1990, cinco años antes de que hubiera una línea por la que circular.',
       facts: [
-        'Se prometieron noventa coches de regalo. Solo llegaron diez antes de que cambiara la política.',
+        'Se prometieron noventa coches de regalo. Solo llegaron diez antes de que cambiara la situación política.',
         'Diez de los trenes más antiguos se entregaron a Kiev en 2023.',
-        'El último en activo fue el tren 02, apodado Vieja Moscú. En noviembre de 2024 aún llevaba viajeros tres días por semana.'
+        'El último en activo fue el tren 02, apodado Viejo Moscú. En noviembre de 2024 aún llevaba viajeros tres días por semana.'
       ]
     },
     m98: {
@@ -629,7 +629,7 @@
     },
     krakowiak: {
       where: 'Cracovia',
-      lead: 'Un gigante de la familia Pesa Twist. Con casi 43 metros, es tres veces más largo que un 105Na.',
+      lead: 'Un gigante de la familia Pesa Twist. Con casi 43 metros, mide el triple que un 105Na.',
       facts: [
         'Ganó un premio polaco al buen diseño (Dobry Wzór) en 2015.',
         'Cracovia tiene tranvías desde 1882, al principio con ancho de 900 mm.'
@@ -637,7 +637,7 @@
     },
     dart: {
       where: 'Líneas de larga distancia desde Varsovia',
-      lead: 'El tren de larga distancia de cosecha polaca, serie ED161, en servicio desde el 29 de diciembre de 2015.',
+      lead: 'El tren de larga distancia de fabricación polaca, serie ED161, en servicio desde el 29 de diciembre de 2015.',
       facts: [
         'Lo dibujó Bartosz Piotrowski, que también dio forma al Swing y al Jazz.',
         'Cada tren tiene ocho coches, y su diseño ganó un iF Design Award.'
@@ -645,7 +645,7 @@
     },
     gamma: {
       years: 'desde 2016', where: 'Poznań, Łódź, Breslavia',
-      lead: 'El tranvía propio de Poznań. Su fabricante empezó reconstruyendo viejos 105Na.',
+      lead: 'El tranvía de casa en Poznań. Su fabricante empezó reconstruyendo viejos 105Na.',
       facts: [
         'La primera idea es de 2007 y pasó seis años en un cajón.',
         'El número cien se entregó en septiembre de 2023.'
@@ -663,7 +663,7 @@
       years: 'desde 2022', where: 'Varsovia, líneas M1 y M2',
       lead: 'El tren de metro más reciente, que permitió a Varsovia retirar los coches soviéticos. El primero llevó viajeros el 28 de octubre de 2022.',
       facts: [
-        'Con 119 metros, ocupa casi exactamente un andén de Varsovia, que mide 120.',
+        'Con 119 metros, ocupa casi por completo un andén de Varsovia, que mide 120.',
         'El contrato fue de 37 trenes de seis coches.'
       ]
     },
@@ -692,7 +692,7 @@
       facts: [
         'Los coches 1 a 3 son los originales. Los coches 20 a 24 vinieron de Lisboa; en la foto aparece el número 21.',
         'El ancho de vía es de 914 mm, es decir, tres pies ingleses.',
-        'En su día no solo llevó personas: también pescado, carbón, e incluso minas y torpedos.'
+        'En su día no solo llevó personas: también pescado, carbón e incluso minas y torpedos.'
       ],
       heard: 'En la plataforma entre dos coches, de camino del puerto a Sóller.'
     },
@@ -700,7 +700,7 @@
       where: 'Madrid',
       lead: 'El aerodinámico tranvía estadounidense, construido con licencia. Según el consorcio de transportes de Madrid, la ciudad fue la primera de Europa en tenerlo. Los ocho primeros coches vinieron de Fiat, a partir de septiembre de 1944.',
       facts: [
-        'El ejército alemán requisó el coche 1010 por el camino. La resistencia francesa bombardeó el tren con los otros ocho, que se repararon en Madrid.',
+        'El ejército alemán requisó el coche 1010 por el camino. La Resistencia francesa bombardeó el tren con los otros ocho, que se repararon en Madrid.',
         'Los siguientes coches vinieron de Fiat y, en España, de CAF y MMC.',
         'Los últimos tranvías de la antigua red de Madrid circularon el 1 de junio de 1972.'
       ]
@@ -778,7 +778,7 @@
       years: 'desde 2003', where: 'Cercanías de toda España',
       lead: 'El tren de cercanías español moderno. El 465 es la versión de cinco coches.',
       facts: [
-        'Renfe fecha el primer viaje de un Civia con viajeros el 1 de julio de 2003, en Madrid. Los primeros trenes tenían dos o cuatro coches.',
+        'Según Renfe, el primer viaje de un Civia con viajeros fue el 1 de julio de 2003, en Madrid. Los primeros trenes tenían dos o cuatro coches.',
         'La familia tiene también trenes más cortos: los 462, 463 y 464.'
       ]
     },
@@ -786,7 +786,7 @@
       years: 'desde 2006', where: 'Barcelona',
       lead: 'Un tren de metro de cinco coches que puede prescindir del conductor. En las líneas 9 y 10 circula solo.',
       facts: [
-        'Tiene 112 asientos; los demás viajan de pie.'
+        'Tiene 112 asientos; el resto de los viajeros va de pie.'
       ]
     },
     s103: {
@@ -828,10 +828,10 @@
     1936: {text: 'Empiezan a circular trenes eléctricos entre Otwock, Varsovia y Pruszków, por un túnel urbano que las locomotoras de vapor usaban desde 1933.'},
     1939: {text: 'Los tranvías se convierten en barricadas en la defensa de Varsovia.'},
     1950: {text: 'El Talgo II, un tren ligero de ruedas guiadas, empieza a circular de Madrid a Irún el 14 de julio.', caption: 'Coches del Talgo II en la factoría de Rivabellosa'},
-    1951: {text: 'Unos mineros empiezan un metro profundo con un túnel bajo el Vístula. En 1953 se reduce a un tramo de pruebas y en 1957 las obras paran para siempre.'},
+    1951: {text: 'Unos mineros empiezan a excavar un metro profundo con un túnel bajo el Vístula. En 1953 se reduce a un tramo de pruebas y en 1957 las obras se detienen definitivamente.'},
     1992: {text: 'El 14 de abril se inaugura la primera línea de alta velocidad de España, de Madrid a Sevilla.', caption: 'El tren construido para ella, aquí en Lyon Part-Dieu'},
     1995: {text: 'El metro de Varsovia abre por fin el 7 de abril, con once estaciones.', caption: 'Plac Wilsona, añadida en 2005'},
-    2013: {text: 'Un Pendolino alcanza 293 km/h, todavía el récord polaco.', caption: 'La misma serie en Varsovia Este, 2026'},
+    2013: {text: 'Un Pendolino alcanza 293 km/h, todavía el récord polaco.', caption: 'La misma serie en Warszawa Wschodnia, 2026'},
     2015: {text: 'La línea M2 pasa bajo el Vístula.', caption: 'Dworzec Wileński el día de la apertura, 8 de marzo de 2015'},
     2026: {text: 'Quedan terminadas tres nuevas estaciones de la M2: Lazurowa, Chrzanów y Karolin. Se abrirán previsiblemente a principios de 2027.'}
   }
