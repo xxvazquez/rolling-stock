@@ -235,7 +235,7 @@
       renfe: {when: '1940s', name: 'Renfe in the 1940s', about: 'Spain, 3½ minutes, silent', text: 'From old carriages and steam engines to a silver streamlined train.'},
       ruins: {when: '1947', name: 'Clearing a ruined station', about: 'Warsaw, 1 minute', text: 'Workers with picks, welders and cranes clear the wreck of a Warsaw railway station, two years after the war.'},
       traffic: {when: '1970s', name: 'Warsaw in traffic', about: 'Warsaw, 4 minutes, in colour', text: 'Red and cream trams, crowds, and a policewoman in white directing the traffic.'},
-      talgo: {when: 'Undated', name: 'Talgo, the Spanish train', about: 'Spain, 13 minutes, in colour', text: 'The maker’s own film, from the building of the Talgo I to the Talgo III.'}
+      talgo: {when: 'Undated', name: 'Talgo, the Spanish train', about: 'Spain, 13 minutes, in colour', text: 'The first of two parts of the maker’s own film, from the building of the Talgo I to the Talgo III.'}
     },
     more: 'Newsreels at the Polish film archive', moreText: 'Filmoteka Narodowa shows these short films on its own site, in Polish.',
     newsreels: {

@@ -235,7 +235,7 @@
       renfe: {when: 'Lata 40.', name: 'Renfe w latach 40.', about: 'Hiszpania, 3,5 minuty, niemy', text: 'Od starych wagonów i parowozów po srebrny opływowy pociąg.'},
       ruins: {when: '1947', name: 'Rozbiórka zniszczonego dworca', about: 'Warszawa, 1 minuta', text: 'Robotnicy z kilofami, spawacze i dźwigi usuwają szczątki warszawskiego dworca, dwa lata po wojnie.'},
       traffic: {when: 'Lata 70.', name: 'Ruch uliczny w Warszawie', about: 'Warszawa, 4 minuty, w kolorze', text: 'Czerwono-kremowe tramwaje, tłumy i milicjantka w bieli kierująca ruchem.'},
-      talgo: {when: 'Bez daty', name: 'Talgo, hiszpański pociąg', about: 'Hiszpania, 13 minut, w kolorze', text: 'Film samego producenta, od budowy Talgo I po Talgo III.'}
+      talgo: {when: 'Bez daty', name: 'Talgo, hiszpański pociąg', about: 'Hiszpania, 13 minut, w kolorze', text: 'Pierwsza z dwóch części filmu samego producenta, od budowy Talgo I po Talgo III.'}
     },
     more: 'Kroniki w Filmotece Narodowej', moreText: 'Filmoteka Narodowa udostępnia te krótkie filmy na swojej stronie.',
     newsreels: {

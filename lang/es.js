@@ -235,7 +235,7 @@
       renfe: {when: 'Años 40', name: 'Renfe en los años cuarenta', about: 'España, 3,5 minutos, muda', text: 'De los coches antiguos y las locomotoras de vapor a un tren plateado y aerodinámico.'},
       ruins: {when: '1947', name: 'El desescombro de una estación', about: 'Varsovia, 1 minuto', text: 'Obreros con picos, soldadores y grúas retiran los restos de una estación de Varsovia, dos años después de la guerra.'},
       traffic: {when: 'Años 70', name: 'El tráfico de Varsovia', about: 'Varsovia, 4 minutos, en color', text: 'Tranvías rojos y crema, mucha gente y una agente de blanco que dirige el tráfico.'},
-      talgo: {when: 'Sin fecha', name: 'Talgo, el tren español', about: 'España, 13 minutos, en color', text: 'La película del propio fabricante, desde la construcción del Talgo I hasta el Talgo III.'}
+      talgo: {when: 'Sin fecha', name: 'Talgo, el tren español', about: 'España, 13 minutos, en color', text: 'La primera de las dos partes de la película del propio fabricante, desde la construcción del Talgo I hasta el Talgo III.'}
     },
     more: 'Noticiarios en la filmoteca polaca', moreText: 'Filmoteka Narodowa ofrece estos cortos en su propia web, en polaco.',
     newsreels: {
