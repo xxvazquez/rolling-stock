@@ -274,7 +274,7 @@
       'This is a history reference, not a travel guide. It gives no timetables, and the times in the journey game are not meant for planning a trip.'
     ],
     sourcesTitle: 'Sources',
-    sources: 'Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles and the works they cite. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
+    sources: 'Facts and figures were checked in December 2026 and January 2027 against operators, makers, public authorities and railway museums in Poland and Spain wherever they publish them. The rest comes from Wikipedia articles, the works they cite and a few enthusiast or trade sources. Where sources disagree, the operator or maker comes first. The {list} says what was checked where, what rests on Wikipedia alone and what is an estimate.',
     sourcesList: 'list of sources',
     pictures: 'Photographs come from Wikimedia Commons. They have been scaled, some are cropped and most are tinted. The stations and interiors are shown in colour. The drawings of the four machines and the engraving in the logo come from there too, and were cropped or changed. The sound recordings come from Wikimedia Commons and Freesound, and some were shortened.',
     credits: 'Picture and sound credits',
@@ -390,7 +390,7 @@
       ]
     },
     ok1: {
-      where: 'All Poland', maker: 'Henschel and others',
+      where: 'All Poland', maker: 'Schwartzkopff and others',
       lead: 'The Prussian P8, one of the most successful passenger engines in Europe. More than 3,600 were built, and Poland ran hundreds of them.',
       facts: [
         'PKP received 255 of them after the First World War.',
@@ -436,7 +436,7 @@
       ]
     },
     lux: {
-      years: 'in service 1933–1954', where: 'Kraków – Zakopane',
+      years: 'in service 1933–1954', where: 'Kraków, Zakopane, Katowice, Warsaw',
       lead: 'A streamlined railcar that ran from Kraków to the fashionable mountain resort of Zakopane. PKP bought one from Austria and Fablok built five more.',
       facts: [
         'In 1936 one covered Kraków to Zakopane in 2 hours 18 minutes, on a special run that passengers could not book.',
@@ -483,7 +483,7 @@
     },
     ol49: {
       where: 'All Poland',
-      lead: 'The last passenger steam engine designed and built in Poland, meant to replace the Ok1 and Ok22.',
+      lead: 'A passenger steam engine designed in Poland to support the ageing Ok1 and Ok22.',
       facts: [
         '112 went to PKP and 4 to North Korea.',
         'Wolsztyn depot still keeps engines of this class in steam.'
@@ -619,7 +619,7 @@
       ]
     },
     ed250: {
-      where: 'Warsaw to Gdynia, Kraków, Katowice, Wrocław',
+      where: 'Warsaw to Gdynia, Kraków, Katowice',
       lead: 'The fastest train ever to run in Poland. It has carried passengers since 14 December 2014.',
       facts: [
         'On 24 November 2013 it reached 293 km/h on the Central Trunk Line, the Polish record.',
@@ -776,7 +776,7 @@
     },
     civia: {
       years: 'since 2003', where: 'Suburban lines across Spain',
-      lead: 'The modern Spanish commuter train. The 465 is the version with five cars.',
+      lead: 'A Spanish commuter train of the early 2000s. The 465 is the version with five cars.',
       facts: [
         'Renfe dates the first trip of a Civia with passengers to 1 July 2003, in Madrid. The first trains had two or four cars.',
         'The family also has shorter trains: the 462, 463 and 464.'
@@ -824,9 +824,9 @@
     1893: {text: 'Wrocław runs an electric tram, fifteen years ahead of Warsaw.'},
     1908: {text: 'Warsaw switches to electric trams on 26 March.', caption: 'Laying the tracks at Marszałkowska, 1907'},
     1919: {text: 'Madrid opens its metro on 17 October, with eight stations between Sol and Cuatro Caminos.'},
-    1925: {text: 'Warsaw resolves to build a metro. It will wait seventy years.'},
+    1925: {text: 'Warsaw resolves to draw up plans for a metro. It will wait seventy years for one.'},
     1936: {text: 'Electric trains start between Otwock, Warsaw and Pruszków, through a city tunnel that steam engines had used since 1933.'},
-    1939: {text: 'Trams become barricades in the defence of Warsaw.'},
+    1939: {text: 'Only 160 of Warsaw’s 398 trams survive the siege of the city.'},
     1950: {text: 'The Talgo II, a light train on guided wheels, starts running from Madrid to Irún on 14 July.', caption: 'Talgo II cars at the works in Rivabellosa'},
     1951: {text: 'Miners start a deep metro with a tunnel under the Vistula. In 1953 it is cut back to a test section, and in 1957 the work stops for good.'},
     1992: {text: 'Spain’s first high-speed line opens on 14 April, from Madrid to Seville.', caption: 'The train built for it, here at Lyon Part-Dieu'},

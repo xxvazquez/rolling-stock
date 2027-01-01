@@ -274,7 +274,7 @@
       'Es una referencia histórica, no una guía de viaje. No ofrece horarios, y los tiempos del juego del viaje no sirven para planear un trayecto.'
     ],
     sourcesTitle: 'Fuentes',
-    sources: 'Los datos y las cifras se contrastaron en diciembre de 2026 y enero de 2027 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia y de las obras que citan. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
+    sources: 'Los datos y las cifras se contrastaron en diciembre de 2026 y enero de 2027 con operadores, fabricantes, administraciones públicas y museos del ferrocarril de Polonia y España, siempre que los publican. El resto procede de artículos de Wikipedia, de las obras que citan y de algunas fuentes de aficionados o del sector. Si las fuentes no coinciden, prevalece el operador o el fabricante. La {list} dice qué se comprobó y dónde, qué se apoya solo en Wikipedia y qué es una estimación.',
     sourcesList: 'lista de fuentes (en inglés)',
     pictures: 'Las fotografías proceden de Wikimedia Commons. Se han reescalado, algunas están recortadas y la mayoría lleva un virado de color. Las estaciones y los interiores se muestran en color. De allí proceden también los dibujos de las cuatro máquinas y el grabado del logotipo, recortados o modificados. Las grabaciones de sonido proceden de Wikimedia Commons y Freesound, y algunas están acortadas.',
     credits: 'Créditos de imágenes y sonidos',
@@ -390,7 +390,7 @@
       ]
     },
     ok1: {
-      where: 'Toda Polonia', maker: 'Henschel y otros',
+      where: 'Toda Polonia', maker: 'Schwartzkopff y otros',
       lead: 'La P8 prusiana, una de las locomotoras de viajeros con más éxito de Europa. Se construyeron más de 3600, y en Polonia circularon cientos de ellas.',
       facts: [
         'Tras la Primera Guerra Mundial, PKP recibió 255.',
@@ -436,7 +436,7 @@
       ]
     },
     lux: {
-      years: 'en servicio 1933–1954', where: 'Cracovia – Zakopane',
+      years: 'en servicio 1933–1954', where: 'Cracovia, Zakopane, Katowice, Varsovia',
       lead: 'Un automotor aerodinámico que iba de Cracovia a Zakopane, la localidad de montaña de moda. PKP compró uno en Austria y Fablok construyó otros cinco.',
       facts: [
         'En 1936 uno cubrió el trayecto de Cracovia a Zakopane en 2 horas y 18 minutos, en un viaje especial sin venta de billetes.',
@@ -483,7 +483,7 @@
     },
     ol49: {
       where: 'Toda Polonia',
-      lead: 'La última locomotora de vapor de viajeros proyectada y construida en Polonia, pensada para sustituir a las Ok1 y Ok22.',
+      lead: 'Una locomotora de vapor de viajeros proyectada en Polonia para reforzar a las veteranas Ok1 y Ok22.',
       facts: [
         '112 fueron para PKP y 4 para Corea del Norte.',
         'El depósito de Wolsztyn aún mantiene en servicio locomotoras de esta serie.'
@@ -619,7 +619,7 @@
       ]
     },
     ed250: {
-      where: 'De Varsovia a Gdynia, Cracovia, Katowice y Breslavia',
+      where: 'De Varsovia a Gdynia, Cracovia y Katowice',
       lead: 'El tren más rápido que ha circulado por Polonia. Lleva viajeros desde el 14 de diciembre de 2014.',
       facts: [
         'El 24 de noviembre de 2013 alcanzó 293 km/h en la línea troncal central, el récord polaco.',
@@ -776,7 +776,7 @@
     },
     civia: {
       years: 'desde 2003', where: 'Cercanías de toda España',
-      lead: 'El tren de cercanías español moderno. El 465 es la versión de cinco coches.',
+      lead: 'Un tren de cercanías español de principios de los años 2000. El 465 es la versión de cinco coches.',
       facts: [
         'Según Renfe, el primer viaje de un Civia con viajeros fue el 1 de julio de 2003, en Madrid. Los primeros trenes tenían dos o cuatro coches.',
         'La familia tiene también trenes más cortos: los 462, 463 y 464.'
@@ -824,9 +824,9 @@
     1893: {text: 'Breslavia estrena un tranvía eléctrico, quince años antes que Varsovia.'},
     1908: {text: 'Varsovia pasa a los tranvías eléctricos el 26 de marzo.', caption: 'Tendido de las vías en Marszałkowska, 1907'},
     1919: {text: 'Madrid inaugura su metro el 17 de octubre, con ocho estaciones entre Sol y Cuatro Caminos.'},
-    1925: {text: 'Varsovia decide construir un metro. Tendrá que esperar setenta años.'},
+    1925: {text: 'Varsovia decide encargar el proyecto de un metro. Tendrá que esperarlo setenta años.'},
     1936: {text: 'Empiezan a circular trenes eléctricos entre Otwock, Varsovia y Pruszków, por un túnel urbano que las locomotoras de vapor usaban desde 1933.'},
-    1939: {text: 'Los tranvías se convierten en barricadas en la defensa de Varsovia.'},
+    1939: {text: 'Solo 160 de los 398 tranvías de Varsovia sobreviven al asedio de la ciudad.'},
     1950: {text: 'El Talgo II, un tren ligero de ruedas guiadas, empieza a circular de Madrid a Irún el 14 de julio.', caption: 'Coches del Talgo II en la factoría de Rivabellosa'},
     1951: {text: 'Unos mineros empiezan a excavar un metro profundo con un túnel bajo el Vístula. En 1953 se reduce a un tramo de pruebas y en 1957 las obras se detienen definitivamente.'},
     1992: {text: 'El 14 de abril se inaugura la primera línea de alta velocidad de España, de Madrid a Sevilla.', caption: 'El tren construido para ella, aquí en Lyon Part-Dieu'},

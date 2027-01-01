@@ -274,7 +274,7 @@
       'To źródło wiedzy o historii, a nie przewodnik dla podróżnych. Nie ma tu rozkładów jazdy, a czasy w grze o podróży nie służą do planowania przejazdu.'
     ],
     sourcesTitle: 'Źródła',
-    sources: 'Fakty i liczby sprawdzono w grudniu 2026 i styczniu 2027 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii i cytowanych w nich prac. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
+    sources: 'Fakty i liczby sprawdzono w grudniu 2026 i styczniu 2027 roku u przewoźników, producentów, w urzędach i w muzeach kolejnictwa w Polsce i Hiszpanii, jeśli je publikują. Pozostałe pochodzą z artykułów Wikipedii, cytowanych w nich prac oraz kilku źródeł hobbystycznych i branżowych. Gdy źródła są sprzeczne, pierwszeństwo ma przewoźnik lub producent. {list} podaje, co i gdzie sprawdzono, co opiera się tylko na Wikipedii, a co jest szacunkiem.',
     sourcesList: 'Lista źródeł (po angielsku)',
     pictures: 'Zdjęcia pochodzą z Wikimedia Commons. Zostały przeskalowane, niektóre przycięte, a większość zabarwiona. Stacje i wnętrza są pokazane w kolorze. Z Wikimedia Commons pochodzą też rysunki czterech maszyn i rycina w logo, przycięte lub zmienione. Nagrania dźwięku pochodzą z Wikimedia Commons i Freesound, a niektóre skrócono.',
     credits: 'Autorzy zdjęć, rysunków i nagrań',
@@ -390,7 +390,7 @@
       ]
     },
     ok1: {
-      where: 'Cała Polska', maker: 'Henschel i inni',
+      where: 'Cała Polska', maker: 'Schwartzkopff i inni',
       lead: 'Pruska P8, jeden z najbardziej udanych parowozów osobowych w Europie. Zbudowano ich ponad 3600, a w Polsce jeździły setki.',
       facts: [
         'Po pierwszej wojnie światowej PKP otrzymały 255 sztuk.',
@@ -436,7 +436,7 @@
       ]
     },
     lux: {
-      years: 'w ruchu 1933–1954', where: 'Kraków – Zakopane',
+      years: 'w ruchu 1933–1954', where: 'Kraków, Zakopane, Katowice, Warszawa',
       lead: 'Opływowy wagon spalinowy, który jeździł z Krakowa do modnego Zakopanego. PKP kupiły jeden w Austrii, a Fablok zbudował pięć kolejnych.',
       facts: [
         'W 1936 roku jeden z nich pokonał trasę z Krakowa do Zakopanego w 2 godziny i 18 minut, w specjalnym przejeździe niedostępnym dla podróżnych.',
@@ -483,7 +483,7 @@
     },
     ol49: {
       where: 'Cała Polska',
-      lead: 'Ostatni parowóz osobowy zaprojektowany i zbudowany w Polsce. Miał zastąpić Ok1 i Ok22.',
+      lead: 'Parowóz osobowy zaprojektowany w Polsce, by wesprzeć wysłużone Ok1 i Ok22.',
       facts: [
         '112 sztuk trafiło do PKP, a 4 do Korei Północnej.',
         'Parowozownia Wolsztyn nadal utrzymuje parowozy tej serii pod parą.'
@@ -619,7 +619,7 @@
       ]
     },
     ed250: {
-      where: 'Z Warszawy do Gdyni, Krakowa, Katowic i Wrocławia',
+      where: 'Z Warszawy do Gdyni, Krakowa i Katowic',
       lead: 'Najszybszy pociąg, jaki kiedykolwiek jeździł w Polsce. Wozi pasażerów od 14 grudnia 2014 roku.',
       facts: [
         '24 listopada 2013 roku osiągnął 293 km/h na Centralnej Magistrali Kolejowej. To rekord Polski.',
@@ -776,7 +776,7 @@
     },
     civia: {
       years: 'od 2003', where: 'Linie podmiejskie w całej Hiszpanii',
-      lead: 'Nowoczesny hiszpański pociąg podmiejski. Seria 465 to wersja z pięcioma wagonami.',
+      lead: 'Hiszpański pociąg podmiejski z początku lat 2000. Seria 465 to wersja z pięcioma wagonami.',
       facts: [
         'Według Renfe pierwszy kurs pociągu Civia z pasażerami odbył się 1 lipca 2003 roku w Madrycie. Pierwsze pociągi miały dwa lub cztery wagony.',
         'W rodzinie są też krótsze pociągi: 462, 463 i 464.'
@@ -824,9 +824,9 @@
     1893: {text: 'We Wrocławiu jeździ tramwaj elektryczny, piętnaście lat wcześniej niż w Warszawie.'},
     1908: {text: '26 marca Warszawa przechodzi na tramwaje elektryczne.', caption: 'Układanie torów na Marszałkowskiej, 1907'},
     1919: {text: '17 października Madryt otwiera metro. Między Sol a Cuatro Caminos jest osiem stacji.'},
-    1925: {text: 'Warszawa postanawia zbudować metro. Poczeka na nie siedemdziesiąt lat.'},
+    1925: {text: 'Warszawa postanawia opracować projekt metra. Poczeka na nie siedemdziesiąt lat.'},
     1936: {text: 'Ruszają pociągi elektryczne z Otwocka przez Warszawę do Pruszkowa. Jadą tunelem, z którego od 1933 roku korzystały parowozy.'},
-    1939: {text: 'Tramwaje stają się barykadami w obronie Warszawy.'},
+    1939: {text: 'Oblężenie Warszawy przetrwało tylko 160 z 398 tramwajów.'},
     1950: {text: '14 lipca z Madrytu do Irún wyrusza Talgo II, lekki pociąg na prowadzonych kołach.', caption: 'Wagony Talgo II w zakładach w Rivabellosa'},
     1951: {text: 'Górnicy zaczynają drążyć głębokie metro od tunelu pod Wisłą. W 1953 roku budowa zostaje ograniczona do odcinka doświadczalnego, a w 1957 wstrzymana na dobre.'},
     1992: {text: '14 kwietnia rusza pierwsza hiszpańska linia dużych prędkości, z Madrytu do Sewilli.', caption: 'Zbudowany dla niej pociąg, tu na stacji Lyon Part-Dieu'},

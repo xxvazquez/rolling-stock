@@ -1,6 +1,6 @@
 # Sources
 
-Checked in December 2026 and January 2027. Only operators, makers, public authorities, museums and archives count as sources. What has none is marked under [Figures of each vehicle](#figures-of-each-vehicle) or listed under [No official source yet](#no-official-source-yet).
+Checked in December 2026 and January 2027. Only operators, makers, public authorities, museums and archives count as sources. The exception is the railway friends' chronology behind the [map of Spain](#opening-years-on-the-map-of-spain). What has none is marked under [Figures of each vehicle](#figures-of-each-vehicle) or listed under [No official source yet](#no-official-source-yet).
 
 ## Checked against an official source
 
@@ -9,6 +9,19 @@ Checked in December 2026 and January 2027. Only operators, makers, public author
 | Horse tram, Type A, chronicle 1866 and 1908 | Opening dates, first routes, 7.6 km | [Tramwaje Warszawskie, history](https://tw.waw.pl/historia/) |
 | Type K | Ordered before the war, recovered from Berlin in 1945 | [Tramwaje Warszawskie, history](https://tw.waw.pl/historia/), [Festiwal Tramwajów](http://noc-muzeow.tw.waw.pl/program/), [KMKM](https://kmkm.waw.pl/k-403/3/) |
 | 13N, Swing, Jazz, Hyundai | Contracts, first and last days, Wilanów line | [Tramwaje Warszawskie, history](https://tw.waw.pl/historia/) |
+| Hyundai | First day in service, line 17 | [City of Warsaw, December 2021](https://um.warszawa.pl/-/warsolino-juz-kursuje-na-linii-17) |
+| Horse tram | Belgian company, line of 1881 | [Dzieje.pl, Polish Press Agency](https://dzieje.pl/rozmaitosci/stoleczne-tramwaje-maja-poltora-wieku) |
+| Konstal N | Almost 600 trams destroyed or taken away in 1944 | [Tramwaje Warszawskie, 1944](https://blog.tw.waw.pl/powstanie/) |
+| Warsaw trams | Supply of 600 V | [City of Warsaw](https://um.warszawa.pl/waw/zabytki/-/warszawskie-tramwaje) |
+| Chronicle 1893 | First electric tram in Wrocław | [City of Wrocław](https://www.wroclaw.pl/dla-mieszkanca/pierwsze-tramwaje-elektryczne-wyjechaly-na-wroclawskie-tory-dokladnie-130-lat-temu) |
+| Chronicle 1939 | Trams that survived the siege | [Institute of National Remembrance](https://przystanekhistoria.pl/pa2/tematy/okupacja-niemiecka/112446,Komunikacja-miejska-w-okupowanej-Warszawie.html) |
+| Warsaw metro, chronicle 1925, 1951 and 1995 | Resolution of 1925, work of 1951–1957, start in 1983, opening days of the stations, ninety gift cars and ten delivered | [Metro Warszawskie, history](https://metro.waw.pl/o-firmie/historia-budowy-metra/) |
+| Warsaw metro, chronicle 1995 | Eleven stations on the first day | [Metro Warszawskie, 30 years](https://metro.waw.pl/aktualnosci/warszawskie-metro-ma-juz-30-lat/) |
+| Inspiro | Price of the contract | [City of Warsaw, 2011](https://um.warszawa.pl/-/-inspiracja-dla-warszawskiego-metra) |
+| Varsovia | First day with passengers | [Metro Warszawskie, October 2022](https://metro.waw.pl/aktualnosci/pierwsza-varsovia-wyruszyla-na-tory-metra/) |
+| Krakowiak | Award of 2015 | [Pesa, awards](https://pesa.pl/en/about-pesa/awards/) |
+| Krakowiak | Trams in Kraków since 1882, 900 mm gauge | [MPK Kraków](https://mpk.krakow.pl/en/history), [Museum of Engineering and Technology](https://www.mit.krakow.pl/zbior/mim-345-i-5-3/) |
+| Bilbao 500 | Fifth car for thirteen trains in 2011 | [Metro Bilbao](https://www.metrobilbao.eus/es/instalaciones-y-unidades) |
 | Swing | Entry height | [Pesa](https://pesa.pl/en/produkty/tramwaje/swing/) |
 | Swing | First day, last delivery, cost | [City of Warsaw, 2013](https://um.warszawa.pl/-/186-swing-juz-w-warszawie-) |
 | Jazz | Energy store, anti-collision system, bogies | [City of Warsaw](https://um.warszawa.pl/-/czas-na-jazz-nowe-tramwaje-dla-stolicy) |
@@ -19,15 +32,18 @@ Checked in December 2026 and January 2027. Only operators, makers, public author
 | EKD, EN97 | Opening, cars, change to 3,000 V | [WKD, history](https://wkd.com.pl/archiwum/1553-historia-ekd-wkd), [WKD since 2007](https://wkd.com.pl/o-wkd/historia-ekd-wkd/od-2007-spolka-samorzadowa) |
 | Upper Silesian narrow gauge | Start, length, longest-running claim | [Railway operator](https://sgkw.eu/en/strona-glowna-english/), [Silesian Industrial Monuments Route](https://zabytkitechniki.pl/poi/1685/gornoslaskie-koleje-waskotorowe) |
 | Ok1, Ok22, Pt31, Luxtorpeda, Pm36, Ty2 | Origin | [Stacja Muzeum, catalogue of models](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
+| Luxtorpeda, Ok1 | Where the Luxtorpeda ran, maker of the Ok1 | [Stacja Muzeum, catalogue](https://stacjamuzeum.pl/wp-content/uploads/2020/06/Dzieje-Muzeum.pdf) |
 | Ty2 | Purchase from the Soviet Union | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ty2-572/) |
 | Ok22, Pm36 | First Polish passenger engine, preserved engines | [Wolsztyn depot](https://parowozowniawolsztyn.pl/?page_id=2233) |
-| Ol49 | Maker | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
+| Ol49 | Maker, purpose | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
 | EN57 | Longest-produced claim | [UTK, the rail regulator](https://utk.gov.pl/download/1/61082/Taborkolejowy2019.pdf) |
 | EU07 | Makers | [Polregio training centre](https://cs.polregio.pl/eu07-ep07-4e-303e-1964/) |
 | EP08 | Maker | [Polregio training centre](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
 | EP09 | Prototypes, first service | [Polregio training centre](https://cs.polregio.pl/ep09-104e-1986/) |
 | EN57, Pm36 medal, first lines, coal line, CMK, 1936 electrification | Years | [PKP timeline](https://100.pkp.pl/en/kalendarium/) |
 | ED250 | 293 km/h on 24 November 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/11/alstom-train-pendolino-broke-the-platforms-world-speed-record) |
+| ED250 | Faster running from December 2027 | [Ministry of Infrastructure, Nasza Kolej](https://naszakolej.gov.pl/szybkosc/) |
+| ED250 | No trains to Wrocław | [PKP Intercity, trains from Wrocław until 13 March 2027](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Wroclaw_Glowny-20261213_20270313-20261210.pdf) |
 | ED250 | First train ready in June 2013 | [Alstom](https://www.alstom.com/press-releases-news/2013/6/in-savigliano-the-first-eic-premium-pendolino-becomes-a-reality) |
 | Dart | Award | [Pesa](https://pesa.pl/en/produkty/elektryczne-zespoly-trakcyjne/pesadart/) |
 | Impuls | 225 km/h | [Koleje Mazowieckie](https://www.mazowieckie.com.pl/pl/strefa-mediow/impuls-kolei-mazowieckich-pojechal-225-kmh) |
@@ -254,7 +270,7 @@ The city also plans a fifth line by 2050. OpenStreetMap has no route for it, nor
 
 ## Future railways in Poland
 
-Checked on 1 January 2027. Dates are the builders' own targets. Routes come from [OpenStreetMap](https://www.openstreetmap.org/copyright) and are approximate; the high-speed line near Kępno is not drawn there, so the map joins its ends with a straight line. The routes into Wrocław and from Białystok to Ełk follow today's tracks from Natural Earth.
+Checked on 1 January 2027. Dates are the builders' own targets. Routes come from [OpenStreetMap](https://www.openstreetmap.org/copyright) and are approximate; the high-speed line near Kępno is not drawn there, so the map joins its ends with a straight line. The routes into Wrocław and from Białystok to Ełk follow today's tracks in OpenStreetMap.
 
 | What was checked | Source |
 |---|---|
@@ -348,7 +364,7 @@ These rest on Wikipedia or on a hobby or trade source, and wait for an official 
 |---|---|
 | Borsig engine | Date of about 1850, the five Cockerill engines, the plan for horses |
 | Narrow gauge | Steam from 1855, 30 Prussian inches, a million tonnes by 1870 |
-| Horse tram, type A | Line colours, passenger numbers |
+| Horse tram, type A | Line colours, passenger numbers, the network of 1899, the 25-minute first ride |
 | Ok22, Pt31 | Poorer coal; 650 t, tender and last run of the Pt31 |
 | Luxtorpeda | End of service, air-filled tyres, closed special run |
 | Pm36 | 2.7 t of extra weight, wind tunnel, 128 km/h in 2003 |
@@ -358,7 +374,9 @@ These rest on Wikipedia or on a hobby or trade source, and wait for an official 
 | 102Na, 105Na | Middle bogie of the 102Na; trains of four and Gorzów for the 105Na |
 | EN57, EP08, EP09 | Nickname of the EN57; plan for 100 and orange paint |
 | Metropolis | Barcelona, the split of 4 and 14, towing and tests |
-| Gamma, Dart | History of the Gamma; first day and designer of the Dart |
+| Gamma, Dart | History of the Gamma and the date of its hundredth tram; first day and designer of the Dart |
+| Hyundai | The smiling face that residents chose |
+| S-103 | 404 km/h in tests |
 | Chronicle 1936 | Steam engines in the tunnel from 1933 |
 | Machines | The [ET22](https://pl.wikipedia.org/wiki/Pafawag_201E), the place of the electronics in the [TW 6000](https://villamosok.hu/tipus/tw6000_a.html), and the names of the steam engine's parts, from the [page of the drawing](https://commons.wikimedia.org/wiki/File:Steam_locomotive_scheme_new.png) |
 | Tram numbers | Number ranges and years, see [Warsaw tram numbers](#warsaw-tram-numbers) |
@@ -462,7 +480,7 @@ The network is simplified and distances are rounded.
 
 ## Where sources disagree
 
-- **Warsaw to Gdańsk by train:** 2:18 according to [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/regularnie-czesciej-i-w-nowe-miejsca-pkp-intercity-prezentuje-rozklad-jazdy-2026-2027.html) for the timetable of 2026/2027. The posters have 2:27 at best until 13 March 2027. The game uses 2:27.
+- **Warsaw to Gdańsk by train:** 2:18 according to [PKP Intercity](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/regularnie-czesciej-i-w-nowe-miejsca-pkp-intercity-prezentuje-rozklad-jazdy-2026-2027.html) for the timetable of 2026/2027, to Warszawa Gdańska. To Warszawa Centralna the posters have 2:27 at best until 13 March 2027. The game uses 2:27.
 - **Madrid metro, opening days:** official lists differ by one to five days for many stations. The circle of line L6 is dated 5, 10 or 11 May 1995; the map uses 10 May.
 - **Madrid metro, larger differences:** for La Elipa the Comunidad de Madrid prints 16 March 2011, the date of the next stretch; the map uses 16 February 2007. For Colonia Jardín it says February 2002, and for Gregorio Marañón on line L7 February 1998, but its own brochures fit October 2002 and March 1998, which the map uses.
 - **TW 6000 tram:** each motor has 218 kW according to the [operator in Hanover](https://www.uestra.de/unternehmen/betrieb-und-technik/fahrzeuge/stadtbahn/), 217 kW elsewhere. The supply is given as 600 or 750 V, so the page gives none.
@@ -482,6 +500,8 @@ The network is simplified and distances are rounded.
 - **Ol49:** 116 built according to one page of the museum, 115 according to its catalogue. The page uses 116.
 - **Madrid PCC:** 100 people according to EMT Madrid in 2026, 70 according to its [article of 2024](https://blog.emtmadrid.es/2024/01/25/tranvias-fiat-pcc/).
 - **Dart:** 354 seats according to Pesa, 352 in the operator's [announcement of 2014](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/darty-dla-pkp-intercity.html).
+- **Series 81:** the first ten cars came in 1990, according to the [metro’s report for 2004](https://metro.waw.pl/wp-content/uploads/2022/03/sprawozdanie_2004_do_druku.pdf), or at the turn of 1989 and 1990, according to its history page. The page says 1990.
+- **Warsaw metro:** work began on 15 April 1983 according to the metro's history page, 1985 according to its page for the 30th birthday. The page follows the first.
 - **Inspiro:** Siemens gives 234 seats and 1,502 people, the metro 232 and 1,500. The page follows the metro.
 - **Capacity of metro trains:** the metro's fleet page and its report for 2024 differ: 1,200 or 1,276 for series 81, 1,454 or 1,470 for the Metropolis, 1,440 or 1,500 for the Varsovia. The page follows the fleet page.
 - **Civia:** Renfe dates the first trip with passengers to 1 July 2003, Vía Libre the start of service to 20 January 2004. The page follows Renfe.
