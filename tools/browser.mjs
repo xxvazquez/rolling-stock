@@ -177,14 +177,16 @@ const JOURNEYS = {
   'Close returns to the same place': async tab => {
     await tab.go('#register');
     await tab.into(`${CARD}:nth-of-type(5)`);
-    const id = await tab.ask(`document.querySelector('${CARD}:nth-of-type(5)').dataset.dossier`), place = await tab.ask('Math.round(scrollY)');
-    await tab.tap(`#cards [data-dossier="${id}"]`);
+    const id = await tab.ask(`document.querySelector('${CARD}:nth-of-type(5)').dataset.dossier`), card = `#cards [data-dossier="${id}"]`, before = await tab.middle(card);
+    await tab.press(before);
     await tab.isOpen(id, 'The record did not open');
     await tab.tap(CLOSE);
     await tab.isShut('Close did not close the record');
     await wait(700);
     await tab.isShut('The record opened again after Close');
-    same(await tab.ask('Math.round(scrollY)'), place, 'Place on the page after Close');
+    // Parts of the page further up may settle by a pixel or two meanwhile, so the card is what has to stay in place.
+    const moved = Math.abs((await tab.middle(card)).y - before.y);
+    if (moved > 3) throw new Error(`The card moved by ${Math.round(moved)} pixels after Close`);
     same(await tab.ask('document.activeElement.dataset.dossier'), id, 'Focus after Close');
   },
   'A double tap on Close opens nothing': async tab => {
