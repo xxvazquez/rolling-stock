@@ -72,6 +72,7 @@ fonts/              the two typefaces, with their licences
 img/engine.png      the engraving in the big ticket logo
 img/et22.png        drawing of the electric locomotive
 icon.svg            browser tab icon
+CONTRIBUTING.md     rules for changing the project
 tools/              map builder, data check and browser tests
 .github/workflows/  checks and publishes every push to main
 docs/               pictures for this file
@@ -80,6 +81,8 @@ docs/               pictures for this file
 The scripts are plain files, not modules, so the page also works when opened straight from disk.
 
 ## Add something
+
+[CONTRIBUTING.md](CONTRIBUTING.md) holds the rules for code, design, texts and sources. Read it before the first change.
 
 **A vehicle**
 
