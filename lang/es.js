@@ -107,8 +107,8 @@
   },
   nights: {
     nav: 'Trenes nocturnos', title: 'Polonia de noche',
-    intro: 'Subes por la tarde y despiertas junto al mar, en la montaña o en otro país. El coche cama tiene compartimentos para una, dos o tres personas; el de literas, para cuatro o seis. El encargado del coche te despierta antes de tu parada.',
-    abroad: 'Al extranjero', home: 'Por Polonia', stops: 'De camino: {cities}.',
+    intro: 'Subes al anochecer y despiertas junto al mar, en la montaña o en otro país. El coche cama tiene compartimentos para una, dos o tres personas; el de literas, para cuatro o seis. El encargado del coche te despierta antes de tu parada.',
+    abroad: 'Al extranjero', home: 'Por Polonia', stops: 'De camino: {cities}.', short: 'Desde el {date}, algunos días termina en {city}.',
     source: 'Una selección de rutas, en ambos sentidos. Consultado el {date} en {operator}. Las rutas y las fechas cambian: compruébalas allí antes de viajar.'
   },
   stations: {

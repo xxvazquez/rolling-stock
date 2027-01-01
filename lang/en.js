@@ -108,7 +108,7 @@
   nights: {
     nav: 'Night trains', title: 'Poland by night',
     intro: 'Board in the evening, wake up by the sea, in the mountains or in another country. A sleeping car has compartments for one to three people, a couchette car for four or six. The attendant wakes you before your stop.',
-    abroad: 'Across the border', home: 'Across Poland', stops: 'On the way: {cities}.',
+    abroad: 'Across the border', home: 'Across Poland', stops: 'On the way: {cities}.', short: 'From {date} it ends in {city} on some days.',
     source: 'A selection of routes, which run both ways. Read on {date} at {operator}. Routes and dates change, so check there before you travel.'
   },
   stations: {

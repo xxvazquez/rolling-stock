@@ -200,11 +200,11 @@ Read on 1 January 2027, for the timetable that began on 13 December 2026. All pa
 | Night routes in both directions, kinds of compartment, the attendant's wake-up. Each route on the page is on this list, except Zakopane to Szczecin | [Sleeping and couchette cars](https://www.intercity.pl/pl/site/dla-pasazera/oferty/wagony-sypialne-i-kuszetki/) |
 | Podhalanin and Karpaty: stops and sleeping cars | [Cars of each train, Zakopane](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Zakopane_20261213-20270313_20261209.pdf) |
 | Uznam and Baltic Express: stops and sleeping cars. Ursa: stops, and its cars for Świnoujście, which join the Uznam in Poznań | [Cars of each train, Poznań](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Poznan_Glowny-20261213_20270313-20261210.pdf) |
-| Carpatia: stops, cars to Munich and Budapest, and their move to the Metropol | [Cars of each train, Tarnów](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Tarnow_20261213-20270313_20261209.pdf) |
+| Carpatia: stops, its cars to Munich, which join the Chopin in Bohumin, and its cars to Budapest, which join the Metropol in Břeclav | [Cars of each train, Tarnów](https://www.intercity.pl/dokumenty/zestawienia%20poci%C4%85g%C3%B3w/od-13-12-2026/Tarnow_20261213-20270313_20261209.pdf) |
 | Chopin, Metropol, Ustronie and Karkonosze: names, ends and running in this timetable | [Ticket sales by train](https://www.intercity.pl/pl/dostepnosc-sprzedazy-na-pociagi-szczegoly.html) |
 | Chopin through Vienna | [Winter holidays 2026](https://www.intercity.pl/pl/site/o-nas/dzial-prasowy/aktualnosci/na-ferie-pociagiem-z-pkp-intercity.-wkrotce-trzecia-tura-zimowego-wypoczynku.html) |
 
-- From 8 February 2027 the Munich trains end in Salzburg on some days because of works.
+- From 8 February 2027 the Munich trains end in Salzburg on some days, by the list for Tarnów, which gives no reason.
 - The operator's list also has routes to Rijeka, Hel, Lębork and Bohumin, and more to Świnoujście and Kołobrzeg. They are left out because their trains were not checked in this timetable.
 
 ## Warsaw tram numbers

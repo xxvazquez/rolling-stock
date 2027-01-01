@@ -182,7 +182,10 @@ for (const {id, kind, labels, from, to} of SITE.regions) {
 
 const nights = NIGHTS.routes.map(r => r.ends.join(' - '));
 need(new Set(nights).size === nights.length, 'night trains: a route is listed twice');
-for (const {train, ends, stops} of NIGHTS.routes) need(train && ends.length === 2 && new Set([...ends, ...stops]).size === stops.length + 2, `night train ${train}: it needs a name, two ends and no city twice`);
+for (const {train, ends, stops, short} of NIGHTS.routes) {
+  need(train && ends.length === 2 && new Set([...ends, ...stops]).size === stops.length + 2, `night train ${train}: it needs a name, two ends and no city twice`);
+  need(!short || (/^\d{4}-\d\d-\d\d$/.test(short.from) && stops.includes(short.at)), `night train ${train}: short needs a date and one of its stops`);
+}
 
 const towns = Object.keys(JOURNEY.cities);
 for (const town of towns) need(MAPS.poland.cities.some(c => c[0] === town), `journey: ${town} is not on the map of Poland`);

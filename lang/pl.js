@@ -108,7 +108,7 @@
   nights: {
     nav: 'Nocne pociągi', title: 'Polska nocą',
     intro: 'Wsiadasz wieczorem, a budzisz się nad morzem, w górach albo w innym kraju. Wagon sypialny ma przedziały dla jednej, dwóch lub trzech osób, kuszetka dla czterech lub sześciu. Konduktor budzi przed stacją docelową.',
-    abroad: 'Za granicę', home: 'Przez Polskę', stops: 'Po drodze: {cities}.',
+    abroad: 'Za granicę', home: 'Przez Polskę', stops: 'Po drodze: {cities}.', short: 'Od {date} w niektóre dni kursuje tylko do stacji {city}.',
     source: 'Wybrane trasy, obsługiwane w obie strony. Sprawdzono {date} na stronach {operator}. Trasy i terminy się zmieniają, więc przed podróżą zajrzyj tam ponownie.'
   },
   stations: {
