@@ -291,7 +291,7 @@
   machines: {
     tram: {
       label: 'Tram',
-      caption: 'Fig. 1. An articulated TW 6000 tram from Hannover, 28.28 m long, with a top speed of 80 km/h. The path of the current inside the car is schematic.',
+      caption: 'Fig. 1. An articulated TW 6000 tram from Hanover, 28.28 m long, with a top speed of 80 km/h. The path of the current inside the car is schematic.',
       on: 'Current runs down from the wire, through the motors and home along the rails.',
       off: 'The motors rest. On steel rails the tram rolls on for a long way.',
       brake: 'The motors become generators. They slow the tram and push current back up the wire for others to use.',
@@ -566,7 +566,7 @@
       lead: 'The tram that ended the 13N. Warsaw ordered 186 at once in 2009, an order nicknamed the contract of the century.',
       facts: [
         'The first ran with passengers on 12 June 2010 and the last was delivered in November 2013.',
-        'The order cost about 1.5 billion złoty.',
+        'The order cost about 1.5 billion zloty.',
         'The step at the door is about 35 cm above the rail.'
       ]
     },
@@ -598,7 +598,7 @@
       lead: 'Siemens’ walk-through train has carried passengers in Warsaw since October 2013. It opened line M2 in 2015.',
       facts: [
         'It was the first metro train in Warsaw that you could walk through from end to end.',
-        'The contract was worth 1.069 billion złoty.',
+        'The contract was worth 1.069 billion zloty.',
         'Many were assembled by Newag in Nowy Sącz.'
       ]
     },
