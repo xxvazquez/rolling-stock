@@ -31,6 +31,11 @@ const App = (() => {
   const vehicle = id => everyVehicle().find(v => v.id === id);
 
   const photo = (key, alt = '', lazy = true) => `<img src="photos/${key}.jpg" width="${CREDITS[key].w}" height="${CREDITS[key].h}" alt="${alt}"${lazy ? ' loading="lazy"' : ''}>`;
+  // A name on a map, gap away from its point. side is where it sits, dx and dy nudge it. Names grow on small screens, so they are centred on the point in em.
+  function label(name, x, y, {side = 'right', dx = 0, dy = 0, minor, past} = {}, gap) {
+    const [shift, lift, em, anchor] = {right: [gap, 0, .35, 'start'], left: [-gap, 0, .35, 'end'], above: [0, -gap, 0, 'middle'], below: [0, gap, .8, 'middle']}[side];
+    return `<text class="${minor ? 'minor' : ''} ${past ? 'past' : ''}" x="${x + shift + dx}" y="${y + lift + dy}" dy="${em}em" text-anchor="${anchor}">${name}</text>`;
+  }
   const LINKS = {
     code: SITE.repo, mistake: `${SITE.repo}/issues`, sources: `${SITE.repo}/blob/main/SOURCES.md`, licence: `${SITE.repo}/blob/main/LICENSE`, credits: `${SITE.repo}/blob/main/CREDITS.md`,
     ...SITE.mapData, commons: 'https://commons.wikimedia.org/'
@@ -104,6 +109,6 @@ const App = (() => {
     start: ids => { needed = ids; lang = firstLanguage(); country = firstCountry(); follow('country', country); redraw(); document.documentElement.dataset.ready = ''; },
     get language() { return lang; },
     get country() { return country; },
-    LINKS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, link, licence, credit, exhibit, choices, onChoice
+    LINKS, setLanguage, setCountry, linked, homeOf, address, local, t, number, measure, duration, plain, date, vehicles, vehicle, photo, label, link, licence, credit, exhibit, choices, onChoice
   };
 })();

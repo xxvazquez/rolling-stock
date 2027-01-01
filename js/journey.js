@@ -51,12 +51,6 @@ const choices = () => legs(here(), year, trip.at(-1)?.mode).sort((a, b) => a.min
 const spent = () => trip.reduce((sum, leg) => sum + leg.minutes, 0);
 const route = path => [path[0].from, ...path.map(leg => leg.to)].map(name).join(' → ');
 
-function label(city) {
-  const {x, y} = at[city];
-  // Names grow on small screens, so part of the shift is in em.
-  const [dx, dy, em, anchor] = {right: [16, 0, .35, 'start'], left: [-16, 0, .35, 'end'], above: [0, -18, 0, 'middle'], below: [0, 16, .8, 'middle']}[cities[city].side ?? 'right'];
-  return `<text x="${x + dx}" y="${y + dy}" dy="${em}em" text-anchor="${anchor}">${name(city)}</text>`;
-}
 const path = ({from: a, to: b}) => `M${at[a].x} ${at[a].y}L${at[b].x} ${at[b].y}`;
 function map(options, best) {
   const known = ways.flatMap(way => { const found = link(way, year); return found ? [{...found, from: way.ends[0], to: way.ends[1]}] : []; });
@@ -65,7 +59,7 @@ function map(options, best) {
     const i = options.findIndex(leg => leg.to === city);
     const role = city === here() ? 'here' : city === to ? 'goal' : '';
     // The list beside the map offers the same choices to the keyboard, so the dots are for pointers only.
-    return `<g class="stop ${role} ${i < 0 ? '' : 'can'}"${i < 0 ? '' : ` data-leg="${i}"`}><circle cx="${at[city].x}" cy="${at[city].y}" r="26" fill="transparent"/><circle class="dot" cx="${at[city].x}" cy="${at[city].y}" r="${role ? 13 : 9}"/>${label(city)}</g>`;
+    return `<g class="stop ${role} ${i < 0 ? '' : 'can'}"${i < 0 ? '' : ` data-leg="${i}"`}><circle cx="${at[city].x}" cy="${at[city].y}" r="26" fill="transparent"/><circle class="dot" cx="${at[city].x}" cy="${at[city].y}" r="${role ? 13 : 9}"/>${App.label(name(city), at[city].x, at[city].y, cities[city], 16)}</g>`;
   };
   $('journey-map').innerHTML = `<clipPath id="clip-journey"><path d="${land}"/></clipPath><path class="land" d="${land}"/>
     <g clip-path="url(#clip-journey)"><path class="river" stroke-width="5" d="${rivers}"/></g>
@@ -97,12 +91,12 @@ function draw(focus) {
   $('journey-to').innerHTML = list(to, from);
   $('journey-years').innerHTML = App.choices(Object.fromEntries(Object.keys(years).map(y => [y, y])), String(year));
   $('journey-era').textContent = t(`journey.eras.${year}`);
-  $('journey-engine').innerHTML = engine ? `${t('journey.engine')} <button type="button" data-dossier="${engine.id}">${engine.name}</button>` : '';
+  $('journey-engine').innerHTML = engine ? `${t('journey.engine')} <button type="button" class="way-in" data-dossier="${engine.id}">${engine.name}</button>` : '';
   $('journey-time').textContent = time(spent());
   $('journey-panel').innerHTML = `<h3 id="journey-now" tabindex="-1">${t(done ? 'journey.arrived' : trip.length ? 'journey.at' : 'journey.begin', {city: name(here()), goal: name(to)})}</h3>
     ${trip.length ? `<p class="log">${route(trip)}</p>` : ''}
     ${done ? result(best) : `<div class="legs">${options.map(option).join('')}</div>`}
-    <div class="after">${trip.length ? `${done ? '' : `<button type="button" data-do="back">${t('journey.back')}</button>`}<button type="button" data-do="again">${t('journey.again')}</button>` : ''}</div>`;
+    <div class="after">${trip.length ? `${done ? '' : `<button type="button" class="act" data-do="back">${t('journey.back')}</button>`}<button type="button" class="act" data-do="again">${t('journey.again')}</button>` : ''}</div>`;
   map(options, best && best.total < spent() ? best.path : []);
   if (focus) $('journey-now').focus({preventScroll: true});
 }

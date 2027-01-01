@@ -46,7 +46,7 @@ function dossier(id) {
     ${figures && `<dl>${figures}</dl>`}
     ${v.len ? `<div class="scale"><p>${v.name}, ${measure(v.len, 'm')}</p>${bar(v.len)}<p>${t(`dossier.platform.${App.homeOf(v)}`)}, ${measure(platform, 'm')}</p>${bar(platform)}</div>` : ''}
     <p class="small basis">${v.wiki ? `${t('dossier.wiki')} ` : ''}${App.link(App.LINKS.sources, t('dossier.sources'))}. ${App.link(`${App.LINKS.mistake}/new?title=${encodeURIComponent(`${v.name}: `)}`, t('footer.mistake'))}.</p>
-    <div class="nav"><button type="button" data-go="-1">${t('dossier.earlier')}</button><button type="button" data-go="0">${t('dossier.close')}</button><button type="button" data-go="1">${t('dossier.later')}</button></div>`;
+    <div class="nav"><button type="button" class="act" data-go="-1">${t('dossier.earlier')}</button><button type="button" class="act" data-go="0">${t('dossier.close')}</button><button type="button" class="act" data-go="1">${t('dossier.later')}</button></div>`;
   if (!box.open) box.showModal();
   box.scrollTop = 0;
 }

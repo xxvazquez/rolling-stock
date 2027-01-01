@@ -79,16 +79,16 @@ function question(q, picked) {
   return `<h3 id="ask" tabindex="-1">${t(`quiz.ask.${q.type}`)}</h3>
     <div class="${photo ? 'spot' : 'four'} ${done ? 'done' : ''}">${view}<div class="options">${q.options.map(option).join('')}</div></div>
     ${done ? `<div class="verdict ${hit ? 'right' : 'wrong'}" id="verdict"><b>${hit ? '✓' : '✕'} ${t(`quiz.${hit ? 'hit' : 'miss'}`)}</b><p>${answer.name}. ${answer.lead}</p></div>
-    <div class="after"><button type="button" class="go" data-next aria-describedby="verdict">${t(game.at + 1 < rounds ? 'quiz.next' : 'quiz.finish')}</button><button type="button" class="more" data-dossier="${q.answer}">${t('quiz.more')}</button></div>` : ''}`;
+    <div class="after"><button type="button" class="act" data-next aria-describedby="verdict">${t(game.at + 1 < rounds ? 'quiz.next' : 'quiz.finish')}</button><button type="button" class="act quiet" data-dossier="${q.answer}">${t('quiz.more')}</button></div>` : ''}`;
 }
 function result() {
   const points = score(), rank = points >= rounds * .9 ? 'first' : points >= rounds * .6 ? 'second' : points >= rounds * .3 ? 'third' : 'none';
   return `<h3 id="ask" tabindex="-1">${t('quiz.score', {n: points, all: rounds})}</h3><p class="rank">${t(`quiz.ranks.${rank}`)}</p>
-    <p>${t('quiz.best', {n: best(points), all: rounds})}</p><button type="button" class="go" data-start>${t('quiz.again')}</button>`;
+    <p>${t('quiz.best', {n: best(points), all: rounds})}</p><button type="button" class="act" data-start>${t('quiz.again')}</button>`;
 }
 function draw(focus) {
   ticket();
-  $('stage').innerHTML = !game ? `<button type="button" class="go" data-start>${t('quiz.start')}</button>`
+  $('stage').innerHTML = !game ? `<button type="button" class="act" data-start>${t('quiz.start')}</button>`
     : game.at >= rounds ? result() : question(game.questions[game.at], game.picked[game.at]);
   if (focus) $('ask').focus({preventScroll: true});
 }

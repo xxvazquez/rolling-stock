@@ -10,7 +10,7 @@ function entry(s, n) {
   if (has(s, n)) when.push(t(s.to ? 'numbers.past' : 'numbers.now', {from: s.from, to: s.to}));
   if (kept) when.push(t(s.kept[n] ? 'numbers.keptFrom' : 'numbers.kept', {y: s.kept[n]}));
   const v = s.vehicle && App.vehicle(s.vehicle);
-  return `<li class="${kept || !s.to ? 'here' : ''}">${v ? App.photo(v.photos[0], v.name) : ''}<div><h4>${s.name}</h4><p>${when.join(' ')}</p></div>${v ? `<button type="button" data-dossier="${v.id}" aria-label="${t('numbers.moreAbout', {name: v.name})}">${t('numbers.more')}</button>` : ''}</li>`;
+  return `<li class="${kept || !s.to ? 'here' : ''}">${v ? App.photo(v.photos[0], v.name) : ''}<div><h4>${s.name}</h4><p>${when.join(' ')}</p></div>${v ? `<button type="button" class="way-in" data-dossier="${v.id}" aria-label="${t('numbers.moreAbout', {name: v.name})}">${t('numbers.more')}</button>` : ''}</li>`;
 }
 function draw() {
   const typed = input.value.trim(), n = /^\d{1,4}$/.test(typed) ? +typed : 0;

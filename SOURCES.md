@@ -99,8 +99,8 @@ Checked on 1 January 2027. Routes and station places come from [OpenStreetMap](h
 |---|---|
 | M3: station names, building from 2028 | [City of Warsaw](https://um.warszawa.pl/-/trzecia-linia-metra) |
 | M4: 23 stations, Tarchomin to Wilanów, by 2050 | [City of Warsaw](https://um.warszawa.pl/-/rozpoczecie-prac-nad-m4) |
-| M4: names of the stations | [Polish Wikipedia](https://pl.wikipedia.org/wiki/Linia_M4_metra_w_Warszawie), after the metro's plans of July 2026 |
-| M2 to Karolin: built, opening due in early 2027 | [Inżynieria.com](https://inzynieria.com/tunele/metro_warszawskie/wiadomosci/9949391,warszawa-ii-linia-metra-dluzsza-o-nowy-odcinek-ruszyly-odbiory), seen only as a search summary |
+| M4: names of the stations | [Metro Warszawskie](https://metro.waw.pl/metro-warszawskie/linia-m4/m4-przebieg-i-lokalizacja-stacji/), which calls them working names |
+| M2 to Karolin: built, opening due in early 2027 | [City of Warsaw, November 2026](https://um.warszawa.pl/-/budowa-bemowskiego-odcinka-linii-m2-zakonczona-teraz-odbiory-techniczne-nowej-trasy) |
 
 The city also plans a fifth line by 2050. OpenStreetMap has no route for it, so it is not on the map.
 
@@ -115,8 +115,29 @@ Checked on 1 January 2027. Dates are the builders' own targets. Routes come from
 | Podłęże – Tymbark and Mszana Dolna: under construction, whole project due at the turn of 2030 and 2031 | [PKP PLK, December 2026](https://www.podleze-piekielko.pl/wazne-wydarzenia/rusza-budowa-kolejnego-tunelu-na-najwiekszej-inwestycji-kolejowej-w-polsce-id60/) |
 | Rail Baltica: contract for Białystok – Ełk, signed in September 2026 | [PKP PLK, December 2026](https://www.plk-sa.pl/o-nas/dla-mediow/informacja-prasowa/rail-baltica-jeszcze-blizej-mieszkancow/) |
 | Rail Baltica: Ełk – Trakiszki being designed | [PKP PLK](https://rail-baltica.pl/o-inwestycji/) |
+| Katowice – Ostrava: variant W72 chosen | [Port Polska](https://portpolska.pl/pl/dla-mieszkancow/budowa-linii-kolejowej-na-odc-katowice-granica-panstwa-ostrawa) |
+| Katowice – Ostrava: up to 250 km/h, being designed | [Port Polska](https://portpolska.pl/pl/aktualnosci-2/prace-planistyczne-dla-linii-kolejowej-z-katowic-w-strone-ostrawy-rozliczone-przez-bruksele) |
+| Katowice – Ostrava: due by 2035 | [Ministry of Infrastructure, June 2026](https://www.gov.pl/web/infrastruktura/zintegrowana-siec-kolejowa---plan-dla-polskiej-kolei) |
 
-The map shows a selection. The government plans many more lines.
+### After 2035
+
+The government's Integrated Rail Network (Zintegrowana Sieć Kolejowa) names about 4,700 km of new lines, some 1,000 km of them due by 2035. It is a plan without funding or dates for single lines, and expects to be complete in 2050–2060. It names towns, and calls its routes corridors about 20 km wide, so the map joins the towns with straight lines. Nothing is traced from the plan's own map. The map shows new lines, and one to be rebuilt; lines that will only be modernised are left out.
+
+| Lines on the map | Source |
+|---|---|
+| The plan, its status and corridors | [Questions and answers](https://zsk.gov.pl/rozne-2/pytania/), [brochure, November 2026](https://zsk.gov.pl/wp-content/uploads/2026/11/Zintegrowana_Siec_Kolejowa_-_Plan_dla_polskiej_kolei-23-11-26-1.pdf) |
+| Central Trunk Line North; Southern, Eastern and Baltic–Czechia trunk lines; Pisz – Giżycko; Elbląg – Gdańsk | [Brochure](https://zsk.gov.pl/wp-content/uploads/2026/11/Zintegrowana_Siec_Kolejowa_-_Plan_dla_polskiej_kolei-23-11-26-1.pdf), [questions and answers](https://zsk.gov.pl/rozne-2/pytania/) |
+| Mława – Nidzica – Olsztyn | [Warmia-Masuria](https://zsk.gov.pl/warminsko-mazurskie/) |
+| Łomża – Grajewo | [Podlaskie](https://zsk.gov.pl/podlaskie/) |
+| Warsaw – Lublin, Łętownia – Rzeszów, Siedlce – Małkinia | [Lublin region](https://zsk.gov.pl/lubelskie/) |
+| Poznań – Gorzów – Szczecin, Trzebiatów – Kamień Pomorski | [West Pomerania](https://zsk.gov.pl/zachodniopomorskie/) |
+| Wrocław – Poznań, Wrocław – Świdnica – Wałbrzych | [Lower Silesia](https://zsk.gov.pl/dolnoslaskie/) |
+| Końskie – Kielce – Busko-Zdrój – Kraków or Tarnów | [Świętokrzyskie](https://zsk.gov.pl/swietokrzyskie/) |
+| Kielce – Skarżysko-Kamienna | [Brochure](https://zsk.gov.pl/wp-content/uploads/2026/11/Zintegrowana_Siec_Kolejowa_-_Plan_dla_polskiej_kolei-23-11-26-1.pdf) |
+| Gniezno – Żnin – Bydgoszcz | [Greater Poland](https://zsk.gov.pl/wielkopolskie/) |
+| Kutno – Częstochowa, Wieluń – Bełchatów, Tomaszów – Piotrków | [Łódź region](https://zsk.gov.pl/lodzkie/) |
+| Kruszwica – Radziejów – Włocławek | [Kuyavia-Pomerania](https://zsk.gov.pl/kujawsko-pomorskie/) |
+| Kraków – Myślenice | [Lesser Poland](https://zsk.gov.pl/malopolskie/) |
 
 ## Map of Spain
 

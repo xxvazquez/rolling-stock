@@ -8,7 +8,7 @@ function draw() {
   const list = FILMS.filter(App.local);
   if (!list.includes(film)) film = list[0];
   const {when, name, text} = words(film);
-  $('screen').innerHTML = `<div class="opening"><b>${when}</b><h3>${name}</h3><p>${text}</p><button type="button">${t('films.play')}</button></div>`;
+  $('screen').innerHTML = `<div class="opening"><b>${when}</b><h3>${name}</h3><p>${text}</p><button type="button" class="act">${t('films.play')}</button></div>`;
   $('reels').innerHTML = list.map(f => {
     const {when, name, about} = words(f);
     return `<li><button type="button" data-key="${f.id}" aria-pressed="${f === film}"><b>${when}</b><strong>${name}</strong><span>${about}</span></button></li>`;

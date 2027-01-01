@@ -167,7 +167,7 @@ def city(name, cfg):
         "city": "".join(svg(w, 1.5, w[0] == w[-1]) for w in members(border, "outer")),
         "tram": "".join(svg(w, 1, digits=1) for w in join([points(e) for e in data["tram"]])),
         "wkd": "".join(svg(w, 1) for w in members(suburban, "")),
-        "stations": [], "metro": [], "planned": {"stations": [], "metro": []},
+        "stations": [], "metro": [], **({"planned": {"stations": [], "metro": []}} if "planned" in cfg else {}),
     }
     for line, openings in cfg["metro"].items():
         stops = [(stop, date, tuple(round(v, 1) for v in where[stop])) for date, names in openings for stop in names]
@@ -178,8 +178,8 @@ def city(name, cfg):
         for (_, date_a, a), (_, date_b, b) in zip(stops, stops[1:]):
             out["metro"].append([int(line), max(date_a, date_b), svg([a, *route(graph, a, b, 2)[1:-1], b], .8, digits=1)])
     # Planned lines have no dates. A stop that is already open keeps its place, so the lines meet in one dot.
-    ahead = {e["tags"]["name"]: project(e["lon"], e["lat"]) for e in data["planned"] if e["type"] == "node"}
-    for line, names in cfg["planned"].items():
+    ahead = {e["tags"]["name"]: project(e["lon"], e["lat"]) for e in data.get("planned", []) if e["type"] == "node"}
+    for line, names in cfg.get("planned", {}).items():
         stops = [tuple(round(v, 1) for v in (where.get(stop) or ahead[stop])) for stop in names]
         out["planned"]["stations"] += [[cfg["rename"].get(stop, stop), int(line), *at] for stop, at in zip(names, stops)]
         graph = network([points(e) for e in data["planned"] + data["metro"] if e["type"] == "way" and e["tags"].get("ref") == f"M{line}"], 3)
@@ -213,13 +213,14 @@ def country(name, cfg):
         graph = fast if line.get("fast") else slow
         lines.append([line["year"], line["id"], "".join(svg([a, *route(graph, a, b, cfg.get("detour", 1.35), 9), b], .7) for a, b in legs), *(["fast"] if line.get("fast") else [])])
     # Planned lines follow the routes drawn in OpenStreetMap, and today's tracks where they will use them.
+    # A plan that names only towns, not a route, is drawn straight from town to town.
     planned = []
     if "planned" in cfg:
         ahead = network([[project(p["lon"], p["lat"]) for p in e["geometry"]] for e in fetch(f"{name}-future", OVERPASS, cfg["future"])["elements"]], 1)
         bridge(ahead, 10)  # the drawn routes have gaps; where one is longer, a straight line is used
         for line in cfg["planned"]:
-            legs = [(graph, place[a], place[b]) for key, graph in (("via", ahead), ("today", slow)) for chain in line.get(key, []) for a, b in zip(chain, chain[1:])]
-            planned.append([line["id"], "".join(svg([a, *route(graph, a, b, cfg.get("detour", 1.35), 9), b], .7) for graph, a, b in legs)])
+            legs = [(graph, place[a], place[b]) for key, graph in (("via", ahead), ("today", slow), ("straight", None)) for chain in line.get(key, []) for a, b in zip(chain, chain[1:])]
+            planned.append([line["id"], "".join(svg([a, *(route(graph, a, b, cfg.get("detour", 1.35), 9) if graph else []), b], .7) for graph, a, b in legs), *(["later"] if line.get("later") else [])])
     return {
         "w": WIDTH, "h": height,
         "land": "".join(svg(flat(polygon[0]), .8, True) for polygon in parts(land)),

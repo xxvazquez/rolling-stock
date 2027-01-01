@@ -115,11 +115,18 @@ The scripts are plain files, not modules, so the page also works when opened str
 1. Describe it in `tools/maps.json`, then run `python3 tools/build_maps.py`. The first run downloads about 50 MB of open map data.
 2. Add an entry to `regions` in `data/site.js`, with its country, the keys of its sources in `mapData` as `data`, and its words to each file in `lang/`.
 
-A country map can show future railways: list them under `planned` with a `future` query, and put a name and a status for each under `planned` in `lang/`. Stretches under `today` follow existing tracks.
+A country map can show future railways: list them under `planned` with a `future` query, and put a name and a status for each under `planned` in `lang/`.
+
+| Key | How the stretch is drawn |
+|---|---|
+| `via` | Along the planned route in OpenStreetMap |
+| `today` | Along existing tracks |
+| `straight` | Straight from town to town, for a plan that names no route |
+| `later: true` | Dotted, in the second group of the list |
 
 A country map can take high-speed tracks from OpenStreetMap: give it a `fast` query and mark those lines with `"fast": true`.
 
-City maps expect the same layers as Warsaw: river, city border, trams, metro, planned metro and one suburban line.
+City maps expect the same layers as Warsaw: river, city border, trams, metro and one suburban line. Planned metro is optional.
 
 **A planned metro line, or one that has opened**
 

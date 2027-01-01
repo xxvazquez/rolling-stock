@@ -22,7 +22,7 @@ const SITE = {
     looks: {steam: ['mataro', 'borsig', 'ok1', 'ok22', 'pt31', 'pm36', 'ty2', 'ol49', 'conf'], engine: ['eu07', 'ep08', 'ep09', 'r269', 'griffin']}},
 
   // country is where the map shows. kind 'city' shows stations by opening date; kind 'country' shows lines by opening year.
-  // labels: side is where the name sits (left, right or above the dot), dx and dy nudge it, minor names are hidden on phones, past ones beside the planned lines.
+  // labels: side is where the name sits (left, right, above or below the dot), dx and dy nudge it, minor names are hidden on phones, past ones beside the planned lines.
   // planned: the lines in the legend of a city that show only at the slider's last stop, after the year in to.
   regions: [
     {
@@ -41,7 +41,7 @@ const SITE = {
       river: {width: 5},
       labels: {
         Oława: {minor: true, dy: 12}, Opole: {minor: true}, Krzyż: {minor: true}, Radom: {minor: true}, Łowicz: {minor: true},
-        Granica: {minor: true}, Gdynia: {minor: true, side: 'left'}, Białystok: {side: 'above'}
+        Granica: {minor: true, side: 'left'}, Gdynia: {minor: true, side: 'left'}, Białystok: {side: 'above'}
       }
     },
     {
@@ -49,7 +49,7 @@ const SITE = {
       river: {width: 5},
       labels: {
         Portbou: {side: 'left', minor: true}, Vigo: {side: 'above'}, Santiago: {minor: true}, Irún: {minor: true}, Gijón: {minor: true}, Zaragoza: {side: 'left'}, Cádiz: {side: 'left'}, Tarragona: {minor: true, dy: 16}, Albacete: {side: 'above', minor: true}, Ourense: {minor: true},
-        Zamora: {side: 'left', minor: true}, Barcelona: {side: 'left'}
+        Zamora: {side: 'left', minor: true}, Barcelona: {side: 'left'}, Málaga: {side: 'below'}
       }
     }
   ]

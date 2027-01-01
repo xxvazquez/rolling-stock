@@ -96,14 +96,26 @@
       "Tymbark": [20.32, 49.735],
       "Mszana Dolna": [20.08, 49.675],
       "Ełk": [22.37, 53.82],
-      "Trakiszki": [23.23, 54.27]
+      "Trakiszki": [23.23, 54.27], "Baranów": [20.473, 52.123], "Płock": [19.701, 52.546], "Toruń": [18.605, 53.01], "Grudziądz": [18.756, 53.488], "Mława": [20.383, 53.112], "Nidzica": [20.428, 53.361], "Olsztyn": [20.477, 53.777], "Elbląg": [19.404, 54.156], "Łomża": [22.073, 53.175], "Grajewo": [22.455, 53.647], "Pisz": [21.808, 53.629], "Giżycko": [21.771, 54.04], "Łętownia": [22.234, 50.325], "Siedlce": [22.277, 52.166], "Sokołów Podlaski": [22.253, 52.408], "Gliwice": [18.666, 50.294], "Katowice": [19.022, 50.26], "Line 170 north end": [18.953, 50.207], "Godów": [18.452, 49.922], "Gorzów Wielkopolski": [15.24, 52.731], "Końskie": [20.407, 51.191], "Busko-Zdrój": [20.719, 50.468], "Skarżysko-Kamienna": [20.858, 51.114], "Gniezno": [17.596, 52.536], "Żnin": [17.724, 52.847], "Świecie": [18.446, 53.407], "Świdnica": [16.487, 50.842], "Wałbrzych": [16.283, 50.766], "Bełchatów": [19.369, 51.367], "Radomsko": [19.445, 51.067], "Myślenice": [19.938, 49.835], "Kruszwica": [18.325, 52.674], "Radziejów": [18.527, 52.625], "Włocławek": [19.072, 52.66], "Trzebiatów": [15.266, 54.063], "Kamień Pomorski": [14.773, 53.965], "Tomaszów Mazowiecki": [20.008, 51.532], "Wieluń": [18.57, 51.22]
     },
-    "future": "[out:json][timeout:150];way[\"railway\"~\"^(proposed|construction)$\"][~\"^(proposed|construction)$\"~\"^rail$\"][\"ref\"~\"^(51|85|86|104|622|623|628)$\"](49.3,16.5,54.5,24);out geom;",
+    "future": "[out:json][timeout:150];way[\"railway\"~\"^(proposed|construction)$\"][~\"^(proposed|construction)$\"~\"^rail$\"][\"ref\"~\"^(51|85|86|104|170|622|623|628)$\"](49.3,16.5,54.5,24);out geom;",
     "planned": [
       {"id": "y-lodz", "via": [["Warszawa", "Łódź"]]},
       {"id": "y-west", "via": [["Łódź", "Sieradz", "Donaborów", "Oleśnica", "Czernica"], ["Sieradz", "Poznań"]], "today": [["Czernica", "Wrocław"]]},
       {"id": "podleze", "via": [["Podłęże", "Szczyrzyc", "Tymbark"], ["Szczyrzyc", "Mszana Dolna"]]},
-      {"id": "baltica", "via": [["Ełk", "Trakiszki"]], "today": [["Białystok", "Ełk"]]}
+      {"id": "baltica", "via": [["Ełk", "Trakiszki"]], "today": [["Białystok", "Ełk"]]},
+      {"id": "ostrava", "via": [["Line 170 north end", "Godów"]], "straight": [["Katowice", "Line 170 north end"]]},
+      {"id": "north", "later": true, "straight": [["Baranów", "Płock", "Toruń", "Grudziądz", "Gdańsk"]]},
+      {"id": "warmia", "later": true, "straight": [["Mława", "Nidzica", "Olsztyn"], ["Elbląg", "Gdańsk"]]},
+      {"id": "northeast", "later": true, "straight": [["Łomża", "Grajewo"], ["Pisz", "Giżycko"]]},
+      {"id": "east", "later": true, "straight": [["Warszawa", "Lublin"], ["Łętownia", "Rzeszów"], ["Siedlce", "Sokołów Podlaski", "Małkinia"]]},
+      {"id": "south", "later": true, "straight": [["Wrocław", "Opole", "Gliwice", "Katowice", "Kraków"]]},
+      {"id": "west", "later": true, "straight": [["Wrocław", "Poznań", "Gorzów Wielkopolski", "Szczecin"]]},
+      {"id": "kielce", "later": true, "straight": [["Końskie", "Kielce", "Busko-Zdrój", "Kraków"], ["Busko-Zdrój", "Tarnów"], ["Kielce", "Skarżysko-Kamienna"]]},
+      {"id": "kujawy", "later": true, "straight": [["Gniezno", "Żnin", "Bydgoszcz", "Świecie", "Grudziądz"]]},
+      {"id": "prague", "later": true, "straight": [["Wrocław", "Świdnica", "Wałbrzych"]]},
+      {"id": "centre", "later": true, "straight": [["Kutno", "Łódź", "Bełchatów", "Radomsko", "Częstochowa"]]},
+      {"id": "short", "later": true, "straight": [["Kraków", "Myślenice"], ["Kruszwica", "Radziejów", "Włocławek"], ["Trzebiatów", "Kamień Pomorski"], ["Tomaszów Mazowiecki", "Piotrków"], ["Wieluń", "Bełchatów"]]}
     ],
     "lines": [
       {"year": 1842, "id": "wroclaw-olawa", "via": [["Wrocław", "Oława"]]},

@@ -120,11 +120,11 @@ for (const {id, kind, labels, from, to} of SITE.regions) {
   need(MAPS[id], `map ${id}: no paths`);
   need(words.regions[id], `map ${id}: no text`);
   if (!MAPS[id]) continue;
-  const names = (kind === 'city' ? [...MAPS[id].stations, ...MAPS[id].planned.stations] : MAPS[id].cities).map(s => s[0]);
+  const names = (kind === 'city' ? [...MAPS[id].stations, ...MAPS[id].planned?.stations ?? []] : MAPS[id].cities).map(s => s[0]);
   for (const name of Object.keys(labels)) need(names.includes(name), `map ${id}: label ${name} is not on the map`);
   if (kind === 'country') for (const [year] of MAPS[id].lines) need(year >= from && year <= to, `map ${id}: a line of ${year} is outside the slider`);
   if (kind === 'country') for (const [line] of MAPS[id].planned ?? []) need(words.regions[id].planned?.[line]?.length === 2, `map ${id}: future line ${line} has no name or status`);
-  if (kind === 'city') for (const [, line] of MAPS[id].planned.stations) need(words.regions[id].planned?.[line], `map ${id}: future line M${line} has no text`);
+  if (kind === 'city') for (const [, line] of MAPS[id].planned?.stations ?? []) need(words.regions[id].planned?.[line], `map ${id}: future line M${line} has no text`);
   if (kind === 'country') for (const [, line] of MAPS[id].lines) need(words.regions[id].lines[line], `map ${id}: line ${line} has no name`);
 }
 
