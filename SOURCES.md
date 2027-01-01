@@ -82,7 +82,7 @@ Where a figure other than a year has no official source, the vehicle carries `wi
 | `n` Konstal N | length 10.4, power 120, seats 16, capacity 96 | [MPK Kraków](https://mpk.krakow.pl/artykul/2993/n) |
 | `n` Konstal N | years 1948–1956, built 516, speed 55 | No official source: Wikipedia |
 | `talgo2` Talgo II | first 1949 | [Madrid Railway Museum, 2026](https://museodelferrocarril.org/pdf/PiezasMuseo/2026_2_trim_Destacamos_Talgo%20II.pdf) |
-| `talgo2` Talgo II | speed 120 | [Madrid Railway Museum, diesel hall](https://www.museodelferrocarril.org/) |
+| `talgo2` Talgo II | speed 120 | [Madrid Railway Museum, diesel hall](https://www.museodelferrocarril.org/exposicion-permanente/traccion-diesel/) |
 | `ol49` Ol49 | years 1951–1954, built 116, speed 100 | [Stacja Muzeum](https://stacjamuzeum.pl/tabor/lokomotywa-parowa-ol49-21/) |
 | `ol49` Ol49 | length 20.68, power 949 | [Wolsztyn depot, maintenance papers](https://bip.parowozowniawolsztyn.pl/dokumenty/zamowienia_publiczne/przetarg_publiczny_PES.2.26.3.2020/Zalacznik-nr-8-do-SIWZ-Dokumentacja-Systemu-Utrzymania-lokomotyw-parowych-PW_PES.2.26.3.2020.pdf) |
 | `conf` Confederación | years 1955–1957, built 10 | [Madrid Railway Museum, 2013](https://www.museodelferrocarril.org/pdf/PiezasMuseo/2013_10_DestacamosColecciones_Confederacion.pdf) |
@@ -99,7 +99,7 @@ Where a figure other than a year has no official source, the vehicle carries `wi
 | `102na` 102Na | years 1970–1973, speed 55 | No official source: Wikipedia |
 | `ep08` EP08 | years 1972–1976, built 15 | [Polregio training centre](https://cs.polregio.pl/ep08-4ea-102e-1972/) |
 | `ep08` EP08 | speed 140, power 2000, length 15.94. See [Where sources disagree](#where-sources-disagree) | No official source: Wikipedia |
-| `r269` Renfe 269 | years 1973–1985, built 265, speed 160, length 17.27, power 3100 | Vía Libre, [243](https://www.vialibre-ffe.com/ficha_mate.asp?cod=243), [244](https://www.vialibre-ffe.com/ficha_mate.asp?cod=244), [245](https://www.vialibre-ffe.com/ficha_mate.asp?cod=245) |
+| `r269` Renfe 269 | years 1973–1985, built 265, speed 160, length 17.27, power 3100 | Vía Libre, [start in 1973](https://vialibre-ffe.com/pdf/10415_podf_06.pdf), [243](https://www.vialibre-ffe.com/ficha_mate.asp?cod=243), [244](https://www.vialibre-ffe.com/ficha_mate.asp?cod=244), [245](https://www.vialibre-ffe.com/ficha_mate.asp?cod=245) |
 | `r440` Renfe 440 | years 1974–1985, built 255, speed 140, power 1160, seats 260 | [Vía Libre, April 2005](https://www.vialibre-ffe.com/pdf/6795_UNidades.pdf) |
 | `105na` 105Na | length 13.5, seats 20, power 166 | [MPK Poznań](https://www.mpk.poznan.pl/pojazdy/tramwaje-liniowe/) |
 | `105na` 105Na | speed 70, capacity 125 | [Gdańsk trams](https://gait.pl/o-nas/pojazdy/wycofane-z-eksploatacji/konstal-105n-na/) |
@@ -466,6 +466,7 @@ The network is simplified and distances are rounded.
 - **Madrid 7000:** 108.06 m according to the [Comunidad de Madrid](https://www.comunidad.madrid/transporte/ampliacion-metro-madrid). Others give 107 or 108.3 m.
 - **Madrid 7000:** 110 km/h according to CRTM, 120 km/h in the contract of 2000.
 - **Talgo II:** the museum gives 14 July 1950 for the first service, other works 2 March.
+- **Talgo II, speed:** the museum says that the train reached 120 km/h in service and that its locomotives could reach [140](https://museodelferrocarril.org/piezasmuseo/pieza-destacada.asp?id=101). The page gives 120.
 - **Confederación:** 1,986 kW according to the museum. A figure of 2,700 kW is a confusion with its 2,700 horsepower.
 - **Skierniewice station:** PKP gives 1875 for the present building, Zabytek.pl 1874. The page follows PKP.
 - **Łódź Fabryczna:** PKP gives 16 m below ground, the city 16.5 m.
